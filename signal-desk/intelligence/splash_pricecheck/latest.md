@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-11-28 20:36Z
+# Pick-time check at the newest Splash lines, 2026-11-28 20:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -10,7 +10,7 @@ Warning: the newest Splash snapshot is 25 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | UMass @ Bowling Green | 2026-11-28 | repo-game:b13cdfbe2614cc24c27760b5 | Repository schedule reference only; verified model inputs are unavailable. |
 
-14 Lean-or-better plays at the current Splash lines (54 games checked).
+13 Lean-or-better plays at the current Splash lines (45 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,6 @@ Warning: the newest Splash snapshot is 25 hours old. Paste a fresh File 1 dump b
 | Washington Commanders @ Arizona Cardinals | 2026-11-29 | spread | Arizona Cardinals +7 | Max Play | 63.9% | 4.4 |  |
 | Atlanta Falcons @ Minnesota Vikings | 2026-11-29 | spread | Minnesota Vikings -7 | Strong Play | 62.1% | 3.8 |  |
 | Baltimore Ravens @ Houston Texans | 2026-11-29 | spread | Houston Texans -6.5 | Strong Play | 61.1% | 3.5 |  |
-| Michigan @ Ohio State | 2026-11-28 | total | Over 37.5 | Lean | 53.5% | 2.91 |  |
 | Sacramento State @ Hawai'i | 2026-11-28 | spread | Hawai'i -13.5 | Lean | 50.0% | 1.16 |  |
 | UAB @ North Texas | 2026-11-28 | spread | North Texas -3.5 | Lean | 50.0% | 1.61 |  |
 | UAB @ North Texas | 2026-11-28 | total | Over 45.5 | Lean | 54.4% | 3.61 |  |
@@ -34,8 +33,6 @@ Tier or side changed since the early-week line:
 | Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
 |---|---|---|---|---|---|---|---|
 | Army @ Rice | 2026-11-28 | total | Over 47.5 | No Play | 52.4% | 1.99 | was over Lean at the early line |
-| Boston College @ Miami | 2026-11-28 | total | Over 53.5 | No Play | 50.7% | 0.59 | was under No Play at the early line |
-| Louisiana Tech @ Georgia Southern | 2026-11-28 | total | Under 53.5 | No Play | 50.2% | 0.13 | was over No Play at the early line |
 | UCF @ Colorado | 2026-11-28 | total | Over 48.5 | No Play | 52.1% | 1.68 | was over Lean at the early line |
 | UTEP @ Northern Illinois | 2026-11-28 | total | Over 50.5 | No Play | 50.3% | 0.28 | was under No Play at the early line |
 
@@ -51,7 +48,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Seattle Seahawks @ San Francisco 49ers | Under 50.5 (teased) | 76.2% |
 | Carolina Panthers @ Tampa Bay Buccaneers | Over 37.5 (teased) | 76.1% |
 | New York Jets @ Miami Dolphins | Over 34.5 (teased) | 75.5% |
-| Michigan @ Ohio State | Over 31.5 (teased) | 75.4% |
 | New York Giants @ Indianapolis Colts | Over 36.5 (teased) | 75.1% |
+| New England Patriots @ Los Angeles Chargers | Los Angeles Chargers +7.5 (teased) | 74.5% |
 
 All games and markets are in latest.json.
