@@ -16,9 +16,9 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Oklahoma @ Missouri | moneyline | Missouri ML -125 | 53% | -2.1% | No Play | 0 |
 | Arizona State @ Arizona | spread | Arizona -7.5 (spread) | 51% |  | No Play | 0 |
 | Arizona State @ Arizona | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
-| Arizona State @ Arizona | moneyline | Arizona ML -310 | 74% | -1.5% | No Play | 0 |
+| Arizona State @ Arizona | moneyline | Arizona State ML +250 | 28% | -0.8% | No Play | 0 |
 | Southern Miss @ Old Dominion | spread | Southern Miss +5.5 (spread) | 50% |  | No Play | 0 |
-| Southern Miss @ Old Dominion | total | Over 49.5 | 52% | +1.4 pts | No Play | 0 |
+| Southern Miss @ Old Dominion | total | Over 48.5 | 52% | +1.8 pts | No Play | 0 |
 | Southern Miss @ Old Dominion | moneyline | Southern Miss ML +180 | 36% | +0.5% | No Play | 0 |
 | Central Michigan @ Ball State | spread | Ball State +5.5 (spread) | 50% |  | No Play | 0 |
 | Central Michigan @ Ball State | total | Under 50.5 | 51% | +0.6 pts | No Play | 0 |
@@ -34,10 +34,10 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Nevada @ UNLV | moneyline | Nevada ML +185 | 35% | +0.3% | No Play | 0 |
 | Virginia @ Virginia Tech | spread | Virginia +3 (spread) | 51% |  | No Play | 0 |
 | Virginia @ Virginia Tech | total | Over 50.5 | 50% | +0.2 pts | No Play | 0 |
-| Virginia @ Virginia Tech | moneyline | Virginia ML +124 | 44% | -0.3% | No Play | 0 |
+| Virginia @ Virginia Tech | moneyline | Virginia ML +120 | 44% | -1.1% | No Play | 0 |
 | Kansas @ Oklahoma State | spread | Oklahoma State -6.5 (spread) | 51% |  | No Play | 0 |
-| Kansas @ Oklahoma State | total | Under 64.5 | 51% | +1.0 pts | No Play | 0 |
-| Kansas @ Oklahoma State | moneyline | Kansas ML +185 | 34% | -1.2% | No Play | 0 |
+| Kansas @ Oklahoma State | total | Under 65.5 | 52% | +1.3 pts | No Play | 0 |
+| Kansas @ Oklahoma State | moneyline | Kansas ML +185 | 35% | -0.1% | No Play | 0 |
 | Notre Dame @ Syracuse | spread | Notre Dame -20.5 (spread) | 51% |  | No Play | 0 |
 | Notre Dame @ Syracuse | total | Under 53.5 | 50% | +0.0 pts | No Play | 0 |
 | Notre Dame @ Syracuse | moneyline | Notre Dame ML -2800 | 95% | -1.1% | No Play | 0 |
@@ -51,7 +51,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Wake Forest @ Miami | total | Over 57.5 | 51% | +0.9 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Miami ML -142 | 57% | -1.5% | No Play | 0 |
 | UCF @ Colorado | spread | UCF +2.5 (spread) | 51% |  | No Play | 0 |
-| UCF @ Colorado | total | Under 47.5 | 52% | +1.5 pts | No Play | 0 |
+| UCF @ Colorado | total | Under 46.5 | 51% | +1.2 pts | No Play | 0 |
 | UCF @ Colorado | moneyline | Colorado ML -130 | 55% | -1.5% | No Play | 0 |
 | Michigan State @ Rutgers | spread | Michigan State -3 (spread) | 50% |  | No Play | 0 |
 | Michigan State @ Rutgers | total | Over 45.5 | 52% | +1.5 pts | No Play | 0 |
@@ -60,7 +60,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | San Diego State @ Washington State | total | Over 46.5 | 53% | +2.4 pts | No Play | 0 |
 | San Diego State @ Washington State | moneyline | Washington State ML -148 | 58% | -2.0% | No Play | 0 |
 | Army @ Rice | spread | Army -6.5 (spread) | 50% |  | No Play | 0 |
-| Army @ Rice | total | Over 46.5 | 53% | +2.3 pts | No Play | 0 |
+| Army @ Rice | total | Over 45.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Army @ Rice | moneyline | Rice ML +160 | 37% | -1.7% | No Play | 0 |
 | Kansas State @ Iowa State | spread | Kansas State +4.5 (spread) | 51% |  | No Play | 0 |
 | Kansas State @ Iowa State | total | Over 52.5 | 52% | +1.3 pts | No Play | 0 |
@@ -82,7 +82,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Texas Tech @ Utah | moneyline | Utah ML -135 | 56% | -1.2% | No Play | 0 |
 | Tulane @ South Florida | spread | Tulane +7 (spread) | 50% |  | No Play | 0 |
 | Tulane @ South Florida | total | Over 44.5 | 52% | +1.5 pts | No Play | 0 |
-| Tulane @ South Florida | moneyline | Tulane ML +220 | 32% | +1.0% | No Play | 0 |
+| Tulane @ South Florida | moneyline | Tulane ML +225 | 32% | +1.5% | No Play | 0 |
 | Michigan @ Ohio State | spread | Ohio State -12.5 (spread) | 52% |  | No Play | 0 |
 | Michigan @ Ohio State | total | Over 37.5 | 54% | +2.9 pts | Lean | 0.5 |
 | Michigan @ Ohio State | moneyline | Michigan ML +330 | 22% | -1.1% | No Play | 0 |
@@ -97,9 +97,9 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Baylor @ Houston | moneyline | Baylor ML +145 | 41% | -0.1% | No Play | 0 |
 | Cincinnati @ BYU | spread | BYU -14 (spread) | 50% |  | No Play | 0 |
 | Cincinnati @ BYU | total | Under 55.5 | 51% | +0.7 pts | No Play | 0 |
-| Cincinnati @ BYU | moneyline | Cincinnati ML +550 | 14% | -1.7% | No Play | 0 |
+| Cincinnati @ BYU | moneyline | Cincinnati ML +575 | 14% | -1.1% | No Play | 0 |
 | Boston College @ Miami | spread | Miami -25.5 (spread) | 52% |  | No Play | 0 |
-| Boston College @ Miami | total | Over 54.5 | 50% | +0.3 pts | No Play | 0 |
+| Boston College @ Miami | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Boston College @ Miami | moneyline | Miami ML -2800 | 96% | -1.0% | No Play | 0 |
 | Navy @ Charlotte | spread | Charlotte +15.5 (spread) | 50% |  | No Play | 0 |
 | Navy @ Charlotte | total | Over 53.5 | 50% | +0.4 pts | No Play | 0 |
@@ -128,12 +128,12 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Sacramento State @ Hawai'i | moneyline | Hawai'i ML -575 | 84% | -1.6% | No Play | 0 |
 | Illinois @ Northwestern | spread | Northwestern -4.5 (spread) | 51% |  | No Play | 0 |
 | Illinois @ Northwestern | total | Over 48.5 | 51% | +0.7 pts | No Play | 0 |
-| Illinois @ Northwestern | moneyline | Northwestern ML -166 | 61% | -1.7% | No Play | 0 |
+| Illinois @ Northwestern | moneyline | Northwestern ML -180 | 63% | -1.4% | No Play | 0 |
 | Florida Atlantic @ East Carolina | spread | East Carolina -2.5 (spread) | 51% |  | No Play | 0 |
 | Florida Atlantic @ East Carolina | total | Under 58.5 | 51% | +0.5 pts | No Play | 0 |
 | Florida Atlantic @ East Carolina | moneyline | East Carolina ML -118 | 55% | +0.9% | No Play | 0 |
 | Oregon State @ Fresno State | spread | Oregon State +2.5 (spread) | 51% |  | No Play | 0 |
-| Oregon State @ Fresno State | total | Over 58.5 | 50% | +0.1 pts | No Play | 0 |
+| Oregon State @ Fresno State | total | Under 59.5 | 50% | +0.2 pts | No Play | 0 |
 | Oregon State @ Fresno State | moneyline | Oregon State ML +124 | 43% | -1.6% | No Play | 0 |
 | Troy @ Arkansas State | spread | Arkansas State -3.5 (spread) | 50% |  | No Play | 0 |
 | Troy @ Arkansas State | total | Over 46.5 | 52% | +1.6 pts | No Play | 0 |
@@ -142,7 +142,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Marshall @ UL Monroe | total | Under 51.5 | 50% | +0.2 pts | No Play | 0 |
 | Marshall @ UL Monroe | moneyline | UL Monroe ML +200 | 34% | +0.3% | No Play | 0 |
 | Kennesaw State @ Western Kentucky | spread | Kennesaw State -1.5 (spread) | 50% |  | No Play | 0 |
-| Kennesaw State @ Western Kentucky | total | Under 54.5 | 51% | +0.9 pts | No Play | 0 |
+| Kennesaw State @ Western Kentucky | total | Under 53.5 | 51% | +0.6 pts | No Play | 0 |
 | Kennesaw State @ Western Kentucky | moneyline | Western Kentucky ML +142 | 41% | -0.1% | No Play | 0 |
 | Boise State @ Colorado State | spread | Boise State -21 (spread) | 50% |  | No Play | 0 |
 | Boise State @ Colorado State | total | Under 76.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -157,7 +157,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 - Over 37.5 + North Texas ML -135: model 32.8%, needs +248 to break even (reference payout +248), edge +4.1%, Lean
 - Over 37.5 + Under 76.5: model 29.5%, needs +290 to break even (reference payout +290), edge +3.9%, Lean
 - Over 37.5 + North Texas ML -135 + Under 76.5: model 18.1%, needs +580 to break even (reference payout +580), edge +3.4%, Lean
-- North Texas ML -135 + Hawai'i -13.5 (spread) + Under 76.5: model 16.9%, needs +543 to break even (reference payout +543), edge +1.4%, No Play
+- Over 45.5 + North Texas ML -135 + Under 76.5: model 18.0%, needs +543 to break even (reference payout +543), edge +2.4%, Lean
 
 ## NFL
 
@@ -171,7 +171,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -159 | 66% | +4.2% | Lean | 0.5 |
 | Seattle Seahawks @ San Francisco 49ers | spread | San Francisco 49ers -2.5 (spread) | 52% |  | Lean | 0.5 |
 | Seattle Seahawks @ San Francisco 49ers | total | Under 42.5 | 56% | +1.3 pts | No Play | 0 |
-| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -121 | 55% | -0.1% | No Play | 0 |
+| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -122 | 55% | -0.3% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Kansas City Chiefs +1.5 (spread) | 50% |  | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 44.5 | 52% | +0.5 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | +4.6% | Lean | 0.5 |
@@ -186,7 +186,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | New York Jets @ Miami Dolphins | moneyline | New York Jets ML -258 | 72% | -0.6% | No Play | 0 |
 | Baltimore Ravens @ Houston Texans | spread | Houston Texans -6.5 (spread) | 59% |  | Strong Play | 1 |
 | Baltimore Ravens @ Houston Texans | total | Over 47.5 | 50% | +0.1 pts | No Play | 0 |
-| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -334 | 80% | +3.3% | Lean | 0.5 |
+| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -333 | 80% | +3.4% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | spread | Tennessee Titans +14.5 (spread) | 53% |  | No Play | 0 |
 | Tennessee Titans @ Jacksonville Jaguars | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -930 | 98% | +7.7% | Strong Play | 1 |
@@ -204,8 +204,8 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 
 - Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310 + Over 38.5: model 49.1%, needs +175 to break even (reference payout +175), edge +12.7%, Max Play
 - Jacksonville Jaguars ML -930 + Over 38.5: model 60.6%, needs +108 to break even (reference payout +108), edge +12.5%, Max Play
-- Houston Texans ML -334 + Jacksonville Jaguars ML -930 + Over 38.5: model 48.7%, needs +170 to break even (reference payout +170), edge +11.7%, Max Play
-- Houston Texans ML -334 + Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 63.7%, needs -111 to break even (reference payout -111), edge +11.2%, Max Play
+- Houston Texans ML -333 + Jacksonville Jaguars ML -930 + Over 38.5: model 48.7%, needs +170 to break even (reference payout +170), edge +11.7%, Max Play
+- Houston Texans ML -333 + Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 63.7%, needs -111 to break even (reference payout -111), edge +11.2%, Max Play
 - Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 79.4%, needs -215 to break even (reference payout -215), edge +11.1%, Max Play
 
 ### NFL Best 6-point teasers
