@@ -84,7 +84,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Tulane @ South Florida | total | Over 44.5 | 52% | +1.5 pts | No Play | 0 |
 | Tulane @ South Florida | moneyline | Tulane ML +225 | 32% | +1.5% | No Play | 0 |
 | Michigan @ Ohio State | spread | Ohio State -12.5 (spread) | 52% |  | No Play | 0 |
-| Michigan @ Ohio State | total | Over 37.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Michigan @ Ohio State | total | Over 36.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Michigan @ Ohio State | moneyline | Michigan ML +330 | 22% | -1.1% | No Play | 0 |
 | Texas State @ Utah State | spread | Utah State +7.5 (spread) | 50% |  | No Play | 0 |
 | Texas State @ Utah State | total | Over 52.5 | 51% | +0.6 pts | No Play | 0 |
@@ -154,10 +154,10 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 ### NCAAF Best parlays
 
 - North Texas ML -135 + Under 76.5: model 33.8%, needs +240 to break even (reference payout +240), edge +4.4%, Lean
-- Over 37.5 + North Texas ML -135: model 32.8%, needs +248 to break even (reference payout +248), edge +4.1%, Lean
-- Over 37.5 + Under 76.5: model 29.5%, needs +290 to break even (reference payout +290), edge +3.9%, Lean
-- Over 37.5 + North Texas ML -135 + Under 76.5: model 18.1%, needs +580 to break even (reference payout +580), edge +3.4%, Lean
 - Over 45.5 + North Texas ML -135 + Under 76.5: model 18.0%, needs +543 to break even (reference payout +543), edge +2.4%, Lean
+- Over 36.5 + North Texas ML -135 + Under 76.5: model 18.2%, needs +528 to break even (reference payout +528), edge +2.3%, Lean
+- Over 45.5 + Under 76.5: model 29.3%, needs +270 to break even (reference payout +270), edge +2.3%, Lean
+- Over 45.5 + North Texas ML -135: model 32.6%, needs +229 to break even (reference payout +229), edge +2.2%, Lean
 
 ## NFL
 

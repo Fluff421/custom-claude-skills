@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:36:12+00:00",
+ "generated_at": "2026-11-28T13:38:30+00:00",
  "date": "2026-11-28",
  "games": [
   {
@@ -4244,10 +4244,10 @@
    "date": "2026-11-28",
    "frozen": false,
    "line": 10.5,
-   "total_line": 37.5,
+   "total_line": 36.5,
    "model_margin": 17.400000000000002,
    "blend_margin": 11.5005,
-   "proj_total": 40.41471428571428,
+   "proj_total": 39.71471428571429,
    "factors": [
     "weather: 42F, 4 | no severity"
    ],
@@ -4274,15 +4274,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 37.5,
-     "price": 100.0,
-     "proj": 40.41,
-     "prob": 0.5355,
-     "edge": 2.91,
+     "line": 36.5,
+     "price": -118.0,
+     "proj": 39.71,
+     "prob": 0.5391,
+     "edge": 3.21,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Over 37.5",
+     "selection": "Over 36.5",
      "game_id": "recX5Fp7OR3tgHxsp",
      "game": "Michigan @ Ohio State",
      "priority": "primary",
@@ -4336,13 +4336,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 37.5,
-     "line": 31.5,
+     "base_line": 36.5,
+     "line": 30.5,
      "price": 0.0,
-     "prob": 0.6775,
+     "prob": 0.6825,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 37.5 -> 31.5",
+     "selection": "Over 36.5 -> 30.5",
      "game_id": "recX5Fp7OR3tgHxsp",
      "game": "Michigan @ Ohio State",
      "priority": "secondary",
@@ -8139,135 +8139,6 @@
      "market": "parlay",
      "legs": [
       {
-       "game_id": "recX5Fp7OR3tgHxsp",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5355,
-       "price": 100.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Michigan @ Ohio State",
-       "line": 37.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "reck3KoAcMc3kJKnq",
-       "market_kind": "moneyline",
-       "side": "home",
-       "prob": 0.6131,
-       "price": -135.0,
-       "pro_favorite": true,
-       "selection": "North Texas ML -135",
-       "game": "UAB @ North Texas",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3283,
-     "price": 248,
-     "break_even_prob": 0.2872,
-     "break_even_price": 248,
-     "edge": 0.0411,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "recX5Fp7OR3tgHxsp",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5355,
-       "price": 100.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Michigan @ Ohio State",
-       "line": 37.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "recx7QaUkUSeuNiDo",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.5515,
-       "price": -105.0,
-       "pro_favorite": false,
-       "selection": "Under 76.5",
-       "game": "Boise State @ Colorado State",
-       "line": 76.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.2953,
-     "price": 290,
-     "break_even_prob": 0.2561,
-     "break_even_price": 290,
-     "edge": 0.0392,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "recX5Fp7OR3tgHxsp",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5355,
-       "price": 100.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Michigan @ Ohio State",
-       "line": 37.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "reck3KoAcMc3kJKnq",
-       "market_kind": "moneyline",
-       "side": "home",
-       "prob": 0.6131,
-       "price": -135.0,
-       "pro_favorite": true,
-       "selection": "North Texas ML -135",
-       "game": "UAB @ North Texas",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      },
-      {
-       "game_id": "recx7QaUkUSeuNiDo",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.5515,
-       "price": -105.0,
-       "pro_favorite": false,
-       "selection": "Under 76.5",
-       "game": "Boise State @ Colorado State",
-       "line": 76.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.1811,
-     "price": 580,
-     "break_even_prob": 0.1471,
-     "break_even_price": 580,
-     "edge": 0.0339,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
        "game_id": "recRG589Ef4BU769j",
        "market_kind": "total",
        "side": "over",
@@ -8310,6 +8181,135 @@
      "break_even_prob": 0.1554,
      "break_even_price": 543,
      "edge": 0.0243,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "recX5Fp7OR3tgHxsp",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5391,
+       "price": -118.0,
+       "pro_favorite": false,
+       "selection": "Over 36.5",
+       "game": "Michigan @ Ohio State",
+       "line": 36.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "reck3KoAcMc3kJKnq",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.6131,
+       "price": -135.0,
+       "pro_favorite": true,
+       "selection": "North Texas ML -135",
+       "game": "UAB @ North Texas",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      },
+      {
+       "game_id": "recx7QaUkUSeuNiDo",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5515,
+       "price": -105.0,
+       "pro_favorite": false,
+       "selection": "Under 76.5",
+       "game": "Boise State @ Colorado State",
+       "line": 76.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.1823,
+     "price": 528,
+     "break_even_prob": 0.1593,
+     "break_even_price": 528,
+     "edge": 0.023,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "recRG589Ef4BU769j",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5316,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Army @ Rice",
+       "line": 45.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "recx7QaUkUSeuNiDo",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5515,
+       "price": -105.0,
+       "pro_favorite": false,
+       "selection": "Under 76.5",
+       "game": "Boise State @ Colorado State",
+       "line": 76.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2932,
+     "price": 270,
+     "break_even_prob": 0.2706,
+     "break_even_price": 270,
+     "edge": 0.0226,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "recRG589Ef4BU769j",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5316,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Army @ Rice",
+       "line": 45.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "reck3KoAcMc3kJKnq",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.6131,
+       "price": -135.0,
+       "pro_favorite": true,
+       "selection": "North Texas ML -135",
+       "game": "UAB @ North Texas",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3259,
+     "price": 229,
+     "break_even_prob": 0.3035,
+     "break_even_price": 229,
+     "edge": 0.0224,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,
