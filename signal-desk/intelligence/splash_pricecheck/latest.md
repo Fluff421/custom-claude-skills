@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-11-28 16:39Z
+# Pick-time check at the newest Splash lines, 2026-11-28 17:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 21 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 22 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -37,6 +37,7 @@ Tier or side changed since the early-week line:
 |---|---|---|---|---|---|---|---|
 | Army @ Rice | 2026-11-28 | total | Over 47.5 | No Play | 52.4% | 1.99 | was over Lean at the early line |
 | Boston College @ Miami | 2026-11-28 | total | Over 53.5 | No Play | 50.7% | 0.59 | was under No Play at the early line |
+| Virginia @ Virginia Tech | 2026-11-28 | total | Under 51.5 | No Play | 50.1% | 0.06 | was over No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
