@@ -184,7 +184,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | New York Jets @ Miami Dolphins | moneyline | New York Jets ML -258 | 72% | -0.6% | No Play | 0 |
 | Baltimore Ravens @ Houston Texans | spread | Houston Texans -6.5 (spread) | 59% |  | Strong Play | 1 |
 | Baltimore Ravens @ Houston Texans | total | Over 47.5 | 50% | +0.1 pts | No Play | 0 |
-| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -332 | 80% | +3.4% | Lean | 0.5 |
+| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -334 | 80% | +3.3% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | spread | Tennessee Titans +14.5 (spread) | 53% |  | No Play | 0 |
 | Tennessee Titans @ Jacksonville Jaguars | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -930 | 98% | +7.7% | Strong Play | 1 |
@@ -202,8 +202,8 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 
 - Over 34.5 + Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 49.5%, needs +173 to break even (reference payout +173), edge +12.9%, Max Play
 - Over 34.5 + Jacksonville Jaguars ML -930: model 61.2%, needs +106 to break even (reference payout +106), edge +12.7%, Max Play
-- Over 34.5 + Houston Texans ML -332 + Jacksonville Jaguars ML -930: model 49.1%, needs +168 to break even (reference payout +168), edge +11.9%, Max Play
-- Houston Texans ML -332 + Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 63.7%, needs -110 to break even (reference payout -110), edge +11.3%, Max Play
+- Over 34.5 + Houston Texans ML -334 + Jacksonville Jaguars ML -930: model 49.1%, needs +168 to break even (reference payout +168), edge +11.8%, Max Play
+- Houston Texans ML -334 + Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 63.7%, needs -111 to break even (reference payout -111), edge +11.2%, Max Play
 - Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310: model 79.4%, needs -215 to break even (reference payout -215), edge +11.1%, Max Play
 
 ### NFL Best 6-point teasers
