@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-28T21:21:40Z",
+ "generated_at_utc": "2026-11-28T21:23:44Z",
  "generated_for_central_date": "2026-11-28",
  "graded_picks_csv_rows": 337,
  "ledger_health": {
@@ -616,19 +616,6 @@
      "summary": {
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46076076748,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46076076748",
-     "event": "schedule",
-     "created_at": "2026-11-27T22:20:51Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -726,7 +713,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-11-28T21:20:14Z",
-   "age_h": 0.0,
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -743,8 +730,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-11-28T20:36:22Z",
-   "age_h": 0.8,
+   "last_scheduled_run_utc": "2026-11-28T21:23:37Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -762,7 +749,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T17:44:04Z",
-   "age_h": 3.6,
+   "age_h": 3.7,
    "status": "ok"
   }
  ],

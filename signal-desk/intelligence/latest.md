@@ -160,10 +160,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | Lean | 0.5 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -324 | 80% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -970 | 98% | Strong Play | 1.0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -309 | 81% | Lean | 0.5 |
-| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +219 | 36% | Lean | 0.5 |
+| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -310 | 81% | Lean | 0.5 |
+| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +218 | 36% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
-- NFL parlay: Jacksonville Jaguars ML -970 + Minnesota Vikings ML -309 + Over 38.5 | model 49.1%, needs +174 to break even, edge +12.6%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -970 + Minnesota Vikings ML -310 + Over 38.5 | model 49.1%, needs +174 to break even, edge +12.6%, Max Play
 - NFL parlay: Jacksonville Jaguars ML -970 + Over 38.5 | model 60.6%, needs +107 to break even, edge +12.3%, Max Play
 - NFL parlay: Houston Texans ML -324 + Jacksonville Jaguars ML -970 + Over 38.5 | model 48.7%, needs +171 to break even, edge +11.8%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5 | model 47.6%, needs +160 to break even, edge +9.1%, Max Play
