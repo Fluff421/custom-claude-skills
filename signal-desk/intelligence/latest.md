@@ -160,18 +160,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Army @ Rice | total | Over 45.5 | 53% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | total | Over 34.5 | 57% | Lean | 0.5 |
-| Michigan @ Ohio State | total | Over 36.5 | 54% | Lean | 0.5 |
+| Michigan @ Ohio State | total | Over 37.5 | 54% | Lean | 0.5 |
 | UAB @ North Texas | moneyline | North Texas ML -135 | 61% | Lean | 0.5 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -335 | 80% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -930 | 98% | Strong Play | 1.0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -310 | 81% | Lean | 0.5 |
-| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +221 | 36% | Lean | 0.5 |
+| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -309 | 81% | Lean | 0.5 |
+| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +219 | 36% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
 | Boise State @ Colorado State | total | Under 76.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: North Texas ML -135 + Under 76.5 | model 33.8%, needs +240 to break even, edge +4.4%, Lean
 - NCAAF parlay: Over 45.5 + North Texas ML -135 | model 32.6%, needs +235 to break even, edge +2.8%, Lean
-- NCAAF parlay: Over 45.5 + Under 76.5 | model 29.3%, needs +276 to break even, edge +2.7%, Lean
-- NFL parlay: Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310 + Over 38.5 | model 49.1%, needs +175 to break even, edge +12.7%, Max Play
+- NCAAF parlay: Over 37.5 + North Texas ML -135 | model 32.8%, needs +232 to break even, edge +2.7%, Lean
+- NFL parlay: Jacksonville Jaguars ML -930 + Minnesota Vikings ML -309 + Over 38.5 | model 49.1%, needs +175 to break even, edge +12.8%, Max Play
 - NFL parlay: Jacksonville Jaguars ML -930 + Over 38.5 | model 60.6%, needs +108 to break even, edge +12.5%, Max Play
 - NFL parlay: Houston Texans ML -335 + Jacksonville Jaguars ML -930 + Over 38.5 | model 48.7%, needs +170 to break even, edge +11.6%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 34.5 -> 28.5 + Over 41.5 -> 35.5 | model 48.2%, needs +160 to break even, edge +9.7%, Max Play
