@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-11-28T14:38:25Z",
+ "generated_at_utc": "2026-11-28T15:38:19Z",
  "generated_for_central_date": "2026-11-28",
  "graded_picks_csv_rows": 324,
  "ledger_health": {
-  "games_today_or_later": 60,
+  "games_today_or_later": 61,
   "games_before_today": 84,
   "checks": {
    "upcoming_no_espn_event_id": {
@@ -15,7 +15,7 @@
     "games": []
    },
    "upcoming_no_splash_line": {
-    "count": 60,
+    "count": 61,
     "games": [
      "Louisiana Tech @ Georgia Southern (NCAAF, 2026-11-28)",
      "Oklahoma @ Missouri (NCAAF, 2026-11-28)",
@@ -32,6 +32,7 @@
      "Louisiana @ Georgia State (NCAAF, 2026-11-28)",
      "Coastal Carolina @ James Madison (NCAAF, 2026-11-28)",
      "Carolina Panthers @ Tampa Bay Buccaneers (NFL, 2026-11-30)",
+     "Texas @ Georgia (NCAAF, 2026-12-05)",
      "Wake Forest @ Miami (NCAAF, 2026-12-05)",
      "Seattle Seahawks @ San Francisco 49ers (NFL, 2026-11-29)",
      "UCF @ Colorado (NCAAF, 2026-11-28)",
@@ -40,13 +41,13 @@
      "Army @ Rice (NCAAF, 2026-11-28)",
      "Kansas State @ Iowa State (NCAAF, 2026-11-28)",
      "Kansas City Chiefs @ Los Angeles Rams (NFL, 2026-12-03)",
-     "Toledo @ Buffalo (NCAAF, 2026-12-05)",
-     "New England Patriots @ Los Angeles Chargers (NFL, 2026-11-29)"
+     "Toledo @ Buffalo (NCAAF, 2026-12-05)"
     ]
    },
    "upcoming_no_espn_line": {
-    "count": 1,
+    "count": 2,
     "games": [
+     "Texas @ Georgia (NCAAF, 2026-12-05)",
      "Jacksonville State @ Liberty (NCAAF, 2026-12-04)"
     ]
    },
@@ -63,14 +64,13 @@
     "games": []
    },
    "past_date_no_closing_line": {
-    "count": 9,
+    "count": 8,
     "games": [
      "Duke @ Wake Forest (NCAAF, 2026-11-27)",
      "Tennessee @ Vanderbilt (NCAAF, 2026-11-27)",
      "Purdue @ Indiana (NCAAF, 2026-11-27)",
      "SMU @ Stanford (NCAAF, 2026-11-27)",
      "Georgia Tech @ Georgia (NCAAF, 2026-11-27)",
-     "LSU @ Arkansas (NCAAF, 2026-11-27)",
      "South Carolina @ Clemson (NCAAF, 2026-11-27)",
      "Auburn @ Alabama (NCAAF, 2026-11-27)",
      "Washington @ Oregon (NCAAF, 2026-11-27)"
@@ -103,6 +103,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 46159922271,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46159922271",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-28T15:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 61,
+      "rows_changed": 60,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 46144711199,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46144711199",
@@ -144,24 +162,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46124815551",
      "event": "schedule",
      "created_at": "2026-11-28T08:13:44Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 60,
-      "rows_changed": 59,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46116650861,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46116650861",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-28T06:27:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -246,6 +246,11 @@
     }
    ],
    "skipped_chains": [
+    {
+     "run_id": 46160482035,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46160482035",
+     "created_at": "2026-11-28T15:33:22Z"
+    },
     {
      "run_id": 46145247606,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46145247606",
@@ -335,11 +340,6 @@
      "run_id": 45876887427,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/45876887427",
      "created_at": "2026-11-26T18:33:31Z"
-    },
-    {
-     "run_id": 45866125407,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/45866125407",
-     "created_at": "2026-11-26T17:15:09Z"
     }
    ],
    "gate_skipped": [],
@@ -349,6 +349,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 46160806970,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46160806970",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-28T15:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 5,
+      "leg_patches": 0,
+      "calibration_upserts": 28,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 46155585379,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46155585379",
@@ -396,22 +412,6 @@
       "calibration_upserts": 28,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46145549847,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46145549847",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-28T12:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 28,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -422,6 +422,32 @@
    "workflow": "NCAAF Injury Pull",
    "file": "injury-pull.yml",
    "runs": [
+    {
+     "run_id": 46160451560,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46160451560",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-28T15:33:02Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: DraftEdge parsed 455 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: verified 28/43 games; /games/2026-11-28-louisiana-at-georgia-state/: /g"
+      ],
+      "mode": "LIVE",
+      "injury_games_expected": 43,
+      "injury_games_covered": 28,
+      "injury_games_not_yet_due": 8,
+      "injury_games_overdue": 5,
+      "injury_games_independent": 1,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: DraftEdge parsed 455 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: verified 28/43 games; /games/2026-11-28-louisiana-at-georgia-state/: /"
+     ]
+    },
     {
      "run_id": 46145216824,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46145216824",
@@ -479,32 +505,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46125304556",
      "event": "schedule",
      "created_at": "2026-11-28T08:19:54Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: DraftEdge parsed 455 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: verified 27/43 games; /games/2026-11-28-louisiana-at-georgia-state/: /g"
-      ],
-      "mode": "LIVE",
-      "injury_games_expected": 43,
-      "injury_games_covered": 27,
-      "injury_games_not_yet_due": 14,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 1,
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: DraftEdge parsed 455 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: verified 27/43 games; /games/2026-11-28-louisiana-at-georgia-state/: /"
-     ]
-    },
-    {
-     "run_id": 46117121746,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46117121746",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-28T06:33:02Z",
      "conclusion": "failure",
      "health": "failed",
      "reasons": [
@@ -669,20 +669,6 @@
       "rows_updated": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 45931921664,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/45931921664",
-     "event": "schedule",
-     "created_at": "2026-11-27T03:03:30Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "rows_updated": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -697,7 +683,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T08:13:44Z",
-   "age_h": 6.4,
+   "age_h": 7.4,
    "status": "missed"
   },
   {
@@ -706,7 +692,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T12:22:42Z",
-   "age_h": 2.3,
+   "age_h": 3.3,
    "status": "ok"
   },
   {
@@ -715,8 +701,8 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-11-28T13:34:13Z",
-   "age_h": 1.1,
-   "status": "ok"
+   "age_h": 2.1,
+   "status": "missed"
   },
   {
    "workflow": "Context & Calibrate",
@@ -724,7 +710,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-27T21:11:37Z",
-   "age_h": 17.4,
+   "age_h": 18.4,
    "status": "ok"
   },
   {
@@ -733,7 +719,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-27T22:20:51Z",
-   "age_h": 16.3,
+   "age_h": 17.3,
    "status": "ok"
   },
   {
@@ -742,7 +728,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-11-28T08:15:52Z",
-   "age_h": 6.4,
+   "age_h": 7.4,
    "status": "missed"
   },
   {
@@ -751,7 +737,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T08:19:54Z",
-   "age_h": 6.3,
+   "age_h": 7.3,
    "status": "missed"
   }
  ],

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T14:39:19.588677+00:00",
- "snapshot_age_hours": 18.9,
+ "generated_at": "2026-11-28T15:38:54.926018+00:00",
+ "snapshot_age_hours": 19.9,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -195,10 +195,10 @@
     }
    },
    "moneyline": {
-    "pick": "Colorado State ML +920",
+    "pick": "Boise State ML -1786",
     "tier": "No Play",
-    "prob": 0.0755,
-    "edge": -0.0225,
+    "prob": 0.9278,
+    "edge": -0.0192,
     "model_ml_side": "home"
    }
   },
@@ -347,8 +347,8 @@
    "moneyline": {
     "pick": "BYU ML -690",
     "tier": "No Play",
-    "prob": 0.859,
-    "edge": -0.0144,
+    "prob": 0.8692,
+    "edge": -0.0042,
     "model_ml_side": "away"
    }
   },
@@ -412,7 +412,7 @@
    "splash_home_margin": 1.5,
    "splash_total": 57.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 58.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recqBYQtgOqKcZGei",
    "model_status": "",
@@ -437,8 +437,8 @@
     "prob": 0.5024,
     "edge": 0.19,
     "proj": 57.31,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
      "prob": 0.6831
@@ -447,8 +447,8 @@
    "moneyline": {
     "pick": "East Carolina ML -122",
     "tier": "No Play",
-    "prob": 0.5612,
-    "edge": 0.0116,
+    "prob": 0.5795,
+    "edge": 0.03,
     "model_ml_side": "home"
    }
   },
@@ -497,8 +497,8 @@
    "moneyline": {
     "pick": "Northwestern ML -146",
     "tier": "No Play",
-    "prob": 0.623,
-    "edge": 0.0295,
+    "prob": 0.6579,
+    "edge": 0.0644,
     "model_ml_side": "home"
    }
   },
@@ -570,14 +570,14 @@
     "pick": "Oklahoma State -6.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5062,
-    "edge": 0.23,
-    "proj": 7.6,
+    "prob": 0.5058,
+    "edge": 0.22,
+    "proj": 7.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Oklahoma State -0.5 (teased)",
-     "prob": 0.6566
+     "prob": 0.6562
     }
    },
    "total": {
@@ -597,8 +597,8 @@
    "moneyline": {
     "pick": "Kansas ML +184",
     "tier": "No Play",
-    "prob": 0.3329,
-    "edge": -0.0192,
+    "prob": 0.3336,
+    "edge": -0.0185,
     "model_ml_side": "home"
    }
   },
@@ -647,8 +647,8 @@
    "moneyline": {
     "pick": "Kansas State ML +146",
     "tier": "No Play",
-    "prob": 0.4026,
-    "edge": -0.0039,
+    "prob": 0.3936,
+    "edge": -0.0129,
     "model_ml_side": "away"
    }
   },
@@ -662,7 +662,7 @@
    "splash_home_margin": -3.5,
    "splash_total": 54.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 54.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recvKfnZISHreaP2P",
    "model_status": "",
@@ -687,8 +687,8 @@
     "prob": 0.5107,
     "edge": 0.87,
     "proj": 53.63,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 60.5 (teased)",
      "prob": 0.7015
@@ -862,7 +862,7 @@
    "splash_home_margin": -5.5,
    "splash_total": 51.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 51.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recucect4FfEqBZZk",
    "model_status": "",
@@ -887,8 +887,8 @@
     "prob": 0.5025,
     "edge": 0.2,
     "proj": 51.3,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
      "prob": 0.6833
@@ -947,8 +947,8 @@
    "moneyline": {
     "pick": "Ohio State ML -410",
     "tier": "No Play",
-    "prob": 0.799,
-    "edge": -0.0049,
+    "prob": 0.7924,
+    "edge": -0.0116,
     "model_ml_side": "home"
    }
   },
@@ -1347,8 +1347,8 @@
    "moneyline": {
     "pick": "Oregon State ML +128",
     "tier": "No Play",
-    "prob": 0.4412,
-    "edge": 0.0026,
+    "prob": 0.4504,
+    "edge": 0.0118,
     "model_ml_side": "away"
    }
   },
@@ -1612,7 +1612,7 @@
    "splash_home_margin": 5.5,
    "splash_total": 50.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 48.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec5MITt6vBjcieQz",
    "model_status": "",
@@ -1637,8 +1637,8 @@
     "prob": 0.5141,
     "edge": 1.15,
     "proj": 51.65,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 44.5 (teased)",
      "prob": 0.7088
@@ -1647,8 +1647,8 @@
    "moneyline": {
     "pick": "Southern Miss ML +184",
     "tier": "No Play",
-    "prob": 0.3667,
-    "edge": 0.0146,
+    "prob": 0.3844,
+    "edge": 0.0323,
     "model_ml_side": "away"
    }
   },
@@ -2013,8 +2013,8 @@
    "moneyline": {
     "pick": "UCLA ML +176",
     "tier": "No Play",
-    "prob": 0.4065,
-    "edge": 0.0441,
+    "prob": 0.4247,
+    "edge": 0.0623,
     "model_ml_side": "home"
    }
   },
@@ -2063,8 +2063,8 @@
    "moneyline": {
     "pick": "Northern Illinois ML -188",
     "tier": "No Play",
-    "prob": 0.6443,
-    "edge": -0.0085,
+    "prob": 0.6615,
+    "edge": 0.0088,
     "model_ml_side": "home"
    }
   },
@@ -2086,14 +2086,14 @@
     "pick": "Virginia +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5119,
-    "edge": -0.45,
-    "proj": -0.10000000000000009,
+    "prob": 0.5116,
+    "edge": -0.43,
+    "proj": -4.440892098500626e-16,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Virginia +9.5 (teased)",
-     "prob": 0.6767
+     "prob": 0.6763
     }
    },
    "total": {
@@ -2113,8 +2113,8 @@
    "moneyline": {
     "pick": "Virginia ML +125",
     "tier": "No Play",
-    "prob": 0.4544,
-    "edge": 0.0099,
+    "prob": 0.4536,
+    "edge": 0.0091,
     "model_ml_side": "away"
    }
   },
