@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T21:24:52.349698+00:00",
- "snapshot_age_hours": 25.7,
+ "generated_at": "2026-11-28T21:38:55.889881+00:00",
+ "snapshot_age_hours": 25.9,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -303,56 +303,6 @@
    }
   },
   {
-   "game": "Florida Atlantic @ East Carolina",
-   "record_id": "recqBYQtgOqKcZGei",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 1.5,
-   "splash_total": 57.5,
-   "import_home_margin": null,
-   "import_total": 58.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recqBYQtgOqKcZGei",
-   "model_status": "",
-   "spread": {
-    "pick": "East Carolina -1.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5092,
-    "edge": 0.35,
-    "proj": 4.199999999999999,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "East Carolina +4.5 (teased)",
-     "prob": 0.6668
-    }
-   },
-   "total": {
-    "pick": "Under 57.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.19,
-    "proj": 57.31,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Under 63.5 (teased)",
-     "prob": 0.6831
-    }
-   },
-   "moneyline": {
-    "pick": "East Carolina ML -122",
-    "tier": "No Play",
-    "prob": 0.5795,
-    "edge": 0.03,
-    "model_ml_side": "home"
-   }
-  },
-  {
    "game": "Jacksonville State @ Delaware",
    "record_id": "rechLMCe4jGhl6Wcj",
    "league": "NCAAF",
@@ -447,8 +397,8 @@
    "moneyline": {
     "pick": "Kansas ML +184",
     "tier": "No Play",
-    "prob": 0.3421,
-    "edge": -0.01,
+    "prob": 0.3336,
+    "edge": -0.0185,
     "model_ml_side": "home"
    }
   },
@@ -897,8 +847,8 @@
    "moneyline": {
     "pick": "Oregon State ML +128",
     "tier": "No Play",
-    "prob": 0.4504,
-    "edge": 0.0118,
+    "prob": 0.4689,
+    "edge": 0.0303,
     "model_ml_side": "away"
    }
   },
@@ -962,7 +912,7 @@
    "splash_home_margin": -9.5,
    "splash_total": 47.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 47.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recVD9Yef0qOqPdtX",
    "model_status": "",
@@ -987,8 +937,8 @@
     "prob": 0.519,
     "edge": 1.55,
     "proj": 49.05,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 41.5 (teased)",
      "prob": 0.7194
@@ -1145,10 +1095,10 @@
     }
    },
    "moneyline": {
-    "pick": "San Diego State ML +126",
+    "pick": "Washington State ML -150",
     "tier": "No Play",
-    "prob": 0.4254,
-    "edge": -0.017,
+    "prob": 0.5837,
+    "edge": -0.0163,
     "model_ml_side": "away"
    }
   },
@@ -1687,7 +1637,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 2.0,
+    "edge": 1.6,
     "proj": 4.8,
     "import_side": "",
     "import_tier": "",
@@ -1735,9 +1685,9 @@
    "spread": {
     "pick": "Los Angeles Chargers +1.5",
     "side": "home",
-    "tier": "Lean",
-    "prob": 0.5,
-    "edge": 1.2,
+    "tier": "No Play",
+    "prob": 0.5258,
+    "edge": 0.8,
     "proj": 2.9000000000000004,
     "import_side": "",
     "import_tier": "",
@@ -1783,17 +1733,17 @@
    "ledger_record_id": "recULGfBuf1xWHK45",
    "model_status": "",
    "spread": {
-    "pick": "Cincinnati Bengals -9.5",
-    "side": "home",
+    "pick": "New Orleans Saints +9.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5032,
-    "edge": 0.1,
+    "prob": 0.5,
+    "edge": -0.0,
     "proj": 9.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Cincinnati Bengals -3.5 (teased)",
-     "prob": 0.6614
+     "pick": "New Orleans Saints +15.5 (teased)",
+     "prob": 0.7124
     }
    },
    "total": {
@@ -1836,8 +1786,8 @@
     "pick": "Indianapolis Colts +6.5",
     "side": "home",
     "tier": "Max Play",
-    "prob": 0.7114,
-    "edge": 6.9,
+    "prob": 0.7223,
+    "edge": 7.3,
     "proj": 1.5,
     "import_side": "",
     "import_tier": "",
@@ -1886,8 +1836,8 @@
     "pick": "Miami Dolphins +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5225,
-    "edge": 0.7,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": -4.800000000000001,
     "import_side": "",
     "import_tier": "",
@@ -2087,7 +2037,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.9,
+    "edge": 2.3,
     "proj": 5.6,
     "import_side": "",
     "import_tier": "",

@@ -21,9 +21,6 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Wake Forest @ Miami | spread | Miami -2.5 (spread) | 51% |  | No Play | 0 |
 | Wake Forest @ Miami | total | Over 57.5 | 51% | +0.9 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Miami ML -142 | 57% | -1.5% | No Play | 0 |
-| Michigan State @ Rutgers | spread | Michigan State -3 (spread) | 50% |  | No Play | 0 |
-| Michigan State @ Rutgers | total | Over 45.5 | 52% | +1.5 pts | No Play | 0 |
-| Michigan State @ Rutgers | moneyline | Michigan State ML -130 | 57% | +0.4% | No Play | 0 |
 | San Diego State @ Washington State | spread | Washington State +2.5 (spread) | 52% |  | No Play | 0 |
 | San Diego State @ Washington State | total | Over 46.5 | 53% | +2.4 pts | No Play | 0 |
 | San Diego State @ Washington State | moneyline | San Diego State ML +136 | 41% | -1.2% | No Play | 0 |
@@ -31,16 +28,13 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +215 | 32% | +0.2% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -15.5 (spread) | 51% |  | No Play | 0 |
-| San Diego State @ Boise State | total | Over 58.5 | 50% | +0.4 pts | No Play | 0 |
+| San Diego State @ Boise State | total | Over 57.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ Boise State | moneyline | San Diego State ML +550 | 14% | -1.1% | No Play | 0 |
-| UTEP @ Northern Illinois | spread | Northern Illinois -4 (spread) | 52% |  | No Play | 0 |
-| UTEP @ Northern Illinois | total | Over 50.5 | 50% | +0.3 pts | No Play | 0 |
-| UTEP @ Northern Illinois | moneyline | UTEP ML +180 | 35% | -0.9% | No Play | 0 |
 | Pittsburgh @ California | spread | Pittsburgh -8.5 (spread) | 51% |  | No Play | 0 |
 | Pittsburgh @ California | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | Pittsburgh @ California | moneyline | California ML +280 | 26% | -0.6% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% |  | No Play | 0 |
-| Texas Tech @ Utah | total | Under 59.5 | 50% | +0.1 pts | No Play | 0 |
+| Texas Tech @ Utah | total | Under 60.5 | 50% | +0.4 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -135 | 56% | -1.1% | No Play | 0 |
 | Texas State @ Utah State | spread | Utah State +7.5 (spread) | 50% |  | No Play | 0 |
 | Texas State @ Utah State | total | Over 53.5 | 50% | +0.3 pts | No Play | 0 |
@@ -55,6 +49,9 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | Oregon State @ Fresno State | spread | Oregon State +2.5 (spread) | 51% |  | No Play | 0 |
 | Oregon State @ Fresno State | total | Under 59.5 | 50% | +0.2 pts | No Play | 0 |
 | Oregon State @ Fresno State | moneyline | Fresno State ML -120 | 54% | -1.0% | No Play | 0 |
+| Kennesaw State @ Western Kentucky | spread | Kennesaw State -1.5 (spread) | 50% |  | No Play | 0 |
+| Kennesaw State @ Western Kentucky | total | Over 54.5 | 50% | +0.0 pts | No Play | 0 |
+| Kennesaw State @ Western Kentucky | moneyline | Western Kentucky ML +142 | 41% | -0.1% | No Play | 0 |
 | Boise State @ Colorado State | spread | Boise State -21 (spread) | 50% |  | No Play | 0 |
 | Boise State @ Colorado State | total | Under 77.5 | 53% | +2.5 pts | No Play | 0 |
 | Boise State @ Colorado State | moneyline | Colorado State ML +1000 | 7% | -1.8% | No Play | 0 |
@@ -80,7 +77,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +130 | 45% | +1.4% | No Play | 0 |
 | New Orleans Saints @ Cincinnati Bengals | spread | Cincinnati Bengals -10 (spread) | 50% |  | Lean | 0.5 |
 | New Orleans Saints @ Cincinnati Bengals | total | Under 48.5 | 50% | +0.1 pts | No Play | 0 |
-| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -546 | 86% | +1.8% | No Play | 0 |
+| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -570 | 86% | +1.2% | No Play | 0 |
 | New York Jets @ Miami Dolphins | spread | Miami Dolphins +3 (spread) | 50% |  | No Play | 0 |
 | New York Jets @ Miami Dolphins | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
 | New York Jets @ Miami Dolphins | moneyline | New York Jets ML -259 | 72% | -0.6% | No Play | 0 |
@@ -98,7 +95,7 @@ Markets not yet posted (no pick until a line is listed): Jacksonville State @ Li
 | New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +218 | 36% | +4.5% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | spread | Cleveland Browns -4.5 (spread) | 51% |  | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | +2.6 pts | Lean | 0.5 |
-| Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -236 | 69% | -1.4% | No Play | 0 |
+| Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -238 | 69% | -1.6% | No Play | 0 |
 
 ### NFL Best parlays
 

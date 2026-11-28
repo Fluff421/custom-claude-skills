@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T21:24:29+00:00",
+ "generated_at": "2026-11-28T21:38:56+00:00",
  "upcoming_best": [
   {
    "game": "Baltimore Ravens @ Houston Texans",
@@ -287,14 +287,6 @@
    "prob": 0.5064,
    "why": [
     "weather: 49F, 18 | no severity"
-   ]
-  },
-  {
-   "game": "Florida Atlantic @ East Carolina",
-   "pick": "East Carolina -2.5 (spread)",
-   "prob": 0.5058,
-   "why": [
-    "weather: 65F, Sunny | no severity"
    ]
   },
   {
@@ -652,6 +644,27 @@
    ],
    "model_error": 6.5,
    "cover_margin": 9.5
+  },
+  {
+   "game": "Florida Atlantic @ East Carolina",
+   "date": "2026-11-28",
+   "league": "NCAAF",
+   "tier": "No Play",
+   "pick": "East Carolina -2.5 (spread)",
+   "grade": "Loss",
+   "units": 0,
+   "prob": 0.5058,
+   "clv": 0,
+   "actual_home_margin": -26,
+   "model_margin": 4.2,
+   "line_margin": null,
+   "closing_spread_home": -2.5,
+   "notes": [
+    "no factor record (game predates shadow factors)",
+    "pick covered by -28.5 points"
+   ],
+   "model_error": -30.2,
+   "cover_margin": -28.5
   },
   {
    "game": "Marshall @ UL Monroe",
@@ -2309,12 +2322,12 @@
    "league": "NCAAF",
    "tier": "No Play",
    "wins": 110,
-   "losses": 105,
+   "losses": 106,
    "pushes": 3,
-   "hit": 0.512,
-   "brier": 0.2502,
+   "hit": 0.509,
+   "brier": 0.2503,
    "avg_clv": 0.32,
-   "n": 218
+   "n": 219
   },
   {
    "league": "NFL",
@@ -2397,12 +2410,12 @@
    "league": "ALL",
    "tier": "No Play",
    "wins": 119,
-   "losses": 111,
+   "losses": 112,
    "pushes": 4,
-   "hit": 0.517,
+   "hit": 0.515,
    "brier": 0.2499,
    "avg_clv": 0.31,
-   "n": 234
+   "n": 235
   }
  ],
  "edge_buckets": [
@@ -2472,7 +2485,7 @@
    "scale_travel": 0.99,
    "scale_revenge": 0.988,
    "scale_weather": null,
-   "graded": 276,
+   "graded": 277,
    "graded_with_factor_record": 62,
    "brier": 0.2549,
    "last_calibrated": "2026-11-28T20:05:31.000Z",
@@ -2532,7 +2545,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "276/30",
+   "progress": "277/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -2556,7 +2569,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.145,
    "gate": ">= 30 graded with scores",
-   "progress": "276/30",
+   "progress": "277/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -2576,13 +2589,13 @@
   }
  ],
  "data_gaps": [
-  "50 of 50 upcoming games have no Splash line (tracking picks use the ESPN line): Oklahoma @ Missouri; Arizona State @ Arizona; Washington Commanders @ Arizona Cardinals; Penn State @ Maryland; Nevada @ UNLV; Virginia @ Virginia Tech; Kansas @ Oklahoma State; Louisiana @ Georgia State",
-  "NCAAF quarterback checks cover 0 of 38 games (comes from the Grok feed only)"
+  "49 of 49 upcoming games have no Splash line (tracking picks use the ESPN line): Oklahoma @ Missouri; Arizona State @ Arizona; Washington Commanders @ Arizona Cardinals; Penn State @ Maryland; Nevada @ UNLV; Virginia @ Virginia Tech; Kansas @ Oklahoma State; Louisiana @ Georgia State",
+  "NCAAF quarterback checks cover 0 of 37 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 337,
+  "graded": 338,
   "wins": 165,
-  "losses": 168,
+  "losses": 169,
   "brier": 0.2553
  },
  "splash_vs_model": [
@@ -5561,7 +5574,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-11-28T21:24:12+00:00",
+   "generated_at": "2026-11-28T21:38:43+00:00",
    "date": "2026-11-28",
    "games": [
     {
@@ -5876,7 +5889,7 @@
        "market": "total",
        "side": "over",
        "line": 53.5,
-       "price": -110.0,
+       "price": -105.0,
        "proj": 54.2,
        "prob": 0.5085,
        "edge": 0.7,
@@ -6945,7 +6958,7 @@
        "side": "home",
        "team": "Oklahoma State",
        "line": -6.5,
-       "price": -110.0,
+       "price": -108.0,
        "proj": 7.5,
        "prob": 0.5054,
        "edge": null,
@@ -8061,7 +8074,7 @@
      "game": "Michigan State @ Rutgers",
      "league": "NCAAF",
      "date": "2026-11-28",
-     "frozen": false,
+     "frozen": true,
      "line": -2.5,
      "total_line": 45.5,
      "model_margin": -3.2,
@@ -9069,18 +9082,18 @@
        "side": "home",
        "team": "Cincinnati Bengals",
        "line": 0.0,
-       "price": -546.0,
+       "price": -570.0,
        "price_estimated": false,
        "proj": 9.53,
        "prob": 0.8631,
-       "edge": 0.0179,
+       "edge": 0.0123,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Cincinnati Bengals ML -546",
+       "selection": "Cincinnati Bengals ML -570",
        "game_id": "recULGfBuf1xWHK45",
        "game": "New Orleans Saints @ Cincinnati Bengals",
        "priority": "primary",
@@ -9154,10 +9167,10 @@
      "date": "2026-12-04",
      "frozen": false,
      "line": 15.5,
-     "total_line": 58.5,
+     "total_line": 57.5,
      "model_margin": 18.4,
      "blend_margin": 15.9205,
-     "proj_total": 58.89557142857143,
+     "proj_total": 58.19557142857143,
      "factors": [
       "weather: 42F, 7 | no severity"
      ],
@@ -9184,15 +9197,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 58.5,
-       "price": -102.0,
-       "proj": 58.9,
-       "prob": 0.5049,
-       "edge": 0.4,
+       "line": 57.5,
+       "price": -115.0,
+       "proj": 58.2,
+       "prob": 0.5085,
+       "edge": 0.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 58.5",
+       "selection": "Over 57.5",
        "game_id": "recUPiBFmVyqivWtB",
        "game": "San Diego State @ Boise State",
        "priority": "primary",
@@ -9244,13 +9257,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 58.5,
-       "line": 52.5,
+       "base_line": 57.5,
+       "line": 51.5,
        "price": 0.0,
-       "prob": 0.632,
+       "prob": 0.6377,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 58.5 -> 52.5",
+       "selection": "Over 57.5 -> 51.5",
        "game_id": "recUPiBFmVyqivWtB",
        "game": "San Diego State @ Boise State",
        "priority": "secondary",
@@ -9286,7 +9299,7 @@
      "game": "UTEP @ Northern Illinois",
      "league": "NCAAF",
      "date": "2026-11-28",
-     "frozen": false,
+     "frozen": true,
      "line": 5.5,
      "total_line": 50.5,
      "model_margin": 8.0,
@@ -9558,10 +9571,10 @@
      "date": "2026-12-04",
      "frozen": false,
      "line": 2.5,
-     "total_line": 59.5,
+     "total_line": 60.5,
      "model_margin": 1.8999999999999986,
      "blend_margin": 2.413,
-     "proj_total": 59.4004,
+     "proj_total": 60.1004,
      "factors": [
       "weather: indoor | sev=0.00"
      ],
@@ -9588,15 +9601,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 59.5,
+       "line": 60.5,
        "price": -105.0,
-       "proj": 59.4,
-       "prob": 0.5012,
-       "edge": 0.1,
+       "proj": 60.1,
+       "prob": 0.5049,
+       "edge": 0.4,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 59.5",
+       "selection": "Under 60.5",
        "game_id": "recVGgdgoE6MCkV1n",
        "game": "Texas Tech @ Utah",
        "priority": "primary",
@@ -9651,13 +9664,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 59.5,
-       "line": 65.5,
+       "base_line": 60.5,
+       "line": 66.5,
        "price": 0.0,
-       "prob": 0.6264,
+       "prob": 0.6321,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 59.5 -> 65.5",
+       "selection": "Under 60.5 -> 66.5",
        "game_id": "recVGgdgoE6MCkV1n",
        "game": "Texas Tech @ Utah",
        "priority": "secondary",
@@ -12442,10 +12455,10 @@
      "league": "NCAAF",
      "date": "2026-11-28",
      "frozen": true,
-     "line": 3.0,
+     "line": 2.5,
      "total_line": 58.5,
      "model_margin": 4.199999999999999,
-     "blend_margin": 3.174,
+     "blend_margin": 2.7464999999999997,
      "proj_total": 58.00692857142857,
      "factors": [
       "weather: 65F, Sunny | no severity"
@@ -12457,7 +12470,7 @@
        "side": "home",
        "team": "East Carolina",
        "line": -2.5,
-       "price": -105.0,
+       "price": -110.0,
        "proj": 4.199999999999999,
        "prob": 0.5058,
        "edge": null,
@@ -12474,7 +12487,7 @@
        "market": "total",
        "side": "under",
        "line": 58.5,
-       "price": -105.0,
+       "price": -110.0,
        "proj": 58.01,
        "prob": 0.5061,
        "edge": 0.49,
@@ -12489,42 +12502,42 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Florida Atlantic",
+       "side": "home",
+       "team": "East Carolina",
        "line": 0.0,
-       "price": 130.0,
-       "price_estimated": false,
-       "proj": 3.17,
-       "prob": 0.4163,
-       "edge": -0.0185,
+       "price": -137,
+       "price_estimated": true,
+       "proj": 2.75,
+       "prob": 0.5726,
+       "edge": -0.0055,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Florida Atlantic ML +130",
+       "selection": "East Carolina ML -137 (price estimated from the line)",
        "game_id": "recqBYQtgOqKcZGei",
        "game": "Florida Atlantic @ East Carolina",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "away",
-       "team": "Florida Atlantic",
-       "base_line": 3.0,
-       "line": 9.0,
+       "side": "home",
+       "team": "East Carolina",
+       "base_line": -2.5,
+       "line": 3.5,
        "price": 0.0,
-       "prob": 0.604,
-       "push": 0.0235,
+       "prob": 0.6148,
+       "push": 0,
        "crosses": [
-        7
+        3
        ],
-       "selection": "Florida Atlantic +3 -> +9 (crosses 7)",
+       "selection": "East Carolina -2.5 -> +3.5 (crosses 3)",
        "game_id": "recqBYQtgOqKcZGei",
        "game": "Florida Atlantic @ East Carolina",
        "priority": "secondary",
@@ -12552,23 +12565,23 @@
      "alt_spreads": [
       {
        "team": "East Carolina",
-       "line": -6.0,
-       "prob": 0.4074
+       "line": -5.5,
+       "prob": 0.4238
       },
       {
        "team": "Florida Atlantic",
-       "line": 0.0,
-       "prob": 0.4056
+       "line": -0.5,
+       "prob": 0.4165
       },
       {
        "team": "East Carolina",
-       "line": 0.0,
-       "prob": 0.5696
+       "line": 0.5,
+       "prob": 0.5835
       },
       {
        "team": "Florida Atlantic",
-       "line": 6.0,
-       "prob": 0.5653
+       "line": 5.5,
+       "prob": 0.5762
       }
      ]
     },
@@ -13039,18 +13052,18 @@
        "side": "home",
        "team": "Cleveland Browns",
        "line": 0.0,
-       "price": -236.0,
+       "price": -238.0,
        "price_estimated": false,
        "proj": 4.59,
        "prob": 0.688,
-       "edge": -0.0144,
+       "edge": -0.0162,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Cleveland Browns ML -236",
+       "selection": "Cleveland Browns ML -238",
        "game_id": "rectT8K8SSMh3vu1v",
        "game": "Las Vegas Raiders @ Cleveland Browns",
        "priority": "primary",
@@ -13258,7 +13271,7 @@
      "game": "Kennesaw State @ Western Kentucky",
      "league": "NCAAF",
      "date": "2026-11-28",
-     "frozen": true,
+     "frozen": false,
      "line": -3.5,
      "total_line": 54.5,
      "model_margin": -2.299999999999999,
@@ -13427,7 +13440,7 @@
        "market": "total",
        "side": "under",
        "line": 77.5,
-       "price": -115.0,
+       "price": -112.0,
        "proj": 75.03,
        "prob": 0.5302,
        "edge": 2.47,
@@ -16086,5 +16099,5 @@
    "NFL teaser_leg: n=104, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "3f64accc4bc09cb589342b9e40e0acd20b7f582ae6ecd0b69ca6157e73c87152"
+ "narrative_sha256": "ef3efe897285ebb06c8b7c5acb1dfb53817eeec0b06bbc2e519d2a9e2fdcb04a"
 }

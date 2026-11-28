@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-11-28 21:24Z
+# Pick-time check at the newest Splash lines, 2026-11-28 21:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -10,23 +10,22 @@ Warning: the newest Splash snapshot is 26 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | UMass @ Bowling Green | 2026-11-28 | repo-game:b13cdfbe2614cc24c27760b5 | Repository schedule reference only; verified model inputs are unavailable. |
 
-13 Lean-or-better plays at the current Splash lines (43 games checked).
+12 Lean-or-better plays at the current Splash lines (42 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| New York Giants @ Indianapolis Colts | 2026-11-29 | spread | Indianapolis Colts +6.5 | Max Play | 71.1% | 6.9 |  |
+| New York Giants @ Indianapolis Colts | 2026-11-29 | spread | Indianapolis Colts +6.5 | Max Play | 72.2% | 7.3 |  |
 | Washington Commanders @ Arizona Cardinals | 2026-11-29 | spread | Arizona Cardinals +7 | Max Play | 63.9% | 4.4 |  |
 | Atlanta Falcons @ Minnesota Vikings | 2026-11-29 | spread | Minnesota Vikings -7 | Strong Play | 62.1% | 3.8 |  |
 | Baltimore Ravens @ Houston Texans | 2026-11-29 | spread | Houston Texans -6.5 | Strong Play | 61.1% | 3.5 |  |
 | Sacramento State @ Hawai'i | 2026-11-28 | spread | Hawai'i -13.5 | Lean | 50.0% | 1.16 |  |
 | UAB @ North Texas | 2026-11-28 | spread | North Texas -3.5 | Lean | 50.0% | 1.61 |  |
 | UAB @ North Texas | 2026-11-28 | total | Over 45.5 | Lean | 54.4% | 3.61 |  |
-| Las Vegas Raiders @ Cleveland Browns | 2026-11-29 | spread | Cleveland Browns -4.5 | Lean | 50.0% | 2.0 |  |
+| Las Vegas Raiders @ Cleveland Browns | 2026-11-29 | spread | Cleveland Browns -4.5 | Lean | 50.0% | 1.6 |  |
 | Las Vegas Raiders @ Cleveland Browns | 2026-11-29 | total | Over 39.5 | Lean | 60.5% | 2.31 |  |
-| New England Patriots @ Los Angeles Chargers | 2026-11-29 | spread | Los Angeles Chargers +1.5 | Lean | 50.0% | 1.2 |  |
 | Seattle Seahawks @ San Francisco 49ers | 2026-11-29 | spread | Seattle Seahawks +2.5 | Lean | 58.8% | -6.9 |  |
 | Tennessee Titans @ Jacksonville Jaguars | 2026-11-29 | spread | Tennessee Titans +14.5 | Lean | 50.0% | -1.8 |  |
-| Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | spread | Tampa Bay Buccaneers -3 | Lean | 50.0% | 1.9 |  |
+| Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | spread | Tampa Bay Buccaneers -3 | Lean | 50.0% | 2.3 |  |
 
 Tier or side changed since the early-week line:
 
