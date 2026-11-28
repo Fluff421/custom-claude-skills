@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-11-28 13:39Z
+# Pick-time check at the newest Splash lines, 2026-11-28 14:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 18 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 19 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -30,6 +30,12 @@ Warning: the newest Splash snapshot is 18 hours old. Paste a fresh File 1 dump b
 | Seattle Seahawks @ San Francisco 49ers | 2026-11-29 | total | Under 44.5 | Lean | 58.5% | 1.87 |  |
 | Tennessee Titans @ Jacksonville Jaguars | 2026-11-29 | spread | Tennessee Titans +14.5 | Lean | 50.0% | -1.8 |  |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | spread | Tampa Bay Buccaneers -3 | Lean | 50.0% | 2.4 |  |
+
+Tier or side changed since the early-week line:
+
+| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
+|---|---|---|---|---|---|---|---|
+| Boston College @ Miami | 2026-11-28 | total | Over 53.5 | No Play | 50.7% | 0.59 | was under No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 

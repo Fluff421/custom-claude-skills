@@ -169,8 +169,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
 | Boise State @ Colorado State | total | Under 76.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: North Texas ML -135 + Under 76.5 | model 33.8%, needs +240 to break even, edge +4.4%, Lean
-- NCAAF parlay: Over 45.5 + North Texas ML -135 + Under 76.5 | model 18.0%, needs +543 to break even, edge +2.4%, Lean
-- NCAAF parlay: Over 36.5 + North Texas ML -135 + Under 76.5 | model 18.2%, needs +528 to break even, edge +2.3%, Lean
+- NCAAF parlay: Over 45.5 + North Texas ML -135 | model 32.6%, needs +235 to break even, edge +2.8%, Lean
+- NCAAF parlay: Over 45.5 + Under 76.5 | model 29.3%, needs +276 to break even, edge +2.7%, Lean
 - NFL parlay: Jacksonville Jaguars ML -930 + Minnesota Vikings ML -310 + Over 38.5 | model 49.1%, needs +175 to break even, edge +12.7%, Max Play
 - NFL parlay: Jacksonville Jaguars ML -930 + Over 38.5 | model 60.6%, needs +108 to break even, edge +12.5%, Max Play
 - NFL parlay: Houston Texans ML -333 + Jacksonville Jaguars ML -930 + Over 38.5 | model 48.7%, needs +170 to break even, edge +11.7%, Max Play
