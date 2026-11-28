@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T19:39:26.508749+00:00",
- "snapshot_age_hours": 23.9,
+ "generated_at": "2026-11-28T20:07:04.267521+00:00",
+ "snapshot_age_hours": 24.4,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -167,31 +167,31 @@
    "ledger_record_id": "recx7QaUkUSeuNiDo",
    "model_status": "",
    "spread": {
-    "pick": "Colorado State +21.5",
-    "side": "home",
+    "pick": "Boise State -21.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5054,
-    "edge": 0.2,
+    "prob": 0.5,
+    "edge": 0.0,
     "proj": -22.799999999999997,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Colorado State +27.5 (teased)",
-     "prob": 0.6591
+     "pick": "Boise State -15.5 (teased)",
+     "prob": 0.6459
     }
    },
    "total": {
     "pick": "Under 76.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.5515,
-    "edge": 4.27,
-    "proj": 72.23,
+    "tier": "No Play",
+    "prob": 0.5266,
+    "edge": 2.17,
+    "proj": 74.33,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 82.5 (teased)",
-     "prob": 0.7853
+     "prob": 0.7353
     }
    },
    "moneyline": {
@@ -270,8 +270,8 @@
     "pick": "Central Michigan -3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5073,
-    "edge": -0.28,
+    "prob": 0.5077,
+    "edge": -0.29,
     "proj": -5.4,
     "import_side": "",
     "import_tier": "",
@@ -281,17 +281,17 @@
     }
    },
    "total": {
-    "pick": "Under 50.5",
-    "side": "under",
+    "pick": "Over 50.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5072,
-    "edge": 0.59,
-    "proj": 49.91,
-    "import_side": "under",
+    "prob": 0.5036,
+    "edge": 0.29,
+    "proj": 50.79,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 56.5 (teased)",
-     "prob": 0.6938
+     "pick": "Over 44.5 (teased)",
+     "prob": 0.6858
     }
    },
    "moneyline": {
@@ -320,8 +320,8 @@
     "pick": "Cincinnati +15.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5019,
-    "edge": -0.07,
+    "prob": 0.5008,
+    "edge": -0.03,
     "proj": 15.3,
     "import_side": "",
     "import_tier": "",
@@ -331,17 +331,17 @@
     }
    },
    "total": {
-    "pick": "Under 55.5",
-    "side": "under",
+    "pick": "Over 55.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.509,
-    "edge": 0.74,
-    "proj": 54.76,
-    "import_side": "under",
+    "prob": 0.5017,
+    "edge": 0.14,
+    "proj": 55.64,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 61.5 (teased)",
-     "prob": 0.6978
+     "pick": "Over 49.5 (teased)",
+     "prob": 0.6816
     }
    },
    "moneyline": {
@@ -520,8 +520,8 @@
     "pick": "Jacksonville State +2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5019,
-    "edge": -0.07,
+    "prob": 0.5015,
+    "edge": -0.06,
     "proj": 0.5000000000000009,
     "import_side": "",
     "import_tier": "",
@@ -534,14 +534,14 @@
     "pick": "Under 58.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.526,
-    "edge": 2.13,
-    "proj": 56.37,
+    "prob": 0.5154,
+    "edge": 1.25,
+    "proj": 57.25,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 64.5 (teased)",
-     "prob": 0.7341
+     "prob": 0.7116
     }
    },
    "moneyline": {
@@ -681,17 +681,17 @@
     }
    },
    "total": {
-    "pick": "Under 54.5",
-    "side": "under",
+    "pick": "Over 54.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5107,
-    "edge": 0.87,
-    "proj": 53.63,
-    "import_side": "under",
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 54.5,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 60.5 (teased)",
-     "prob": 0.7015
+     "pick": "Over 48.5 (teased)",
+     "prob": 0.6778
     }
    },
    "moneyline": {
@@ -834,14 +834,14 @@
     "pick": "Under 53.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5123,
-    "edge": 1.0,
-    "proj": 52.5,
-    "import_side": "under",
+    "prob": 0.5016,
+    "edge": 0.13,
+    "proj": 53.37,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 59.5 (teased)",
-     "prob": 0.705
+     "prob": 0.6813
     }
    },
    "moneyline": {
@@ -870,8 +870,8 @@
     "pick": "UL Monroe +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5008,
-    "edge": 0.03,
+    "prob": 0.5004,
+    "edge": 0.01,
     "proj": -5.399999999999999,
     "import_side": "",
     "import_tier": "",
@@ -881,17 +881,17 @@
     }
    },
    "total": {
-    "pick": "Under 51.5",
-    "side": "under",
+    "pick": "Over 51.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5025,
-    "edge": 0.2,
-    "proj": 51.3,
-    "import_side": "under",
+    "prob": 0.5083,
+    "edge": 0.67,
+    "proj": 52.17,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 57.5 (teased)",
-     "prob": 0.6833
+     "pick": "Over 45.5 (teased)",
+     "prob": 0.6962
     }
    },
    "moneyline": {
@@ -1070,8 +1070,8 @@
     "pick": "Charlotte +16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5105,
-    "edge": 0.39,
+    "prob": 0.5101,
+    "edge": 0.38,
     "proj": -15.400000000000002,
     "import_side": "",
     "import_tier": "",
@@ -1084,14 +1084,14 @@
     "pick": "Over 54.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5011,
-    "edge": 0.09,
-    "proj": 54.59,
+    "prob": 0.5108,
+    "edge": 0.88,
+    "proj": 55.38,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 48.5 (teased)",
-     "prob": 0.6802
+     "prob": 0.7018
     }
    },
    "moneyline": {
@@ -1821,7 +1821,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.48,
+    "edge": 1.61,
     "proj": 15.0,
     "import_side": "",
     "import_tier": "",
@@ -1833,15 +1833,15 @@
    "total": {
     "pick": "Over 45.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5185,
-    "edge": 1.51,
-    "proj": 47.01,
+    "tier": "Lean",
+    "prob": 0.5438,
+    "edge": 3.61,
+    "proj": 49.11,
     "import_side": "over",
-    "import_tier": "No Play",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Over 39.5 (teased)",
-     "prob": 0.7183
+     "prob": 0.7701
     }
    },
    "moneyline": {
@@ -1870,8 +1870,8 @@
     "pick": "UCF +2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5127,
-    "edge": -0.48,
+    "prob": 0.5135,
+    "edge": -0.51,
     "proj": -1.5999999999999996,
     "import_side": "",
     "import_tier": "",
@@ -1881,17 +1881,17 @@
     }
    },
    "total": {
-    "pick": "Under 48.5",
-    "side": "under",
+    "pick": "Over 48.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5222,
-    "edge": 1.82,
-    "proj": 46.68,
-    "import_side": "under",
-    "import_tier": "No Play",
+    "prob": 0.5206,
+    "edge": 1.68,
+    "proj": 50.18,
+    "import_side": "over",
+    "import_tier": "Lean",
     "teaser_leg": {
-     "pick": "Under 54.5 (teased)",
-     "prob": 0.7262
+     "pick": "Over 42.5 (teased)",
+     "prob": 0.7227
     }
    },
    "moneyline": {
@@ -2036,8 +2036,8 @@
     "pick": "Northern Illinois -4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5127,
-    "edge": 0.48,
+    "prob": 0.5135,
+    "edge": 0.51,
     "proj": 8.0,
     "import_side": "",
     "import_tier": "",
@@ -2047,17 +2047,17 @@
     }
    },
    "total": {
-    "pick": "Under 50.5",
-    "side": "under",
+    "pick": "Over 50.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5073,
-    "edge": 0.6,
-    "proj": 49.9,
+    "prob": 0.5034,
+    "edge": 0.28,
+    "proj": 50.78,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 56.5 (teased)",
-     "prob": 0.6941
+     "pick": "Over 44.5 (teased)",
+     "prob": 0.6854
     }
    },
    "moneyline": {
@@ -2097,17 +2097,17 @@
     }
    },
    "total": {
-    "pick": "Under 51.5",
-    "side": "under",
+    "pick": "Over 51.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5007,
-    "edge": 0.06,
-    "proj": 51.44,
+    "prob": 0.51,
+    "edge": 0.81,
+    "proj": 52.31,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 57.5 (teased)",
-     "prob": 0.6794
+     "pick": "Over 45.5 (teased)",
+     "prob": 0.6999
     }
    },
    "moneyline": {
@@ -2333,31 +2333,31 @@
    "ledger_record_id": "recULGfBuf1xWHK45",
    "model_status": "",
    "spread": {
-    "pick": "New Orleans Saints +9.5",
-    "side": "away",
+    "pick": "Cincinnati Bengals -9.5",
+    "side": "home",
     "tier": "No Play",
-    "prob": 0.5097,
-    "edge": -0.3,
+    "prob": 0.5032,
+    "edge": 0.1,
     "proj": 9.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "New Orleans Saints +15.5 (teased)",
-     "prob": 0.7124
+     "pick": "Cincinnati Bengals -3.5 (teased)",
+     "prob": 0.6614
     }
    },
    "total": {
     "pick": "Under 49.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.5717,
-    "edge": 1.57,
-    "proj": 47.93,
+    "tier": "No Play",
+    "prob": 0.5169,
+    "edge": 0.37,
+    "proj": 49.13,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
-     "prob": 0.7755
+     "prob": 0.7379
     }
    },
    "moneyline": {
@@ -2499,15 +2499,15 @@
    "total": {
     "pick": "Under 44.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.5853,
-    "edge": 1.87,
-    "proj": 42.63,
+    "tier": "No Play",
+    "prob": 0.5512,
+    "edge": 1.12,
+    "proj": 43.38,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 50.5 (teased)",
-     "prob": 0.7843
+     "prob": 0.7617
     }
    },
    "moneyline": {

@@ -19,15 +19,15 @@ Overall graded picks: 156-164 (Brier 0.2558).
 | New York Giants @ Indianapolis Colts | 2026-11-29 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 59.2% |  |
 | Seattle Seahawks @ San Francisco 49ers | 2026-11-29 | Lean | San Francisco 49ers -2.5 (spread) | 0.5 | 51.9% |  |
 - Baltimore Ravens @ Houston Texans: weather: indoor | sev=0.00
-- Sacramento State @ Hawai'i: weather: 70F, wind 7mph, precip 2% | sev=0.00 | open-meteo
-- UAB @ North Texas: weather: 67F, wind 16mph, precip 0% | sev=0.60 | open-meteo
+- Sacramento State @ Hawai'i: weather: 74F, 36 | no severity
+- UAB @ North Texas: weather: 70F, 3 | no severity
 - Atlanta Falcons @ Minnesota Vikings: weather: indoor | sev=0.00
-- New Orleans Saints @ Cincinnati Bengals: weather: 45F, wind 12mph, precip 82% | sev=0.40 | open-meteo
-- Carolina Panthers @ Tampa Bay Buccaneers: weather: 67F, wind 6mph, precip 12% | sev=0.00 | open-meteo
-- New England Patriots @ Los Angeles Chargers: QB: HOME QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-28] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-11-28]; weather: 67F, wind 6mph, precip 1% | sev=0.00 | open-meteo
+- New Orleans Saints @ Cincinnati Bengals: weather: 49F, 7 | no severity
+- Carolina Panthers @ Tampa Bay Buccaneers: weather: 68F, 7 | no severity
+- New England Patriots @ Los Angeles Chargers: QB: HOME QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-28] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-11-28]; weather: 71F, 4 | no severity
 - Washington Commanders @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-28] [priced: Josh Johnson led passing 2026-11-22] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-11-28]; weather: indoor | sev=0.00
 - New York Giants @ Indianapolis Colts: weather: indoor | sev=0.00
-- Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-28] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-28]; weather: 60F, wind 11mph, precip 42% | sev=0.25 | open-meteo
+- Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-28] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-28]; weather: 69F, 18 | no severity
 
 Tracking picks (paper, 0u): 49. Examples: Boston College @ Miami -> Miami -25.5 (spread); Notre Dame @ Syracuse -> Notre Dame -20.5 (spread); Boise State @ Colorado State -> Boise State -21 (spread); San Diego State @ Boise State -> Boise State -15.5 (spread); Michigan @ Ohio State -> Ohio State -12.5 (spread); Liberty @ Missouri State -> Liberty -14.5 (spread)
 
@@ -127,8 +127,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 61 (20 with factor records); last calibrated 2026-11-28T12:37:11.000Z
-- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 263 (62 with factor records); last calibrated 2026-11-28T12:37:11.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 61 (20 with factor records); last calibrated 2026-11-28T20:05:31.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 263 (62 with factor records); last calibrated 2026-11-28T20:05:31.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -158,22 +158,23 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -161 | 66% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | Lean | 0.5 |
+| UAB @ North Texas | total | Over 44.5 | 55% | Lean | 0.5 |
 | UAB @ North Texas | moneyline | North Texas ML -135 | 61% | Lean | 0.5 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -322 | 80% | Lean | 0.5 |
-| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -960 | 98% | Strong Play | 1.0 |
+| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -970 | 98% | Strong Play | 1.0 |
 | Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -310 | 81% | Lean | 0.5 |
 | New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +219 | 36% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
-| Boise State @ Colorado State | total | Under 76.5 | 55% | Lean | 0.5 |
-- NCAAF parlay: North Texas ML -135 + Under 76.5 | model 33.8%, needs +240 to break even, edge +4.4%, Lean
-- NCAAF parlay: North Texas ML -135 + Hawai'i -13.5 (spread) + Under 76.5 | model 16.9%, needs +543 to break even, edge +1.4%, No Play
-- NCAAF parlay: North Texas -4.5 (spread) + Under 76.5 | model 27.6%, needs +270 to break even, edge +0.5%, No Play
-- NFL parlay: Jacksonville Jaguars ML -960 + Minnesota Vikings ML -310 + Over 38.5 | model 49.1%, needs +174 to break even, edge +12.6%, Max Play
-- NFL parlay: Jacksonville Jaguars ML -960 + Over 38.5 | model 60.6%, needs +107 to break even, edge +12.4%, Max Play
-- NFL parlay: Houston Texans ML -322 + Jacksonville Jaguars ML -960 + Over 38.5 | model 48.7%, needs +172 to break even, edge +11.9%, Max Play
+| Massachusetts @ Bowling Green | total | Over 39.5 | 53% | Lean | 0.5 |
+- NCAAF parlay: Over 44.5 + North Texas ML -135 | model 33.4%, needs +229 to break even, edge +3.0%, Lean
+- NCAAF parlay: North Texas ML -135 + Over 39.5 | model 32.8%, needs +232 to break even, edge +2.7%, Lean
+- NCAAF parlay: Over 44.5 + North Texas ML -135 + Over 39.5 | model 18.4%, needs +529 to break even, edge +2.5%, Lean
+- NFL parlay: Jacksonville Jaguars ML -970 + Minnesota Vikings ML -310 + Over 38.5 | model 49.1%, needs +174 to break even, edge +12.6%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -970 + Over 38.5 | model 60.6%, needs +107 to break even, edge +12.3%, Max Play
+- NFL parlay: Houston Texans ML -322 + Jacksonville Jaguars ML -970 + Over 38.5 | model 48.7%, needs +171 to break even, edge +11.8%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5 | model 47.6%, needs +160 to break even, edge +9.1%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Indianapolis Colts +5.5 -> +11.5 (crosses 7) | model 47.5%, needs +160 to break even, edge +9.1%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Under 42.5 -> 48.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Over 38.5 -> 32.5 + Over 35.5 -> 29.5 + Indianapolis Colts +5.5 -> +11.5 (crosses 7) | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 
 ## Results and learning by market
 
