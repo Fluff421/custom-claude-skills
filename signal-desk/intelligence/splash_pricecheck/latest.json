@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T11:39:20.562569+00:00",
- "snapshot_age_hours": 15.9,
+ "generated_at": "2026-11-28T12:39:27.326225+00:00",
+ "snapshot_age_hours": 16.9,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -22,7 +22,7 @@
     "tier": "No Play",
     "prob": 0.5085,
     "edge": 0.32,
-    "proj": 10.799999999999999,
+    "proj": 10.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
@@ -72,33 +72,33 @@
     "tier": "No Play",
     "prob": 0.5062,
     "edge": -0.23,
-    "proj": -8.7,
+    "proj": -8.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Army +0.5 (teased)",
-     "prob": 0.6632
+     "prob": 0.6625
     }
    },
    "total": {
     "pick": "Over 47.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5137,
-    "edge": 1.12,
-    "proj": 48.62,
+    "prob": 0.5244,
+    "edge": 1.99,
+    "proj": 49.49,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 41.5 (teased)",
-     "prob": 0.708
+     "prob": 0.7307
     }
    },
    "moneyline": {
     "pick": "Rice ML +176",
     "tier": "No Play",
-    "prob": 0.3505,
-    "edge": -0.0118,
+    "prob": 0.352,
+    "edge": -0.0103,
     "model_ml_side": "away"
    }
   },
@@ -120,14 +120,14 @@
     "pick": "Baylor +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5008,
-    "edge": -0.03,
-    "proj": 3.700000000000001,
+    "prob": 0.5012,
+    "edge": -0.04,
+    "proj": 3.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Baylor +9.5 (teased)",
-     "prob": 0.6636
+     "prob": 0.664
     }
    },
    "total": {
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "Baylor ML +140",
     "tier": "No Play",
-    "prob": 0.4062,
-    "edge": -0.0105,
+    "prob": 0.407,
+    "edge": -0.0097,
     "model_ml_side": "away"
    }
   },
@@ -170,14 +170,14 @@
     "pick": "Colorado State +21.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.505,
-    "edge": 0.19,
-    "proj": -22.9,
+    "prob": 0.5054,
+    "edge": 0.2,
+    "proj": -22.799999999999997,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Colorado State +27.5 (teased)",
-     "prob": 0.6587
+     "prob": 0.6591
     }
    },
    "total": {
@@ -195,10 +195,10 @@
     }
    },
    "moneyline": {
-    "pick": "Boise State ML -1786",
+    "pick": "Colorado State ML +920",
     "tier": "No Play",
-    "prob": 0.9248,
-    "edge": -0.0222,
+    "prob": 0.0755,
+    "edge": -0.0225,
     "model_ml_side": "home"
    }
   },
@@ -270,35 +270,35 @@
     "pick": "Central Michigan -3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5069,
-    "edge": -0.26,
-    "proj": -5.199999999999999,
+    "prob": 0.5073,
+    "edge": -0.28,
+    "proj": -5.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Central Michigan +2.5 (teased)",
-     "prob": 0.6565
+     "prob": 0.6572
     }
    },
    "total": {
-    "pick": "Over 50.5",
-    "side": "over",
+    "pick": "Under 50.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5036,
-    "edge": 0.29,
-    "proj": 50.79,
+    "prob": 0.5072,
+    "edge": 0.59,
+    "proj": 49.91,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 44.5 (teased)",
-     "prob": 0.6858
+     "pick": "Under 56.5 (teased)",
+     "prob": 0.6938
     }
    },
    "moneyline": {
-    "pick": "Ball State ML +140",
+    "pick": "Central Michigan ML -170",
     "tier": "No Play",
-    "prob": 0.3946,
-    "edge": -0.0221,
+    "prob": 0.6069,
+    "edge": -0.0227,
     "model_ml_side": "away"
    }
   },
@@ -420,14 +420,14 @@
     "pick": "East Carolina -1.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.36,
-    "proj": 4.3,
+    "prob": 0.5092,
+    "edge": 0.35,
+    "proj": 4.199999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "East Carolina +4.5 (teased)",
-     "prob": 0.6671
+     "prob": 0.6668
     }
    },
    "total": {
@@ -447,8 +447,8 @@
    "moneyline": {
     "pick": "East Carolina ML -122",
     "tier": "No Play",
-    "prob": 0.562,
-    "edge": 0.0124,
+    "prob": 0.5612,
+    "edge": 0.0116,
     "model_ml_side": "home"
    }
   },
@@ -472,7 +472,7 @@
     "tier": "No Play",
     "prob": 0.5212,
     "edge": 0.8,
-    "proj": 7.5,
+    "proj": 7.499999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
@@ -520,8 +520,8 @@
     "pick": "Jacksonville State +2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5015,
-    "edge": -0.06,
+    "prob": 0.5019,
+    "edge": -0.07,
     "proj": 0.5000000000000009,
     "import_side": "",
     "import_tier": "",
@@ -534,14 +534,14 @@
     "pick": "Under 58.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5154,
-    "edge": 1.25,
-    "proj": 57.25,
+    "prob": 0.526,
+    "edge": 2.13,
+    "proj": 56.37,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 64.5 (teased)",
-     "prob": 0.7116
+     "prob": 0.7341
     }
    },
    "moneyline": {
@@ -620,14 +620,14 @@
     "pick": "Kansas State +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5031,
-    "edge": -0.12,
-    "proj": 2.8000000000000003,
+    "prob": 0.5023,
+    "edge": -0.09,
+    "proj": 3.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas State +9.5 (teased)",
-     "prob": 0.6667
+     "prob": 0.666
     }
    },
    "total": {
@@ -647,8 +647,8 @@
    "moneyline": {
     "pick": "Kansas State ML +146",
     "tier": "No Play",
-    "prob": 0.4041,
-    "edge": -0.0024,
+    "prob": 0.4026,
+    "edge": -0.0039,
     "model_ml_side": "away"
    }
   },
@@ -870,8 +870,8 @@
     "pick": "UL Monroe +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5004,
-    "edge": 0.01,
+    "prob": 0.5008,
+    "edge": 0.03,
     "proj": -5.399999999999999,
     "import_side": "",
     "import_tier": "",
@@ -881,17 +881,17 @@
     }
    },
    "total": {
-    "pick": "Over 51.5",
-    "side": "over",
+    "pick": "Under 51.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5083,
-    "edge": 0.67,
-    "proj": 52.17,
+    "prob": 0.5025,
+    "edge": 0.2,
+    "proj": 51.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 45.5 (teased)",
-     "prob": 0.6962
+     "pick": "Under 57.5 (teased)",
+     "prob": 0.6833
     }
    },
    "moneyline": {
@@ -920,35 +920,35 @@
     "pick": "Ohio State -10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5242,
-    "edge": 0.91,
-    "proj": 17.6,
+    "prob": 0.525,
+    "edge": 0.94,
+    "proj": 17.400000000000002,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Ohio State -4.5 (teased)",
-     "prob": 0.6722
+     "prob": 0.6715
     }
    },
    "total": {
     "pick": "Over 37.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5249,
-    "edge": 2.04,
-    "proj": 39.54,
+    "tier": "Lean",
+    "prob": 0.5355,
+    "edge": 2.91,
+    "proj": 40.41,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 31.5 (teased)",
-     "prob": 0.7319
+     "prob": 0.7536
     }
    },
    "moneyline": {
     "pick": "Ohio State ML -410",
     "tier": "No Play",
-    "prob": 0.8001,
-    "edge": -0.0038,
+    "prob": 0.799,
+    "edge": -0.0049,
     "model_ml_side": "home"
    }
   },
@@ -970,14 +970,14 @@
     "pick": "Michigan State -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5035,
-    "edge": -0.13,
-    "proj": -3.0999999999999996,
+    "prob": 0.5038,
+    "edge": -0.14,
+    "proj": -3.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Michigan State +3.5 (teased)",
-     "prob": 0.6601
+     "prob": 0.6605
     }
    },
    "total": {
@@ -997,8 +997,8 @@
    "moneyline": {
     "pick": "Rutgers ML +125",
     "tier": "No Play",
-    "prob": 0.4291,
-    "edge": -0.0153,
+    "prob": 0.4283,
+    "edge": -0.0161,
     "model_ml_side": "away"
    }
   },
@@ -1020,14 +1020,14 @@
     "pick": "North Carolina -5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5143,
-    "edge": 0.54,
-    "proj": 8.6,
+    "prob": 0.5146,
+    "edge": 0.55,
+    "proj": 8.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "North Carolina +0.5 (teased)",
-     "prob": 0.6628
+     "prob": 0.6632
     }
    },
    "total": {
@@ -1047,8 +1047,8 @@
    "moneyline": {
     "pick": "North Carolina ML -215",
     "tier": "No Play",
-    "prob": 0.6659,
-    "edge": -0.0166,
+    "prob": 0.6666,
+    "edge": -0.0159,
     "model_ml_side": "home"
    }
   },
@@ -1120,14 +1120,14 @@
     "pick": "UNLV -5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5023,
-    "edge": 0.09,
-    "proj": 6.5,
+    "prob": 0.5019,
+    "edge": 0.07,
+    "proj": 6.3999999999999995,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "UNLV +0.5 (teased)",
-     "prob": 0.6555
+     "prob": 0.6552
     }
    },
    "total": {
@@ -1147,8 +1147,8 @@
    "moneyline": {
     "pick": "Nevada ML +172",
     "tier": "No Play",
-    "prob": 0.3495,
-    "edge": -0.0181,
+    "prob": 0.3502,
+    "edge": -0.0174,
     "model_ml_side": "home"
    }
   },
@@ -1220,14 +1220,14 @@
     "pick": "Syracuse +25.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5077,
-    "edge": 0.29,
-    "proj": -23.9,
+    "prob": 0.5073,
+    "edge": 0.28,
+    "proj": -24.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Syracuse +31.5 (teased)",
-     "prob": 0.6678
+     "prob": 0.6674
     }
    },
    "total": {
@@ -1247,8 +1247,8 @@
    "moneyline": {
     "pick": "Syracuse ML +1400",
     "tier": "No Play",
-    "prob": 0.0477,
-    "edge": -0.019,
+    "prob": 0.0475,
+    "edge": -0.0192,
     "model_ml_side": "home"
    }
   },
@@ -1270,14 +1270,14 @@
     "pick": "Oklahoma +1.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5046,
-    "edge": -0.17,
-    "proj": 0.3000000000000007,
+    "prob": 0.505,
+    "edge": -0.19,
+    "proj": 0.20000000000000107,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Oklahoma +7.5 (teased)",
-     "prob": 0.6693
+     "prob": 0.6696
     }
    },
    "total": {
@@ -1297,8 +1297,8 @@
    "moneyline": {
     "pick": "Oklahoma ML +104",
     "tier": "No Play",
-    "prob": 0.4697,
-    "edge": -0.0205,
+    "prob": 0.4705,
+    "edge": -0.0197,
     "model_ml_side": "away"
    }
   },
@@ -1370,14 +1370,14 @@
     "pick": "Penn State -7.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5142,
-    "edge": -0.54,
-    "proj": -11.5,
+    "prob": 0.5146,
+    "edge": -0.55,
+    "proj": -11.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Penn State -1.5 (teased)",
-     "prob": 0.6673
+     "prob": 0.6677
     }
    },
    "total": {
@@ -1397,8 +1397,8 @@
    "moneyline": {
     "pick": "Penn State ML -275",
     "tier": "No Play",
-    "prob": 0.719,
-    "edge": -0.0143,
+    "prob": 0.7197,
+    "edge": -0.0136,
     "model_ml_side": "away"
    }
   },
@@ -1420,14 +1420,14 @@
     "pick": "Pittsburgh -9.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5069,
-    "edge": -0.26,
-    "proj": -11.7,
+    "prob": 0.5065,
+    "edge": -0.25,
+    "proj": -11.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh -3.5 (teased)",
-     "prob": 0.6543
+     "prob": 0.654
     }
    },
    "total": {
@@ -1447,8 +1447,8 @@
    "moneyline": {
     "pick": "California ML +275",
     "tier": "No Play",
-    "prob": 0.2491,
-    "edge": -0.0176,
+    "prob": 0.2497,
+    "edge": -0.0169,
     "model_ml_side": "away"
    }
   },
@@ -1471,13 +1471,13 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.15,
-    "proj": 21.6,
+    "edge": 1.16,
+    "proj": 21.700000000000003,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Hawai'i -7.5 (teased)",
-     "prob": 0.669
+     "prob": 0.6693
     }
    },
    "total": {
@@ -1497,8 +1497,8 @@
    "moneyline": {
     "pick": "Hawai'i ML -599",
     "tier": "No Play",
-    "prob": 0.8559,
-    "edge": -0.0011,
+    "prob": 0.8563,
+    "edge": -0.0006,
     "model_ml_side": "home"
    }
   },
@@ -1620,9 +1620,9 @@
     "pick": "Southern Miss +5.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5042,
-    "edge": -0.16,
-    "proj": 4.200000000000001,
+    "prob": 0.5038,
+    "edge": -0.14,
+    "proj": 4.199999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
@@ -1634,14 +1634,14 @@
     "pick": "Over 50.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5033,
-    "edge": 0.27,
-    "proj": 50.77,
+    "prob": 0.5141,
+    "edge": 1.15,
+    "proj": 51.65,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 44.5 (teased)",
-     "prob": 0.6853
+     "prob": 0.7088
     }
    },
    "moneyline": {
@@ -1670,14 +1670,14 @@
     "pick": "Utah State +7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5008,
-    "edge": 0.03,
-    "proj": -7.399999999999999,
+    "prob": 0.5004,
+    "edge": 0.01,
+    "proj": -7.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Utah State +13.5 (teased)",
-     "prob": 0.6664
+     "prob": 0.666
     }
    },
    "total": {
@@ -1697,8 +1697,8 @@
    "moneyline": {
     "pick": "Utah State ML +245",
     "tier": "No Play",
-    "prob": 0.3092,
-    "edge": 0.0194,
+    "prob": 0.3085,
+    "edge": 0.0187,
     "model_ml_side": "home"
    }
   },
@@ -1720,14 +1720,14 @@
     "pick": "Arkansas State -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5012,
-    "edge": 0.04,
-    "proj": 4.0,
+    "prob": 0.5004,
+    "edge": 0.01,
+    "proj": 3.799999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Arkansas State +2.5 (teased)",
-     "prob": 0.6523
+     "prob": 0.6516
     }
    },
    "total": {
@@ -1747,9 +1747,9 @@
    "moneyline": {
     "pick": "Troy ML +142",
     "tier": "No Play",
-    "prob": 0.4039,
-    "edge": -0.0093,
-    "model_ml_side": "home"
+    "prob": 0.4054,
+    "edge": -0.0078,
+    "model_ml_side": "away"
    }
   },
   {
@@ -1770,14 +1770,14 @@
     "pick": "Tulane +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5008,
-    "edge": -0.03,
-    "proj": 6.2,
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": 6.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tulane +12.5 (teased)",
-     "prob": 0.6675
+     "prob": 0.6668
     }
    },
    "total": {
@@ -1797,8 +1797,8 @@
    "moneyline": {
     "pick": "Tulane ML +195",
     "tier": "No Play",
-    "prob": 0.3261,
-    "edge": -0.0129,
+    "prob": 0.3247,
+    "edge": -0.0143,
     "model_ml_side": "away"
    }
   },
@@ -1821,13 +1821,13 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.49,
-    "proj": 15.100000000000001,
+    "edge": 1.48,
+    "proj": 15.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "North Texas +2.5 (teased)",
-     "prob": 0.6902
+     "prob": 0.6899
     }
    },
    "total": {
@@ -1847,8 +1847,8 @@
    "moneyline": {
     "pick": "North Texas ML -140",
     "tier": "No Play",
-    "prob": 0.6623,
-    "edge": 0.0789,
+    "prob": 0.6615,
+    "edge": 0.0782,
     "model_ml_side": "home"
    }
   },
@@ -1870,14 +1870,14 @@
     "pick": "UCF +2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5123,
-    "edge": -0.46,
-    "proj": -1.5,
+    "prob": 0.5127,
+    "edge": -0.48,
+    "proj": -1.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "UCF +8.5 (teased)",
-     "prob": 0.6784
+     "prob": 0.6788
     }
    },
    "total": {
@@ -1897,8 +1897,8 @@
    "moneyline": {
     "pick": "UCF ML +110",
     "tier": "No Play",
-    "prob": 0.4655,
-    "edge": -0.0107,
+    "prob": 0.4663,
+    "edge": -0.0099,
     "model_ml_side": "away"
    }
   },
@@ -1920,8 +1920,8 @@
     "pick": "UConn -3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
+    "prob": 0.5019,
+    "edge": -0.07,
     "proj": -4.2,
     "import_side": "",
     "import_tier": "",
@@ -1931,17 +1931,17 @@
     }
    },
    "total": {
-    "pick": "Under 44.5",
-    "side": "under",
+    "pick": "Over 44.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5141,
-    "edge": 1.15,
-    "proj": 43.35,
+    "prob": 0.5287,
+    "edge": 2.35,
+    "proj": 46.85,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 50.5 (teased)",
-     "prob": 0.7089
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7396
     }
    },
    "moneyline": {
@@ -1986,14 +1986,14 @@
     "pick": "UCLA +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5258,
-    "edge": 0.97,
-    "proj": 0.9000000000000004,
+    "prob": 0.5261,
+    "edge": 0.99,
+    "proj": 1.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "UCLA +11.5 (teased)",
-     "prob": 0.6888
+     "prob": 0.6891
     }
    },
    "total": {
@@ -2013,8 +2013,8 @@
    "moneyline": {
     "pick": "UCLA ML +176",
     "tier": "No Play",
-    "prob": 0.4239,
-    "edge": 0.0616,
+    "prob": 0.4065,
+    "edge": 0.0441,
     "model_ml_side": "home"
    }
   },
@@ -2036,14 +2036,14 @@
     "pick": "Northern Illinois -4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5131,
-    "edge": 0.49,
-    "proj": 8.100000000000001,
+    "prob": 0.5127,
+    "edge": 0.48,
+    "proj": 8.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Northern Illinois +1.5 (teased)",
-     "prob": 0.6638
+     "prob": 0.6635
     }
    },
    "total": {
@@ -2063,8 +2063,8 @@
    "moneyline": {
     "pick": "Northern Illinois ML -188",
     "tier": "No Play",
-    "prob": 0.6451,
-    "edge": -0.0077,
+    "prob": 0.6443,
+    "edge": -0.0085,
     "model_ml_side": "home"
    }
   },
@@ -2097,17 +2097,17 @@
     }
    },
    "total": {
-    "pick": "Over 51.5",
-    "side": "over",
+    "pick": "Under 51.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.51,
-    "edge": 0.81,
-    "proj": 52.31,
+    "prob": 0.5007,
+    "edge": 0.06,
+    "proj": 51.44,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 45.5 (teased)",
-     "prob": 0.6999
+     "pick": "Under 57.5 (teased)",
+     "prob": 0.6794
     }
    },
    "moneyline": {
@@ -2237,7 +2237,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.8,
+    "edge": 2.0,
     "proj": 4.8,
     "import_side": "",
     "import_tier": "",
@@ -2249,15 +2249,15 @@
    "total": {
     "pick": "Over 39.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5509,
-    "edge": 1.11,
-    "proj": 40.61,
+    "tier": "Lean",
+    "prob": 0.6051,
+    "edge": 2.31,
+    "proj": 41.81,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7615
+     "prob": 0.7971
     }
    },
    "moneyline": {
@@ -2286,8 +2286,8 @@
     "pick": "Los Angeles Chargers +1.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5227,
-    "edge": 4.2,
+    "prob": 0.5,
+    "edge": 1.2,
     "proj": 2.9000000000000004,
     "import_side": "",
     "import_tier": "",
@@ -2299,15 +2299,15 @@
    "total": {
     "pick": "Over 35.5",
     "side": "over",
-    "tier": "Lean",
-    "prob": 0.6109,
-    "edge": 2.44,
-    "proj": 37.94,
+    "tier": "No Play",
+    "prob": 0.5602,
+    "edge": 1.32,
+    "proj": 36.82,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 29.5 (teased)",
-     "prob": 0.8007
+     "prob": 0.7678
     }
    },
    "moneyline": {
@@ -2486,8 +2486,8 @@
     "pick": "Seattle Seahawks +2.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5151,
-    "edge": -3.9,
+    "prob": 0.5876,
+    "edge": -6.9,
     "proj": -0.19999999999999973,
     "import_side": "",
     "import_tier": "",
@@ -2497,17 +2497,17 @@
     }
    },
    "total": {
-    "pick": "Over 44.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5003,
-    "edge": 0.01,
-    "proj": 44.51,
+    "pick": "Under 44.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.5853,
+    "edge": 1.87,
+    "proj": 42.63,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 38.5 (teased)",
-     "prob": 0.7259
+     "pick": "Under 50.5 (teased)",
+     "prob": 0.7843
     }
    },
    "moneyline": {
