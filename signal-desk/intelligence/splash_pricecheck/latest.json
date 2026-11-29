@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T11:39:04.304645+00:00",
- "snapshot_age_hours": 39.9,
+ "generated_at": "2026-11-29T12:21:59.547049+00:00",
+ "snapshot_age_hours": 40.6,
  "games": [
   {
    "game": "Atlanta Falcons @ Minnesota Vikings",
@@ -121,7 +121,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.4,
+    "edge": 1.2,
     "proj": 4.8,
     "import_side": "",
     "import_tier": "",
@@ -133,15 +133,15 @@
    "total": {
     "pick": "Over 39.5",
     "side": "over",
-    "tier": "Lean",
-    "prob": 0.6051,
-    "edge": 2.31,
-    "proj": 41.81,
+    "tier": "No Play",
+    "prob": 0.5509,
+    "edge": 1.11,
+    "proj": 40.61,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7971
+     "prob": 0.7615
     }
    },
    "moneyline": {
@@ -220,8 +220,8 @@
     "pick": "New Orleans Saints +9.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
+    "prob": 0.5129,
+    "edge": -0.4,
     "proj": 9.600000000000001,
     "import_side": "",
     "import_tier": "",
@@ -233,15 +233,15 @@
    "total": {
     "pick": "Under 49.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5169,
-    "edge": 0.37,
-    "proj": 49.13,
+    "tier": "Lean",
+    "prob": 0.5717,
+    "edge": 1.57,
+    "proj": 47.93,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
-     "prob": 0.7379
+     "prob": 0.7755
     }
    },
    "moneyline": {
