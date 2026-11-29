@@ -1,12 +1,12 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T23:38:25.044817+00:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T00:38:21.533456+00:00",
  "nfl_week": 8,
  "ncaaf_week": 9,
  "ledger": {
   "ats": {
-   "hits": 171,
-   "misses": 170,
+   "hits": 179,
+   "misses": 175,
    "pushes": 4
   },
   "ml": {
@@ -22,16 +22,16 @@
  },
  "tiers": {
   "No Play": {
-   "hits": 126,
-   "misses": 115,
+   "hits": 133,
+   "misses": 120,
    "pushes": 4,
-   "avg_clv": 0.32
+   "avg_clv": 0.3
   },
   "Lean": {
-   "hits": 31,
+   "hits": 32,
    "misses": 35,
    "pushes": 0,
-   "avg_clv": 0.27
+   "avg_clv": 0.23
   },
   "Max Play": {
    "hits": 6,
@@ -46,6 +46,6 @@
    "avg_clv": 0.37
   }
  },
- "graded_picks": 348,
+ "graded_picks": 361,
  "notes": "Generated from Airtable by signal-desk/snapshot.py. Ensemble weight 0."
 }

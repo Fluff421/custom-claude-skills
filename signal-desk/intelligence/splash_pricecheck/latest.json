@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T23:39:14.651763+00:00",
- "snapshot_age_hours": 27.9,
+ "generated_at": "2026-11-29T00:39:06.502324+00:00",
+ "snapshot_age_hours": 28.9,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -153,106 +153,6 @@
    }
   },
   {
-   "game": "Cincinnati @ BYU",
-   "record_id": "recalgE71BaMqZNZd",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 15.5,
-   "splash_total": 55.5,
-   "import_home_margin": null,
-   "import_total": 53.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recalgE71BaMqZNZd",
-   "model_status": "",
-   "spread": {
-    "pick": "Cincinnati +15.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5008,
-    "edge": -0.03,
-    "proj": 15.3,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Cincinnati +21.5 (teased)",
-     "prob": 0.6675
-    }
-   },
-   "total": {
-    "pick": "Over 55.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5017,
-    "edge": 0.14,
-    "proj": 55.64,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 49.5 (teased)",
-     "prob": 0.6816
-    }
-   },
-   "moneyline": {
-    "pick": "BYU ML -690",
-    "tier": "No Play",
-    "prob": 0.8692,
-    "edge": -0.0042,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Jacksonville State @ Delaware",
-   "record_id": "rechLMCe4jGhl6Wcj",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 2.5,
-   "splash_total": 58.5,
-   "import_home_margin": null,
-   "import_total": 58.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rechLMCe4jGhl6Wcj",
-   "model_status": "",
-   "spread": {
-    "pick": "Jacksonville State +2.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5015,
-    "edge": -0.06,
-    "proj": 0.5000000000000009,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Jacksonville State +8.5 (teased)",
-     "prob": 0.6716
-    }
-   },
-   "total": {
-    "pick": "Under 58.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5154,
-    "edge": 1.25,
-    "proj": 57.25,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Under 64.5 (teased)",
-     "prob": 0.7116
-    }
-   },
-   "moneyline": {
-    "pick": "Jacksonville State ML +128",
-    "tier": "No Play",
-    "prob": 0.4404,
-    "edge": 0.0018,
-    "model_ml_side": "away"
-   }
-  },
-  {
    "game": "Kansas @ Oklahoma State",
    "record_id": "recCuG6yN6zeqhZtC",
    "league": "NCAAF",
@@ -397,8 +297,8 @@
    "moneyline": {
     "pick": "Nevada ML +172",
     "tier": "No Play",
-    "prob": 0.3677,
-    "edge": 0.0,
+    "prob": 0.3765,
+    "edge": 0.0089,
     "model_ml_side": "home"
    }
   },
@@ -462,7 +362,7 @@
    "splash_home_margin": 2.5,
    "splash_total": 58.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 59.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recsVO5HX7FZ2SCOb",
    "model_status": "",
@@ -487,8 +387,8 @@
     "prob": 0.5017,
     "edge": 0.14,
     "proj": 58.64,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 52.5 (teased)",
      "prob": 0.6816
@@ -499,56 +399,6 @@
     "tier": "No Play",
     "prob": 0.4689,
     "edge": 0.0303,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Penn State @ Maryland",
-   "record_id": "rec6sm7KHQOcdkYwV",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": -7.5,
-   "splash_total": 48.5,
-   "import_home_margin": null,
-   "import_total": 47.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec6sm7KHQOcdkYwV",
-   "model_status": "",
-   "spread": {
-    "pick": "Penn State -7.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5146,
-    "edge": -0.55,
-    "proj": -11.600000000000001,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Penn State -1.5 (teased)",
-     "prob": 0.6677
-    }
-   },
-   "total": {
-    "pick": "Over 48.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5196,
-    "edge": 1.6,
-    "proj": 50.1,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 42.5 (teased)",
-     "prob": 0.7205
-    }
-   },
-   "moneyline": {
-    "pick": "Penn State ML -275",
-    "tier": "No Play",
-    "prob": 0.7503,
-    "edge": 0.0169,
     "model_ml_side": "away"
    }
   },
@@ -753,106 +603,6 @@
    }
   },
   {
-   "game": "Tulane @ South Florida",
-   "record_id": "recVXvmEcV8pSLkor",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 44.5,
-   "import_home_margin": null,
-   "import_total": 44.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recVXvmEcV8pSLkor",
-   "model_status": "",
-   "spread": {
-    "pick": "Tulane +6.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
-    "proj": 6.4,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Tulane +12.5 (teased)",
-     "prob": 0.6668
-    }
-   },
-   "total": {
-    "pick": "Over 44.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5188,
-    "edge": 1.53,
-    "proj": 46.03,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 38.5 (teased)",
-     "prob": 0.7188
-    }
-   },
-   "moneyline": {
-    "pick": "Tulane ML +195",
-    "tier": "No Play",
-    "prob": 0.3247,
-    "edge": -0.0143,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "UAB @ North Texas",
-   "record_id": "reck3KoAcMc3kJKnq",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 3.5,
-   "splash_total": 45.5,
-   "import_home_margin": null,
-   "import_total": 44.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "reck3KoAcMc3kJKnq",
-   "model_status": "",
-   "spread": {
-    "pick": "North Texas -3.5",
-    "side": "home",
-    "tier": "Lean",
-    "prob": 0.5,
-    "edge": 1.61,
-    "proj": 15.0,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "North Texas +2.5 (teased)",
-     "prob": 0.6899
-    }
-   },
-   "total": {
-    "pick": "Over 45.5",
-    "side": "over",
-    "tier": "Lean",
-    "prob": 0.5438,
-    "edge": 3.61,
-    "proj": 49.11,
-    "import_side": "over",
-    "import_tier": "Lean",
-    "teaser_leg": {
-     "pick": "Over 39.5 (teased)",
-     "prob": 0.7701
-    }
-   },
-   "moneyline": {
-    "pick": "North Texas ML -140",
-    "tier": "No Play",
-    "prob": 0.6615,
-    "edge": 0.0782,
-    "model_ml_side": "home"
-   }
-  },
-  {
    "game": "UMass @ Bowling Green",
    "record_id": "repo-game:b13cdfbe2614cc24c27760b5",
    "league": "NCAAF",
@@ -867,156 +617,6 @@
    "ledger_record_id": null,
    "model_status": "unpriced",
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "USC @ UCLA",
-   "record_id": "recexe8wPVSC7sMHP",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": -5.5,
-   "splash_total": 45.5,
-   "import_home_margin": null,
-   "import_total": 45.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recexe8wPVSC7sMHP",
-   "model_status": "",
-   "spread": {
-    "pick": "UCLA +5.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5261,
-    "edge": 0.99,
-    "proj": 1.0,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "UCLA +11.5 (teased)",
-     "prob": 0.6891
-    }
-   },
-   "total": {
-    "pick": "Over 45.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5219,
-    "edge": 1.79,
-    "proj": 47.29,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 39.5 (teased)",
-     "prob": 0.7255
-    }
-   },
-   "moneyline": {
-    "pick": "UCLA ML +176",
-    "tier": "No Play",
-    "prob": 0.4247,
-    "edge": 0.0623,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "UTEP @ Northern Illinois",
-   "record_id": "recUymUj6eyGfv3Z1",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 4.5,
-   "splash_total": 50.5,
-   "import_home_margin": null,
-   "import_total": 51.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recUymUj6eyGfv3Z1",
-   "model_status": "",
-   "spread": {
-    "pick": "Northern Illinois -4.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5135,
-    "edge": 0.51,
-    "proj": 8.0,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Northern Illinois +1.5 (teased)",
-     "prob": 0.6635
-    }
-   },
-   "total": {
-    "pick": "Over 50.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5034,
-    "edge": 0.28,
-    "proj": 50.78,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 44.5 (teased)",
-     "prob": 0.6854
-    }
-   },
-   "moneyline": {
-    "pick": "Northern Illinois ML -188",
-    "tier": "No Play",
-    "prob": 0.6615,
-    "edge": 0.0088,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Virginia @ Virginia Tech",
-   "record_id": "recCLBuEIY0GTUJl4",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 3.5,
-   "splash_total": 51.5,
-   "import_home_margin": null,
-   "import_total": 50.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recCLBuEIY0GTUJl4",
-   "model_status": "",
-   "spread": {
-    "pick": "Virginia +3.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5116,
-    "edge": -0.43,
-    "proj": -4.440892098500626e-16,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Virginia +9.5 (teased)",
-     "prob": 0.6763
-    }
-   },
-   "total": {
-    "pick": "Over 51.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.51,
-    "edge": 0.81,
-    "proj": 52.31,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 45.5 (teased)",
-     "prob": 0.6999
-    }
-   },
-   "moneyline": {
-    "pick": "Virginia ML +125",
-    "tier": "No Play",
-    "prob": 0.4536,
-    "edge": 0.0091,
-    "model_ml_side": "away"
-   }
   },
   {
    "game": "Atlanta Falcons @ Minnesota Vikings",
@@ -1063,8 +663,8 @@
    "moneyline": {
     "pick": "Atlanta Falcons ML +265",
     "tier": "No Play",
-    "prob": 0.2637,
-    "edge": -0.0103,
+    "prob": 0.2729,
+    "edge": -0.0011,
     "model_ml_side": "home"
    }
   },
@@ -1137,7 +737,7 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5,
-    "edge": 1.6,
+    "edge": 1.4,
     "proj": 4.8,
     "import_side": "",
     "import_tier": "",
@@ -1163,8 +763,8 @@
    "moneyline": {
     "pick": "Las Vegas Raiders ML +194",
     "tier": "No Play",
-    "prob": 0.3567,
-    "edge": 0.0166,
+    "prob": 0.3259,
+    "edge": -0.0142,
     "model_ml_side": "home"
    }
   },
@@ -1336,8 +936,8 @@
     "pick": "Miami Dolphins +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5193,
-    "edge": 0.6,
+    "prob": 0.5161,
+    "edge": 0.5,
     "proj": -4.800000000000001,
     "import_side": "",
     "import_tier": "",
