@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-11-29T05:38:10Z",
- "generated_for_central_date": "2026-11-28",
- "graded_picks_csv_rows": 372,
+ "generated_at_utc": "2026-11-29T06:38:15Z",
+ "generated_for_central_date": "2026-11-29",
+ "graded_picks_csv_rows": 376,
  "ledger_health": {
-  "games_today_or_later": 63,
-  "games_before_today": 43,
+  "games_today_or_later": 33,
+  "games_before_today": 86,
   "checks": {
    "upcoming_no_espn_event_id": {
     "count": 0,
@@ -15,39 +15,41 @@
     "games": []
    },
    "upcoming_no_splash_line": {
-    "count": 63,
+    "count": 33,
     "games": [
-     "Louisiana Tech @ Georgia Southern (NCAAF, 2026-11-28)",
-     "Oklahoma @ Missouri (NCAAF, 2026-11-28)",
-     "Arizona State @ Arizona (NCAAF, 2026-11-28)",
-     "Southern Miss @ Old Dominion (NCAAF, 2026-11-28)",
+     "Los Angeles Chargers @ Tampa Bay Buccaneers (NFL, 2026-12-06)",
      "Washington Commanders @ Arizona Cardinals (NFL, 2026-11-29)",
-     "Central Michigan @ Ball State (NCAAF, 2026-11-28)",
-     "Penn State @ Maryland (NCAAF, 2026-11-28)",
-     "NC State @ North Carolina (NCAAF, 2026-11-28)",
-     "Nevada @ UNLV (NCAAF, 2026-11-28)",
-     "Virginia @ Virginia Tech (NCAAF, 2026-11-28)",
-     "Kansas @ Oklahoma State (NCAAF, 2026-11-28)",
-     "Notre Dame @ Syracuse (NCAAF, 2026-11-28)",
-     "Louisiana @ Georgia State (NCAAF, 2026-11-28)",
-     "Coastal Carolina @ James Madison (NCAAF, 2026-11-28)",
+     "Carolina Panthers @ Minnesota Vikings (NFL, 2026-12-06)",
+     "Miami Dolphins @ Denver Broncos (NFL, 2026-12-06)",
+     "San Francisco 49ers @ New York Giants (NFL, 2026-12-06)",
+     "Washington Commanders @ Tennessee Titans (NFL, 2026-12-06)",
      "Carolina Panthers @ Tampa Bay Buccaneers (NFL, 2026-11-30)",
      "Texas @ Georgia (NCAAF, 2026-12-05)",
+     "Cincinnati Bengals @ Cleveland Browns (NFL, 2026-12-06)",
      "North Texas @ UTSA (NCAAF, 2026-12-05)",
      "Wake Forest @ Miami (NCAAF, 2026-12-05)",
+     "Jacksonville Jaguars @ Chicago Bears (NFL, 2026-12-06)",
      "Louisiana Tech @ Georgia Southern (NCAAF, 2026-12-04)",
      "Seattle Seahawks @ San Francisco 49ers (NFL, 2026-11-29)",
-     "UCF @ Colorado (NCAAF, 2026-11-28)",
-     "Michigan State @ Rutgers (NCAAF, 2026-11-28)",
-     "San Diego State @ Washington State (NCAAF, 2026-11-28)",
-     "Army @ Rice (NCAAF, 2026-11-28)",
-     "Kansas State @ Iowa State (NCAAF, 2026-11-28)"
+     "Indiana @ UCLA (NCAAF, 2026-12-05)",
+     "Kansas City Chiefs @ Los Angeles Rams (NFL, 2026-12-03)",
+     "Toledo @ Buffalo (NCAAF, 2026-12-05)",
+     "New England Patriots @ Los Angeles Chargers (NFL, 2026-11-29)",
+     "New Orleans Saints @ Cincinnati Bengals (NFL, 2026-11-29)",
+     "San Diego State @ Boise State (NCAAF, 2026-12-04)",
+     "Texas Tech @ Utah (NCAAF, 2026-12-04)",
+     "Detroit Lions @ Atlanta Falcons (NFL, 2026-12-06)",
+     "Buffalo Bills @ New England Patriots (NFL, 2026-12-06)",
+     "Jacksonville State @ Liberty (NCAAF, 2026-12-04)",
+     "New York Jets @ Miami Dolphins (NFL, 2026-11-29)"
     ]
    },
    "upcoming_no_espn_line": {
-    "count": 1,
+    "count": 3,
     "games": [
-     "Texas @ Georgia (NCAAF, 2026-12-05)"
+     "Miami Dolphins @ Denver Broncos (NFL, 2026-12-06)",
+     "San Francisco 49ers @ New York Giants (NFL, 2026-12-06)",
+     "Houston Texans @ Pittsburgh Steelers (NFL, 2026-12-06)"
     ]
    },
    "upcoming_splash_vs_espn_gap": {
@@ -59,42 +61,18 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 43,
-    "games": [
-     "Louisiana Tech @ Georgia Southern (NCAAF, 2026-11-28) (6 h)",
-     "Oklahoma @ Missouri (NCAAF, 2026-11-28) (6 h)",
-     "Arizona State @ Arizona (NCAAF, 2026-11-28) (6 h)",
-     "Southern Miss @ Old Dominion (NCAAF, 2026-11-28) (6 h)",
-     "Central Michigan @ Ball State (NCAAF, 2026-11-28) (6 h)",
-     "Penn State @ Maryland (NCAAF, 2026-11-28) (6 h)",
-     "NC State @ North Carolina (NCAAF, 2026-11-28) (6 h)",
-     "Nevada @ UNLV (NCAAF, 2026-11-28) (6 h)",
-     "Virginia @ Virginia Tech (NCAAF, 2026-11-28) (6 h)",
-     "Kansas @ Oklahoma State (NCAAF, 2026-11-28) (6 h)",
-     "Notre Dame @ Syracuse (NCAAF, 2026-11-28) (6 h)",
-     "Louisiana @ Georgia State (NCAAF, 2026-11-28) (6 h)",
-     "Coastal Carolina @ James Madison (NCAAF, 2026-11-28) (6 h)",
-     "UCF @ Colorado (NCAAF, 2026-11-28) (6 h)",
-     "Michigan State @ Rutgers (NCAAF, 2026-11-28) (6 h)",
-     "San Diego State @ Washington State (NCAAF, 2026-11-28) (6 h)",
-     "Army @ Rice (NCAAF, 2026-11-28) (6 h)",
-     "Kansas State @ Iowa State (NCAAF, 2026-11-28) (6 h)",
-     "UTEP @ Northern Illinois (NCAAF, 2026-11-28) (6 h)",
-     "Pittsburgh @ California (NCAAF, 2026-11-28) (6 h)",
-     "Tulane @ South Florida (NCAAF, 2026-11-28) (6 h)",
-     "Michigan @ Ohio State (NCAAF, 2026-11-28) (6 h)",
-     "Texas State @ Utah State (NCAAF, 2026-11-28) (6 h)",
-     "New Mexico State @ Middle Tennessee (NCAAF, 2026-11-28) (6 h)",
-     "Baylor @ Houston (NCAAF, 2026-11-28) (6 h)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_no_closing_line": {
     "count": 0,
     "games": []
    },
    "past_date_no_score": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Sacramento State @ Hawai'i (NCAAF, 2026-11-28)"
+    ]
    },
    "past_date_scored_but_pick_ungraded": {
     "count": 0,
@@ -108,6 +86,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 46233526003,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46233526003",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-29T06:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 33,
+      "rows_changed": 33,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 46220405789,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46220405789",
@@ -159,24 +155,6 @@
       "mode": "LIVE",
       "rows_scanned": 62,
       "rows_changed": 28,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46191642209,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46191642209",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-28T21:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 61,
-      "rows_changed": 46,
       "fpi_missing": 0
      }
     }
@@ -345,6 +323,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 46234280361,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46234280361",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-29T06:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 4,
+      "leg_patches": 0,
+      "calibration_upserts": 29,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46229919996,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46229919996",
      "event": "workflow_dispatch",
@@ -387,22 +381,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 4,
-      "leg_patches": 0,
-      "calibration_upserts": 29,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46216647541,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46216647541",
-     "event": "schedule",
-     "created_at": "2026-11-29T02:37:11Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
       "leg_patches": 0,
       "calibration_upserts": 29,
       "fpi_missing": 0
@@ -681,7 +659,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T23:49:55Z",
-   "age_h": 5.8,
+   "age_h": 6.8,
    "status": "missed"
   },
   {
@@ -690,8 +668,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-29T02:38:06Z",
-   "age_h": 3.0,
-   "status": "ok"
+   "age_h": 4.0,
+   "status": "missed"
   },
   {
    "workflow": "Close & Grade",
@@ -699,7 +677,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-11-29T02:37:11Z",
-   "age_h": 3.0,
+   "age_h": 4.0,
    "status": "missed"
   },
   {
@@ -708,7 +686,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T19:57:10Z",
-   "age_h": 9.7,
+   "age_h": 10.7,
    "status": "ok"
   },
   {
@@ -717,7 +695,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T21:23:37Z",
-   "age_h": 8.2,
+   "age_h": 9.2,
    "status": "ok"
   },
   {
@@ -726,8 +704,8 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-11-28T23:51:58Z",
-   "age_h": 5.8,
-   "status": "ok"
+   "age_h": 6.8,
+   "status": "missed"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -736,7 +714,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-11-28T23:54:30Z",
-   "age_h": 5.7,
+   "age_h": 6.7,
    "status": "ok"
   }
  ],
