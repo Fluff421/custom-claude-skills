@@ -162,7 +162,6 @@ By size of base edge:
 ## Data gaps right now
 
 - 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Washington Commanders @ Arizona Cardinals; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Carolina Panthers @ Tampa Bay Buccaneers
-- 1 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
