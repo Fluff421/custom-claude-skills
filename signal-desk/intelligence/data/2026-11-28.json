@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-29T02:39:28+00:00",
+ "generated_at": "2026-11-29T02:40:57+00:00",
  "upcoming_best": [
   {
    "game": "Baltimore Ravens @ Houston Texans",
@@ -5954,7 +5954,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-11-29T02:39:19+00:00",
+   "generated_at": "2026-11-29T02:40:49+00:00",
    "date": "2026-11-28",
    "games": [
     {
@@ -9596,18 +9596,18 @@
        "side": "home",
        "team": "Cincinnati Bengals",
        "line": 0.0,
-       "price": -545.0,
+       "price": -546.0,
        "price_estimated": false,
        "proj": 9.53,
        "prob": 0.8631,
-       "edge": 0.0181,
+       "edge": 0.0179,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Cincinnati Bengals ML -545",
+       "selection": "Cincinnati Bengals ML -546",
        "game_id": "recULGfBuf1xWHK45",
        "game": "New Orleans Saints @ Cincinnati Bengals",
        "priority": "primary",
@@ -13248,18 +13248,18 @@
        "side": "home",
        "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": 216.0,
+       "price": 217.0,
        "price_estimated": false,
        "proj": -3.4,
        "prob": 0.3593,
-       "edge": 0.0429,
+       "edge": 0.0439,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Indianapolis Colts ML +216",
+       "selection": "Indianapolis Colts ML +217",
        "game_id": "recrQkOwpkcIisvRE",
        "game": "New York Giants @ Indianapolis Colts",
        "priority": "primary",
@@ -16716,5 +16716,5 @@
    "NFL teaser_leg: n=104, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "b3c2d542e10b6feebaadfe56f18589bc94e5cc3e599d8e00154f85ed8507cef0"
+ "narrative_sha256": "edd6b3601c1591481b17dffe3b8cd709a14491e11269e668e05e20281f332f6c"
 }
