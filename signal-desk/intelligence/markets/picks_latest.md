@@ -83,9 +83,6 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | New England Patriots @ Los Angeles Chargers | spread | Los Angeles Chargers -4.5 (spread) | 50% |  | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | total | Over 36.5 | 55% | +1.0 pts | No Play | 0 |
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +150 | 45% | +4.9% | Lean | 0.5 |
-| New Orleans Saints @ Cincinnati Bengals | spread | Cincinnati Bengals -10 (spread) | 50% |  | Lean | 0.5 |
-| New Orleans Saints @ Cincinnati Bengals | total | Over 47.5 | 51% | +0.2 pts | No Play | 0 |
-| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -475 | 84% | +1.5% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -3.5 (spread) | 63% |  | Max Play | 1 |
 | Detroit Lions @ Atlanta Falcons | total | Under 49.5 | 51% | +0.3 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -167 (price estimated from the line) | 69% | +6.7% | No Play | 0 |
