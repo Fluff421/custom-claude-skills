@@ -162,7 +162,6 @@ By size of base edge:
 ## Data gaps right now
 
 - 33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Washington Commanders @ Arizona Cardinals; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Carolina Panthers @ Tampa Bay Buccaneers; Texas @ Georgia
-- 1 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 9 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -178,14 +177,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -106 | 57% | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +146 | 45% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -790 | 92% | Lean | 0.5 |
-| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -334 | 80% | Lean | 0.5 |
-| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -870 | 97% | Strong Play | 1.0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -311 | 80% | Lean | 0.5 |
+| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -328 | 80% | Lean | 0.5 |
+| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -890 | 97% | Strong Play | 1.0 |
+| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -312 | 80% | Lean | 0.5 |
 | New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +210 | 39% | Strong Play | 1.0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
-- NFL parlay: Buffalo Bills ML -790 + Jacksonville Jaguars ML -870 + New Orleans Saints +4.5 (spread) | model 59.0%, needs +149 to break even, edge +18.8%, Max Play
-- NFL parlay: Jacksonville Jaguars ML -870 + New Orleans Saints +4.5 (spread) | model 63.9%, needs +121 to break even, edge +18.6%, Max Play
-- NFL parlay: New England Patriots +12.5 (spread) + Jacksonville Jaguars ML -870 + New Orleans Saints +4.5 (spread) | model 41.8%, needs +322 to break even, edge +18.0%, Max Play
+- NFL parlay: Buffalo Bills ML -790 + Jacksonville Jaguars ML -890 + New Orleans Saints +4.5 (spread) | model 59.0%, needs +148 to break even, edge +18.7%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -890 + New Orleans Saints +4.5 (spread) | model 63.9%, needs +120 to break even, edge +18.5%, Max Play
+- NFL parlay: New England Patriots +12.5 (spread) + Jacksonville Jaguars ML -890 + New Orleans Saints +4.5 (spread) | model 41.8%, needs +321 to break even, edge +18.0%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 38.5 -> 32.5 + Over 41.5 -> 35.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 38.5 -> 32.5 + Over 35.5 -> 29.5 | model 47.1%, needs +160 to break even, edge +8.7%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5 | model 47.1%, needs +160 to break even, edge +8.6%, Max Play
