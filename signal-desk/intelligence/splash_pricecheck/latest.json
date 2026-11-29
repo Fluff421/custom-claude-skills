@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T14:39:44.124255+00:00",
- "snapshot_age_hours": 42.9,
+ "generated_at": "2026-11-29T15:38:56.563548+00:00",
+ "snapshot_age_hours": 43.9,
  "games": [
   {
    "game": "Atlanta Falcons @ Minnesota Vikings",
@@ -12,7 +12,7 @@
    "splash_home_margin": 7.0,
    "splash_total": 41.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 41.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recpPhCO8j33Igo8i",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5016,
     "edge": 0.03,
     "proj": 41.47,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 47.5 (teased)",
      "prob": 0.7269
@@ -62,7 +62,7 @@
    "splash_home_margin": 6.5,
    "splash_total": 47.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 47.5,
    "reference_origin": "airtable",
    "ledger_record_id": "reco8reR66QV5gqyN",
    "model_status": "",
@@ -87,8 +87,8 @@
     "prob": 0.5022,
     "edge": 0.05,
     "proj": 47.55,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 41.5 (teased)",
      "prob": 0.7273
@@ -212,7 +212,7 @@
    "splash_home_margin": 9.5,
    "splash_total": 49.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 48.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recULGfBuf1xWHK45",
    "model_status": "",
@@ -237,8 +237,8 @@
     "prob": 0.5717,
     "edge": 1.57,
     "proj": 47.93,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
      "prob": 0.7755
@@ -262,7 +262,7 @@
    "splash_home_margin": -6.5,
    "splash_total": 42.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 41.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recrQkOwpkcIisvRE",
    "model_status": "",
@@ -287,8 +287,8 @@
     "prob": 0.5355,
     "edge": 0.77,
     "proj": 43.27,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
      "prob": 0.7509
@@ -312,7 +312,7 @@
    "splash_home_margin": -5.5,
    "splash_total": 40.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 39.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recmjf2RKfSznZlz2",
    "model_status": "",
@@ -337,8 +337,8 @@
     "prob": 0.5411,
     "edge": 0.9,
     "proj": 41.4,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
      "prob": 0.7548
@@ -412,7 +412,7 @@
    "splash_home_margin": 14.5,
    "splash_total": 48.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 47.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recp6o8WFsUDhjzQh",
    "model_status": "",
@@ -437,8 +437,8 @@
     "prob": 0.5265,
     "edge": 0.58,
     "proj": 47.92,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 54.5 (teased)",
      "prob": 0.7446

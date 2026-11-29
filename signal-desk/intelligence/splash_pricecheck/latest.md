@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-11-29 14:39Z
+# Pick-time check at the newest Splash lines, 2026-11-29 15:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 43 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 44 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 9 Lean-or-better plays at the current Splash lines (11 games checked).
 
@@ -13,10 +13,16 @@ Warning: the newest Splash snapshot is 43 hours old. Paste a fresh File 1 dump b
 | Atlanta Falcons @ Minnesota Vikings | 2026-11-29 | spread | Minnesota Vikings -7 | Strong Play | 62.1% | 3.8 |  |
 | Baltimore Ravens @ Houston Texans | 2026-11-29 | spread | Houston Texans -6.5 | Strong Play | 61.1% | 3.5 |  |
 | Las Vegas Raiders @ Cleveland Browns | 2026-11-29 | spread | Cleveland Browns -4.5 | Lean | 50.0% | 1.2 |  |
-| New Orleans Saints @ Cincinnati Bengals | 2026-11-29 | total | Under 49.5 | Lean | 57.2% | 1.57 |  |
+| New Orleans Saints @ Cincinnati Bengals | 2026-11-29 | total | Under 49.5 | Lean | 57.2% | 1.57 | was under No Play at the early line |
 | Seattle Seahawks @ San Francisco 49ers | 2026-11-29 | spread | Seattle Seahawks +2.5 | Lean | 58.8% | -6.9 |  |
 | Tennessee Titans @ Jacksonville Jaguars | 2026-11-29 | spread | Tennessee Titans +14.5 | Lean | 50.0% | -1.8 |  |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | spread | Tampa Bay Buccaneers -3 | Lean | 50.0% | 2.3 |  |
+
+Tier or side changed since the early-week line:
+
+| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
+|---|---|---|---|---|---|---|---|
+| New Orleans Saints @ Cincinnati Bengals | 2026-11-29 | total | Under 49.5 | Lean | 57.2% | 1.57 | was under No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
