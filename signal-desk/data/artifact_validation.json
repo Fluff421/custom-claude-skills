@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T08:39:11.664853+00:00",
+  "checked_at": "2026-11-29T09:39:06.084990+00:00",
   "central_date": "2026-11-29",
   "ready": false,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.017,
+      "age_hours": 0.014,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 36.903,
+      "age_hours": 37.902,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,42 +26,42 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 36.901,
+      "age_hours": 37.901,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.017,
+      "age_hours": 0.014,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.036,
+      "age_hours": 0.034,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 5.103,
-      "age_hours": 5.103
+      "last_good_age_hours": 6.101,
+      "age_hours": 6.101
     },
     "espn-sync.yml": {
-      "age_hours": 0.86,
+      "age_hours": 0.201,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 5.095,
+      "age_hours": 6.094,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 12.7,
+      "age_hours": 13.699,
       "max_age_hours": 26
     }
   },
   "errors": [
-    "picks.yml: age 5.10h outside [0, 4)h (5m clock tolerance)"
+    "picks.yml: age 6.09h outside [0, 4)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 36.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 36.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 37.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 37.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true

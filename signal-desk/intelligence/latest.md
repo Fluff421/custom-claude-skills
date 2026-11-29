@@ -27,7 +27,7 @@ Overall graded picks: 190-182 (Brier 0.2546).
 - North Texas @ UTSA: 
 - Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-28] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-28]; weather: 69F, 18 | no severity
 
-Tracking picks (paper, 0u): 10. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Toledo @ Buffalo -> Toledo -7 (spread); New York Jets @ Miami Dolphins -> Miami Dolphins +3 (spread); Las Vegas Raiders @ Cleveland Browns -> Cleveland Browns -4.5 (spread)
+Tracking picks (paper, 0u): 10. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Toledo @ Buffalo -> Toledo -7 (spread); Louisiana Tech @ Georgia Southern -> Louisiana Tech +3.5 (spread); New York Jets @ Miami Dolphins -> Miami Dolphins +3 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -163,13 +163,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +146 | 45% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -790 | 92% | Lean | 0.5 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -329 | 80% | Lean | 0.5 |
-| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -870 | 97% | Strong Play | 1.0 |
+| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -880 | 97% | Strong Play | 1.0 |
 | Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -289 | 80% | Lean | 0.5 |
-| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +204 | 39% | Lean | 0.5 |
+| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +205 | 39% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
-- NFL parlay: Buffalo Bills ML -790 + Jacksonville Jaguars ML -870 + Over 38.5 | model 55.6%, needs +141 to break even, edge +14.1%, Max Play
-- NFL parlay: Jacksonville Jaguars ML -870 + Over 38.5 | model 60.1%, needs +114 to break even, edge +13.4%, Max Play
-- NFL parlay: Jacksonville Jaguars ML -870 + Minnesota Vikings ML -289 + Over 38.5 | model 48.0%, needs +188 to break even, edge +13.2%, Max Play
+- NFL parlay: Buffalo Bills ML -790 + Jacksonville Jaguars ML -880 + Over 38.5 | model 55.6%, needs +141 to break even, edge +14.0%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -880 + Over 38.5 | model 60.1%, needs +114 to break even, edge +13.3%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -880 + Minnesota Vikings ML -289 + Over 38.5 | model 48.0%, needs +187 to break even, edge +13.2%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5 | model 47.6%, needs +160 to break even, edge +9.1%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 41.5 -> 35.5 | model 47.1%, needs +160 to break even, edge +8.7%, Max Play

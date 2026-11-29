@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:38:51+00:00",
+ "generated_at": "2026-11-29T09:38:47+00:00",
  "date": "2026-11-29",
  "games": [
   {
@@ -175,18 +175,18 @@
      "side": "home",
      "team": "Arizona Cardinals",
      "line": 0.0,
-     "price": 266.0,
+     "price": 265.0,
      "price_estimated": false,
      "proj": -5.39,
      "prob": 0.2811,
-     "edge": 0.0079,
+     "edge": 0.0072,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Arizona Cardinals ML +266",
+     "selection": "Arizona Cardinals ML +265",
      "game_id": "rec5qq2WSH0UY0Dpz",
      "game": "Washington Commanders @ Arizona Cardinals",
      "priority": "primary",
@@ -712,8 +712,8 @@
    "frozen": false,
    "line": 9.5,
    "total_line": 44.5,
-   "model_margin": 3.900000000000002,
-   "blend_margin": 8.688,
+   "model_margin": 4.899999999999999,
+   "blend_margin": 8.833,
    "proj_total": 46.61174285714286,
    "factors": [
     "weather: indoor | sev=0.00"
@@ -744,9 +744,9 @@
      "line": 0.0,
      "price": 245.0,
      "price_estimated": false,
-     "proj": 8.69,
-     "prob": 0.2814,
-     "edge": -0.0085,
+     "proj": 8.83,
+     "prob": 0.2781,
+     "edge": -0.0117,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -769,7 +769,7 @@
      "base_line": 9.5,
      "line": 15.5,
      "price": 0.0,
-     "prob": 0.6315,
+     "prob": 0.6291,
      "push": 0,
      "crosses": [],
      "selection": "Texas +9.5 -> +15.5",
@@ -801,22 +801,22 @@
     {
      "team": "Georgia",
      "line": -12.5,
-     "prob": 0.3873
+     "prob": 0.391
     },
     {
      "team": "Texas",
      "line": 6.5,
-     "prob": 0.4498
+     "prob": 0.4461
     },
     {
      "team": "Georgia",
      "line": -6.5,
-     "prob": 0.5502
+     "prob": 0.5539
     },
     {
      "team": "Texas",
      "line": 12.5,
-     "prob": 0.6127
+     "prob": 0.609
     }
    ]
   },
@@ -944,8 +944,8 @@
    "frozen": false,
    "line": 7.5,
    "total_line": 53.5,
-   "model_margin": -0.20000000000000018,
-   "blend_margin": 6.3835,
+   "model_margin": -0.2999999999999998,
+   "blend_margin": 6.369,
    "proj_total": 53.5,
    "factors": [],
    "total_factor_why": [],
@@ -956,7 +956,7 @@
      "team": "North Texas",
      "line": 7.5,
      "price": -110.0,
-     "proj": -0.20000000000000018,
+     "proj": -0.2999999999999998,
      "prob": 0.5,
      "edge": null,
      "edge_unit": "pts",
@@ -992,9 +992,9 @@
      "line": 0.0,
      "price": 220.0,
      "price_estimated": false,
-     "proj": 6.38,
-     "prob": 0.3353,
-     "edge": 0.0228,
+     "proj": 6.37,
+     "prob": 0.3357,
+     "edge": 0.0232,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1017,7 +1017,7 @@
      "base_line": 7.5,
      "line": 13.5,
      "price": 0.0,
-     "prob": 0.6346,
+     "prob": 0.6349,
      "push": 0,
      "crosses": [],
      "selection": "North Texas +7.5 -> +13.5",
@@ -1049,22 +1049,22 @@
     {
      "team": "UTSA",
      "line": -10.5,
-     "prob": 0.3786
+     "prob": 0.3782
     },
     {
      "team": "North Texas",
      "line": 4.5,
-     "prob": 0.4567
+     "prob": 0.457
     },
     {
      "team": "UTSA",
      "line": -4.5,
-     "prob": 0.5433
+     "prob": 0.543
     },
     {
      "team": "North Texas",
      "line": 10.5,
-     "prob": 0.6214
+     "prob": 0.6218
     }
    ]
   },
@@ -1076,8 +1076,8 @@
    "frozen": false,
    "line": 3.0,
    "total_line": 58.5,
-   "model_margin": 4.099999999999998,
-   "blend_margin": 3.1594999999999995,
+   "model_margin": 3.3999999999999986,
+   "blend_margin": 3.058,
    "proj_total": 59.06764285714286,
    "factors": [
     "weather: 58F, 1 | no severity"
@@ -1090,7 +1090,7 @@
      "team": "Miami",
      "line": -2.5,
      "price": -112.0,
-     "proj": 4.099999999999998,
+     "proj": 3.3999999999999986,
      "prob": 0.5054,
      "edge": null,
      "edge_unit": "pts",
@@ -1126,9 +1126,9 @@
      "line": 0.0,
      "price": -142.0,
      "price_estimated": false,
-     "proj": 3.16,
-     "prob": 0.5834,
-     "edge": -0.0034,
+     "proj": 3.06,
+     "prob": 0.5807,
+     "edge": -0.0061,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1151,8 +1151,8 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6042,
-     "push": 0.0235,
+     "prob": 0.606,
+     "push": 0.0234,
      "crosses": [
       7
      ],
@@ -1185,22 +1185,22 @@
     {
      "team": "Miami",
      "line": -6.0,
-     "prob": 0.407
+     "prob": 0.4044
     },
     {
      "team": "Wake Forest",
      "line": 0.0,
-     "prob": 0.406
+     "prob": 0.4085
     },
     {
      "team": "Miami",
      "line": 0.0,
-     "prob": 0.5693
+     "prob": 0.5667
     },
     {
      "team": "Wake Forest",
      "line": 6.0,
-     "prob": 0.5656
+     "prob": 0.5683
     }
    ]
   },
@@ -1328,8 +1328,8 @@
    "frozen": false,
    "line": 3.5,
    "total_line": 50.5,
-   "model_margin": 0.5,
-   "blend_margin": 3.065,
+   "model_margin": 5.1,
+   "blend_margin": 3.7319999999999998,
    "proj_total": 50.5,
    "factors": [],
    "total_factor_why": [],
@@ -1340,7 +1340,7 @@
      "team": "Louisiana Tech",
      "line": 3.5,
      "price": -115.0,
-     "proj": 0.5,
+     "proj": 5.1,
      "prob": 0.5115,
      "edge": null,
      "edge_unit": "pts",
@@ -1371,25 +1371,25 @@
     },
     {
      "market": "moneyline",
-     "side": "away",
-     "team": "Louisiana Tech",
+     "side": "home",
+     "team": "Georgia Southern",
      "line": 0.0,
-     "price": 130.0,
+     "price": -155.0,
      "price_estimated": false,
-     "proj": 3.06,
-     "prob": 0.4191,
-     "edge": -0.0157,
+     "proj": 3.73,
+     "prob": 0.5982,
+     "edge": -0.0097,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Louisiana Tech ML +130",
+     "selection": "Georgia Southern ML -155",
      "game_id": "recMB6t7PronKZ9nv",
      "game": "Louisiana Tech @ Georgia Southern",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     }
    ],
    "teaser_legs": [
@@ -1401,7 +1401,7 @@
      "base_line": 3.5,
      "line": 9.5,
      "price": 0.0,
-     "prob": 0.6222,
+     "prob": 0.6111,
      "push": 0,
      "crosses": [
       7
@@ -1435,22 +1435,22 @@
     {
      "team": "Georgia Southern",
      "line": -6.5,
-     "prob": 0.4046
+     "prob": 0.4216
     },
     {
      "team": "Louisiana Tech",
      "line": 0.5,
-     "prob": 0.4332
+     "prob": 0.4161
     },
     {
      "team": "Georgia Southern",
      "line": -0.5,
-     "prob": 0.5668
+     "prob": 0.5839
     },
     {
      "team": "Louisiana Tech",
      "line": 6.5,
-     "prob": 0.5954
+     "prob": 0.5784
     }
    ]
   },
@@ -1602,8 +1602,8 @@
    "frozen": false,
    "line": -13.5,
    "total_line": 39.5,
-   "model_margin": -8.100000000000001,
-   "blend_margin": -12.717,
+   "model_margin": -11.100000000000001,
+   "blend_margin": -13.152000000000001,
    "proj_total": 39.5,
    "factors": [],
    "total_factor_why": [],
@@ -1632,9 +1632,9 @@
      "line": 0.0,
      "price": 390.0,
      "price_estimated": false,
-     "proj": -12.72,
-     "prob": 0.1984,
-     "edge": -0.0056,
+     "proj": -13.15,
+     "prob": 0.1905,
+     "edge": -0.0136,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1657,7 +1657,7 @@
      "base_line": 13.5,
      "line": 19.5,
      "price": 0.0,
-     "prob": 0.6306,
+     "prob": 0.6234,
      "push": 0,
      "crosses": [],
      "selection": "UCLA +13.5 -> +19.5",
@@ -1689,22 +1689,22 @@
     {
      "team": "UCLA",
      "line": 10.5,
-     "prob": 0.4571
+     "prob": 0.4457
     },
     {
      "team": "Indiana",
      "line": -16.5,
-     "prob": 0.3867
+     "prob": 0.3978
     },
     {
      "team": "UCLA",
      "line": 16.5,
-     "prob": 0.6133
+     "prob": 0.6022
     },
     {
      "team": "Indiana",
      "line": -10.5,
-     "prob": 0.5429
+     "prob": 0.5543
     }
    ]
   },
@@ -1854,8 +1854,8 @@
    "frozen": false,
    "line": -7.0,
    "total_line": 49.5,
-   "model_margin": -7.3,
-   "blend_margin": -7.0435,
+   "model_margin": -7.4,
+   "blend_margin": -7.058,
    "proj_total": 50.19,
    "factors": [
     "weather: indoor | sev=0.00"
@@ -1868,7 +1868,7 @@
      "team": "Toledo",
      "line": -7.0,
      "price": -110.0,
-     "proj": -7.3,
+     "proj": -7.4,
      "prob": 0.5008,
      "edge": null,
      "edge_unit": "pts",
@@ -1904,9 +1904,9 @@
      "line": 0.0,
      "price": 215.0,
      "price_estimated": false,
-     "proj": -7.04,
-     "prob": 0.3194,
-     "edge": 0.002,
+     "proj": -7.06,
+     "prob": 0.3191,
+     "edge": 0.0016,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1929,7 +1929,7 @@
      "base_line": 7.0,
      "line": 13.0,
      "price": 0.0,
-     "prob": 0.6074,
+     "prob": 0.6071,
      "push": 0.0235,
      "crosses": [],
      "selection": "Buffalo +7 -> +13",
@@ -1961,22 +1961,22 @@
     {
      "team": "Buffalo",
      "line": 4.0,
-     "prob": 0.4147
+     "prob": 0.4143
     },
     {
      "team": "Toledo",
      "line": -10.0,
-     "prob": 0.3952
+     "prob": 0.3955
     },
     {
      "team": "Buffalo",
      "line": 10.0,
-     "prob": 0.5762
+     "prob": 0.5758
     },
     {
      "team": "Toledo",
      "line": -4.0,
-     "prob": 0.5604
+     "prob": 0.5608
     }
    ]
   },
@@ -2262,8 +2262,8 @@
    "frozen": false,
    "line": 16.5,
    "total_line": 57.5,
-   "model_margin": 18.4,
-   "blend_margin": 16.7755,
+   "model_margin": 18.5,
+   "blend_margin": 16.79,
    "proj_total": 58.19557142857143,
    "factors": [
     "weather: 42F, 7 | no severity"
@@ -2276,7 +2276,7 @@
      "team": "Boise State",
      "line": -15.5,
      "price": -105.0,
-     "proj": 18.4,
+     "proj": 18.5,
      "prob": 0.5124,
      "edge": null,
      "edge_unit": "pts",
@@ -2312,9 +2312,9 @@
      "line": 0.0,
      "price": -750.0,
      "price_estimated": false,
-     "proj": 16.78,
-     "prob": 0.8693,
-     "edge": -0.013,
+     "proj": 16.79,
+     "prob": 0.8695,
+     "edge": -0.0128,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2337,7 +2337,7 @@
      "base_line": 16.5,
      "line": 22.5,
      "price": 0.0,
-     "prob": 0.6122,
+     "prob": 0.6119,
      "push": 0,
      "crosses": [],
      "selection": "San Diego State +16.5 -> +22.5",
@@ -2369,22 +2369,22 @@
     {
      "team": "Boise State",
      "line": -19.5,
-     "prob": 0.4143
+     "prob": 0.4147
     },
     {
      "team": "San Diego State",
      "line": 13.5,
-     "prob": 0.4263
+     "prob": 0.4259
     },
     {
      "team": "Boise State",
      "line": -13.5,
-     "prob": 0.5737
+     "prob": 0.5741
     },
     {
      "team": "San Diego State",
      "line": 19.5,
-     "prob": 0.5857
+     "prob": 0.5853
     }
    ]
   },
@@ -2396,8 +2396,8 @@
    "frozen": false,
    "line": 2.5,
    "total_line": 60.5,
-   "model_margin": 1.8999999999999986,
-   "blend_margin": 2.413,
+   "model_margin": 2.1000000000000014,
+   "blend_margin": 2.442,
    "proj_total": 60.1004,
    "factors": [
     "weather: indoor | sev=0.00"
@@ -2410,7 +2410,7 @@
      "team": "Utah",
      "line": -2.5,
      "price": -120.0,
-     "proj": 1.8999999999999986,
+     "proj": 2.1000000000000014,
      "prob": 0.5,
      "edge": null,
      "edge_unit": "pts",
@@ -2446,9 +2446,9 @@
      "line": 0.0,
      "price": 120.0,
      "price_estimated": false,
-     "proj": 2.41,
-     "prob": 0.4361,
-     "edge": -0.0184,
+     "proj": 2.44,
+     "prob": 0.4354,
+     "edge": -0.0192,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2471,7 +2471,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.6168,
+     "prob": 0.6163,
      "push": 0,
      "crosses": [
       3,
@@ -2506,22 +2506,22 @@
     {
      "team": "Utah",
      "line": -5.5,
-     "prob": 0.4153
+     "prob": 0.416
     },
     {
      "team": "Texas Tech",
      "line": -0.5,
-     "prob": 0.425
+     "prob": 0.4242
     },
     {
      "team": "Utah",
      "line": 0.5,
-     "prob": 0.575
+     "prob": 0.5758
     },
     {
      "team": "Texas Tech",
      "line": 5.5,
-     "prob": 0.5847
+     "prob": 0.584
     }
    ]
   },
@@ -2763,8 +2763,8 @@
    "frozen": false,
    "line": 13.5,
    "total_line": 52.5,
-   "model_margin": 12.7,
-   "blend_margin": 13.384,
+   "model_margin": 12.0,
+   "blend_margin": 13.2825,
    "proj_total": 51.813964285714285,
    "factors": [
     "weather: 52F, 18 | no severity"
@@ -2777,7 +2777,7 @@
      "team": "Liberty",
      "line": -12.5,
      "price": -115.0,
-     "proj": 12.7,
+     "proj": 12.0,
      "prob": 0.5027,
      "edge": null,
      "edge_unit": "pts",
@@ -2813,9 +2813,9 @@
      "line": 0.0,
      "price": 425.0,
      "price_estimated": false,
-     "proj": 13.38,
-     "prob": 0.1863,
-     "edge": -0.0042,
+     "proj": 13.28,
+     "prob": 0.1881,
+     "edge": -0.0024,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2838,7 +2838,7 @@
      "base_line": 13.5,
      "line": 19.5,
      "price": 0.0,
-     "prob": 0.6195,
+     "prob": 0.6212,
      "push": 0,
      "crosses": [],
      "selection": "Jacksonville State +13.5 -> +19.5",
@@ -2870,22 +2870,22 @@
     {
      "team": "Liberty",
      "line": -16.5,
-     "prob": 0.4038
+     "prob": 0.4012
     },
     {
      "team": "Jacksonville State",
      "line": 10.5,
-     "prob": 0.4397
+     "prob": 0.4423
     },
     {
      "team": "Liberty",
      "line": -10.5,
-     "prob": 0.5603
+     "prob": 0.5577
     },
     {
      "team": "Jacksonville State",
      "line": 16.5,
-     "prob": 0.5962
+     "prob": 0.5988
     }
    ]
   },
@@ -3220,18 +3220,18 @@
      "side": "home",
      "team": "Jacksonville Jaguars",
      "line": 0.0,
-     "price": -870.0,
+     "price": -880.0,
      "price_estimated": false,
      "proj": 13.56,
      "prob": 0.9723,
-     "edge": 0.0754,
+     "edge": 0.0743,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
      "units": 1.0,
-     "selection": "Jacksonville Jaguars ML -870",
+     "selection": "Jacksonville Jaguars ML -880",
      "game_id": "recp6o8WFsUDhjzQh",
      "game": "Tennessee Titans @ Jacksonville Jaguars",
      "priority": "primary",
@@ -3492,18 +3492,18 @@
      "side": "home",
      "team": "Indianapolis Colts",
      "line": 0.0,
-     "price": 204.0,
+     "price": 205.0,
      "price_estimated": false,
      "proj": -2.7,
      "prob": 0.3878,
-     "edge": 0.0588,
+     "edge": 0.0599,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Indianapolis Colts ML +204",
+     "selection": "Indianapolis Colts ML +205",
      "game_id": "recrQkOwpkcIisvRE",
      "game": "New York Giants @ Indianapolis Colts",
      "priority": "primary",
@@ -3629,18 +3629,18 @@
      "side": "home",
      "team": "Cleveland Browns",
      "line": 0.0,
-     "price": -285.0,
+     "price": -286.0,
      "price_estimated": false,
      "proj": 5.64,
      "prob": 0.7283,
-     "edge": -0.0119,
+     "edge": -0.0126,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Cleveland Browns ML -285",
+     "selection": "Cleveland Browns ML -286",
      "game_id": "rectT8K8SSMh3vu1v",
      "game": "Las Vegas Raiders @ Cleveland Browns",
      "priority": "primary",
@@ -4005,9 +4005,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.9723,
-       "price": -870.0,
+       "price": -880.0,
        "pro_favorite": true,
-       "selection": "Jacksonville Jaguars ML -870",
+       "selection": "Jacksonville Jaguars ML -880",
        "game": "Tennessee Titans @ Jacksonville Jaguars",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -4028,9 +4028,9 @@
      "n_legs": 3,
      "prob": 0.5557,
      "price": 141,
-     "break_even_prob": 0.4152,
+     "break_even_prob": 0.4157,
      "break_even_price": 141,
-     "edge": 0.1405,
+     "edge": 0.14,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -4044,9 +4044,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.9723,
-       "price": -870.0,
+       "price": -880.0,
        "pro_favorite": true,
-       "selection": "Jacksonville Jaguars ML -870",
+       "selection": "Jacksonville Jaguars ML -880",
        "game": "Tennessee Titans @ Jacksonville Jaguars",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -4067,9 +4067,9 @@
      "n_legs": 2,
      "prob": 0.6014,
      "price": 114,
-     "break_even_prob": 0.4678,
+     "break_even_prob": 0.4683,
      "break_even_price": 114,
-     "edge": 0.1336,
+     "edge": 0.1331,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -4083,9 +4083,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.9723,
-       "price": -870.0,
+       "price": -880.0,
        "pro_favorite": true,
-       "selection": "Jacksonville Jaguars ML -870",
+       "selection": "Jacksonville Jaguars ML -880",
        "game": "Tennessee Titans @ Jacksonville Jaguars",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -4117,10 +4117,10 @@
      ],
      "n_legs": 3,
      "prob": 0.4797,
-     "price": 188,
-     "break_even_prob": 0.3475,
-     "break_even_price": 188,
-     "edge": 0.1322,
+     "price": 187,
+     "break_even_prob": 0.3479,
+     "break_even_price": 187,
+     "edge": 0.1318,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -4146,9 +4146,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.9723,
-       "price": -870.0,
+       "price": -880.0,
        "pro_favorite": true,
-       "selection": "Jacksonville Jaguars ML -870",
+       "selection": "Jacksonville Jaguars ML -880",
        "game": "Tennessee Titans @ Jacksonville Jaguars",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -4169,9 +4169,9 @@
      "n_legs": 3,
      "prob": 0.7167,
      "price": -145,
-     "break_even_prob": 0.5915,
+     "break_even_prob": 0.5922,
      "break_even_price": -145,
-     "edge": 0.1253,
+     "edge": 0.1246,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -4197,9 +4197,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.9723,
-       "price": -870.0,
+       "price": -880.0,
        "pro_favorite": true,
-       "selection": "Jacksonville Jaguars ML -870",
+       "selection": "Jacksonville Jaguars ML -880",
        "game": "Tennessee Titans @ Jacksonville Jaguars",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -4219,10 +4219,10 @@
      ],
      "n_legs": 3,
      "prob": 0.4828,
-     "price": 179,
-     "break_even_prob": 0.3587,
-     "break_even_price": 179,
-     "edge": 0.1241,
+     "price": 178,
+     "break_even_prob": 0.3591,
+     "break_even_price": 178,
+     "edge": 0.1237,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
