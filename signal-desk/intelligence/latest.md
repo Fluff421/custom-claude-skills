@@ -31,17 +31,17 @@ Overall graded picks: 190-182 (Brier 0.2546).
 - Philadelphia Eagles @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-29] [priced: Josh Johnson led passing 2026-11-22] | AWAY QB PLAYING Joe Milton [auto espn 2026-11-29]; weather: indoor | sev=0.00
 - Baltimore Ravens @ Houston Texans: weather: indoor | sev=0.00
 - Atlanta Falcons @ Minnesota Vikings: weather: indoor | sev=0.00
-- New Orleans Saints @ Cincinnati Bengals: weather: 46F, wind 10mph, precip 90% | sev=0.40 | open-meteo
+- New Orleans Saints @ Cincinnati Bengals: weather: 47F, Cloudy | no severity
 - Los Angeles Chargers @ Tampa Bay Buccaneers: QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-11-29] | AWAY QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-29]; weather: 75F, 13 | no severity
 - Cincinnati Bengals @ Cleveland Browns: weather: 47F, 7 | no severity
-- Carolina Panthers @ Tampa Bay Buccaneers: weather: 66F, 7 | no severity
-- New England Patriots @ Los Angeles Chargers: QB: HOME QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-29] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-11-29]; weather: 68F, wind 6mph, precip 1% | sev=0.00 | open-meteo
+- Carolina Panthers @ Tampa Bay Buccaneers: weather: 63F, wind 6mph, precip 6% | sev=0.00 | open-meteo
+- New England Patriots @ Los Angeles Chargers: QB: HOME QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-29] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-11-29]; weather: 72F, 4 | no severity
 - Washington Commanders @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-29] [priced: Josh Johnson led passing 2026-11-22] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-11-29]; weather: indoor | sev=0.00
 - Washington Commanders @ Tennessee Titans: weather: 52F, 7 | no severity
 - New York Giants @ Indianapolis Colts: weather: indoor | sev=0.00
 - Jacksonville Jaguars @ Chicago Bears: QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-11-29] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-11-29]; weather: 44F, 7 | no severity
 - North Texas @ UTSA: weather: indoor | sev=0.00
-- Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-29] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-29]; weather: 68F, 7 | no severity
+- Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-29] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-29]; weather: 64F, wind 14mph, precip 26% | sev=0.25 | open-meteo
 
 Tracking picks (paper, 0u): 14. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
 
@@ -141,8 +141,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 61 (20 with factor records); last calibrated 2026-11-29T12:19:58.000Z
-- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-11-29T12:19:58.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 61 (20 with factor records); last calibrated 2026-11-29T20:34:02.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-11-29T20:34:02.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -163,7 +163,6 @@ By size of base edge:
 
 - 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Washington Commanders @ Arizona Cardinals; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Carolina Panthers @ Tampa Bay Buccaneers
 - 1 upcoming games have no injury notes
-- 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -172,7 +171,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| North Texas @ UTSA | moneyline | North Texas ML +230 | 34% | Lean | 0.5 |
+| North Texas @ UTSA | total | Over 52.5 | 53% | Lean | 0.5 |
+| North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 39.5 | 53% | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +150 | 45% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 37.5 | 58% | Lean | 0.5 |
@@ -183,8 +183,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 42.5 -> 36.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
-- NCAAF parlay: North Texas ML +230 + Over 39.5 | model 17.8%, needs +530 to break even, edge +2.0%, No Play
-- NCAAF parlay: North Texas +7.5 (spread) + Over 39.5 | model 26.6%, needs +264 to break even, edge -0.9%, No Play
+- NCAAF parlay: North Texas ML +245 + Over 39.5 | model 17.8%, needs +559 to break even, edge +2.6%, Lean
+- NCAAF parlay: Over 52.5 + North Texas ML +245 | model 16.8%, needs +574 to break even, edge +1.9%, No Play
+- NCAAF parlay: Over 52.5 + Over 39.5 | model 28.3%, needs +273 to break even, edge +1.5%, No Play
 
 ## Results and learning by market
 
