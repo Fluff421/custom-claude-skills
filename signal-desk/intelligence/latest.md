@@ -171,23 +171,24 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -254 | 76% | Lean | 0.5 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -259 | 76% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -254 | 76% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +230 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 39.5 | 53% | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +150 | 45% | Lean | 0.5 |
+| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -490 | 86% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -790 | 92% | Lean | 0.5 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -302 | 80% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -990 | 97% | Strong Play | 1.0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -301 | 80% | Lean | 0.5 |
-| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +210 | 39% | Strong Play | 1.0 |
+| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -316 | 80% | Lean | 0.5 |
+| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +192 | 39% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 37.5 | 58% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
 - NFL parlay: Buffalo Bills ML -790 + Jacksonville Jaguars ML -990 + New Orleans Saints +4.5 (spread) | model 59.0%, needs +146 to break even, edge +18.3%, Max Play
 - NFL parlay: Jacksonville Jaguars ML -990 + New Orleans Saints +4.5 (spread) | model 63.9%, needs +118 to break even, edge +18.0%, Max Play
 - NFL parlay: New England Patriots +12.5 (spread) + Jacksonville Jaguars ML -990 + New Orleans Saints +4.5 (spread) | model 41.8%, needs +316 to break even, edge +17.7%, Max Play
-- NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 41.5 -> 35.5 | model 47.8%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
-- NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Under 48.5 -> 54.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
+- NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 39.5 -> 33.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NCAAF parlay: North Texas ML +230 + Over 39.5 | model 17.8%, needs +530 to break even, edge +2.0%, No Play
 - NCAAF parlay: North Texas +7.5 (spread) + Over 39.5 | model 26.6%, needs +264 to break even, edge -0.9%, No Play
 
