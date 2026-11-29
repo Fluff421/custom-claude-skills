@@ -27,7 +27,7 @@ Overall graded picks: 182-177 (Brier 0.2549).
 - New York Giants @ Indianapolis Colts: weather: indoor | sev=0.00
 - Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-28] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-28]; weather: 69F, 18 | no severity
 
-Tracking picks (paper, 0u): 19. Examples: Boise State @ Colorado State -> Boise State -21 (spread); San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Pittsburgh @ California -> Pittsburgh -8.5 (spread); Arizona State @ Arizona -> Arizona -7.5 (spread)
+Tracking picks (paper, 0u): 18. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Pittsburgh @ California -> Pittsburgh -8.5 (spread); Arizona State @ Arizona -> Arizona -7.5 (spread); Kansas @ Oklahoma State -> Oklahoma State -6.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -103,7 +103,7 @@ Tracking picks (paper, 0u): 19. Examples: Boise State @ Colorado State -> Boise 
 | NCAAF | Max Play | 4 | 7 | 0.364 | 0.3148 | -0.27 | 11 |
 | NCAAF | Strong Play | 3 | 8 | 0.273 | 0.3055 | 1.36 | 11 |
 | NCAAF | Lean | 18 | 19 | 0.486 | 0.2493 | -0.03 | 37 |
-| NCAAF | No Play | 126 | 114 | 0.525 | 0.2501 | 0.32 | 243 |
+| NCAAF | No Play | 126 | 114 | 0.525 | 0.2501 | 0.32 | 244 |
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 6 | 0.5 | 0.2525 | -0.54 | 12 |
 | NFL | Lean | 14 | 16 | 0.467 | 0.2659 | 0.55 | 30 |
@@ -111,7 +111,7 @@ Tracking picks (paper, 0u): 19. Examples: Boise State @ Colorado State -> Boise 
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 14 | 0.391 | 0.2778 | 0.37 | 23 |
 | ALL | Lean | 32 | 35 | 0.478 | 0.2567 | 0.23 | 67 |
-| ALL | No Play | 135 | 120 | 0.529 | 0.2498 | 0.31 | 259 |
+| ALL | No Play | 135 | 120 | 0.529 | 0.2498 | 0.3 | 260 |
 
 By size of base edge:
 
@@ -126,7 +126,7 @@ By size of base edge:
 ## What the learner currently believes
 
 - NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 61 (20 with factor records); last calibrated 2026-11-28T20:05:31.000Z
-- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 302 (62 with factor records); last calibrated 2026-11-28T20:05:31.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 303 (62 with factor records); last calibrated 2026-11-28T20:05:31.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -137,17 +137,17 @@ By size of base edge:
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 30/20, Strong Play 12/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
 | NFL | Market blend k (does the model add to the line) |  | >= 30 graded with scores | 61/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 20/30 | joint ridge regression toward 1.0; 0 switches the factor off |
-| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 302/30 | daily grid search; picks the sigma with the best Brier score |
+| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 303/30 | daily grid search; picks the sigma with the best Brier score |
 | NCAAF | Tier win-probability multipliers | {"Lean": 0.876} | >= 20 graded per tier | Lean 37/20, Strong Play 11/20, Max Play 11/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NCAAF | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 37/20, Strong Play 11/20, Max Play 11/20 | stays capped; Strong and Max remain paper picks regardless |
-| NCAAF | Market blend k (does the model add to the line) | 0.145 | >= 30 graded with scores | 302/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NCAAF | Market blend k (does the model add to the line) | 0.145 | >= 30 graded with scores | 303/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 1.02, 'scale_lookahead': 1.09, 'scale_rest': 0.99, 'scale_travel': 0.99, 'scale_revenge': 0.988, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 62/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 
 ## Data gaps right now
 
-- 29 of 29 upcoming games have no Splash line (tracking picks use the ESPN line): Arizona State @ Arizona; Washington Commanders @ Arizona Cardinals; Nevada @ UNLV; Kansas @ Oklahoma State; Carolina Panthers @ Tampa Bay Buccaneers; Texas @ Georgia; Wake Forest @ Miami; Louisiana Tech @ Georgia Southern
+- 28 of 28 upcoming games have no Splash line (tracking picks use the ESPN line): Arizona State @ Arizona; Washington Commanders @ Arizona Cardinals; Nevada @ UNLV; Kansas @ Oklahoma State; Carolina Panthers @ Tampa Bay Buccaneers; Texas @ Georgia; Wake Forest @ Miami; Louisiana Tech @ Georgia Southern
 - 1 games inside the forecast window have no weather note
-- NCAAF quarterback checks cover 0 of 17 games (comes from the Grok feed only)
+- NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -155,17 +155,17 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -162 | 66% | Lean | 0.5 |
+| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -166 | 66% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | Lean | 0.5 |
-| New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +147 | 45% | Lean | 0.5 |
-| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -330 | 80% | Lean | 0.5 |
+| New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +146 | 45% | Lean | 0.5 |
+| Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -329 | 80% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -910 | 98% | Strong Play | 1.0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -300 | 80% | Lean | 0.5 |
+| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -301 | 80% | Lean | 0.5 |
 | New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +216 | 36% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | Lean | 0.5 |
 - NFL parlay: Jacksonville Jaguars ML -910 + Over 38.5 | model 60.6%, needs +113 to break even, edge +13.6%, Max Play
-- NFL parlay: Jacksonville Jaguars ML -910 + Minnesota Vikings ML -300 + Over 38.5 | model 48.4%, needs +184 to break even, edge +13.1%, Max Play
-- NFL parlay: Houston Texans ML -330 + Jacksonville Jaguars ML -910 + Over 38.5 | model 48.7%, needs +177 to break even, edge +12.6%, Max Play
+- NFL parlay: Jacksonville Jaguars ML -910 + Minnesota Vikings ML -301 + Over 38.5 | model 48.4%, needs +184 to break even, edge +13.1%, Max Play
+- NFL parlay: Houston Texans ML -329 + Jacksonville Jaguars ML -910 + Over 38.5 | model 48.7%, needs +177 to break even, edge +12.6%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5 | model 47.6%, needs +160 to break even, edge +9.1%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Indianapolis Colts +5.5 -> +11.5 (crosses 7) | model 47.5%, needs +160 to break even, edge +9.1%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 35.5 -> 29.5 + Indianapolis Colts +5.5 -> +11.5 (crosses 7) | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
