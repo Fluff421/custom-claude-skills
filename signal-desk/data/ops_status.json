@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-11-29T03:38:18Z",
+ "generated_at_utc": "2026-11-29T04:38:08Z",
  "generated_for_central_date": "2026-11-28",
- "graded_picks_csv_rows": 368,
+ "graded_picks_csv_rows": 371,
  "ledger_health": {
   "games_today_or_later": 63,
   "games_before_today": 43,
@@ -59,19 +59,42 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 0,
-    "games": []
+    "count": 43,
+    "games": [
+     "Louisiana Tech @ Georgia Southern (NCAAF, 2026-11-28) (5 h)",
+     "Oklahoma @ Missouri (NCAAF, 2026-11-28) (5 h)",
+     "Arizona State @ Arizona (NCAAF, 2026-11-28) (5 h)",
+     "Southern Miss @ Old Dominion (NCAAF, 2026-11-28) (5 h)",
+     "Central Michigan @ Ball State (NCAAF, 2026-11-28) (5 h)",
+     "Penn State @ Maryland (NCAAF, 2026-11-28) (5 h)",
+     "NC State @ North Carolina (NCAAF, 2026-11-28) (5 h)",
+     "Nevada @ UNLV (NCAAF, 2026-11-28) (5 h)",
+     "Virginia @ Virginia Tech (NCAAF, 2026-11-28) (5 h)",
+     "Kansas @ Oklahoma State (NCAAF, 2026-11-28) (5 h)",
+     "Notre Dame @ Syracuse (NCAAF, 2026-11-28) (5 h)",
+     "Louisiana @ Georgia State (NCAAF, 2026-11-28) (5 h)",
+     "Coastal Carolina @ James Madison (NCAAF, 2026-11-28) (5 h)",
+     "UCF @ Colorado (NCAAF, 2026-11-28) (5 h)",
+     "Michigan State @ Rutgers (NCAAF, 2026-11-28) (5 h)",
+     "San Diego State @ Washington State (NCAAF, 2026-11-28) (5 h)",
+     "Army @ Rice (NCAAF, 2026-11-28) (5 h)",
+     "Kansas State @ Iowa State (NCAAF, 2026-11-28) (5 h)",
+     "UTEP @ Northern Illinois (NCAAF, 2026-11-28) (5 h)",
+     "Pittsburgh @ California (NCAAF, 2026-11-28) (5 h)",
+     "Tulane @ South Florida (NCAAF, 2026-11-28) (5 h)",
+     "Michigan @ Ohio State (NCAAF, 2026-11-28) (5 h)",
+     "Texas State @ Utah State (NCAAF, 2026-11-28) (5 h)",
+     "New Mexico State @ Middle Tennessee (NCAAF, 2026-11-28) (5 h)",
+     "Baylor @ Houston (NCAAF, 2026-11-28) (5 h)"
+    ]
    },
    "past_date_no_closing_line": {
     "count": 0,
     "games": []
    },
    "past_date_no_score": {
-    "count": 2,
-    "games": [
-     "Auburn @ Alabama (NCAAF, 2026-11-27)",
-     "Washington @ Oregon (NCAAF, 2026-11-27)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_scored_but_pick_ungraded": {
     "count": 0,
@@ -322,6 +345,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 46225589708,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46225589708",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-29T04:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 3,
+      "leg_patches": 0,
+      "calibration_upserts": 29,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46221173984,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46221173984",
      "event": "workflow_dispatch",
@@ -364,22 +403,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 1,
-      "leg_patches": 0,
-      "calibration_upserts": 29,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46211997998,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46211997998",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-29T01:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 3,
       "leg_patches": 0,
       "calibration_upserts": 29,
       "fpi_missing": 0
@@ -658,8 +681,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T23:49:55Z",
-   "age_h": 3.8,
-   "status": "ok"
+   "age_h": 4.8,
+   "status": "missed"
   },
   {
    "workflow": "Pick Engine",
@@ -667,7 +690,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-29T02:38:06Z",
-   "age_h": 1.0,
+   "age_h": 2.0,
    "status": "ok"
   },
   {
@@ -676,8 +699,8 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-11-29T02:37:11Z",
-   "age_h": 1.0,
-   "status": "ok"
+   "age_h": 2.0,
+   "status": "missed"
   },
   {
    "workflow": "Context & Calibrate",
@@ -685,7 +708,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T19:57:10Z",
-   "age_h": 7.7,
+   "age_h": 8.7,
    "status": "ok"
   },
   {
@@ -694,7 +717,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T21:23:37Z",
-   "age_h": 6.2,
+   "age_h": 7.2,
    "status": "ok"
   },
   {
@@ -703,7 +726,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-11-28T23:51:58Z",
-   "age_h": 3.8,
+   "age_h": 4.8,
    "status": "ok"
   },
   {
@@ -713,7 +736,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-11-28T23:54:30Z",
-   "age_h": 3.7,
+   "age_h": 4.7,
    "status": "ok"
   }
  ],
