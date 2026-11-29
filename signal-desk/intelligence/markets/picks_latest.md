@@ -29,7 +29,7 @@ Markets not yet posted (no pick until a line is listed): Houston Texans @ Pittsb
 | San Diego State @ Boise State | moneyline | Boise State ML -750 | 87% | -1.3% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% |  | No Play | 0 |
 | Texas Tech @ Utah | total | Under 60.5 | 50% | +0.4 pts | No Play | 0 |
-| Texas Tech @ Utah | moneyline | Utah ML -135 | 56% | -1.1% | No Play | 0 |
+| Texas Tech @ Utah | moneyline | Texas Tech ML +120 | 44% | -1.8% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Liberty -12.5 (spread) | 50% |  | No Play | 0 |
 | Jacksonville State @ Liberty | total | Under 52.5 | 51% | +0.7 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +425 | 19% | -0.4% | No Play | 0 |
@@ -58,7 +58,7 @@ Markets not yet posted (no pick until a line is listed): Houston Texans @ Pittsb
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -153 | 59% | -1.1% | No Play | 0 |
 | Seattle Seahawks @ San Francisco 49ers | spread | San Francisco 49ers -2.5 (spread) | 52% |  | Lean | 0.5 |
 | Seattle Seahawks @ San Francisco 49ers | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
-| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -119 | 55% | +0.3% | No Play | 0 |
+| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -123 | 55% | -0.5% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Kansas City Chiefs +1.5 (spread) | 50% |  | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 44.5 | 52% | +0.5 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -109 | 57% | +4.6% | Lean | 0.5 |
@@ -73,20 +73,20 @@ Markets not yet posted (no pick until a line is listed): Houston Texans @ Pittsb
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 50% | +0.0 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -790 | 92% | +3.6% | Lean | 0.5 |
 | New York Jets @ Miami Dolphins | spread | Miami Dolphins +3 (spread) | 50% |  | No Play | 0 |
-| New York Jets @ Miami Dolphins | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
-| New York Jets @ Miami Dolphins | moneyline | New York Jets ML -274 | 73% | -0.4% | No Play | 0 |
+| New York Jets @ Miami Dolphins | total | Over 40.5 | 54% | +0.9 pts | No Play | 0 |
+| New York Jets @ Miami Dolphins | moneyline | New York Jets ML -280 | 73% | -0.9% | No Play | 0 |
 | Baltimore Ravens @ Houston Texans | spread | Houston Texans -6.5 (spread) | 59% |  | Strong Play | 1 |
 | Baltimore Ravens @ Houston Texans | total | Over 47.5 | 50% | +0.1 pts | No Play | 0 |
 | Baltimore Ravens @ Houston Texans | moneyline | Houston Texans ML -330 | 80% | +3.5% | Lean | 0.5 |
 | Tennessee Titans @ Jacksonville Jaguars | spread | Tennessee Titans +14.5 (spread) | 53% |  | No Play | 0 |
 | Tennessee Titans @ Jacksonville Jaguars | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
-| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -900 | 97% | +7.2% | Strong Play | 1 |
+| Tennessee Titans @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -880 | 97% | +7.4% | Strong Play | 1 |
 | Atlanta Falcons @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 53% |  | Lean | 0.5 |
 | Atlanta Falcons @ Minnesota Vikings | total | Under 41.5 | 50% | +0.0 pts | No Play | 0 |
 | Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -299 | 80% | +4.8% | Lean | 0.5 |
 | New York Giants @ Indianapolis Colts | spread | Indianapolis Colts +6.5 (spread) | 59% |  | Lean | 0.5 |
 | New York Giants @ Indianapolis Colts | total | Over 41.5 | 55% | +1.1 pts | No Play | 0 |
-| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +206 | 39% | +6.1% | Strong Play | 1 |
+| New York Giants @ Indianapolis Colts | moneyline | Indianapolis Colts ML +204 | 39% | +5.9% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | spread | Cleveland Browns -4.5 (spread) | 51% |  | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 38.5 | 62% | +2.6 pts | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -285 | 73% | -1.2% | No Play | 0 |
@@ -98,17 +98,17 @@ Markets not yet posted (no pick until a line is listed): Houston Texans @ Pittsb
 
 ### NFL Best parlays
 
-- Buffalo Bills ML -790 + Jacksonville Jaguars ML -900 + Over 38.5: model 55.6%, needs +140 to break even (reference payout +140), edge +13.9%, Max Play
-- Jacksonville Jaguars ML -900 + Over 38.5: model 60.1%, needs +113 to break even (reference payout +113), edge +13.2%, Max Play
-- Jacksonville Jaguars ML -900 + Minnesota Vikings ML -299 + Over 38.5: model 48.0%, needs +184 to break even (reference payout +184), edge +12.8%, Max Play
-- Houston Texans ML -330 + Jacksonville Jaguars ML -900 + Over 38.5: model 48.3%, needs +178 to break even (reference payout +178), edge +12.3%, Max Play
-- Buffalo Bills ML -790 + Jacksonville Jaguars ML -900 + Indianapolis Colts +6.5 (spread): model 53.2%, needs +144 to break even (reference payout +144), edge +12.2%, Max Play
+- Buffalo Bills ML -790 + Jacksonville Jaguars ML -880 + Over 38.5: model 55.6%, needs +141 to break even (reference payout +141), edge +14.0%, Max Play
+- Jacksonville Jaguars ML -880 + Over 38.5: model 60.1%, needs +114 to break even (reference payout +114), edge +13.3%, Max Play
+- Jacksonville Jaguars ML -880 + Minnesota Vikings ML -299 + Over 38.5: model 48.0%, needs +185 to break even (reference payout +185), edge +12.9%, Max Play
+- Buffalo Bills ML -790 + Jacksonville Jaguars ML -880 + Indianapolis Colts +6.5 (spread): model 53.2%, needs +145 to break even (reference payout +145), edge +12.3%, Max Play
+- Houston Texans ML -330 + Jacksonville Jaguars ML -880 + Over 38.5: model 48.3%, needs +178 to break even (reference payout +178), edge +12.3%, Max Play
 
 ### NFL Best 6-point teasers
 
 - Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 35.5 -> 29.5: model 47.6%, needs +160 to break even (reference payout +160), edge +9.1%, Max Play
-- Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 39.5 -> 33.5: model 47.4%, needs +160 to break even (reference payout +160), edge +8.9%, Max Play
-- Over 38.5 -> 32.5 + Over 35.5 -> 29.5 + Over 39.5 -> 33.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
 - Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
 - Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Over 41.5 -> 35.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Over 38.5 -> 32.5 + Over 41.5 -> 35.5 + Indianapolis Colts +4.5 -> +10.5 (crosses 7): model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Over 38.5 -> 32.5 + Over 35.5 -> 29.5 + Over 43.5 -> 37.5: model 47.0%, needs +160 to break even (reference payout +160), edge +8.6%, Max Play
 

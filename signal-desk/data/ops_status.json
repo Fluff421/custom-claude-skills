@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-11-29T06:38:15Z",
+ "generated_at_utc": "2026-11-29T07:38:18Z",
  "generated_for_central_date": "2026-11-29",
- "graded_picks_csv_rows": 376,
+ "graded_picks_csv_rows": 377,
  "ledger_health": {
   "games_today_or_later": 33,
   "games_before_today": 86,
@@ -69,10 +69,8 @@
     "games": []
    },
    "past_date_no_score": {
-    "count": 1,
-    "games": [
-     "Sacramento State @ Hawai'i (NCAAF, 2026-11-28)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_scored_but_pick_ungraded": {
     "count": 0,
@@ -323,6 +321,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 46238819378,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46238819378",
+     "event": "workflow_dispatch",
+     "created_at": "2026-11-29T07:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 1,
+      "leg_patches": 0,
+      "calibration_upserts": 29,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46234280361,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46234280361",
      "event": "workflow_dispatch",
@@ -365,22 +379,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 3,
-      "leg_patches": 0,
-      "calibration_upserts": 29,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46221173984,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46221173984",
-     "event": "workflow_dispatch",
-     "created_at": "2026-11-29T03:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 4,
       "leg_patches": 0,
       "calibration_upserts": 29,
       "fpi_missing": 0
@@ -659,7 +657,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-28T23:49:55Z",
-   "age_h": 6.8,
+   "age_h": 7.8,
    "status": "missed"
   },
   {
@@ -668,7 +666,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-11-29T02:38:06Z",
-   "age_h": 4.0,
+   "age_h": 5.0,
    "status": "missed"
   },
   {
@@ -677,7 +675,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-11-29T02:37:11Z",
-   "age_h": 4.0,
+   "age_h": 5.0,
    "status": "missed"
   },
   {
@@ -686,7 +684,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T19:57:10Z",
-   "age_h": 10.7,
+   "age_h": 11.7,
    "status": "ok"
   },
   {
@@ -695,7 +693,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-11-28T21:23:37Z",
-   "age_h": 9.2,
+   "age_h": 10.2,
    "status": "ok"
   },
   {
@@ -704,7 +702,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-11-28T23:51:58Z",
-   "age_h": 6.8,
+   "age_h": 7.8,
    "status": "missed"
   },
   {
@@ -714,7 +712,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-11-28T23:54:30Z",
-   "age_h": 6.7,
+   "age_h": 7.7,
    "status": "ok"
   }
  ],
