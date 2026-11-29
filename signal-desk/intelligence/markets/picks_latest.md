@@ -8,6 +8,7 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| North Dakota State @ New Mexico | spread | New Mexico -7 (spread) | 51% |  | No Play | 0 |
 | North Dakota State @ New Mexico | total | Over 41.5 | 50% | +0.0 pts | No Play | 0 |
 | North Dakota State @ New Mexico | moneyline | North Dakota State ML +220 | 31% | -0.1% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +9.5 (spread) | 52% |  | No Play | 0 |
@@ -85,9 +86,9 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +12.5 (spread) | 65% |  | Max Play | 1 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 54% | +0.8 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -628 (price estimated from the line) | 92% | +6.2% | No Play | 0 |
-| Atlanta Falcons @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 53% |  | Lean | 0.5 |
-| Atlanta Falcons @ Minnesota Vikings | total | Under 41.5 | 50% | +0.0 pts | No Play | 0 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -323 | 80% | +3.4% | Lean | 0.5 |
+| New York Jets @ Miami Dolphins | spread | Miami Dolphins +3 (spread) | 50% |  | No Play | 0 |
+| New York Jets @ Miami Dolphins | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
+| New York Jets @ Miami Dolphins | moneyline | New York Jets ML -300 | 74% | -0.9% | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | spread | Cleveland Browns -4.5 (spread) | 51% |  | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 37.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -254 | 73% | +1.1% | No Play | 0 |
@@ -110,8 +111,8 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 ### NFL Best 6-point teasers
 
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5: model 47.6%, needs +160 to break even (reference payout +160), edge +9.2%, Max Play
+- Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 39.5 -> 33.5: model 47.5%, needs +160 to break even (reference payout +160), edge +9.0%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5: model 47.3%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 42.5 -> 36.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 36.5 -> 30.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
-- Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 46.8%, needs +160 to break even (reference payout +160), edge +8.3%, Max Play
 
