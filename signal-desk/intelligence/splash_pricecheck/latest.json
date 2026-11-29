@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T00:39:40.511118+00:00",
- "snapshot_age_hours": 28.9,
+ "generated_at": "2026-11-29T01:39:01.748626+00:00",
+ "snapshot_age_hours": 29.9,
  "games": [
   {
    "game": "Arizona State @ Arizona",
@@ -203,56 +203,6 @@
    }
   },
   {
-   "game": "Michigan State @ Rutgers",
-   "record_id": "recPk9HpYptgE0RFK",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": -2.5,
-   "splash_total": 47.5,
-   "import_home_margin": null,
-   "import_total": 45.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recPk9HpYptgE0RFK",
-   "model_status": "",
-   "spread": {
-    "pick": "Michigan State -2.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5038,
-    "edge": -0.14,
-    "proj": -3.2,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Michigan State +3.5 (teased)",
-     "prob": 0.6605
-    }
-   },
-   "total": {
-    "pick": "Over 47.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5109,
-    "edge": 0.89,
-    "proj": 48.39,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 41.5 (teased)",
-     "prob": 0.7019
-    }
-   },
-   "moneyline": {
-    "pick": "Rutgers ML +125",
-    "tier": "No Play",
-    "prob": 0.4283,
-    "edge": -0.0161,
-    "model_ml_side": "away"
-   }
-  },
-  {
    "game": "Nevada @ UNLV",
    "record_id": "recBXdGPK9WUu2wuc",
    "league": "NCAAF",
@@ -299,56 +249,6 @@
     "tier": "No Play",
     "prob": 0.3765,
     "edge": 0.0089,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Oklahoma @ Missouri",
-   "record_id": "rec1F4pnTIu2Ah4f2",
-   "league": "NCAAF",
-   "date": "2026-11-28",
-   "snapshot_id": "SPL-L-20261127-1346",
-   "captured_at_central": "2026-11-27 13:45:00 CST",
-   "splash_home_margin": 1.5,
-   "splash_total": 41.5,
-   "import_home_margin": null,
-   "import_total": 41.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec1F4pnTIu2Ah4f2",
-   "model_status": "",
-   "spread": {
-    "pick": "Oklahoma +1.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.505,
-    "edge": -0.19,
-    "proj": 0.20000000000000107,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Oklahoma +7.5 (teased)",
-     "prob": 0.6696
-    }
-   },
-   "total": {
-    "pick": "Over 41.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5244,
-    "edge": 1.99,
-    "proj": 43.49,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 35.5 (teased)",
-     "prob": 0.7307
-    }
-   },
-   "moneyline": {
-    "pick": "Oklahoma ML +104",
-    "tier": "No Play",
-    "prob": 0.5263,
-    "edge": 0.0361,
     "model_ml_side": "home"
    }
   },
@@ -462,7 +362,7 @@
    "splash_home_margin": 13.5,
    "splash_total": 39.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 39.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recpE0UozQGzp9WeB",
    "model_status": "",
@@ -487,8 +387,8 @@
     "prob": 0.5235,
     "edge": 1.92,
     "proj": 41.42,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
      "prob": 0.7288
