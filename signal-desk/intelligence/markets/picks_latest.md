@@ -76,7 +76,7 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +142 (price estimated from the line) | 41% | -0.7% | No Play | 0 |
 | Seattle Seahawks @ San Francisco 49ers | spread | San Francisco 49ers -2.5 (spread) | 52% |  | Lean | 0.5 |
 | Seattle Seahawks @ San Francisco 49ers | total | Under 40.5 | 53% | +0.7 pts | No Play | 0 |
-| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -119 | 55% | +0.3% | No Play | 0 |
+| Seattle Seahawks @ San Francisco 49ers | moneyline | Seattle Seahawks ML -118 | 55% | +0.5% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Kansas City Chiefs +1.5 (spread) | 50% |  | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +101 | 48% | -1.8% | No Play | 0 |
