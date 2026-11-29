@@ -8,9 +8,6 @@ Markets not yet posted (no pick until a line is listed): Texas @ Georgia (2026-1
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Kansas @ Oklahoma State | spread | Oklahoma State -6.5 (spread) | 51% |  | No Play | 0 |
-| Kansas @ Oklahoma State | total | Under 65.5 | 52% | +1.3 pts | No Play | 0 |
-| Kansas @ Oklahoma State | moneyline | Kansas ML +185 | 34% | -1.1% | No Play | 0 |
 | Texas @ Georgia | moneyline | Georgia ML -110 (price estimated from the line) | 60% | +7.9% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +7.5 (spread) | 50% |  | Lean | 0.5 |
 | North Texas @ UTSA | total | Over 53.5 | 50% | +0.0 pts | No Play | 0 |
@@ -21,15 +18,15 @@ Markets not yet posted (no pick until a line is listed): Texas @ Georgia (2026-1
 | Louisiana Tech @ Georgia Southern | spread | Louisiana Tech +3.5 (spread) | 51% |  | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | moneyline | Louisiana Tech ML +130 | 42% | -1.6% | No Play | 0 |
-| San Diego State @ Washington State | spread | Washington State +2.5 (spread) | 52% |  | No Play | 0 |
-| San Diego State @ Washington State | total | Over 46.5 | 53% | +2.4 pts | No Play | 0 |
-| San Diego State @ Washington State | moneyline | San Diego State ML +142 | 41% | -0.1% | No Play | 0 |
 | Toledo @ Buffalo | spread | Toledo -7 (spread) | 50% |  | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +215 | 32% | +0.2% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -15.5 (spread) | 51% |  | No Play | 0 |
 | San Diego State @ Boise State | total | Over 57.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ Boise State | moneyline | San Diego State ML +500 | 16% | -1.0% | No Play | 0 |
+| Pittsburgh @ California | spread | Pittsburgh -8.5 (spread) | 51% |  | No Play | 0 |
+| Pittsburgh @ California | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
+| Pittsburgh @ California | moneyline | California ML +300 | 25% | -0.2% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% |  | No Play | 0 |
 | Texas Tech @ Utah | total | Under 60.5 | 50% | +0.4 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -135 | 56% | -1.1% | No Play | 0 |
@@ -65,7 +62,7 @@ Markets not yet posted (no pick until a line is listed): Texas @ Georgia (2026-1
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +146 | 45% | +4.2% | Lean | 0.5 |
 | New Orleans Saints @ Cincinnati Bengals | spread | Cincinnati Bengals -10 (spread) | 50% |  | Lean | 0.5 |
 | New Orleans Saints @ Cincinnati Bengals | total | Under 48.5 | 50% | +0.1 pts | No Play | 0 |
-| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -548 | 86% | +1.7% | No Play | 0 |
+| New Orleans Saints @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -545 | 86% | +1.8% | No Play | 0 |
 | New York Jets @ Miami Dolphins | spread | Miami Dolphins +3 (spread) | 50% |  | No Play | 0 |
 | New York Jets @ Miami Dolphins | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
 | New York Jets @ Miami Dolphins | moneyline | New York Jets ML -254 | 72% | -0.2% | No Play | 0 |
