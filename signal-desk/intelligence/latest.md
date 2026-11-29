@@ -43,7 +43,7 @@ Overall graded picks: 190-182 (Brier 0.2546).
 - North Texas @ UTSA: weather: indoor | sev=0.00
 - Seattle Seahawks @ San Francisco 49ers: QB: HOME QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-29] | AWAY QB PLAYING Sam Darnold [auto espn 2026-11-29]; weather: 68F, 7 | no severity
 
-Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); Toledo @ Buffalo -> Toledo -7 (spread); Carolina Panthers @ Minnesota Vikings -> Minnesota Vikings -5.5 (spread)
+Tracking picks (paper, 0u): 14. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Tennessee Titans @ Jacksonville Jaguars -> Tennessee Titans +14.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -175,7 +175,6 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | North Texas @ UTSA | moneyline | North Texas ML +230 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 39.5 | 53% | Lean | 0.5 |
 | New England Patriots @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +150 | 45% | Lean | 0.5 |
-| Atlanta Falcons @ Minnesota Vikings | moneyline | Minnesota Vikings ML -323 | 80% | Lean | 0.5 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 37.5 | 58% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
 - NFL parlay: New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 43.0%, needs +264 to break even, edge +15.5%, Max Play

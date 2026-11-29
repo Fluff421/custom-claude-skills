@@ -9,7 +9,7 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | North Dakota State @ New Mexico | spread | New Mexico -7 (spread) | 51% |  | No Play | 0 |
-| North Dakota State @ New Mexico | total | Over 41.5 | 50% | +0.0 pts | No Play | 0 |
+| North Dakota State @ New Mexico | total | Over 40.5 | 50% | +0.0 pts | No Play | 0 |
 | North Dakota State @ New Mexico | moneyline | North Dakota State ML +220 | 31% | -0.1% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +9.5 (spread) | 52% |  | No Play | 0 |
 | Texas @ Georgia | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
@@ -25,7 +25,7 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | Louisiana Tech @ Georgia Southern | moneyline | Georgia Southern ML -155 | 60% | -1.0% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +13.5 (spread) | 51% |  | No Play | 0 |
 | Indiana @ UCLA | total | Over 39.5 | 53% | +2.5 pts | Lean | 0.5 |
-| Indiana @ UCLA | moneyline | UCLA ML +390 | 19% | -1.4% | No Play | 0 |
+| Indiana @ UCLA | moneyline | UCLA ML +425 | 19% | -0.0% | No Play | 0 |
 | Toledo @ Buffalo | spread | Toledo -7 (spread) | 50% |  | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +215 | 32% | +0.2% | No Play | 0 |
@@ -86,12 +86,9 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +12.5 (spread) | 65% |  | Max Play | 1 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 54% | +0.8 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -628 (price estimated from the line) | 92% | +6.2% | No Play | 0 |
-| New York Jets @ Miami Dolphins | spread | Miami Dolphins +3 (spread) | 50% |  | No Play | 0 |
-| New York Jets @ Miami Dolphins | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
-| New York Jets @ Miami Dolphins | moneyline | New York Jets ML -300 | 74% | -0.9% | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | spread | Cleveland Browns -4.5 (spread) | 51% |  | No Play | 0 |
 | Las Vegas Raiders @ Cleveland Browns | total | Over 37.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -254 | 73% | +1.1% | No Play | 0 |
+| Las Vegas Raiders @ Cleveland Browns | moneyline | Cleveland Browns ML -255 | 73% | +1.0% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3 (spread) | 64% |  | Max Play | 1 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | +2.3 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +142 (price estimated from the line) | 41% | +0.2% | No Play | 0 |
@@ -111,8 +108,8 @@ Markets not yet posted (no pick until a line is listed): Buffalo Bills @ New Eng
 ### NFL Best 6-point teasers
 
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5: model 47.6%, needs +160 to break even (reference payout +160), edge +9.2%, Max Play
-- Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 39.5 -> 33.5: model 47.5%, needs +160 to break even (reference payout +160), edge +9.0%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5: model 47.3%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 42.5 -> 36.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
 - Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 36.5 -> 30.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Over 37.5 -> 31.5 + Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 46.8%, needs +160 to break even (reference payout +160), edge +8.3%, Max Play
 
