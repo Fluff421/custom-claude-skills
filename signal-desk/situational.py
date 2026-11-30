@@ -139,8 +139,13 @@ def weather_note(weather: dict | None, venue: dict | None) -> str:
     bits = []
     if weather.get("temperature") is not None:
         bits.append(f"{weather['temperature']}F")
-    if weather.get("conditionId"):
-        bits.append(str(weather["conditionId"]))
+    # FIX(issue-11): Use human-readable displayValue instead of numeric ESPN conditionId (e.g., "38").
+    # REVERT: if weather.get("conditionId"): bits.append(str(weather["conditionId"]))
+    cond = (weather.get("displayValue") or "").strip()
+    if not cond and weather.get("conditionId") and not str(weather["conditionId"]).isdigit():
+        cond = str(weather["conditionId"])
+    if cond:
+        bits.append(cond)
     return ", ".join(bits)
 
 
