@@ -13,6 +13,7 @@ Overall graded picks: 193-188 (Brier 0.2546).
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | Max Play | Arizona Cardinals +3 (spread) | 1 | 64.2% |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | Max Play | New Orleans Saints +4.5 (spread) | 1 | 65.7% |  |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Max Play | Pittsburgh Steelers +3 (spread) | 1 | 63.3% |  |
+| Dallas Cowboys @ Seattle Seahawks | 2026-12-07 | Strong Play | Dallas Cowboys +6.5 (spread) | 1 | 58.3% |  |
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | Lean | Cincinnati Bengals -6 (spread) | 0.5 | 50.0% |  |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | Lean | Tampa Bay Buccaneers -5.5 (spread) | 0.5 | 61.6% |  |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 50.0% |  |
@@ -20,17 +21,18 @@ Overall graded picks: 193-188 (Brier 0.2546).
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | Lean | Tennessee Titans +4.5 (spread) | 0.5 | 50.0% |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | Lean | Jacksonville Jaguars +3 (spread) | 0.5 | 55.2% |  |
 | North Texas @ UTSA | 2026-12-05 | Lean | North Texas +7.5 (spread) | 0.5 | 50.0% |  |
-- Buffalo Bills @ New England Patriots: weather: 40F, 1 | no severity
+- Buffalo Bills @ New England Patriots: weather: 35F, wind 8mph, precip 3% | sev=0.00 | open-meteo
 - Detroit Lions @ Atlanta Falcons: weather: indoor | sev=0.00
-- Philadelphia Eagles @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-29] [priced: Josh Johnson led passing 2026-11-22] | AWAY QB PLAYING Joe Milton [auto espn 2026-11-29]; weather: indoor | sev=0.00
+- Philadelphia Eagles @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-30] [priced: Josh Johnson led passing 2026-11-29] | AWAY QB PLAYING Joe Milton [auto espn 2026-11-30]; weather: indoor | sev=0.00
 - Green Bay Packers @ New Orleans Saints: weather: indoor | sev=0.00
-- Houston Texans @ Pittsburgh Steelers: weather: 42F, 7 | no severity
-- Cincinnati Bengals @ Cleveland Browns: weather: 47F, 7 | no severity
-- Los Angeles Chargers @ Tampa Bay Buccaneers: QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-11-29] | AWAY QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-29]; weather: 75F, 13 | no severity
-- Carolina Panthers @ Tampa Bay Buccaneers: weather: 63F, wind 6mph, precip 6% | sev=0.00 | open-meteo
-- San Francisco 49ers @ New York Giants: QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-11-29] | AWAY QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-29]; weather: 45F, 2 | no severity
-- Washington Commanders @ Tennessee Titans: weather: 52F, 7 | no severity
-- Jacksonville Jaguars @ Chicago Bears: QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-11-29] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-11-29]; weather: 44F, 7 | no severity
+- Houston Texans @ Pittsburgh Steelers: weather: 45F, 38 | no severity
+- Dallas Cowboys @ Seattle Seahawks: weather: 46F, 35 | no severity
+- Cincinnati Bengals @ Cleveland Browns: QB: HOME QB QUESTIONABLE Deshaun Watson -> Shedeur Sanders [auto espn 2026-11-30] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-11-30]; weather: 46F, wind 6mph, precip 12% | sev=0.00 | open-meteo
+- Los Angeles Chargers @ Tampa Bay Buccaneers: QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-11-30] | AWAY QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-30] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 84F, wind 7mph, precip 7% | sev=0.00 | open-meteo
+- Carolina Panthers @ Tampa Bay Buccaneers: weather: 67F, wind 5mph, precip 10% | sev=0.00 | open-meteo
+- San Francisco 49ers @ New York Giants: QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-11-30] | AWAY QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-30] [priced: Mac Jones led passing 2026-11-29]; weather: 47F, wind 4mph, precip 2% | sev=0.00 | open-meteo
+- Washington Commanders @ Tennessee Titans: weather: 65F, wind 7mph, precip 39% | sev=0.00 | open-meteo
+- Jacksonville Jaguars @ Chicago Bears: QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-11-30] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-11-30]; weather: 44F, wind 7mph, precip 27% | sev=0.00 | open-meteo
 - North Texas @ UTSA: weather: indoor | sev=0.00
 
 Tracking picks (paper, 0u): 12. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Miami Dolphins @ Denver Broncos -> Miami Dolphins +15.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
@@ -131,15 +133,15 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 71 (20 with factor records); last calibrated 2026-11-29T20:34:02.000Z
-- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-11-29T20:34:02.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 71 (20 with factor records); last calibrated 2026-11-30T12:18:55.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-11-30T12:18:55.000Z
 
 ## What changes automatically, and how close each change is
 
 | League | Setting | Now | Gate | Progress | Rule |
 |---|---|---|---|---|---|
 | NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 71/30 | daily grid search; picks the sigma with the best Brier score |
-| NFL | Tier win-probability multipliers | {"Lean": 0.826} | >= 20 graded per tier | Lean 35/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
+| NFL | Tier win-probability multipliers | {"Lean": 0.866} | >= 20 graded per tier | Lean 35/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 35/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
 | NFL | Market blend k (does the model add to the line) |  | >= 30 graded with scores | 71/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 20/30 | joint ridge regression toward 1.0; 0 switches the factor off |
@@ -161,18 +163,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -238 | 74% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | total | Over 36.5 | 59% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1100 | 102% | Max Play | 1.0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -418 | 85% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1160 | 102% | Max Play | 1.0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -400 | 85% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1100 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +111 to break even, edge +18.2%, Max Play
-- NFL parlay: Denver Broncos ML -1100 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +298 to break even, edge +17.8%, Max Play
-- NFL parlay: Denver Broncos ML -1100 + Cincinnati Bengals ML -418 + New Orleans Saints +4.5 (spread) | model 55.7%, needs +162 to break even, edge +17.4%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 47.1%, needs +160 to break even, edge +8.6%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 47.0%, needs +160 to break even, edge +8.6%, Max Play
+- NFL parlay: Denver Broncos ML -1160 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +110 to break even, edge +18.0%, Max Play
+- NFL parlay: Denver Broncos ML -1160 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +296 to break even, edge +17.7%, Max Play
+- NFL parlay: Denver Broncos ML -1160 + Cincinnati Bengals ML -400 + New Orleans Saints +4.5 (spread) | model 55.7%, needs +163 to break even, edge +17.6%, Max Play
+- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
+- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.5%, Max Play
+- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
 - NCAAF parlay: North Texas ML +245 + Over 38.5 | model 17.9%, needs +564 to break even, edge +2.9%, Lean
 - NCAAF parlay: North Texas +7.5 (spread) + Over 38.5 | model 26.7%, needs +268 to break even, edge -0.5%, No Play
 
@@ -180,26 +182,24 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Market | W-L-P | Win rate | Units | Avg CLV | Brier |
 |---|---|---|---|---|---|
-| spread | 156-150-5 | 0.51 | -4.23 | 0.36 | 0.2519 |
-| total | 154-157-0 | 0.495 | 2.94 | 0.08 | 0.2512 |
-| moneyline | 111-200-0 | 0.357 | 1.06 |  | 0.1888 |
-| teaser_leg | 414-206-2 | 0.668 |  |  | 0.2247 |
-| teaser | 20-17-0 | 0.541 | 6.1 |  | 0.2704 |
-| parlay_leg | 56-45-0 | 0.554 |  |  | 0.2634 |
-| parlay | 13-32-0 | 0.289 | -0.27 |  | 0.211 |
+| spread | 159-156-6 | 0.505 | -4.88 | 0.31 | 0.2521 |
+| total | 159-162-0 | 0.495 | 2.44 | 0.09 | 0.2511 |
+| moneyline | 116-205-0 | 0.361 | 0.48 |  | 0.1876 |
+| teaser_leg | 430-210-2 | 0.672 |  |  | 0.2229 |
+| teaser | 22-20-0 | 0.524 | 6.2 |  | 0.2685 |
+| parlay_leg | 75-46-0 | 0.62 |  |  | 0.2284 |
+| parlay | 19-33-0 | 0.365 | 1.79 |  | 0.1965 |
 
 Tuning only starts at 30 graded picks per league and market; tier tables need 20 per tier.
 - NCAAF moneyline: n=259, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)
 - NCAAF total: n=259, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)
 - NCAAF teaser_leg: n=516, shrink 0.7 -> 0.7 (no meaningful gain; best 1.0, Brier gain 0.0016)
-- NFL moneyline: n=52, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0014)
-- NFL total: n=52, shrink 1.15 -> 1.15 (no meaningful gain; best 1.15, Brier gain 0.0)
-- NFL teaser_leg: n=104, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)
+- NFL moneyline: n=62, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0012)
+- NFL total: n=62, shrink 1.15 -> 1.15 (no meaningful gain; best 1.1, Brier gain 0.0)
+- NFL teaser_leg: n=124, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)
 
 ## Automatic changes (change log)
 
-- 2026-11-16 NFL spread: Tier multiplier Lean  -> 0.808 (actual win rate / predicted for this tier (needs 20+ picks); n=24)
-- 2026-11-16 NFL moneyline: probability shrink 1.0 -> 1.15 (Brier 0.1631 -> gain 0.0134 at shrink 1.3; n=33)
 - 2026-11-16 NFL total: probability shrink 1.0 -> 1.15 (Brier 0.2401 -> gain 0.0021 at shrink 1.3; n=33)
 - 2026-11-16 NFL teaser_leg: probability shrink 1.15 -> 1.0 (Brier 0.2017 -> gain 0.0038 at shrink 0.9; n=66)
 - 2026-11-16 NFL moneyline: probability shrink 1.15 -> 1.3 (Brier 0.1557 -> gain 0.0059 at shrink 1.3; n=33)
@@ -208,6 +208,8 @@ Tuning only starts at 30 graded picks per league and market; tier tables need 20
 - 2026-11-24 NFL spread: Tier multiplier Lean 0.853 -> 0.826 (actual win rate / predicted for this tier (needs 20+ picks); n=30)
 - 2026-11-27 NCAAF teaser_leg: probability shrink 0.55 -> 0.7 (Brier 0.2376 -> gain 0.002 at shrink 0.9; n=394)
 - 2026-11-29 NCAAF spread: CLV unit gate Lean unproven -> not earning (mean CLV -0.026 se 0.243; n=38)
+- 2026-11-30 NFL spread: CLV unit gate Lean earned -> unproven (mean CLV 0.167 se 0.296; n=36)
+- 2026-11-30 NFL spread: Tier multiplier Lean 0.826 -> 0.866 (actual win rate / predicted for this tier (needs 20+ picks); n=36)
 
 ## Your Splash picks vs the model (locked lines)
 
