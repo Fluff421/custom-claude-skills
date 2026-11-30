@@ -164,7 +164,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1180 | 102% | Max Play | 1.0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -400 | 85% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -397 | 85% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -219 | 72% | Lean | 0.5 |

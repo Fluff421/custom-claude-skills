@@ -59,8 +59,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1180 | 102% | +9.8% | Max Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +4.5 (spread) | 61% |  | Lean | 0.5 |
-| San Francisco 49ers @ New York Giants | total | Over 46.5 | 52% | +0.3 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -260 | 74% | +1.3% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -253 | 72% | +0.5% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +4.5 (spread) | 50% |  | Lean | 0.5 |
 | Washington Commanders @ Tennessee Titans | total | Under 49.5 | 53% | +0.7 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +221 | 31% | +0.0% | No Play | 0 |
@@ -69,7 +69,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -189 | 67% | +1.6% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -6 (spread) | 50% |  | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 51% | +0.1 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -400 | 85% | +4.9% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -397 | 85% | +5.0% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 55% |  | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 49.5 | 55% | +1.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +153 | 39% | -0.3% | No Play | 0 |
@@ -84,7 +84,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -556 | 86% | +1.4% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3 (spread) | 64% |  | Max Play | 1 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | +2.0 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Philadelphia Eagles ML -173 | 65% | +1.2% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Philadelphia Eagles ML -177 | 65% | +0.7% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +4.5 (spread) | 66% |  | Max Play | 1 |
 | Green Bay Packers @ New Orleans Saints | total | Under 45.5 | 51% | +0.2 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +236 | 28% | -1.3% | No Play | 0 |
@@ -97,8 +97,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Denver Broncos ML -1180 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread): model 42.9%, needs +308 to break even (reference payout +308), edge +18.4%, Max Play
 - Denver Broncos ML -1180 + New Orleans Saints +4.5 (spread): model 65.6%, needs +110 to break even (reference payout +110), edge +18.0%, Max Play
 - Denver Broncos ML -1180 + New England Patriots +12.5 (spread): model 65.3%, needs +111 to break even (reference payout +111), edge +17.9%, Max Play
-- Denver Broncos ML -1180 + Cincinnati Bengals ML -400 + New Orleans Saints +4.5 (spread): model 55.7%, needs +162 to break even (reference payout +162), edge +17.5%, Max Play
-- Denver Broncos ML -1180 + Cincinnati Bengals ML -400 + New England Patriots +12.5 (spread): model 55.4%, needs +164 to break even (reference payout +164), edge +17.5%, Max Play
+- Denver Broncos ML -1180 + Cincinnati Bengals ML -397 + New Orleans Saints +4.5 (spread): model 55.7%, needs +163 to break even (reference payout +163), edge +17.6%, Max Play
+- Denver Broncos ML -1180 + Cincinnati Bengals ML -397 + New England Patriots +12.5 (spread): model 55.4%, needs +164 to break even (reference payout +164), edge +17.5%, Max Play
 
 ### NFL Best 6-point teasers
 
