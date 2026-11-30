@@ -13,7 +13,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Georgia | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
 | Texas @ Georgia | moneyline | Texas ML +270 | 28% | +0.8% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +7.5 (spread) | 50% |  | Lean | 0.5 |
-| North Texas @ UTSA | total | Over 53.5 | 53% | +2.5 pts | No Play | 0 |
+| North Texas @ UTSA | total | Over 54.5 | 53% | +2.2 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | +4.6% | Lean | 0.5 |
 | Wake Forest @ Miami | spread | Miami -2.5 (spread) | 51% |  | No Play | 0 |
 | Wake Forest @ Miami | total | Over 58.5 | 50% | +0.3 pts | No Play | 0 |
