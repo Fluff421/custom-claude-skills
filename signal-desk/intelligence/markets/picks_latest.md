@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wake Forest @ Miami | total | Over 58.5 | 50% | +0.3 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +140 | 41% | -0.9% | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | spread | Louisiana Tech +3.5 (spread) | 51% |  | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | total | Under 52.5 | 50% | +0.0 pts | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | moneyline | Georgia Southern ML -148 | 59% | -1.0% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +13.5 (spread) | 51% |  | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.9 pts | Lean | 0.5 |
@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - North Texas ML +245 + Over 38.5: model 17.9%, needs +564 to break even (reference payout +564), edge +2.9%, Lean
-- North Texas +7.5 (spread) + Over 38.5: model 26.7%, needs +268 to break even (reference payout +268), edge -0.5%, No Play
+- North Texas +7.5 (spread) + Over 38.5: model 26.7%, needs +260 to break even (reference payout +260), edge -1.0%, No Play
 
 ## NFL
 
@@ -62,7 +62,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -276 | 74% | +0.1% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +4.5 (spread) | 50% |  | Lean | 0.5 |
-| Washington Commanders @ Tennessee Titans | total | Under 49.5 | 53% | +0.7 pts | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +223 | 31% | +0.2% | No Play | 0 |
 | Carolina Panthers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -3 (spread) | 50% |  | Lean | 0.5 |
 | Carolina Panthers @ Tampa Bay Buccaneers | total | Over 43.5 | 55% | +1.1 pts | No Play | 0 |
@@ -81,24 +81,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -253 | 75% | +3.1% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +12.5 (spread) | 65% |  | Max Play | 1 |
 | Buffalo Bills @ New England Patriots | total | Over 42.5 | 56% | +1.4 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -524 | 85% | +1.1% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -514 | 85% | +1.4% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3 (spread) | 64% |  | Max Play | 1 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Philadelphia Eagles ML -218 | 67% | -1.2% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +4.5 (spread) | 66% |  | Max Play | 1 |
-| Green Bay Packers @ New Orleans Saints | total | Under 45.5 | 51% | +0.2 pts | No Play | 0 |
-| Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +245 | 28% | -0.5% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | total | Over 44.5 | 50% | +0.1 pts | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +267 | 27% | -0.1% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 63% |  | Max Play | 1 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 40.5 | 56% | +1.2 pts | No Play | 0 |
-| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +134 | 44% | +1.0% | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +132 | 44% | +0.6% | No Play | 0 |
 
 ### NFL Best parlays
 
-- Denver Broncos ML -1320 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread): model 42.9%, needs +304 to break even (reference payout +304), edge +18.2%, Max Play
-- Denver Broncos ML -1320 + New Orleans Saints +4.5 (spread): model 65.6%, needs +108 to break even (reference payout +108), edge +17.6%, Max Play
+- Denver Broncos ML -1320 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread): model 42.9%, needs +294 to break even (reference payout +294), edge +17.5%, Max Play
 - Denver Broncos ML -1320 + New England Patriots +12.5 (spread): model 65.3%, needs +109 to break even (reference payout +109), edge +17.5%, Max Play
-- Denver Broncos ML -1320 + Arizona Cardinals +3 (spread) + New Orleans Saints +4.5 (spread): model 42.1%, needs +297 to break even (reference payout +297), edge +17.0%, Max Play
 - Denver Broncos ML -1320 + New England Patriots +12.5 (spread) + Arizona Cardinals +3 (spread): model 41.9%, needs +299 to break even (reference payout +299), edge +16.9%, Max Play
+- Denver Broncos ML -1320 + Detroit Lions -3.5 (spread) + New England Patriots +12.5 (spread): model 41.1%, needs +304 to break even (reference payout +304), edge +16.4%, Max Play
+- Denver Broncos ML -1320 + New Orleans Saints +4.5 (spread): model 65.6%, needs +103 to break even (reference payout +103), edge +16.3%, Max Play
 
 ### NFL Best 6-point teasers
 
