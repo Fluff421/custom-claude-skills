@@ -165,7 +165,13 @@ def edge_buckets(graded: list[dict]) -> list[dict]:
     for lo, hi in ((0, 1), (1, 2.5), (2.5, 4), (4, 6), (6, 99)):
         rs = []
         for f in graded:
-            m, v = model_margin(f), f.get("Vegas Implied Home Margin")
+            # FIX(issue-9): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None so
+            # graded ESPN-line picks update the edge-bucket table.
+            # REVERT: m, v = model_margin(f), f.get("Vegas Implied Home Margin")
+            v = f.get("Vegas Implied Home Margin")
+            if v is None and f.get("ESPN Spread (Home)") is not None:
+                v = -float(f["ESPN Spread (Home)"])
+            m = model_margin(f)
             if m is not None and v is not None and lo <= abs(m - float(v)) < hi and f.get("Grade") in ("Win", "Loss"):
                 rs.append(f)
         w = sum(1 for f in rs if f["Grade"] == "Win")
@@ -207,8 +213,10 @@ def automatic_changes(state: list[dict], graded: list[dict]) -> list[dict]:
              "progress": ", ".join(f"{t} {n}/{SAMPLE_TIER}" for t, n in by_tier.items()), "rule": "actual hit rate divided by predicted, clipped 0.7 to 1.3"},
             {"league": lg, "setting": "Unit cap (1.0u) on Strong/Max", "now": "capped", "gate": f">= {SAMPLE_TIER} graded per tier", "progress": ", ".join(f"{t} {n}/{SAMPLE_TIER}" for t, n in by_tier.items()),
              "rule": "stays capped; Strong and Max remain paper picks regardless"},
+            # FIX(issue-7): Report progress using fl.game_rows(g) so the table count matches calibrate.py / market_blend.
+            # REVERT: "progress": f"{len(g)}/{SAMPLE_LEAGUE}"
             {"league": lg, "setting": "Market blend k (does the model add to the line)", "now": s["market_k"], "gate": f">= {SAMPLE_LEAGUE} graded with scores",
-             "progress": f"{len(g)}/{SAMPLE_LEAGUE}", "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"},
+             "progress": f"{len(fl.game_rows(g))}/{SAMPLE_LEAGUE}", "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"},
             {"league": lg, "setting": "Factor scales (injury, look-ahead, rest, travel, revenge, weather)",
              "now": {k: s[k] for k in ("scale_injury", "scale_lookahead", "scale_rest", "scale_travel", "scale_revenge", "scale_weather")},
              "gate": f">= {SAMPLE_LEAGUE} graded with a factor record; each factor needs 10 non-zero games", "progress": f"{s['graded_with_factor_record']}/{SAMPLE_LEAGUE}",
