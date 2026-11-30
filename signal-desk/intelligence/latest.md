@@ -168,13 +168,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -219 | 72% | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
+| Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1180 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +308 to break even, edge +18.4%, Max Play
 - NFL parlay: Denver Broncos ML -1180 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +110 to break even, edge +18.0%, Max Play
 - NFL parlay: Denver Broncos ML -1180 + New England Patriots +12.5 (spread) | model 65.3%, needs +111 to break even, edge +17.9%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.5%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
+- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 - NCAAF parlay: North Texas ML +245 + Over 38.5 | model 17.9%, needs +564 to break even, edge +2.9%, Lean
 - NCAAF parlay: North Texas +7.5 (spread) + Over 38.5 | model 26.7%, needs +268 to break even, edge -0.5%, No Play
 
