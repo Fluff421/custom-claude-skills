@@ -162,18 +162,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1060 | 101% | Max Play | 1.0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -342 | 83% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | total | Over 35.5 | 60% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1320 | 101% | Strong Play | 1.0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -339 | 81% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1060 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +311 to break even, edge +18.6%, Max Play
-- NFL parlay: Denver Broncos ML -1060 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +112 to break even, edge +18.4%, Max Play
-- NFL parlay: Denver Broncos ML -1060 + New England Patriots +12.5 (spread) | model 65.3%, needs +113 to break even, edge +18.3%, Max Play
-- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Over 42.5 -> 36.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
-- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
-- NFL teaser: Over 37.5 -> 31.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -253 | 75% | Lean | 0.5 |
+| Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
+- NFL parlay: Denver Broncos ML -1320 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +304 to break even, edge +18.2%, Max Play
+- NFL parlay: Denver Broncos ML -1320 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +108 to break even, edge +17.6%, Max Play
+- NFL parlay: Denver Broncos ML -1320 + New England Patriots +12.5 (spread) | model 65.3%, needs +109 to break even, edge +17.5%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Over 38.5 -> 32.5 + Over 42.5 -> 36.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Over 38.5 -> 32.5 + Over 40.5 -> 34.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Over 38.5 -> 32.5 + Over 43.5 -> 37.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 - NCAAF parlay: North Texas ML +245 + Over 38.5 | model 17.9%, needs +564 to break even, edge +2.9%, Lean
 - NCAAF parlay: North Texas +7.5 (spread) + Over 38.5 | model 26.7%, needs +268 to break even, edge -0.5%, No Play
 
