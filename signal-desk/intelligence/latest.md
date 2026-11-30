@@ -2,7 +2,7 @@
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.
 
-Overall graded picks: 193-187 (Brier 0.2546).
+Overall graded picks: 193-188 (Brier 0.2546).
 
 ## Upcoming best bets (Lean and above)
 
@@ -33,7 +33,7 @@ Overall graded picks: 193-187 (Brier 0.2546).
 - Jacksonville Jaguars @ Chicago Bears: QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-11-29] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-11-29]; weather: 44F, 7 | no severity
 - North Texas @ UTSA: weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Miami Dolphins @ Denver Broncos -> Miami Dolphins +15.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
+Tracking picks (paper, 0u): 12. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Miami Dolphins @ Denver Broncos -> Miami Dolphins +15.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -48,6 +48,7 @@ Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise
 | Tennessee Titans @ Jacksonville Jaguars | No Play | Tennessee Titans +14.5 (spread) | Loss | 17 | 13.7 |  | 1 |
 | Atlanta Falcons @ Minnesota Vikings | Lean | Minnesota Vikings -7 (spread) | Win | 14 | 10.0 |  | -0.5 |
 | New York Giants @ Indianapolis Colts | Lean | Indianapolis Colts +6.5 (spread) | Win | -4 | 1.5 |  | 2 |
+| Las Vegas Raiders @ Cleveland Browns | No Play | Cleveland Browns -4.5 (spread) | Loss | -3 | 4.8 |  | 1.5 |
 | Louisiana Tech @ Georgia Southern | No Play | Louisiana Tech +2.5 (spread) | Loss | 38 | 0.5 |  | 1 |
 | Oklahoma @ Missouri | No Play | Oklahoma +1.5 (spread) | Win | -3 | 0.2 |  | 3 |
 | Arizona State @ Arizona | No Play | Arizona -7.5 (spread) | Win | 21 | 10.8 |  | 2 |
@@ -68,7 +69,6 @@ Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise
 | Kansas State @ Iowa State | No Play | Kansas State +4.5 (spread) | Loss | 18 | 3.0 |  | -1 |
 | UTEP @ Northern Illinois | No Play | Northern Illinois -4 (spread) | Win | 7 | 8.0 |  | 1.5 |
 | Pittsburgh @ California | No Play | Pittsburgh -8.5 (spread) | Loss | 24 | -11.6 |  | 1 |
-| Tulane @ South Florida | No Play | Tulane +7 (spread) | Loss | 10 | 6.4 |  | 0 |
 
 ### Why each result happened
 - Washington Commanders @ Arizona Cardinals (Loss): no factor record (game predates shadow factors); pick covered by -3.5 points
@@ -80,6 +80,7 @@ Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise
 - Tennessee Titans @ Jacksonville Jaguars (Loss): no factor record (game predates shadow factors); pick covered by -2.5 points
 - Atlanta Falcons @ Minnesota Vikings (Win): no factor record (game predates shadow factors); pick covered by +7.0 points
 - New York Giants @ Indianapolis Colts (Win): no factor record (game predates shadow factors); pick covered by +2.5 points
+- Las Vegas Raiders @ Cleveland Browns (Loss): no factor record (game predates shadow factors); pick covered by -7.5 points
 - Louisiana Tech @ Georgia Southern (Loss): no factor record (game predates shadow factors); pick covered by -35.5 points
 - Oklahoma @ Missouri (Win): no factor record (game predates shadow factors); pick covered by +4.5 points
 - Arizona State @ Arizona (Win): no factor record (game predates shadow factors); pick covered by +13.5 points
@@ -100,7 +101,6 @@ Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise
 - Kansas State @ Iowa State (Loss): no factor record (game predates shadow factors); pick covered by -13.5 points
 - UTEP @ Northern Illinois (Win): no factor record (game predates shadow factors); pick covered by +3.0 points
 - Pittsburgh @ California (Loss): no factor record (game predates shadow factors); pick covered by -32.5 points
-- Tulane @ South Florida (Loss): no factor record (game predates shadow factors); pick covered by -3.0 points
 
 ## How accurate the system has been
 
@@ -113,11 +113,11 @@ Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 7 | 0.462 | 0.2601 | -0.5 | 13 |
 | NFL | Lean | 17 | 18 | 0.486 | 0.2613 | 0.17 | 36 |
-| NFL | No Play | 9 | 8 | 0.529 | 0.2473 | 0.0 | 18 |
+| NFL | No Play | 9 | 9 | 0.5 | 0.2478 | 0.08 | 19 |
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 15 | 0.375 | 0.2809 | 0.35 | 24 |
 | ALL | Lean | 35 | 38 | 0.479 | 0.255 | 0.07 | 74 |
-| ALL | No Play | 143 | 126 | 0.532 | 0.2498 | 0.32 | 274 |
+| ALL | No Play | 143 | 127 | 0.53 | 0.2498 | 0.33 | 275 |
 
 By size of base edge:
 
@@ -131,17 +131,17 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 70 (20 with factor records); last calibrated 2026-11-29T20:34:02.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 71 (20 with factor records); last calibrated 2026-11-29T20:34:02.000Z
 - NCAAF: sigma 15.01, market k 0.145, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-11-29T20:34:02.000Z
 
 ## What changes automatically, and how close each change is
 
 | League | Setting | Now | Gate | Progress | Rule |
 |---|---|---|---|---|---|
-| NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 70/30 | daily grid search; picks the sigma with the best Brier score |
+| NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 71/30 | daily grid search; picks the sigma with the best Brier score |
 | NFL | Tier win-probability multipliers | {"Lean": 0.826} | >= 20 graded per tier | Lean 35/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 35/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
-| NFL | Market blend k (does the model add to the line) |  | >= 30 graded with scores | 70/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NFL | Market blend k (does the model add to the line) |  | >= 30 graded with scores | 71/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 20/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 | NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 316/30 | daily grid search; picks the sigma with the best Brier score |
 | NCAAF | Tier win-probability multipliers | {"Lean": 0.883} | >= 20 graded per tier | Lean 38/20, Strong Play 11/20, Max Play 11/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
@@ -151,7 +151,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 25 of 25 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Carolina Panthers @ Tampa Bay Buccaneers; Texas @ Georgia
+- 24 of 24 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Carolina Panthers @ Tampa Bay Buccaneers; Texas @ Georgia
 - NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -161,21 +161,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Miami Dolphins @ Denver Broncos | total | Over 37.5 | 57% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1260 | 100% | Strong Play | 1.0 |
-| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -174 | 67% | Lean | 0.5 |
-| North Texas @ UTSA | total | Over 52.5 | 53% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1280 | 101% | Strong Play | 1.0 |
+| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -175 | 67% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.8%, needs +300 to break even, edge +17.8%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + New Orleans Saints +4.5 (spread) | model 65.5%, needs +109 to break even, edge +17.6%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) | model 65.2%, needs +107 to break even, edge +16.9%, Max Play
+- NFL parlay: Denver Broncos ML -1280 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +300 to break even, edge +17.9%, Max Play
+- NFL parlay: Denver Broncos ML -1280 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +109 to break even, edge +17.7%, Max Play
+- NFL parlay: Denver Broncos ML -1280 + New England Patriots +12.5 (spread) | model 65.3%, needs +107 to break even, edge +17.0%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5 | model 46.5%, needs +160 to break even, edge +8.0%, Max Play
-- NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Under 45.5 -> 51.5 | model 46.2%, needs +160 to break even, edge +7.8%, Strong Play
+- NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Over 42.5 -> 36.5 | model 46.3%, needs +160 to break even, edge +7.9%, Strong Play
 - NCAAF parlay: North Texas ML +245 + Over 38.5 | model 17.9%, needs +564 to break even, edge +2.9%, Lean
-- NCAAF parlay: Over 52.5 + North Texas ML +245 | model 16.8%, needs +553 to break even, edge +1.5%, No Play
-- NCAAF parlay: Over 52.5 + North Texas ML +245 + Over 38.5 | model 9.2%, needs +1158 to break even, edge +1.2%, No Play
+- NCAAF parlay: North Texas +7.5 (spread) + Over 38.5 | model 26.7%, needs +268 to break even, edge -0.5%, No Play
 
 ## Results and learning by market
 
