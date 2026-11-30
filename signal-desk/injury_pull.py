@@ -113,7 +113,12 @@ def canon_de(full: str, schools: list[str]) -> str | None:
 
 
 def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[str, list[dict]], str]:
-    upd = re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
+   # FIX(issue-6): Check explicit HTML source-update timestamp tags (<time datetime>, article:modified_time)
+  # in addition to legacy updated-time, without ever inventing a fetch timestamp.
+  # REVERT: upd = re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
+  upd = (re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
+         or re.search(r'<meta[^>]+property=["\']article:modified_time["\'][^>]+content=["\']([^"\']+)["\']', page, re.I)
+         or re.search(r'<time[^>]+datetime=["\']([^"\']+)["\']', page, re.I))
     teams: dict[str, list[dict]] = {}
     # The provider now uses team sections/player cards. Keep legacy tables below.
     # A transport checked-at time must never impersonate a source updated-at time.
