@@ -162,16 +162,16 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -238 | 74% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1160 | 102% | Max Play | 1.0 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1180 | 102% | Max Play | 1.0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -400 | 85% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -219 | 72% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1160 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +110 to break even, edge +18.0%, Max Play
-- NFL parlay: Denver Broncos ML -1160 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +296 to break even, edge +17.7%, Max Play
-- NFL parlay: Denver Broncos ML -1160 + Cincinnati Bengals ML -400 + New Orleans Saints +4.5 (spread) | model 55.7%, needs +163 to break even, edge +17.6%, Max Play
+- NFL parlay: Denver Broncos ML -1180 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +308 to break even, edge +18.4%, Max Play
+- NFL parlay: Denver Broncos ML -1180 + New Orleans Saints +4.5 (spread) | model 65.6%, needs +110 to break even, edge +18.0%, Max Play
+- NFL parlay: Denver Broncos ML -1180 + New England Patriots +12.5 (spread) | model 65.3%, needs +111 to break even, edge +17.9%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Under 49.5 -> 55.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.5%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
