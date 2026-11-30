@@ -17,7 +17,9 @@ GEOCODE = "https://geocoding-api.open-meteo.com/v1/search?name={name}&count=10&c
 FORECAST = ("https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
             "&hourly=temperature_2m,wind_speed_10m,precipitation_probability,snowfall,rain"
             "&wind_speed_unit=mph&temperature_unit=fahrenheit&forecast_days=7&timezone=UTC")
-MAX_AHEAD_DAYS = 6.5
+# FIX(issue-11): Align MAX_AHEAD_DAYS with Open-Meteo forecast_days=7 so 7-day-out games get severity.
+# REVERT: MAX_AHEAD_DAYS = 6.5
+MAX_AHEAD_DAYS = 7.0
 COMPRESS = 0.10          # prior: share of the model margin lost at severity 1.0
 MAX_WEATHER_PTS = 1.5    # most the weather term can move a margin
 _SEV = re.compile(r"sev=([0-9.]+)")

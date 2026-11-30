@@ -140,7 +140,13 @@ def compute(fields: dict, today: dt.date, now_iso: str, scale_inj: float = 1.0, 
     try:
         model = float(fields["Home FPI"]) - float(fields["Away FPI"]) + float(
             fields.get("HFA") if fields.get("HFA") is not None else (2.5 if fields.get("League") == "NCAAF" else 2.0))
-        vegas = float(fields["Vegas Implied Home Margin"])
+        # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None so shadow
+         # factor records (Factor Detail) are still computed and saved for ESPN-line games.
+         # REVERT: vegas = float(fields["Vegas Implied Home Margin"])
+         vg = fields.get("Vegas Implied Home Margin")
+        if vg is None and fields.get("ESPN Spread (Home)") is not None:
+            vg = -float(fields["ESPN Spread (Home)"])
+        vegas = float(vg)
     except (KeyError, TypeError, ValueError):
         return None
     league = fields.get("League", "NCAAF")

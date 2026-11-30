@@ -199,7 +199,10 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
     if seg_used:
         factor_note += f" | sigma {sigma:.1f} ({', '.join(seg_used)})"
     mult = float(p["multipliers"].get(tier, 1.0))
-    prob = min(0.95, max(0.50, prob * mult))
+    # FIX(issue-1): Scale excess probability above 50% instead of multiplying total prob by mult
+    # (which pushed Lean picks below 50% and clamped them to 50.0%).
+    # REVERT: prob = min(0.95, max(0.50, prob * mult))
+    prob = min(0.95, max(0.50, 0.5 + mult * (prob - 0.5)))
     home_pick = edge >= 0 if tracking else edge > 0
     # predicted CLV: how far the line should move toward our side before close (injuries, situations, FPI edge)
     cmodel = (CLV_PARAMS.get(league) or {}).get("model")
@@ -321,9 +324,18 @@ def main() -> None:
             pending_auto = (f.get("Sharp-Sheet Sportsbook") == AUTO_BOOK and f.get("Grade") in (None, "Pending")
                             and f.get("Closing Spread (Home)") is None)
             lg0 = f.get("League", "")
+            # FIX(issue-3): Re-price pending auto picks priced off ESPN Spread (Home) when Vegas Implied Home Margin
+            # is None, preventing stale picks (e.g., Cardinals +3, Giants +4.5) from staying frozen.
+            # REVERT: Require `f.get("Vegas Implied Home Margin") is not None` and call `evaluate(f, params[lg0], counts, now)`.
+            has_line = f.get("Vegas Implied Home Margin") is not None or f.get("ESPN Spread (Home)") is not None
             if (pending_auto and lg0 in params and f.get("Date") and f.get("Home FPI") is not None
-                    and f.get("Away FPI") is not None and f.get("Vegas Implied Home Margin") is not None):
-                new_f, edge0, tier_n, _prob, _u = evaluate(f, params[lg0], counts, now)
+                    and f.get("Away FPI") is not None and has_line):
+                line_note0 = ""
+                f_eval = f
+                if f.get("Vegas Implied Home Margin") is None:
+                    f_eval = {**f, "Vegas Implied Home Margin": -float(f["ESPN Spread (Home)"])}
+                    line_note0 = " | priced off ESPN line (no Splash line)"
+                new_f, edge0, tier_n, _prob, _u = evaluate(f_eval, params[lg0], counts, now, line_note0)
                 old_side = f.get("Recommended Side", "")
                 reasons = reprice_reasons(f, new_f, tier_n)
                 if reasons:
