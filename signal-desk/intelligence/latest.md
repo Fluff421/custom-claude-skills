@@ -167,7 +167,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -339 | 81% | Lean | 0.5 |
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -249 | 75% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -250 | 75% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 60% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1380 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.9%, needs +293 to break even, edge +17.4%, Max Play
 - NFL parlay: Denver Broncos ML -1380 + New England Patriots +12.5 (spread) | model 65.3%, needs +108 to break even, edge +17.3%, Max Play
