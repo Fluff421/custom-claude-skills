@@ -196,7 +196,10 @@ def main() -> None:
         except ValueError:
             oldm = {}
         for tier, val in mult.items():
-            if le.moved(oldm.get(tier), val):
+           # FIX(issue-10): Use tol=0.001 for 3-decimal tier multipliers so moves < 0.01 (e.g. 0.845 -> 0.853)
+            # are recorded in learning_log.csv.
+            # REVERT: if le.moved(oldm.get(tier), val):
+            if le.moved(oldm.get(tier), val, tol=0.001):
                 events.append(le.event(league, "spread", f"Tier multiplier {tier}", oldm.get(tier), val,
                                        "actual win rate / predicted for this tier (needs 20+ picks)", sum(1 for f in fs if f.get("Sharp-Sheet Tier") == tier), "calibrate.py", now[:10]))
         fields["Graded Picks"] = len(fs)
