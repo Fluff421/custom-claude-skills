@@ -48,10 +48,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -5.5 (spread) | 62% |  | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Under 40.5 | 52% | +0.5 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -311 | 78% | +2.6% | No Play | 0 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -314 | 78% | +2.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Minnesota Vikings -5.5 (spread) | 50% |  | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | total | Over 43.5 | 50% | +0.1 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -250 | 73% | +1.6% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | total | Over 42.5 | 52% | +0.4 pts | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -238 | 73% | +2.6% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Miami Dolphins +15.5 (spread) | 52% |  | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 37.5 | 57% | +1.6 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1280 | 101% | +8.3% | Strong Play | 1 |
@@ -63,7 +63,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +225 | 31% | +0.3% | No Play | 0 |
 | Carolina Panthers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -3 (spread) | 50% |  | Lean | 0.5 |
 | Carolina Panthers @ Tampa Bay Buccaneers | total | Over 43.5 | 55% | +1.1 pts | No Play | 0 |
-| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -175 | 67% | +3.4% | Lean | 0.5 |
+| Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -182 | 67% | +2.5% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -6 (spread) | 50% |  | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | total | Over 42.5 | 55% | +1.0 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -388 | 82% | +2.4% | No Play | 0 |
