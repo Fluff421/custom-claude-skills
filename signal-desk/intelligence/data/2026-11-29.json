@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-30T02:38:58+00:00",
+ "generated_at": "2026-11-30T02:57:31+00:00",
  "upcoming_best": [
   {
    "game": "Buffalo Bills @ New England Patriots",
@@ -5521,7 +5521,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-11-30T02:38:41+00:00",
+   "generated_at": "2026-11-30T02:57:23+00:00",
    "date": "2026-11-29",
    "games": [
     {
@@ -6317,10 +6317,10 @@
      "league": "NFL",
      "date": "2026-12-06",
      "frozen": false,
-     "line": -6.0,
+     "line": -5.5,
      "total_line": 48.5,
      "model_margin": -2.5999999999999996,
-     "blend_margin": -4.98,
+     "blend_margin": -4.63,
      "proj_total": 48.003846153846155,
      "factors": [
       "QB: HOME QB PLAYING Cam Ward [auto espn 2026-11-29] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-11-29]",
@@ -6333,7 +6333,7 @@
        "side": "home",
        "team": "Tennessee Titans",
        "line": 4.5,
-       "price": -110.0,
+       "price": -106.0,
        "proj": -2.5999999999999996,
        "prob": 0.5,
        "edge": null,
@@ -6368,18 +6368,18 @@
        "side": "home",
        "team": "Tennessee Titans",
        "line": 0.0,
-       "price": 231.0,
+       "price": 225.0,
        "price_estimated": false,
-       "proj": -4.98,
-       "prob": 0.2969,
-       "edge": -0.0052,
+       "proj": -4.63,
+       "prob": 0.3105,
+       "edge": 0.0028,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tennessee Titans ML +231",
+       "selection": "Tennessee Titans ML +225",
        "game_id": "recHv3oRpy800oKNI",
        "game": "Washington Commanders @ Tennessee Titans",
        "priority": "primary",
@@ -6392,15 +6392,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Tennessee Titans",
-       "base_line": 6.0,
-       "line": 12.0,
+       "base_line": 5.5,
+       "line": 11.5,
        "price": 0.0,
-       "prob": 0.727,
-       "push": 0.0245,
+       "prob": 0.736,
+       "push": 0,
        "crosses": [
         7
        ],
-       "selection": "Tennessee Titans +6 -> +12 (crosses 7)",
+       "selection": "Tennessee Titans +5.5 -> +11.5 (crosses 7)",
        "game_id": "recHv3oRpy800oKNI",
        "game": "Washington Commanders @ Tennessee Titans",
        "priority": "secondary",
@@ -6428,23 +6428,23 @@
      "alt_spreads": [
       {
        "team": "Tennessee Titans",
-       "line": 3.0,
-       "prob": 0.4207
+       "line": 2.5,
+       "prob": 0.4312
       },
       {
        "team": "Washington Commanders",
-       "line": -9.0,
-       "prob": 0.3317
+       "line": -8.5,
+       "prob": 0.3488
       },
       {
        "team": "Tennessee Titans",
-       "line": 9.0,
-       "prob": 0.6411
+       "line": 8.5,
+       "prob": 0.6512
       },
       {
        "team": "Washington Commanders",
-       "line": -3.0,
-       "prob": 0.5254
+       "line": -2.5,
+       "prob": 0.5688
       }
      ]
     },
@@ -7598,18 +7598,18 @@
        "side": "home",
        "team": "UCLA",
        "line": 0.0,
-       "price": 425.0,
+       "price": 410.0,
        "price_estimated": false,
        "proj": -13.58,
        "prob": 0.1828,
-       "edge": -0.0077,
+       "edge": -0.0133,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "UCLA ML +425",
+       "selection": "UCLA ML +410",
        "game_id": "recNAow3hOfkY5MX6",
        "game": "Indiana @ UCLA",
        "priority": "primary",

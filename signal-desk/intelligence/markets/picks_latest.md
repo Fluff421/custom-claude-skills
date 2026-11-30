@@ -23,7 +23,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisiana Tech @ Georgia Southern | moneyline | Louisiana Tech ML +136 | 41% | -1.1% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +13.5 (spread) | 51% |  | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.9 pts | Lean | 0.5 |
-| Indiana @ UCLA | moneyline | UCLA ML +425 | 18% | -0.8% | No Play | 0 |
+| Indiana @ UCLA | moneyline | UCLA ML +410 | 18% | -1.3% | No Play | 0 |
 | Toledo @ Buffalo | spread | Toledo -7 (spread) | 50% |  | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +240 | 31% | +1.5% | No Play | 0 |
@@ -61,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | moneyline | New York Giants ML +221 | 30% | -1.0% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +4.5 (spread) | 50% |  | Lean | 0.5 |
 | Washington Commanders @ Tennessee Titans | total | Under 48.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +231 | 30% | -0.5% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +225 | 31% | +0.3% | No Play | 0 |
 | Carolina Panthers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -3 (spread) | 50% |  | Lean | 0.5 |
 | Carolina Panthers @ Tampa Bay Buccaneers | total | Over 43.5 | 55% | +1.1 pts | No Play | 0 |
 | Carolina Panthers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -174 | 67% | +3.5% | Lean | 0.5 |

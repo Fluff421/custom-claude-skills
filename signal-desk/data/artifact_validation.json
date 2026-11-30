@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T02:38:58.277252+00:00",
+  "checked_at": "2026-11-30T02:57:31.273571+00:00",
   "central_date": "2026-11-29",
   "ready": false,
   "policy": {
@@ -14,54 +14,54 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.014,
+      "age_hours": 0.009,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 54.9,
+      "age_hours": 55.209,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 54.901,
+      "age_hours": 55.2,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.014,
+      "age_hours": 0.009,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.032,
+      "age_hours": 0.028,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 5.853,
-      "age_hours": 5.853
+      "last_good_age_hours": 6.163,
+      "age_hours": 6.163
     },
     "espn-sync.yml": {
-      "age_hours": 2.069,
+      "age_hours": 2.378,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 5.744,
+      "age_hours": 6.053,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 6.198,
+      "age_hours": 6.507,
       "max_age_hours": 26
     }
   },
   "errors": [
-    "picks.yml: age 5.74h outside [0, 4)h (5m clock tolerance)"
+    "picks.yml: age 6.05h outside [0, 4)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 54.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 54.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 55.21h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 55.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
