@@ -11,25 +11,29 @@ Overall graded picks: 193-187 (Brier 0.2546).
 | Buffalo Bills @ New England Patriots | 2026-12-06 | Max Play | New England Patriots +12.5 (spread) | 1 | 65.4% |  |
 | Detroit Lions @ Atlanta Falcons | 2026-12-06 | Max Play | Detroit Lions -3.5 (spread) | 1 | 63.0% |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | Max Play | New Orleans Saints +4.5 (spread) | 1 | 65.7% |  |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Max Play | Pittsburgh Steelers +3 (spread) | 1 | 63.3% |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | Max Play | Arizona Cardinals +3 (spread) | 1 | 64.2% |  |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | Lean | Tampa Bay Buccaneers -5.5 (spread) | 0.5 | 61.6% |  |
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | Lean | Cincinnati Bengals -6 (spread) | 0.5 | 50.0% |  |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 50.0% |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | Lean | Tennessee Titans +4.5 (spread) | 0.5 | 50.0% |  |
+| San Francisco 49ers @ New York Giants | 2026-12-06 | Lean | New York Giants +4.5 (spread) | 0.5 | 60.6% |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | Lean | Jacksonville Jaguars +3 (spread) | 0.5 | 55.2% |  |
 | North Texas @ UTSA | 2026-12-05 | Lean | North Texas +7.5 (spread) | 0.5 | 50.0% |  |
 - Buffalo Bills @ New England Patriots: weather: 40F, 1 | no severity
 - Detroit Lions @ Atlanta Falcons: weather: indoor | sev=0.00
 - Green Bay Packers @ New Orleans Saints: weather: indoor | sev=0.00
+- Houston Texans @ Pittsburgh Steelers: weather: 42F, 7 | no severity
 - Philadelphia Eagles @ Arizona Cardinals: QB: HOME QB OUT Carson Beck -> Josh Johnson [auto espn 2026-11-29] [priced: Josh Johnson led passing 2026-11-22] | AWAY QB PLAYING Joe Milton [auto espn 2026-11-29]; weather: indoor | sev=0.00
 - Los Angeles Chargers @ Tampa Bay Buccaneers: QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-11-29] | AWAY QB OUT Justin Herbert -> DJ Uiagalelei [auto espn 2026-11-29]; weather: 75F, 13 | no severity
 - Cincinnati Bengals @ Cleveland Browns: weather: 47F, 7 | no severity
 - Carolina Panthers @ Tampa Bay Buccaneers: weather: 63F, wind 6mph, precip 6% | sev=0.00 | open-meteo
 - Washington Commanders @ Tennessee Titans: weather: 52F, 7 | no severity
+- San Francisco 49ers @ New York Giants: QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-11-29] | AWAY QB OUT Brock Purdy -> Mac Jones [auto espn 2026-11-29]; weather: 45F, 2 | no severity
 - Jacksonville Jaguars @ Chicago Bears: QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-11-29] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-11-29]; weather: 44F, 7 | no severity
 - North Texas @ UTSA: weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 12. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread); Carolina Panthers @ Minnesota Vikings -> Minnesota Vikings -5.5 (spread)
+Tracking picks (paper, 0u): 13. Examples: San Diego State @ Boise State -> Boise State -15.5 (spread); Miami Dolphins @ Denver Broncos -> Miami Dolphins +15.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +13.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread); Toledo @ Buffalo -> Toledo -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -163,9 +167,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | North Texas @ UTSA | moneyline | North Texas ML +245 | 34% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 59% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1260 + Arizona Cardinals +3 (spread) + New Orleans Saints +4.5 (spread) | model 42.0%, needs +301 to break even, edge +17.1%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.8%, needs +285 to break even, edge +16.8%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) + Arizona Cardinals +3 (spread) | model 41.8%, needs +299 to break even, edge +16.8%, Max Play
+- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) + New Orleans Saints +4.5 (spread) | model 42.8%, needs +300 to break even, edge +17.8%, Max Play
+- NFL parlay: Denver Broncos ML -1260 + New Orleans Saints +4.5 (spread) | model 65.5%, needs +109 to break even, edge +17.6%, Max Play
+- NFL parlay: Denver Broncos ML -1260 + New England Patriots +12.5 (spread) | model 65.2%, needs +107 to break even, edge +16.9%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Under 49.5 -> 55.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Over 43.5 -> 37.5 | model 46.5%, needs +160 to break even, edge +8.0%, Max Play
 - NFL teaser: Over 38.5 -> 32.5 + Over 37.5 -> 31.5 + Under 45.5 -> 51.5 | model 46.2%, needs +160 to break even, edge +7.8%, Strong Play
