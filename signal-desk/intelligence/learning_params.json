@@ -65,21 +65,21 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   },
   "NFL": {
    "forward": {
-    "corr": 0.06,
-    "lo90": -0.349,
-    "n": 18,
+    "corr": 0.187,
+    "lo90": -0.138,
+    "n": 28,
     "ready": false
    },
    "gate": {
     "Lean": {
-     "mean": 0.55,
-     "n": 30,
-     "se": 0.172,
-     "status": "earned"
+     "mean": 0.167,
+     "n": 36,
+     "se": 0.296,
+     "status": "unproven"
     },
     "Max Play": {
      "mean": 0.5,
@@ -88,9 +88,9 @@
      "status": "unproven"
     },
     "Strong Play": {
-     "mean": -0.542,
-     "n": 12,
-     "se": 0.351,
+     "mean": -0.5,
+     "n": 13,
+     "se": 0.325,
      "status": "unproven"
     }
    },
@@ -132,7 +132,7 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   }
  },
  "report_cards": {
@@ -251,23 +251,23 @@
     "wins": 55
    },
    "unknown": 0,
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   },
   "NFL": {
    "espn": {
-    "brier": 0.257,
+    "brier": 0.2568,
     "calibration": [
      {
-      "actual": 0.385,
+      "actual": 0.35,
       "bucket": "50%-55%",
-      "n": 13,
-      "pred": 0.528
+      "n": 20,
+      "pred": 0.524
      },
      {
-      "actual": 0.571,
+      "actual": 0.562,
       "bucket": "55%-60%",
-      "n": 14,
-      "pred": 0.581
+      "n": 16,
+      "pred": 0.582
      },
      {
       "actual": 0.667,
@@ -282,23 +282,23 @@
       "pred": 0.695
      }
     ],
-    "clv_mean": 0.172,
-    "clv_n": 32,
-    "clv_se": 0.227,
-    "hit_rate": 0.484,
-    "log_loss": 0.7079,
-    "losses": 16,
-    "n": 32,
-    "n_prob": 31,
-    "pushes": 1,
+    "clv_mean": -0.131,
+    "clv_n": 42,
+    "clv_se": 0.286,
+    "hit_rate": 0.45,
+    "log_loss": 0.7074,
+    "losses": 22,
+    "n": 42,
+    "n_prob": 40,
+    "pushes": 2,
     "tiers": {
      "Lean": {
-      "clv_mean": 0.654,
-      "clv_n": 13,
-      "clv_se": 0.222,
-      "losses": 7,
-      "n": 13,
-      "wins": 6
+      "clv_mean": -0.105,
+      "clv_n": 19,
+      "clv_se": 0.512,
+      "losses": 9,
+      "n": 19,
+      "wins": 9
      },
      "Max Play": {
       "clv_mean": 1.0,
@@ -309,23 +309,23 @@
       "wins": 1
      },
      "No Play": {
-      "clv_mean": 0.125,
-      "clv_n": 8,
-      "clv_se": 0.588,
-      "losses": 3,
-      "n": 8,
+      "clv_mean": 0.045,
+      "clv_n": 11,
+      "clv_se": 0.537,
+      "losses": 6,
+      "n": 11,
       "wins": 4
      },
      "Strong Play": {
-      "clv_mean": -0.667,
-      "clv_n": 9,
-      "clv_se": 0.433,
-      "losses": 5,
-      "n": 9,
+      "clv_mean": -0.6,
+      "clv_n": 10,
+      "clv_se": 0.393,
+      "losses": 6,
+      "n": 10,
       "wins": 4
      }
     },
-    "wins": 15
+    "wins": 18
    },
    "learn_mode": "all",
    "splash": {
@@ -402,7 +402,7 @@
     "wins": 16
    },
    "unknown": 0,
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   }
  },
  "sigma": {
@@ -439,7 +439,7 @@
    },
    "sigma": 15.01,
    "target": 15.01,
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   },
   "NFL": {
    "n_eff": 689.8,
@@ -474,7 +474,7 @@
    },
    "sigma": 12.38,
    "target": 12.38,
-   "updated": "2026-11-29T20:34:02.000Z"
+   "updated": "2026-11-30T12:18:55.000Z"
   }
  }
 }
