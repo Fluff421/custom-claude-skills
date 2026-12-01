@@ -137,3 +137,16 @@ class Readiness(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout)
         self.assertTrue(report["ready"])
         self.assertEqual(len(report["warnings"]), 2)
+
+
+def test_empty_pricecheck_allows_null_snapshot_age_but_nonempty_requires_it(self):
+    self.write("intelligence/splash_pricecheck/latest.json", {
+        "generated_at": "2026-11-06T13:40:00Z", "snapshot_age_hours": None, "games": []})
+    result, report = self.run_gate()
+    self.assertEqual(result.returncode, 0, result.stdout)
+    self.assertTrue(report["ready"])
+    self.write("intelligence/splash_pricecheck/latest.json", {
+            "generated_at": "2026-11-06T13:40:00Z", "snapshot_age_hours": None, "games": [{"game": "A @ B"}]})
+    result, report = self.run_gate()
+    self.assertEqual(result.returncode, 1)
+    self.assertTrue(any("pricecheck: invalid source provenance" in e for e in report["errors"]))
