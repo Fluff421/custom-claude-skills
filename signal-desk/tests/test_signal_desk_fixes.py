@@ -6,7 +6,7 @@ import os
 import sys
 import types
 import unittest
-
+from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if "college_availability" not in sys.modules:
     try:
