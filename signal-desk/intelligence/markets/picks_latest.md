@@ -70,7 +70,7 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -343 | 80% | +2.9% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3.5 (spread) | 53% | -3.4 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | +1.9 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +157 | 40% | +0.8% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +159 | 40% | +1.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +2.5 (spread) | 54% | +4.9 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 56% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +111 | 46% | -1.6% | No Play | 0 |
@@ -86,9 +86,9 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +7 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +266 | 26% | -1.4% | No Play | 0 |
-| Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 56% | +7.1 pts | Lean | 0.5 |
-| Houston Texans @ Pittsburgh Steelers | total | Under 40.5 | 50% | +0.0 pts | No Play | 0 |
-| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +128 | 47% | +2.6% | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 56% | +7.2 pts | Lean | 0.5 |
+| Houston Texans @ Pittsburgh Steelers | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +128 | 47% | +2.8% | No Play | 0 |
 
 ### NFL Best parlays
 
