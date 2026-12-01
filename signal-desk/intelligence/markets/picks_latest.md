@@ -2,7 +2,7 @@
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
-Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Minnesota Vikings (2026-12-06), Los Angeles Chargers @ Tampa Bay Buccaneers (2026-12-06)
+Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ Tampa Bay Buccaneers (2026-12-06)
 
 ## NCAAF
 
@@ -54,8 +54,8 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 56% | +1.3 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -301 | 74% | -1.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Minnesota Vikings -6.5 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | total | Under 42.5 | 50% | +0.1 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -252 (price estimated from the line) | 76% | +4.5% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | total | Under 43.5 | 52% | +0.3 pts | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -291 | 76% | +1.7% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -14.5 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 35.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1380 | 100% | +6.7% | Strong Play | 1 |
