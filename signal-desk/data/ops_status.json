@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01T18:38:21Z",
+ "generated_at_utc": "2026-12-01T19:16:26Z",
  "generated_for_central_date": "2026-12-01",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -618,7 +618,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T05:57:44Z",
-   "age_h": 12.7,
+   "age_h": 13.3,
    "status": "missed"
   },
   {
@@ -627,7 +627,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T06:07:35Z",
-   "age_h": 12.5,
+   "age_h": 13.1,
    "status": "missed"
   },
   {
@@ -636,7 +636,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-01T05:00:34Z",
-   "age_h": 13.6,
+   "age_h": 14.3,
    "status": "missed"
   },
   {
@@ -645,7 +645,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T01:54:28Z",
-   "age_h": 16.7,
+   "age_h": 17.4,
    "status": "ok"
   },
   {
@@ -654,7 +654,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T04:15:46Z",
-   "age_h": 14.4,
+   "age_h": 15.0,
    "status": "ok"
   },
   {
@@ -664,7 +664,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-01T02:54:29Z",
-   "age_h": 15.7,
+   "age_h": 16.4,
    "status": "ok"
   },
   {
@@ -674,7 +674,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-01T02:57:16Z",
-   "age_h": 15.7,
+   "age_h": 16.3,
    "status": "ok"
   }
  ],
