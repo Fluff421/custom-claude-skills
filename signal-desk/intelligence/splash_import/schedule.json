@@ -4207,6 +4207,35 @@
         }
       ],
       "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:fbe31abff9f1bd9164db2451",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "Alabama A&M",
+      "home_team": "Prairie View A&M",
+      "kickoff_central": "2026-12-05 13:00",
+      "early_home_margin": 1.5,
+      "early_total": 49.5,
+      "first_source": {
+        "date_code": "SPL-L-20261201-1212",
+        "input_sha256": "487adfd86937dffd9234eeb337779803c3b231930b40d52bd6db46b800f100ef",
+        "extracted_at_utc": "2026-12-01T18:12:00Z",
+        "kickoff_central": "2026-12-05 13:00",
+        "away_team": "Alabama A&M",
+        "home_team": "Prairie View A&M"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261201-1212",
+          "input_sha256": "487adfd86937dffd9234eeb337779803c3b231930b40d52bd6db46b800f100ef",
+          "extracted_at_utc": "2026-12-01T18:12:00Z",
+          "kickoff_central": "2026-12-05 13:00",
+          "away_team": "Alabama A&M",
+          "home_team": "Prairie View A&M"
+        }
+      ],
+      "ledger_record_id": null
     }
   ]
 }
