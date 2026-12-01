@@ -145,7 +145,6 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Miami Dolphins @ Denver Broncos | total | Over 35.5 | 58% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1380 | 100% | Strong Play | 1.0 |
 | Washington Commanders @ Tennessee Titans | total | Under 48.5 | 61% | Lean | 0.5 |
-| North Texas @ UTSA | moneyline | North Texas ML +245 | 32% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | Lean | 0.5 |
@@ -157,7 +156,6 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Over 35.5 -> 29.5 | model 49.3%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5 | model 49.2%, needs +160 to break even, edge +10.8%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Over 38.5 -> 32.5 | model 49.0%, needs +160 to break even, edge +10.6%, Max Play
-- NCAAF parlay: North Texas ML +245 + Over 38.5 | model 17.1%, needs +564 to break even, edge +2.1%, Lean
 
 ## Results and learning by market
 
