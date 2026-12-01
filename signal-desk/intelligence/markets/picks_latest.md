@@ -25,7 +25,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | UCLA ML +455 | 18% | -0.2% | No Play | 0 |
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
-| Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
+| Toledo @ Buffalo | total | Over 48.5 | 51% | +0.8 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +235 | 31% | +1.0% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 50% | +2.1 pts | No Play | 0 |
 | San Diego State @ Boise State | total | Under 57.5 | 50% | +0.3 pts | No Play | 0 |
@@ -57,14 +57,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | total | Over 45.5 | 51% | +0.2 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -270 | 73% | -0.4% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +5.5 (spread) | 53% | +3.6 pts | Lean | 0.5 |
-| Washington Commanders @ Tennessee Titans | total | Under 48.5 | 61% | +2.5 pts | Lean | 0.5 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +222 | 32% | +0.6% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | total | Under 47.5 | 60% | +2.2 pts | Lean | 0.5 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +218 | 32% | +0.2% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -360 | 80% | +1.9% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -355 | 80% | +2.2% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3.5 (spread) | 53% | -3.4 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | +1.9 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +161 | 39% | +1.1% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +162 | 39% | +1.3% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +2.5 (spread) | 54% | +4.8 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 56% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Kansas City Chiefs ML -130 | 55% | -1.7% | No Play | 0 |
@@ -86,17 +86,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Denver Broncos ML -1260 + Under 48.5: model 61.3%, needs +101 to break even (reference payout +101), edge +11.5%, Max Play
-- Denver Broncos ML -1260 + Under 48.5 + Detroit Lions ML -253: model 46.5%, needs +180 to break even (reference payout +180), edge +10.8%, Max Play
+- Denver Broncos ML -1260 + Under 47.5: model 59.9%, needs +105 to break even (reference payout +105), edge +11.2%, Max Play
+- Denver Broncos ML -1260 + Under 47.5 + Detroit Lions ML -253: model 45.5%, needs +186 to break even (reference payout +186), edge +10.5%, Max Play
 - Denver Broncos ML -1260 + Under 52.5: model 57.9%, needs +108 to break even (reference payout +108), edge +9.8%, Max Play
-- Denver Broncos ML -1260 + Under 48.5 + Under 52.5: model 35.5%, needs +287 to break even (reference payout +287), edge +9.7%, Max Play
+- Denver Broncos ML -1260 + Under 47.5 + Under 52.5: model 34.7%, needs +295 to break even (reference payout +295), edge +9.4%, Max Play
 - Denver Broncos ML -1260 + Detroit Lions ML -253: model 75.8%, needs -198 to break even (reference payout -198), edge +9.4%, Max Play
 
 ### NFL Best 6-point teasers
 
-- Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Under 47.5 -> 53.5: model 49.6%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
-- Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Over 35.5 -> 29.5: model 49.3%, needs +160 to break even (reference payout +160), edge +10.9%, Max Play
-- Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Over 35.5 -> 29.5: model 49.3%, needs +160 to break even (reference payout +160), edge +10.9%, Max Play
-- Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Under 52.5 -> 58.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
-- Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
+- Under 47.5 -> 53.5 + Over 37.5 -> 31.5 + Under 47.5 -> 53.5: model 49.1%, needs +160 to break even (reference payout +160), edge +10.6%, Max Play
+- Under 47.5 -> 53.5 + Over 37.5 -> 31.5 + Over 35.5 -> 29.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
+- Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Over 35.5 -> 29.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
+- Under 47.5 -> 53.5 + Over 37.5 -> 31.5 + Under 52.5 -> 58.5: model 48.7%, needs +160 to break even (reference payout +160), edge +10.2%, Max Play
+- Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5: model 48.7%, needs +160 to break even (reference payout +160), edge +10.2%, Max Play
 
