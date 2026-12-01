@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T18:23:28.870518+00:00",
- "snapshot_age_hours": 0.19,
+ "generated_at": "2026-12-01T18:33:45.053934+00:00",
+ "snapshot_age_hours": 0.4,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -153,6 +153,56 @@
    }
   },
   {
+   "game": "North Dakota State @ New Mexico",
+   "record_id": "recDKPoSGGbMcuzjN",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 39.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recDKPoSGGbMcuzjN",
+   "model_status": "",
+   "spread": {
+    "pick": "New Mexico -6.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5042,
+    "edge": 0.16,
+    "proj": 9.6,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "New Mexico -0.5 (teased)",
+     "prob": 0.6565
+    }
+   },
+   "total": {
+    "pick": "Over 39.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5132,
+    "edge": 1.08,
+    "proj": 40.58,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 33.5 (teased)",
+     "prob": 0.7069
+    }
+   },
+   "moneyline": {
+    "pick": "North Dakota State ML +225",
+    "tier": "No Play",
+    "prob": 0.3062,
+    "edge": -0.0015,
+    "model_ml_side": "home"
+   }
+  },
+  {
    "game": "San Diego State @ Boise State",
    "record_id": "recUPiBFmVyqivWtB",
    "league": "NCAAF",
@@ -197,9 +247,9 @@
    "moneyline": {
     "pick": "Boise State ML -781",
     "tier": "No Play",
-    "prob": 0.8827,
-    "edge": -0.0038,
-    "model_ml_side": "away"
+    "prob": 0.8733,
+    "edge": -0.0132,
+    "model_ml_side": "home"
    }
   },
   {
@@ -253,53 +303,169 @@
    }
   },
   {
-   "game": "North Dakota State @ New Mexico",
-   "record_id": "recDKPoSGGbMcuzjN",
+   "game": "Alabama A&M @ Prairie View A&M",
+   "record_id": "repo-game:fbe31abff9f1bd9164db2451",
    "league": "NCAAF",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "snapshot_id": "SPL-L-20261201-1212",
    "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 39.5,
+   "splash_home_margin": 1.5,
+   "splash_total": 49.5,
+   "import_home_margin": 1.5,
+   "import_total": 49.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Indiana @ UCLA",
+   "record_id": "recNAow3hOfkY5MX6",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -14.5,
+   "splash_total": 38.5,
    "import_home_margin": null,
    "import_total": null,
    "reference_origin": "airtable",
-   "ledger_record_id": "recDKPoSGGbMcuzjN",
+   "ledger_record_id": "recNAow3hOfkY5MX6",
    "model_status": "",
    "spread": {
-    "pick": "New Mexico -6.5",
+    "pick": "UCLA +14.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5042,
-    "edge": 0.16,
-    "proj": 9.6,
+    "prob": 0.5045,
+    "edge": 0.17,
+    "proj": -11.100000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "New Mexico -0.5 (teased)",
-     "prob": 0.6565
+     "pick": "UCLA +20.5 (teased)",
+     "prob": 0.6714
     }
    },
    "total": {
-    "pick": "Over 39.5",
+    "pick": "Over 38.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5132,
-    "edge": 1.08,
-    "proj": 40.58,
+    "tier": "Lean",
+    "prob": 0.5334,
+    "edge": 2.74,
+    "proj": 41.24,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 33.5 (teased)",
-     "prob": 0.7069
+     "pick": "Over 32.5 (teased)",
+     "prob": 0.7494
     }
    },
    "moneyline": {
-    "pick": "North Dakota State ML +225",
+    "pick": "UCLA ML +500",
     "tier": "No Play",
-    "prob": 0.3062,
-    "edge": -0.0015,
+    "prob": 0.1869,
+    "edge": 0.0202,
     "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "North Texas @ UTSA",
+   "record_id": "recM4uPRkpro0YY5p",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 7.5,
+   "splash_total": 54.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recM4uPRkpro0YY5p",
+   "model_status": "",
+   "spread": {
+    "pick": "North Texas +7.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5136,
+    "edge": -0.51,
+    "proj": -0.2999999999999998,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "North Texas +13.5 (teased)",
+     "prob": 0.6781
+    }
+   },
+   "total": {
+    "pick": "Over 54.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5261,
+    "edge": 2.14,
+    "proj": 56.64,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 48.5 (teased)",
+     "prob": 0.7343
+    }
+   },
+   "moneyline": {
+    "pick": "North Texas ML +240",
+    "tier": "No Play",
+    "prob": 0.3677,
+    "edge": 0.0736,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Texas @ Georgia",
+   "record_id": "recIkOPI1w68jfSfT",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 9.5,
+   "splash_total": 44.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recIkOPI1w68jfSfT",
+   "model_status": "",
+   "spread": {
+    "pick": "Texas +9.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5082,
+    "edge": -0.31,
+    "proj": 4.899999999999999,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Texas +15.5 (teased)",
+     "prob": 0.676
+    }
+   },
+   "total": {
+    "pick": "Over 44.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5256,
+    "edge": 2.1,
+    "proj": 46.6,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7333
+    }
+   },
+   "moneyline": {
+    "pick": "Texas ML +290",
+    "tier": "No Play",
+    "prob": 0.2962,
+    "edge": 0.0398,
+    "model_ml_side": "away"
    }
   },
   {
@@ -403,219 +569,103 @@
    }
   },
   {
-   "game": "Alabama A&M @ Prairie View A&M",
-   "record_id": "repo-game:fbe31abff9f1bd9164db2451",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 1.5,
-   "splash_total": 49.5,
-   "import_home_margin": 1.5,
-   "import_total": 49.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Texas @ Georgia",
-   "record_id": "recIkOPI1w68jfSfT",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 9.5,
-   "splash_total": 44.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recIkOPI1w68jfSfT",
-   "model_status": "",
-   "spread": {
-    "pick": "Texas +9.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5082,
-    "edge": -0.31,
-    "proj": 4.899999999999999,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Texas +15.5 (teased)",
-     "prob": 0.676
-    }
-   },
-   "total": {
-    "pick": "Over 44.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5256,
-    "edge": 2.1,
-    "proj": 46.6,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 38.5 (teased)",
-     "prob": 0.7333
-    }
-   },
-   "moneyline": {
-    "pick": "Texas ML +290",
-    "tier": "No Play",
-    "prob": 0.2962,
-    "edge": 0.0398,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "North Texas @ UTSA",
-   "record_id": "recM4uPRkpro0YY5p",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 7.5,
-   "splash_total": 54.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recM4uPRkpro0YY5p",
-   "model_status": "",
-   "spread": {
-    "pick": "North Texas +7.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5136,
-    "edge": -0.51,
-    "proj": -0.2999999999999998,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "North Texas +13.5 (teased)",
-     "prob": 0.6781
-    }
-   },
-   "total": {
-    "pick": "Over 54.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5261,
-    "edge": 2.14,
-    "proj": 56.64,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 48.5 (teased)",
-     "prob": 0.7343
-    }
-   },
-   "moneyline": {
-    "pick": "North Texas ML +240",
-    "tier": "No Play",
-    "prob": 0.3677,
-    "edge": 0.0736,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Indiana @ UCLA",
-   "record_id": "recNAow3hOfkY5MX6",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -14.5,
-   "splash_total": 38.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recNAow3hOfkY5MX6",
-   "model_status": "",
-   "spread": {
-    "pick": "UCLA +14.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5045,
-    "edge": 0.17,
-    "proj": -11.100000000000001,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "UCLA +20.5 (teased)",
-     "prob": 0.6714
-    }
-   },
-   "total": {
-    "pick": "Over 38.5",
-    "side": "over",
-    "tier": "Lean",
-    "prob": 0.5334,
-    "edge": 2.74,
-    "proj": 41.24,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 32.5 (teased)",
-     "prob": 0.7494
-    }
-   },
-   "moneyline": {
-    "pick": "UCLA ML +500",
-    "tier": "No Play",
-    "prob": 0.1869,
-    "edge": 0.0202,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Washington Commanders @ Tennessee Titans",
-   "record_id": "recHv3oRpy800oKNI",
+   "game": "Buffalo Bills @ New England Patriots",
+   "record_id": "rechWH7U8r8QWnKSX",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261201-1212",
    "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -5.5,
-   "splash_total": 47.5,
+   "splash_home_margin": -9.5,
+   "splash_total": 43.5,
    "import_home_margin": null,
    "import_total": null,
    "reference_origin": "airtable",
-   "ledger_record_id": "recHv3oRpy800oKNI",
+   "ledger_record_id": "rechWH7U8r8QWnKSX",
    "model_status": "",
    "spread": {
-    "pick": "Tennessee Titans +5.5",
+    "pick": "New England Patriots +9.5",
     "side": "home",
-    "tier": "Lean",
-    "prob": 0.5299,
-    "edge": 1.1,
-    "proj": -2.5,
+    "tier": "No Play",
+    "prob": 0.5064,
+    "edge": 0.2,
+    "proj": -8.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Tennessee Titans +11.5 (teased)",
-     "prob": 0.7419
+     "pick": "New England Patriots +15.5 (teased)",
+     "prob": 0.7186
     }
    },
    "total": {
-    "pick": "Under 47.5",
-    "side": "under",
-    "tier": "Lean",
-    "prob": 0.5943,
-    "edge": 2.07,
-    "proj": 45.43,
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5482,
+    "edge": 1.05,
+    "proj": 44.55,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 53.5 (teased)",
-     "prob": 0.7902
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7596
     }
    },
    "moneyline": {
-    "pick": "Tennessee Titans ML +240",
+    "pick": "New England Patriots ML +430",
     "tier": "No Play",
-    "prob": 0.3645,
-    "edge": 0.0704,
+    "prob": 0.2287,
+    "edge": 0.04,
     "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Carolina Panthers @ Minnesota Vikings",
+   "record_id": "recB9pdwEXdmmB2aW",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recB9pdwEXdmmB2aW",
+   "model_status": "",
+   "spread": {
+    "pick": "Carolina Panthers +6.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5045,
+    "edge": -0.14,
+    "proj": 6.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Carolina Panthers +12.5 (teased)",
+     "prob": 0.7158
+    }
+   },
+   "total": {
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5073,
+    "edge": 0.16,
+    "proj": 43.66,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.731
+    }
+   },
+   "moneyline": {
+    "pick": "Carolina Panthers ML +235",
+    "tier": "No Play",
+    "prob": 0.3057,
+    "edge": 0.0072,
+    "model_ml_side": "home"
    }
   },
   {
@@ -669,6 +719,56 @@
    }
   },
   {
+   "game": "Detroit Lions @ Atlanta Falcons",
+   "record_id": "recYM5m4Um4hkDYIJ",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -5.5,
+   "splash_total": 52.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recYM5m4Um4hkDYIJ",
+   "model_status": "",
+   "spread": {
+    "pick": "Detroit Lions -5.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5227,
+    "edge": -0.7,
+    "proj": -7.699999999999999,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Detroit Lions +0.5 (teased)",
+     "prob": 0.6963
+    }
+   },
+   "total": {
+    "pick": "Under 52.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5637,
+    "edge": 1.39,
+    "proj": 51.11,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 58.5 (teased)",
+     "prob": 0.7701
+    }
+   },
+   "moneyline": {
+    "pick": "Atlanta Falcons ML +205",
+    "tier": "No Play",
+    "prob": 0.3085,
+    "edge": -0.0193,
+    "model_ml_side": "away"
+   }
+  },
+  {
    "game": "Green Bay Packers @ New Orleans Saints",
    "record_id": "recvWoRSnSbCM54uu",
    "league": "NFL",
@@ -685,36 +785,136 @@
    "spread": {
     "pick": "New Orleans Saints +6.5",
     "side": "home",
-    "tier": "No Play",
-    "prob": 0.5291,
-    "edge": 0.9,
+    "tier": "Lean",
+    "prob": 0.5276,
+    "edge": 1.02,
     "proj": -2.4000000000000004,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New Orleans Saints +12.5 (teased)",
-     "prob": 0.7358
+     "prob": 0.7387
     }
    },
    "total": {
     "pick": "Under 44.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5271,
-    "edge": 0.59,
-    "proj": 43.91,
+    "prob": 0.5246,
+    "edge": 0.54,
+    "proj": 43.96,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 50.5 (teased)",
-     "prob": 0.7451
+     "prob": 0.7434
     }
    },
    "moneyline": {
     "pick": "New Orleans Saints ML +260",
     "tier": "No Play",
-    "prob": 0.3187,
-    "edge": 0.041,
+    "prob": 0.3222,
+    "edge": 0.0444,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Houston Texans @ Pittsburgh Steelers",
+   "record_id": "reczLR1Jl00vxTUoE",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -3.0,
+   "splash_total": 40.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "reczLR1Jl00vxTUoE",
+   "model_status": "",
+   "spread": {
+    "pick": "Pittsburgh Steelers +3",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5436,
+    "edge": 1.61,
+    "proj": 1.9,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Pittsburgh Steelers +9 (teased)",
+     "prob": 0.7389
+    }
+   },
+   "total": {
+    "pick": "Under 40.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5064,
+    "edge": 0.14,
+    "proj": 40.36,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 46.5 (teased)",
+     "prob": 0.7304
+    }
+   },
+   "moneyline": {
+    "pick": "Pittsburgh Steelers ML +124",
+    "tier": "No Play",
+    "prob": 0.47,
+    "edge": 0.0236,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Jacksonville Jaguars @ Chicago Bears",
+   "record_id": "recMATdFBXdwaLhEj",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 3.5,
+   "splash_total": 47.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recMATdFBXdwaLhEj",
+   "model_status": "",
+   "spread": {
+    "pick": "Jacksonville Jaguars +3.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5291,
+    "edge": -0.9,
+    "proj": 0.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Jacksonville Jaguars +9.5 (teased)",
+     "prob": 0.7327
+    }
+   },
+   "total": {
+    "pick": "Under 47.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.5789,
+    "edge": 1.73,
+    "proj": 45.77,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 53.5 (teased)",
+     "prob": 0.7802
+    }
+   },
+   "moneyline": {
+    "pick": "Jacksonville Jaguars ML +160",
+    "tier": "No Play",
+    "prob": 0.4195,
+    "edge": 0.0349,
     "model_ml_side": "away"
    }
   },
@@ -766,156 +966,6 @@
     "prob": 0.2668,
     "edge": 0.0037,
     "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Detroit Lions @ Atlanta Falcons",
-   "record_id": "recYM5m4Um4hkDYIJ",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -5.5,
-   "splash_total": 52.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recYM5m4Um4hkDYIJ",
-   "model_status": "",
-   "spread": {
-    "pick": "Detroit Lions -5.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5227,
-    "edge": -0.7,
-    "proj": -7.699999999999999,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Detroit Lions +0.5 (teased)",
-     "prob": 0.6963
-    }
-   },
-   "total": {
-    "pick": "Under 52.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5637,
-    "edge": 1.39,
-    "proj": 51.11,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Under 58.5 (teased)",
-     "prob": 0.7701
-    }
-   },
-   "moneyline": {
-    "pick": "Atlanta Falcons ML +205",
-    "tier": "No Play",
-    "prob": 0.3085,
-    "edge": -0.0193,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "San Francisco 49ers @ New York Giants",
-   "record_id": "recFcVUgAmNUlqca5",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -5.5,
-   "splash_total": 46.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recFcVUgAmNUlqca5",
-   "model_status": "",
-   "spread": {
-    "pick": "New York Giants +5.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5136,
-    "edge": 0.42,
-    "proj": -5.5,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "New York Giants +11.5 (teased)",
-     "prob": 0.7244
-    }
-   },
-   "total": {
-    "pick": "Over 46.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5059,
-    "edge": 0.13,
-    "proj": 46.63,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 40.5 (teased)",
-     "prob": 0.73
-    }
-   },
-   "moneyline": {
-    "pick": "New York Giants ML +225",
-    "tier": "No Play",
-    "prob": 0.3329,
-    "edge": 0.0252,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Jacksonville Jaguars @ Chicago Bears",
-   "record_id": "recMATdFBXdwaLhEj",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 3.5,
-   "splash_total": 47.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recMATdFBXdwaLhEj",
-   "model_status": "",
-   "spread": {
-    "pick": "Jacksonville Jaguars +3.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5291,
-    "edge": -0.9,
-    "proj": 0.5,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Jacksonville Jaguars +9.5 (teased)",
-     "prob": 0.7327
-    }
-   },
-   "total": {
-    "pick": "Under 47.5",
-    "side": "under",
-    "tier": "Lean",
-    "prob": 0.5789,
-    "edge": 1.73,
-    "proj": 45.77,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Under 53.5 (teased)",
-     "prob": 0.7802
-    }
-   },
-   "moneyline": {
-    "pick": "Jacksonville Jaguars ML +160",
-    "tier": "No Play",
-    "prob": 0.4195,
-    "edge": 0.0349,
-    "model_ml_side": "away"
    }
   },
   {
@@ -1019,153 +1069,103 @@
    }
   },
   {
-   "game": "Buffalo Bills @ New England Patriots",
-   "record_id": "rechWH7U8r8QWnKSX",
+   "game": "San Francisco 49ers @ New York Giants",
+   "record_id": "recFcVUgAmNUlqca5",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261201-1212",
    "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -9.5,
-   "splash_total": 43.5,
+   "splash_home_margin": -5.5,
+   "splash_total": 46.5,
    "import_home_margin": null,
    "import_total": null,
    "reference_origin": "airtable",
-   "ledger_record_id": "rechWH7U8r8QWnKSX",
+   "ledger_record_id": "recFcVUgAmNUlqca5",
    "model_status": "",
    "spread": {
-    "pick": "New England Patriots +9.5",
+    "pick": "New York Giants +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5027,
-    "edge": 0.08,
-    "proj": -8.3,
+    "prob": 0.5136,
+    "edge": 0.42,
+    "proj": -5.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "New England Patriots +15.5 (teased)",
-     "prob": 0.7156
+     "pick": "New York Giants +11.5 (teased)",
+     "prob": 0.7244
     }
    },
    "total": {
-    "pick": "Over 43.5",
+    "pick": "Over 46.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.542,
-    "edge": 0.92,
-    "proj": 44.42,
+    "prob": 0.5059,
+    "edge": 0.13,
+    "proj": 46.63,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.7554
+     "pick": "Over 40.5 (teased)",
+     "prob": 0.73
     }
    },
    "moneyline": {
-    "pick": "New England Patriots ML +430",
+    "pick": "New York Giants ML +225",
     "tier": "No Play",
-    "prob": 0.2258,
-    "edge": 0.0371,
+    "prob": 0.3228,
+    "edge": 0.0151,
     "model_ml_side": "away"
    }
   },
   {
-   "game": "Carolina Panthers @ Minnesota Vikings",
-   "record_id": "recB9pdwEXdmmB2aW",
+   "game": "Washington Commanders @ Tennessee Titans",
+   "record_id": "recHv3oRpy800oKNI",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261201-1212",
    "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 43.5,
+   "splash_home_margin": -5.5,
+   "splash_total": 47.5,
    "import_home_margin": null,
    "import_total": null,
    "reference_origin": "airtable",
-   "ledger_record_id": "recB9pdwEXdmmB2aW",
+   "ledger_record_id": "recHv3oRpy800oKNI",
    "model_status": "",
    "spread": {
-    "pick": "Carolina Panthers +6.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5045,
-    "edge": -0.14,
-    "proj": 6.0,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Carolina Panthers +12.5 (teased)",
-     "prob": 0.7158
-    }
-   },
-   "total": {
-    "pick": "Over 43.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5073,
-    "edge": 0.16,
-    "proj": 43.66,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.731
-    }
-   },
-   "moneyline": {
-    "pick": "Carolina Panthers ML +235",
-    "tier": "No Play",
-    "prob": 0.3057,
-    "edge": 0.0072,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "record_id": "reczLR1Jl00vxTUoE",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": -3.0,
-   "splash_total": 40.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "reczLR1Jl00vxTUoE",
-   "model_status": "",
-   "spread": {
-    "pick": "Pittsburgh Steelers +3",
+    "pick": "Tennessee Titans +5.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5398,
-    "edge": 1.47,
-    "proj": 1.9,
+    "prob": 0.5306,
+    "edge": 1.13,
+    "proj": -2.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Pittsburgh Steelers +9 (teased)",
-     "prob": 0.7353
+     "pick": "Tennessee Titans +11.5 (teased)",
+     "prob": 0.7426
     }
    },
    "total": {
-    "pick": "Under 40.5",
+    "pick": "Under 47.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5101,
-    "edge": 0.22,
-    "proj": 40.28,
+    "tier": "Lean",
+    "prob": 0.5951,
+    "edge": 2.09,
+    "proj": 45.41,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 46.5 (teased)",
-     "prob": 0.733
+     "pick": "Under 53.5 (teased)",
+     "prob": 0.7907
     }
    },
    "moneyline": {
-    "pick": "Pittsburgh Steelers ML +124",
+    "pick": "Tennessee Titans ML +240",
     "tier": "No Play",
-    "prob": 0.4653,
-    "edge": 0.0188,
-    "model_ml_side": "home"
+    "prob": 0.3654,
+    "edge": 0.0713,
+    "model_ml_side": "away"
    }
   },
   {
