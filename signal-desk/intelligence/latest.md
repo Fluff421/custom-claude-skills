@@ -8,14 +8,16 @@ Overall graded picks: 193-189 (Brier 0.2546).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Washington Commanders @ Tennessee Titans | 2026-12-06 | Lean | Tennessee Titans +5.5 (spread) | 0.5 | 52.8% | 3.6 |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 54.7% | 6.1 |
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 53.7% | 4.8 |
-- Washington Commanders @ Tennessee Titans: injuries: home loses 0.93 pts, away loses 0.9 pts; look-ahead +0.5 pts to home; weather +0.1 pts to home; weather: 67F, wind 15mph, precip 85% | sev=0.60 | open-meteo
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.63 pts, away loses 2.1 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 57F, wind 12mph, precip 72% | sev=0.40 | open-meteo
-- Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 1.32 pts, away loses 1.32 pts; travel +0.5 pts to home; weather -0.1 pts to home; weather: 64F, wind 13mph, precip 54% | sev=0.25 | open-meteo
+| Washington Commanders @ Tennessee Titans | 2026-12-06 | Lean | Tennessee Titans +5.5 (spread) | 0.5 | 53.0% | 3.9 |
+| Green Bay Packers @ New Orleans Saints | 2026-12-06 | Lean | New Orleans Saints +7 (spread) | 0.5 | 52.8% | 3.7 |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 53.6% | 4.7 |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 53.4% | 4.4 |
+- Washington Commanders @ Tennessee Titans: injuries: home loses 0.39 pts, away loses 0.63 pts; look-ahead +0.5 pts to home; weather +0.1 pts to home; weather: 67F, wind 15mph, precip 85% | sev=0.60 | open-meteo
+- Green Bay Packers @ New Orleans Saints: injuries: home loses 1.77 pts, away loses 0.38 pts; look-ahead +0.5 pts to home; QB: HOME QB QUESTIONABLE Tyler Shough -> Spencer Rattler [auto espn 2026-12-01] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-01]; weather: indoor | sev=0.00
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.75 pts, away loses 0.79 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 57F, wind 12mph, precip 72% | sev=0.40 | open-meteo
+- Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.96 pts, away loses 0.6 pts; travel +0.5 pts to home; weather -0.1 pts to home; weather: 64F, wind 13mph, precip 54% | sev=0.25 | open-meteo
 
-Tracking picks (paper, 0u): 21. Examples: San Diego State @ Boise State -> Boise State -16.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -14.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
+Tracking picks (paper, 0u): 20. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -14.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -142,20 +144,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Denver Broncos | total | Over 35.5 | 58% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | total | Over 35.5 | 59% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1260 | 100% | Strong Play | 1.0 |
-| Washington Commanders @ Tennessee Titans | total | Under 47.5 | 60% | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | Lean | 0.5 |
+| Washington Commanders @ Tennessee Titans | total | Under 47.5 | 59% | Lean | 0.5 |
+| Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 58% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -253 | 76% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -254 | 75% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 57% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1260 + Over 38.5 | model 57.4%, needs +112 to break even, edge +10.2%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + Under 52.5 | model 57.9%, needs +108 to break even, edge +9.8%, Max Play
-- NFL parlay: Denver Broncos ML -1260 + Under 47.5 | model 59.9%, needs -101 to break even, edge +9.8%, Max Play
-- NFL teaser: Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Over 35.5 -> 29.5 | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
-- NFL teaser: Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5 | model 48.7%, needs +160 to break even, edge +10.2%, Max Play
-- NFL teaser: Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Over 38.5 -> 32.5 | model 48.5%, needs +160 to break even, edge +10.1%, Max Play
+- NFL parlay: Denver Broncos ML -1260 + Under 47.5 | model 59.4%, needs -101 to break even, edge +9.2%, Max Play
+- NFL parlay: Denver Broncos ML -1260 + Detroit Lions ML -254 + Over 38.5 | model 43.0%, needs +195 to break even, edge +9.2%, Max Play
+- NFL teaser: Under 47.5 -> 53.5 + Over 35.5 -> 29.5 + Under 47.5 -> 53.5 | model 48.5%, needs +160 to break even, edge +10.0%, Max Play
+- NFL teaser: Under 47.5 -> 53.5 + Over 35.5 -> 29.5 + Over 38.5 -> 32.5 | model 48.3%, needs +160 to break even, edge +9.9%, Max Play
+- NFL teaser: Under 47.5 -> 53.5 + Under 47.5 -> 53.5 + Over 38.5 -> 32.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 
 ## Results and learning by market
 

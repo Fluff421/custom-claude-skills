@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wake Forest @ Miami | total | Over 57.5 | 51% | +0.5 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +140 | 41% | -0.8% | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | spread | Georgia Southern -2.5 (spread) | 50% | +2.1 pts | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | total | Under 53.5 | 52% | +1.8 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | total | Under 52.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | moneyline | Georgia Southern ML -142 | 57% | -1.7% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +2.2 pts | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.7 pts | Lean | 0.5 |
@@ -58,10 +58,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -292 | 73% | -1.1% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +5.5 (spread) | 53% | +3.9 pts | Lean | 0.5 |
 | Washington Commanders @ Tennessee Titans | total | Under 47.5 | 59% | +2.1 pts | Lean | 0.5 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +216 | 32% | +0.3% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +214 | 32% | +0.1% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -359 | 80% | +2.0% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -353 | 80% | +2.3% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3.5 (spread) | 53% | -3.2 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +160 | 39% | +0.7% | No Play | 0 |

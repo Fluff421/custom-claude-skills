@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T17:39:22.200118+00:00",
+  "checked_at": "2026-12-01T17:56:41.010668+00:00",
   "central_date": "2026-12-01",
-  "ready": false,
+  "ready": true,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -14,53 +14,48 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.018,
+      "age_hours": 0.01,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 93.906,
+      "age_hours": 94.195,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "ops_export": {
-      "age_hours": 0.018,
+      "age_hours": 0.01,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.039,
+      "age_hours": 0.328,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
-      "status": "degraded",
-      "last_good_age_hours": null,
-      "age_hours": 5.106
+      "status": "ok",
+      "last_good_age_hours": 0.037,
+      "age_hours": 0.037
     },
     "espn-sync.yml": {
-      "age_hours": 2.206,
+      "age_hours": 2.494,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 5.327,
+      "age_hours": 0.031,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.439,
+      "age_hours": 5.728,
       "max_age_hours": 26
     }
   },
-  "errors": [
-    "picks.yml: age 5.33h outside [0, 4)h (5m clock tolerance)"
-  ],
+  "errors": [],
   "warnings": [
-    "splash_board: 93.91h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
+    "splash_board: 94.19h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
-  "degraded": [
-    "injury_data"
-  ],
+  "degraded": [],
   "paper_picks_only": true
 }

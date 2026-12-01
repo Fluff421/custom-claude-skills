@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01T17:38:18Z",
+ "generated_at_utc": "2026-12-01T17:56:05Z",
  "generated_for_central_date": "2026-12-01",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -161,6 +161,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 46708646049,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46708646049",
+     "event": "workflow_run",
+     "created_at": "2026-12-01T17:54:50Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46645025747,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46645025747",
      "event": "workflow_run",
@@ -195,21 +210,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46557595170",
      "event": "workflow_run",
      "created_at": "2026-12-01T01:59:12Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46554826937,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46554826937",
-     "event": "workflow_run",
-     "created_at": "2026-12-01T01:37:36Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -256,11 +256,6 @@
      "run_id": 46192181273,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46192181273",
      "created_at": "2026-11-28T21:33:19Z"
-    },
-    {
-     "run_id": 46176499059,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46176499059",
-     "created_at": "2026-11-28T18:33:24Z"
     }
    ],
    "gate_skipped": [],
@@ -344,6 +339,24 @@
    "file": "injury-pull.yml",
    "runs": [
     {
+     "run_id": 46708573823,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46708573823",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-01T17:54:27Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "injury_games_expected": 10,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 10,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46647241795,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46647241795",
      "event": "workflow_dispatch",
@@ -424,7 +437,7 @@
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "failed"
+   "latest_health": "ok"
   },
   {
    "workflow": "Context & Calibrate",
@@ -593,7 +606,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T05:57:44Z",
-   "age_h": 11.7,
+   "age_h": 12.0,
    "status": "missed"
   },
   {
@@ -602,7 +615,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T06:07:35Z",
-   "age_h": 11.5,
+   "age_h": 11.8,
    "status": "missed"
   },
   {
@@ -611,7 +624,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-01T05:00:34Z",
-   "age_h": 12.6,
+   "age_h": 12.9,
    "status": "missed"
   },
   {
@@ -620,7 +633,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T01:54:28Z",
-   "age_h": 15.7,
+   "age_h": 16.0,
    "status": "ok"
   },
   {
@@ -629,7 +642,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T04:15:46Z",
-   "age_h": 13.4,
+   "age_h": 13.7,
    "status": "ok"
   },
   {
@@ -639,7 +652,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-01T02:54:29Z",
-   "age_h": 14.7,
+   "age_h": 15.0,
    "status": "ok"
   },
   {
@@ -649,7 +662,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-01T02:57:16Z",
-   "age_h": 14.7,
+   "age_h": 15.0,
    "status": "ok"
   }
  ],
