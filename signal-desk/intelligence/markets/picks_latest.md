@@ -56,7 +56,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -291 | 76% | +1.7% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -14.5 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 35.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1380 | 100% | +6.7% | Strong Play | 1 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1360 | 100% | +6.8% | Strong Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Over 45.5 | 51% | +0.2 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -283 | 72% | -1.5% | No Play | 0 |
@@ -90,11 +90,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Denver Broncos ML -1380 + Under 48.5: model 61.3%, needs +106 to break even (reference payout +106), edge +12.6%, Max Play
-- Denver Broncos ML -1380 + Under 48.5 + Buffalo Bills ML -480: model 52.6%, needs +148 to break even (reference payout +148), edge +12.4%, Max Play
-- Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -258: model 46.7%, needs +185 to break even (reference payout +185), edge +11.6%, Max Play
-- Denver Broncos ML -1380 + Under 48.5 + Under 47.5: model 36.0%, needs +300 to break even (reference payout +300), edge +11.0%, Max Play
-- Denver Broncos ML -1380 + Under 47.5 + Buffalo Bills ML -480: model 50.5%, needs +152 to break even (reference payout +152), edge +10.8%, Max Play
+- Denver Broncos ML -1360 + Under 48.5: model 61.3%, needs +106 to break even (reference payout +106), edge +12.7%, Max Play
+- Denver Broncos ML -1360 + Under 48.5 + Buffalo Bills ML -480: model 52.6%, needs +149 to break even (reference payout +149), edge +12.4%, Max Play
+- Denver Broncos ML -1360 + Under 48.5 + Detroit Lions ML -258: model 46.7%, needs +186 to break even (reference payout +186), edge +11.6%, Max Play
+- Denver Broncos ML -1360 + Under 48.5 + Over 38.5: model 35.2%, needs +304 to break even (reference payout +304), edge +10.4%, Max Play
+- Denver Broncos ML -1360 + Under 48.5 + Under 52.5: model 35.5%, needs +296 to break even (reference payout +296), edge +10.3%, Max Play
 
 ### NFL Best 6-point teasers
 
