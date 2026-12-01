@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T02:38:55+00:00",
+ "generated_at": "2026-12-01T03:39:09+00:00",
  "upcoming_best": [
   {
    "game": "Miami Dolphins @ Denver Broncos",
@@ -5384,7 +5384,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-01T02:38:44+00:00",
+   "generated_at": "2026-12-01T03:38:53+00:00",
    "date": "2026-11-30",
    "games": [
     {
@@ -8115,18 +8115,18 @@
        "side": "away",
        "team": "Detroit Lions",
        "line": 0.0,
-       "price": -265.0,
+       "price": -258.0,
        "price_estimated": false,
        "proj": -6.38,
        "prob": 0.7561,
-       "edge": 0.03,
+       "edge": 0.0354,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Detroit Lions ML -265",
+       "selection": "Detroit Lions ML -258",
        "game_id": "recYM5m4Um4hkDYIJ",
        "game": "Detroit Lions @ Atlanta Falcons",
        "priority": "primary",
@@ -8967,24 +8967,24 @@
          "grade_market": "total"
         },
         {
-         "game_id": "recMATdFBXdwaLhEj",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.5881,
-         "price": -106.0,
-         "pro_favorite": false,
-         "selection": "Under 47.5",
-         "game": "Jacksonville Jaguars @ Chicago Bears",
-         "line": 47.5,
-         "grade_market": "total"
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.7561,
+         "price": -258.0,
+         "pro_favorite": true,
+         "selection": "Detroit Lions ML -258",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 0.0,
+         "grade_market": "moneyline"
         }
        ],
        "n_legs": 3,
-       "prob": 0.3602,
-       "price": 300,
-       "break_even_prob": 0.2502,
-       "break_even_price": 300,
-       "edge": 0.11,
+       "prob": 0.4631,
+       "price": 185,
+       "break_even_prob": 0.3505,
+       "break_even_price": 185,
+       "edge": 0.1126,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -9018,23 +9018,23 @@
          "grade_market": "total"
         },
         {
-         "game_id": "recYM5m4Um4hkDYIJ",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.7561,
-         "price": -265.0,
-         "pro_favorite": true,
-         "selection": "Detroit Lions ML -265",
-         "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 0.0,
-         "grade_market": "moneyline"
+         "game_id": "recMATdFBXdwaLhEj",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5881,
+         "price": -106.0,
+         "pro_favorite": false,
+         "selection": "Under 47.5",
+         "game": "Jacksonville Jaguars @ Chicago Bears",
+         "line": 47.5,
+         "grade_market": "total"
         }
        ],
        "n_legs": 3,
-       "prob": 0.4631,
-       "price": 183,
-       "break_even_prob": 0.3531,
-       "break_even_price": 183,
+       "prob": 0.3602,
+       "price": 300,
+       "break_even_prob": 0.2502,
+       "break_even_price": 300,
        "edge": 0.11,
        "edge_unit": "prob",
        "tier": "Max Play",
@@ -11375,5 +11375,5 @@
    "NFL teaser_leg: n=124, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "dd01c1dcdab1a1fb9a4db40b3f35a1c26ce3942443072a7d2917352b95a6fb0b"
+ "narrative_sha256": "e20b7cd1024fd797edc3f763e779430cf809a1ae26b317b95c2e0294e2ac32bd"
 }

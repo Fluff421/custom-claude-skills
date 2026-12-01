@@ -76,7 +76,7 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +111 | 46% | -1.6% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 53% | -2.9 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -265 | 76% | +3.0% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -258 | 76% | +3.5% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +9.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 42.5 | 56% | +1.2 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -516 | 86% | +2.2% | No Play | 0 |
@@ -93,8 +93,8 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 ### NFL Best parlays
 
 - Denver Broncos ML -1380 + Under 48.5: model 61.3%, needs +106 to break even (reference payout +106), edge +12.6%, Max Play
+- Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -258: model 46.3%, needs +185 to break even (reference payout +185), edge +11.3%, Max Play
 - Denver Broncos ML -1380 + Under 48.5 + Under 47.5: model 36.0%, needs +300 to break even (reference payout +300), edge +11.0%, Max Play
-- Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -265: model 46.3%, needs +183 to break even (reference payout +183), edge +11.0%, Max Play
 - Denver Broncos ML -1380 + Under 47.5: model 58.8%, needs +108 to break even (reference payout +108), edge +10.8%, Max Play
 - Denver Broncos ML -1380 + Under 48.5 + Under 52.5: model 35.7%, needs +296 to break even (reference payout +296), edge +10.4%, Max Play
 
