@@ -31,7 +31,7 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Toledo @ Buffalo | moneyline | Buffalo ML +240 | 31% | +1.4% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 50% | +2.1 pts | No Play | 0 |
 | San Diego State @ Boise State | total | Under 57.5 | 50% | +0.3 pts | No Play | 0 |
-| San Diego State @ Boise State | moneyline | Boise State ML -750 | 87% | -1.6% | No Play | 0 |
+| San Diego State @ Boise State | moneyline | San Diego State ML +550 | 13% | -2.1% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Texas Tech @ Utah | total | Under 61.5 | 51% | +0.8 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -142 | 57% | -2.1% | No Play | 0 |
@@ -70,7 +70,7 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -343 | 80% | +2.9% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3.5 (spread) | 53% | -3.4 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | +1.9 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +159 | 40% | +1.1% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +164 | 40% | +1.9% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +2.5 (spread) | 54% | +4.9 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 56% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +111 | 46% | -1.6% | No Play | 0 |

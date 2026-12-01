@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T02:01:05+00:00",
+ "generated_at": "2026-12-01T02:38:55+00:00",
  "upcoming_best": [
   {
    "game": "Miami Dolphins @ Denver Broncos",
@@ -5384,7 +5384,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-01T02:00:49+00:00",
+   "generated_at": "2026-12-01T02:38:44+00:00",
    "date": "2026-11-30",
    "games": [
     {
@@ -7134,18 +7134,18 @@
        "side": "away",
        "team": "Jacksonville Jaguars",
        "line": 0.0,
-       "price": 159.0,
+       "price": 164.0,
        "price_estimated": false,
        "proj": 2.46,
        "prob": 0.3975,
-       "edge": 0.0114,
+       "edge": 0.0187,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML +159",
+       "selection": "Jacksonville Jaguars ML +164",
        "game_id": "recMATdFBXdwaLhEj",
        "game": "Jacksonville Jaguars @ Chicago Bears",
        "priority": "primary",
@@ -7833,25 +7833,25 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "Boise State",
+       "side": "away",
+       "team": "San Diego State",
        "line": 0.0,
-       "price": -750.0,
+       "price": 550.0,
        "price_estimated": false,
        "proj": 16.63,
-       "prob": 0.8668,
-       "edge": -0.0155,
+       "prob": 0.1332,
+       "edge": -0.0207,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Boise State ML -750",
+       "selection": "San Diego State ML +550",
        "game_id": "recUPiBFmVyqivWtB",
        "game": "San Diego State @ Boise State",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
