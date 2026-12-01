@@ -119,7 +119,7 @@ def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[s
   upd = (re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
          or re.search(r'<meta[^>]+property=["\']article:modified_time["\'][^>]+content=["\']([^"\']+)["\']', page, re.I)
          or re.search(r'<time[^>]+datetime=["\']([^"\']+)["\']', page, re.I))
-    teams: dict[str, list[dict]] = {}
+  teams: dict[str, list[dict]] = {}
     # The provider now uses team sections/player cards. Keep legacy tables below.
     # A transport checked-at time must never impersonate a source updated-at time.
     def blocks(tag: str, css: str, text: str):
