@@ -124,7 +124,7 @@ def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[s
     # A transport checked-at time must never impersonate a source updated-at time.
     def blocks(tag: str, css: str, text: str):
         classes = rf"""\bclass\s*=\s*['"](?:[^'"]*\s)?{re.escape(css)}(?:\s[^'"]*)?['"]"""
-        return re.findall(rf"<{tag}\b(?=[^>]*{classes})[^>]*>(.*?)</{tag}\s*>", text, re.S | re.I)
+        return re.findall(rf"<{tag}\b(?=[^>]*{classes})([^>]*)>(.*?)</{tag}\s*>", text, re.S | re.I)
 
     cards = blocks("section", "cfi-team", page)
     if cards:

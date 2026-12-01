@@ -63,7 +63,7 @@ STATUS_MAP = {
 
 _SIDES = re.compile(r"AWAY[^:]*:(.*?)\s\|\sHOME[^:]*:(.*)$", re.S)
 _ESPN_ENTRY = re.compile(r"^(?P<name>.+?)\s\((?P<pos>[A-Za-z]{1,4})\)\s(?P<st>[A-Za-z][A-Za-z \-]*)$")
-_AUTO_ENTRY = re.compile(r"^(?P<name>.+?)\s\((?P<pos>[A-Za-z]{1,4})\)\s(?P<st>OUT|IR|D|Q|P)\b(?P<rest>.*)$")
+_AUTO_ENTRY = re.compile(r"^(?P<name>.+?)\s(?P<pos>[A-Za-z]{1,4})\s(?P<st>OUT|IR|D|Q|P)\b(?P<rest>.*)$")
 _DATE_TAG = re.compile(r"\[(?:C|both[^\]]*?Covers\s\w+)?\s*([A-Z][a-z]{2})\s(\d{1,2})\]")
 
 
