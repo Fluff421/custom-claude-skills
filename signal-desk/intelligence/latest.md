@@ -145,15 +145,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 57% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1580 | 100% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1680 | 100% | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -306 | 79% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 46.5 | 61% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 57% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1580 + Under 46.5 | model 61.2%, needs +110 to break even, edge +13.5%, Max Play
-- NFL parlay: Denver Broncos ML -1580 + Cincinnati Bengals ML -306 + Under 46.5 | model 48.3%, needs +178 to break even, edge +12.3%, Max Play
-- NFL parlay: Denver Broncos ML -1580 + Under 46.5 + Under 54.5 | model 36.1%, needs +302 to break even, edge +11.3%, Max Play
+- NFL parlay: Denver Broncos ML -1680 + Under 46.5 | model 61.2%, needs +109 to break even, edge +13.3%, Max Play
+- NFL parlay: Denver Broncos ML -1680 + Cincinnati Bengals ML -306 + Under 46.5 | model 48.3%, needs +177 to break even, edge +12.2%, Max Play
+- NFL parlay: Denver Broncos ML -1680 + Under 46.5 + Under 54.5 | model 36.1%, needs +300 to break even, edge +11.2%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 36.5 -> 30.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 38.5 -> 32.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 42.5 -> 36.5 | model 48.6%, needs +160 to break even, edge +10.1%, Max Play
