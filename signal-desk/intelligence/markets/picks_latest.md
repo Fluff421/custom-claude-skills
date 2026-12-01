@@ -73,7 +73,7 @@ Markets not yet posted (no pick until a line is listed): Carolina Panthers @ Min
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +157 | 40% | +0.8% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +2.5 (spread) | 54% | +4.9 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 56% | +1.3 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Rams | moneyline | Kansas City Chiefs ML -127 | 54% | -1.7% | No Play | 0 |
+| Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +111 | 46% | -1.6% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 53% | -2.9 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -265 | 76% | +3.0% | Lean | 0.5 |
