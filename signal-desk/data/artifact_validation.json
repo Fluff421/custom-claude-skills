@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-01T05:39:20.170081+00:00",
-  "central_date": "2026-11-30",
+  "checked_at": "2026-12-01T06:38:49.101250+00:00",
+  "central_date": "2026-12-01",
   "ready": false,
   "policy": {
     "narrative_hours": 4,
@@ -14,41 +14,41 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.015,
+      "age_hours": 0.01,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 81.906,
+      "age_hours": 82.897,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "ops_export": {
-      "age_hours": 0.015,
+      "age_hours": 0.01,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.038,
+      "age_hours": 0.03,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
-      "last_good_age_hours": 32.859,
-      "age_hours": 2.701
+      "last_good_age_hours": 33.851,
+      "age_hours": 3.693
     },
     "espn-sync.yml": {
-      "age_hours": 2.205,
+      "age_hours": 0.196,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 3.669,
+      "age_hours": 0.521,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 3.748,
+      "age_hours": 4.739,
       "max_age_hours": 26
     }
   },
@@ -56,8 +56,8 @@
     "pricecheck: invalid source provenance (float() argument must be a string or a real number, not 'NoneType')"
   ],
   "warnings": [
-    "splash_board: 81.91h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "injury-pull.yml: latest run is not healthy, successful and LIVE; last good pull 32.86h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
+    "splash_board: 82.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "injury-pull.yml: latest run is not healthy, successful and LIVE; last good pull 33.85h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
     "injury_data"
