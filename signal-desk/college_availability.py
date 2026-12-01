@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = "https://kickoffstatus.com"
 
+
 class CoverageError(ValueError):
     def __init__(self, coverage):
         self.coverage = coverage
@@ -51,7 +52,7 @@ def text(value):
 
 
 def source_stamp(page, now):
-    match = re.search(r'Data last refreshed\s*<time\b[^>]*datetime=["\']([^"\']+)', page, re.I)
+    match = re.search(r'Data last refreshed\s*<time\b[^>]*datetime=[\'"]([^\'"]+)[\'"]', page, re.I)
     if not match:
         raise ValueError("missing published data-refresh timestamp")
     stamp = dt.datetime.fromisoformat(html.unescape(match[1]).replace("Z", "+00:00"))
@@ -67,7 +68,7 @@ def source_stamp(page, now):
 def game_report(page, path, now, key):
     stamp = source_stamp(page, now)
     events = []
-    for raw in re.findall(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', page, re.S | re.I):
+    for raw in re.findall(r'<script\b[^>]*type=[\'"]application/ld\+json[\'"][^>]*>(.*?)</script>', page, re.S | re.I):
         value = json.loads(raw)
         nodes = value if isinstance(value, list) else value.get("@graph", [value])
         events.extend(v for v in nodes if isinstance(v, dict) and v.get("@type") == "SportsEvent")
@@ -83,7 +84,7 @@ def game_report(page, path, now, key):
     pair = (key(event["awayTeam"]["name"]), key(event["homeTeam"]["name"]))
     if not all(pair) or pair[0] == pair[1]:
         raise ValueError(f"{path}: invalid team identity")
-    report_label = re.search(r'<p\b[^>]*class=["\']qa-asof["\'][^>]*>(.*?)</p>', page, re.S | re.I)
+    report_label = re.search(r'<p\b[^>]*class=[\'"]qa-asof[\'"][^>]*>(.*?)</p>', page, re.S | re.I)
     if not report_label or not re.search(r"latest official report.*?posted", text(report_label[1]), re.I):
         expected_at = expected_report_time(page, kickoff)
         if expected_at is not None:
@@ -91,13 +92,16 @@ def game_report(page, path, now, key):
         plain = re.sub(r"\s+", " ", text(re.sub(r"<(script|style)\b.*?</\1>", "", page, flags=re.S | re.I)))
         if re.search(r"\bIndependent: no official report\b", plain):
             raise PendingReport(path, (date, *pair), INDEPENDENT, True)
+        if re.search(r"posted closer to kickoff", plain, re.I):
+            when = kickoff.astimezone(PACIFIC).strftime("%a %I:%M %p PT")
+            raise PendingReport(path, (date, *pair), f"closer to kickoff ({when})", now >= kickoff)
         raise ValueError(f"{path}: official availability report not published")
     if '<div class="teams2">' not in page:
         raise ValueError(f"{path}: missing official team reports")
     official = page.split('<div class="teams2">', 1)[1]
-    official = re.split(r'<section\b[^>]*class=["\'][^"\']*\bunofficial\b', official, flags=re.I)[0]
+    official = re.split(r'<section\b[^>]*class=[\'"][^\'"]*\bunofficial\b', official, flags=re.I)[0]
     teams = {}
-    pattern = r'<h3\b[^>]*>\s*<a\b[^>]*href=["\']/teams/[^>]*>(.*?)</a>.*?</h3>(.*?)(?=<h3\b|$)'
+    pattern = r'<h3\b[^>]*>\s*<a\b[^>]*href=[\'"]/teams/[^>]*>(.*?)</a>.*?</h3>(.*?)(?=<h3\b|$)'
     for name, body in re.findall(pattern, official, re.S | re.I):
         team = key(text(name))
         if team not in pair:
@@ -110,7 +114,7 @@ def game_report(page, path, now, key):
             cells = re.findall(r"<td\b[^>]*>(.*?)</td>", tr, re.S | re.I)
             if len(cells) < 3:
                 raise ValueError(f"{path}: incomplete player row")
-            player = text(re.sub(r'<span\b[^>]*class=["\']num["\'][^>]*>.*?</span>', "", cells[0], flags=re.S))
+            player = text(re.sub(r'<span\b[^>]*class=[\'"]num[\'"][^>]*>.*?</span>', "", cells[0], flags=re.S))
             pos, status = text(cells[1]), text(cells[2]).lower()
             # Some official-table rows put the position in the player cell and
             # leave Pos blank. Use only an explicit football position prefix,
@@ -155,7 +159,7 @@ def game_report(page, path, now, key):
     if set(teams) != set(pair):
         raise ValueError(f"{path}: partial team coverage")
     return (date, *pair), teams, {"url": ROOT + path, "source_snapshot_at": stamp,
-                                "official_report_label": text(report_label[1])}
+                                  "official_report_label": text(report_label[1])}
 
 
 def load(rows, fetch, now, key):
@@ -168,11 +172,11 @@ def load(rows, fetch, now, key):
     index = fetch(ROOT + "/")
     stamp = source_stamp(index, now)
     indexed = {}
-    for path, body in re.findall(r'<a\b[^>]*href=["\'](/games/\d{4}-\d{2}-\d{2}-[a-z0-9-]+/)["\'][^>]*>(.*?)</a>', index, re.S):
-        names = re.findall(r'<span\b[^>]*class=["\']nm["\'][^>]*>(.*?)</span>', body, re.S)
+    for path, body in re.findall(r'<a\b[^>]*href=[\'"](/games/\d{4}-\d{2}-\d{2}-[a-z0-9-]+/)[\'"][^>]*>(.*?)</a>', index, re.S):
+        names = re.findall(r'<span\b[^>]*class=[\'"]nm[\'"][^>]*>(.*?)</span>', body, re.S)
         if len(names) != 2:
             continue
-        identity = (path[7:17], *(key(text(name).lstrip("@ ")) for name in names))
+        identity = (path[7:17], *(key(re.sub(r"^(?:@|vs\.?)\s+", "", text(name), flags=re.I)) for name in names))
         if identity in expected:
             if identity in indexed and indexed[identity] != path:
                 raise ValueError(f"conflicting index reports for {identity}")
@@ -219,7 +223,7 @@ def load(rows, fetch, now, key):
         observed, meta = games[identity]
         for team, entries in observed.items():
             if team in teams and teams[team] != entries:
-                raise ValueError(f"conflicting reports for {team}")
+                raise ValueError(f"conflicting team reports for {team}")
             teams[team] = entries
         metadata.append(meta)
     return teams, stamp, {"provider": "Kickoff Status", "expected_games": len(expected),
