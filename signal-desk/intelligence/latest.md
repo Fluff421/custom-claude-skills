@@ -159,10 +159,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -258 | 76% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -254 | 76% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 57% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1380 + Under 48.5 | model 61.3%, needs +106 to break even, edge +12.6%, Max Play
-- NFL parlay: Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -258 | model 46.3%, needs +185 to break even, edge +11.3%, Max Play
+- NFL parlay: Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -254 | model 46.3%, needs +187 to break even, edge +11.4%, Max Play
 - NFL parlay: Denver Broncos ML -1380 + Under 48.5 + Under 47.5 | model 36.0%, needs +300 to break even, edge +11.0%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Under 47.5 -> 53.5 + Over 35.5 -> 29.5 | model 49.3%, needs +160 to break even, edge +10.9%, Max Play
