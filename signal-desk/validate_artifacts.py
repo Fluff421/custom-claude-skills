@@ -76,11 +76,12 @@ def validate(root, now, narrative_hours=4, grade_hours=2, board_hours=168, price
     prices = read("intelligence/splash_pricecheck/latest.json", True)
     fresh("pricecheck", prices.get("generated_at"), pricecheck_hours)
     try:
-        # Regeneration does not make the underlying manual quote new.
-        quote_time = timestamp(prices.get("generated_at")) - dt.timedelta(hours=float(prices["snapshot_age_hours"]))
-        fresh("pricecheck_underlying_quotes", quote_time.isoformat(), board_hours)
         if not isinstance(prices["games"], list):
-            raise ValueError("games must be a list")
+             raise ValueError("games must be a list")
+        if prices["snapshot_age_hours"] is not None or prices["games"]:
+                    # Regeneration does not make the underlying manual quote new.
+            quote_time = timestamp(prices.get("generated_at")) - dt.timedelta(hours=float(prices["snapshot_age_hours"]))
+            fresh("pricecheck_underlying_quotes", quote_time.isoformat(), board_hours)
     except (KeyError, ValueError, TypeError) as exc:
         errors.append(f"pricecheck: invalid source provenance ({exc})")
 
