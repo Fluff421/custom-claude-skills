@@ -26,8 +26,8 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import espn_sync as es  # noqa: E402
-import college_availability as availability  # noqa: E402
+import espn_sync as es # noqa: E402
+import college_availability as availability # noqa: E402
 
 COVERS_URL = "https://www.covers.com/sport/football/ncaaf/injuries"
 DRAFTEDGE_URL = "https://draftedge.com/cfb/college-football-injury-report/"
@@ -39,10 +39,10 @@ STATUS_RANK = {"out": 0, "ir": 0, "doubtful": 1, "questionable": 2, "probable": 
 STATUS_ABBR = {"out": "OUT", "ir": "IR", "doubtful": "D", "questionable": "Q", "probable": "P"}
 OL = {"OL", "OT", "OG", "C", "T", "G", "IOL"}
 LEDGER_DEFAULT = es.LEDGER_DEFAULT
-LEDGER_ALIASES = {"olemiss": "mississippi", "ncstate": "northcarolinastate"}  # ledger name -> Covers school (normalized)
+LEDGER_ALIASES = {"olemiss": "mississippi", "ncstate": "northcarolinastate"} # ledger name -> Covers school (normalized)
 DE_ALIASES = {"miamihurricanes": "Miami (FL)", "ulmonroewarhawks": "Louisiana-Monroe", "olemissrebels": "Mississippi",
-              "ncstatewolfpack": "North Carolina State", "westvirginamountaineers": "West Virginia",
-              "westvirginiamountaineers": "West Virginia"}  # DraftEdge full name -> Covers school
+              "ncstatewolfpack": "North Carolina State", "westvirginiamountaineers": "West Virginia",
+              "westvirginiamountaineers": "West Virginia"} # DraftEdge full name -> Covers school
 WARNINGS: list[str] = []
 UNRECOGNISED: set[str] = set()
 
@@ -87,7 +87,7 @@ def parse_covers(page: str) -> dict[str, list[dict]]:
         m = re.search(r'covers-CoversMatchups-teamName">(.*?)</div>', block, re.S)
         if not m:
             continue
-        name = clean(m.group(1).split("<br>")[0])  # school only, e.g. "Mississippi State"
+        name = clean(m.group(1).split("<br")[0]) # school only, e.g. "Mississippi State"
         rows = []
         for tr in re.findall(r"<tr>\s*<td>\s*<span class='player-link'>(.*?)</tr>", block, re.S):
             cells = re.findall(r"<td[^>]*>(.*?)</td>", "<td>" + tr, re.S)
@@ -113,18 +113,18 @@ def canon_de(full: str, schools: list[str]) -> str | None:
 
 
 def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[str, list[dict]], str]:
-   # FIX(issue-6): Check explicit HTML source-update timestamp tags (<time datetime>, article:modified_time)
-  # in addition to legacy updated-time, without ever inventing a fetch timestamp.
-  # REVERT: upd = re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
-  upd = (re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
-         or re.search(r'<meta[^>]+property=["\']article:modified_time["\'][^>]+content=["\']([^"\']+)["\']', page, re.I)
-         or re.search(r'<time[^>]+datetime=["\']([^"\']+)["\']', page, re.I))
+    # FIX(issue-6): Check explicit HTML source-update timestamp tags (<time datetime>, article:modified_time)
+    # in addition to legacy updated-time, without ever inventing a fetch timestamp.
+    # REVERT: upd = re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
+    upd = (re.search(r"updated-time\">\s*([^<]+?)\s*<", page)
+           or re.search(r'<meta[^>]+property=["\']article:modified_time["\'][^>]+content=["\']([^"\']+)["\']', page, re.I)
+           or re.search(r'<time[^>]+datetime=["\']([^"\']+)["\']', page, re.I))
     teams: dict[str, list[dict]] = {}
     # The provider now uses team sections/player cards. Keep legacy tables below.
     # A transport checked-at time must never impersonate a source updated-at time.
     def blocks(tag: str, css: str, text: str):
-        classes = rf"""\bclass\s*=\s*["'](?:[^"']*\s)?{re.escape(css)}(?:\s[^"']*)?["']"""
-        return re.findall(rf"<{tag}\b((?=[^>]*{classes})[^>]*)>(.*?)</{tag}\s*>", text, re.S | re.I)
+        classes = rf"""\bclass\s*=\s*['"](?:[^'"]*\s)?{re.escape(css)}(?:\s[^'"]*)?['"]"""
+        return re.findall(rf"<{tag}\b(?=[^>]*{classes})[^>]*>(.*?)</{tag}\s*>", text, re.S | re.I)
 
     cards = blocks("section", "cfi-team", page)
     if cards:
@@ -137,7 +137,7 @@ def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[s
                     UNRECOGNISED.add(full)
                 continue
             for attrs, body in blocks("article", "cfi-player", section):
-                matched = re.search(r"""data-status\s*=\s*["']([^"']+)["']""", attrs, re.I)
+                matched = re.search(r"""data-status\s*=\s*['"]([^'"]+)['"]""", attrs, re.I)
                 status = matched.group(1).strip().lower() if matched else ""
                 values = [blocks("span", css, body) for css in ("cfi-player__name", "cfi-pos", "cfi-injury")]
                 player, pos, injury = (clean(parts[0][1]) if parts else "" for parts in values)
@@ -156,11 +156,11 @@ def parse_draftedge(page: str, schools: list[str] | None = None) -> tuple[dict[s
         name, pos, team = clean(tds[0]), clean(tds[1]), clean(tds[2])
         key = canon_de(team, schools) if schools else team
         if key is None:
-            UNRECOGNISED.add(team)  # mostly FCS teams that are not in the ledger
+            UNRECOGNISED.add(team) # mostly FCS teams that are not in the ledger
             continue
         teams.setdefault(key, []).append({"player": name, "pos": pos, "status": status_key(clean(tds[3])),
-                                           "injury": clean(tds[4]).replace("Undisclosed", "").strip(),
-                                           "date": "", "src": "D"})
+                                          "injury": clean(tds[4]).replace("Undisclosed", "").strip(),
+                                          "date": "", "src": "D"})
     return teams, (upd.group(1) if upd else "")
 
 
@@ -226,11 +226,11 @@ def merge_team(entries: list[dict]) -> list[str]:
     return out
 
 
-AVAILABILITY_LEAD_DAYS = 4  # games dated within today..today+4 (Central) need timestamped secondary coverage
+AVAILABILITY_LEAD_DAYS = 4 # games dated within today..today+4 (Central) need timestamped secondary coverage
 NOT_YET_DUE = "Secondary availability report (not yet due for this date)"
 
 
-def build_note(away: str, home: str, cov, de, cov_ok: bool, de_ok: bool, ledger_names: set[str], de_stamp: str,
+def build_note(away: str, home: str, cov: dict, de: dict, cov_ok: bool, de_ok: bool, ledger_names: set[str], de_stamp: str,
                cov_latest: str, secondary_provider="DraftEdge") -> tuple[str, list[str]]:
     miss = []
     parts = []
@@ -241,13 +241,13 @@ def build_note(away: str, home: str, cov, de, cov_ok: bool, de_ok: bool, ledger_
             if ok:
                 t = find_team(name, src, ledger_names)
                 if t is None:
-                    if src is cov:  # Covers lists every team (even with none); a miss means a naming problem
+                    if src is cov: # Covers lists every team (even with none); a miss means a naming problem
                         miss.append(f"{name} not matched in Covers")
                 else:
                     entries += src[t]
         parts.append(f"{label} {name}: " + ("; ".join(merge_team(entries)) if entries else "none listed (not a clean bill)"))
     used = [s for s, ok in (("Covers cross-check (latest entry " + cov_latest + ")", cov_ok),
-                           (secondary_provider + " (updated " + de_stamp + ")", de_ok)) if ok]
+                            (secondary_provider + " (updated " + de_stamp + ")", de_ok)) if ok]
     down = [s for s, ok in (("Covers", cov_ok), (secondary_provider, de_ok)) if not ok]
     head = "[Injuries AUTO | SECONDARY, unverified] " + " + ".join(used)
     if down:
@@ -273,7 +273,7 @@ def main() -> None:
         cov_ok = len(cov) >= MIN_COVERS_TEAMS
         if not cov_ok:
             warn(f"Covers parsed only {len(cov)} teams (< {MIN_COVERS_TEAMS}); page format may have changed.")
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc: # noqa: BLE001
         warn(f"Covers fetch/parse failed: {exc}")
     try:
         de, de_stamp = parse_draftedge(fetch(DRAFTEDGE_URL), list(cov) if cov_ok else None)
@@ -283,7 +283,7 @@ def main() -> None:
             de_error = f"DraftEdge parsed only {n} entries (< {MIN_DRAFTEDGE_ENTRIES}); treated as failed"
         elif not de_stamp:
             de_error = f"DraftEdge parsed {n} entries but source updated-at is missing; freshness unverifiable; treated as failed"
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc: # noqa: BLE001
         de_error = f"DraftEdge fetch/parse failed: {exc}"
     cov_latest = ""
     if cov_ok:
@@ -383,7 +383,7 @@ def main() -> None:
                        "secondary": de, "secondary_provider": secondary_provider,
                        "secondary_updated": de_stamp, "replacement": replacement}, fh)
     ph.finish("injury_pull", [de_error if name == "DraftEdge" else f"{name} unavailable or invalid" for name, ok, needed in
-              (("Covers", cov_ok, expected_rows), ("DraftEdge", de_ok, due_rows)) if needed and not ok],
+                              (("Covers", cov_ok, expected_rows), ("DraftEdge", de_ok, due_rows)) if needed and not ok],
               no_games=not expected_rows)
 
 

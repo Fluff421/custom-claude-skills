@@ -5,8 +5,8 @@ Primary focus (strongest calibration): spreads, totals, moneylines, parlays. Sec
 which are still priced, ranked and tracked every cycle. ALL OUTPUT IS PAPER. Nothing here writes Airtable.
 
 Pure functions (project, price, grade, combine) are unit-tested. The CLI does the I/O:
-  python markets.py run     read ledger + ESPN odds, write intelligence/markets/{lines_log.csv,picks_log.csv,picks_latest.json,picks_latest.md}
-  python markets.py grade   grade finished games in picks_log.csv (no odds calls)
+  python markets.py run    read ledger + ESPN odds, write intelligence/markets/{lines_log.csv,picks_log.csv,picks_latest.json,picks_latest.md}
+  python markets.py grade  grade finished games in picks_log.csv (no odds calls)
 
 Design notes
   * Projections are blended toward the market: expected margin = line + k * (model - line). The model has shown
@@ -43,7 +43,7 @@ PRIMARY = ("spread", "total", "moneyline", "parlay", "parlay_leg")
 SECONDARY = ("teaser", "teaser_leg", "alt_spread", "other")
 MARKETS = ("spread", "total", "moneyline", "teaser_leg", "teaser", "parlay_leg", "parlay", "other")
 
-# --- priors. Every number here is an assumption until market_learning.py has enough graded results. ---------------
+# --- priors. Every number here is an assumption until market_learning.py has enough graded results. --------------
 DEFAULTS = {
     "NFL": {"sigma_margin": 12.5, "sigma_total": 10.0, "k_margin": 0.3, "k_total": 0.3, "league_team_pts": 22.5,
             "lean_total": 1.5, "strong_total": 3.0, "max_total": 4.5,
@@ -52,14 +52,14 @@ DEFAULTS = {
               "lean_total": 2.5, "strong_total": 4.5, "max_total": 6.5,
               "total_weather_pts": 3.5, "total_qb_out_pts": 2.0, "total_injury_pts": 0.2},
 }
-SHARED = {"lean_ml": 0.03, "strong_ml": 0.06, "max_ml": 0.09,           # moneyline edge in probability points
-          "lean_combo": 0.02, "strong_combo": 0.05, "max_combo": 0.08,   # parlay / teaser edge in probability points
+SHARED = {"lean_ml": 0.03, "strong_ml": 0.06, "max_ml": 0.09,            # moneyline edge in probability points
+          "lean_combo": 0.02, "strong_combo": 0.05, "max_combo": 0.08,  # parlay / teaser edge in probability points
           "teaser_leg_min": 0.70, "team_stats_weight": 3.0,
           "units": {"Lean": 0.5, "Strong Play": 1.0, "Max Play": 1.0},  # Strong/Max stay capped at 1.0 paper unit
           "combo_units": {"Lean": 0.25, "Strong Play": 0.5, "Max Play": 0.5},
           "shrink": {"moneyline": 1.0, "total": 1.0, "teaser_leg": 1.0, "parlay_leg": 1.0}}
 TEASER_PTS = 6.0
-TEASER_PAYOUT = {2: -120, 3: 160, 4: 300}   # reference 6-point teaser prices; the contest's own table decides
+TEASER_PAYOUT = {2: -120, 3: 160, 4: 300}  # reference 6-point teaser prices; the contest's own table decides
 PARLAY_LEG_PRICE = -110
 KEY_MULT = {  # relative frequency of landing exactly on a number, vs a smooth normal
     "NFL": {3: 1.9, 7: 1.5, 6: 1.25, 10: 1.25, 14: 1.2, 4: 1.1, 1: 1.05, 17: 1.1},
@@ -71,7 +71,7 @@ RHO_MARGIN_TOTAL = 0.05
 MC_SAMPLES = 20000
 
 
-# =============================== price helpers ===============================
+# ======================= price helpers =======================
 def dec_from_american(a: float) -> float:
     return 1 + a / 100 if a > 0 else 1 + 100 / abs(a)
 
@@ -92,7 +92,7 @@ def fair_prob_from_prices(a: float, b: float) -> float:
     return pa / (pa + pb)
 
 
-# =============================== parameters ===============================
+# ======================= parameters =======================
 def load_params(league: str, model_params_fields: dict | None = None, path: str | None = None) -> dict:
     p = {**DEFAULTS.get(league, DEFAULTS["NCAAF"]), **{k: (dict(v) if isinstance(v, dict) else v) for k, v in SHARED.items()}}
     path = path or os.path.join(HERE, "intelligence", "market_params.json")
@@ -117,7 +117,7 @@ def load_params(league: str, model_params_fields: dict | None = None, path: str 
     return p
 
 
-# =============================== projections ===============================
+# ======================= projections =======================
 def model_margin(f: dict) -> float | None:
     try:
         hfa = f.get("HFA")
@@ -206,7 +206,7 @@ def tier_for(edge: float, lean: float, strong: float, mx: float) -> str:
 def qb_new_cap(tier: str, f: dict) -> str:
     """Same rule as picks.py: a new quarterback absence keeps the pick at Lean or below."""
     if tier in ("Strong Play", "Max Play") and (_detail(f).get("qb_out_new") or {}) and \
-            os.environ.get("QB_OUT_NEW_CAP", "lean").strip().lower() != "off":
+       os.environ.get("QB_OUT_NEW_CAP", "lean").strip().lower() != "off":
         return "Lean"
     return tier
 
@@ -275,7 +275,7 @@ def ml_prices(odds: dict | None, line: float | None, sigma: float) -> tuple[floa
     return american_from_prob(ph_v), american_from_prob(pa_v), True
 
 
-# =============================== single-market picks ===============================
+# ======================= single-market picks =======================
 def _units(tier: str, p: dict, combo: bool = False) -> float:
     return 0.0 if tier == "No Play" else float((p["combo_units"] if combo else p["units"])[tier])
 
@@ -283,9 +283,9 @@ def _units(tier: str, p: dict, combo: bool = False) -> float:
 def shrink_prob(prob: float, market: str, p: dict) -> float:
     s = p["shrink"].get(market, 1.0)
     # FIX(issue-2): Clamp shrunk probabilities to [0.001, 0.999] so shrink > 1.0 (e.g., NFL ML 1.3)
-# never yields >100% probabilities that inflate moneyline edges and Max Play parlays.
-# REVERT: return 0.5 + s * (prob - 0.5)
-return min(0.999, max(0.001, 0.5 + s * (prob - 0.5)))
+    # never yields >100% probabilities that inflate moneyline edges and Max Play parlays.
+    # REVERT: return 0.5 + s * (prob - 0.5)
+    return min(0.999, max(0.001, 0.5 + s * (prob - 0.5)))
 
 
 def game_sigma(f: dict, proj: dict, p: dict) -> float:
@@ -365,7 +365,7 @@ def teaser_leg(f: dict, proj: dict, kind: str, p: dict, team_side: str | None = 
             return None
         sigma = game_sigma(f, proj, p)
         options = []
-        for home in ((team_side == "home"),) if team_side else (True, False):
+        for home in ((team_side == "home",) if team_side else (True, False)):
             mean_team = M if home else -M
             base = -line if home else line     # bet-side base line from the market
             tl = base + TEASER_PTS
@@ -398,7 +398,7 @@ def _crosses(base: float, teased: float, n: int) -> bool:
     return any(lo < v <= hi for v in (-n, n))
 
 
-# =============================== combinations ===============================
+# ======================= combinations =======================
 def _rho(a: dict, b: dict) -> float:
     if a["game_id"] != b["game_id"]:
         return 0.0
@@ -479,7 +479,7 @@ def build_combos(singles: list[dict], teaser_legs: list[dict], p: dict, max_legs
             if len(set(kinds)) < n:
                 continue
             if any(ids.count(i) > 1 and sum(1 for l in legs if l["game_id"] == i and l["market"] in ("spread", "moneyline")) > 1 for i in set(ids)):
-                continue   # spread + moneyline on the same game is one bet counted twice
+                continue  # spread + moneyline on the same game is one bet counted twice
             cl = [{"game_id": l["game_id"], "market_kind": l["market"], "side": l["side"], "prob": l["prob"],
                    "price": l.get("price"), "pro_favorite": l.get("pro_favorite", False), "selection": l["selection"], "game": l["game"],
                    "line": l.get("line"), "grade_market": l["market"]} for l in legs]
@@ -498,7 +498,7 @@ def build_combos(singles: list[dict], teaser_legs: list[dict], p: dict, max_legs
     return out
 
 
-# =============================== grading ===============================
+# ======================= grading =======================
 def grade_leg(market: str, side: str, line: float, home_score: float, away_score: float, kind: str | None = None) -> str:
     """Win/Loss/Push for one leg. `line` is the bet-side line (team line, or the total)."""
     hs, as_ = float(home_score), float(away_score)
@@ -540,7 +540,7 @@ def clv_points(market: str, side: str, pick_line: float, close_line: float | Non
     return round(pick_line - close_line, 2)
 
 
-# =============================== odds I/O ===============================
+# ======================= odds I/O =======================
 CORE = "https://sports.core.api.espn.com/v2/sports/football/leagues/{lg}/events/{eid}/competitions/{eid}/odds"
 
 
@@ -571,7 +571,7 @@ def parse_odds(payload: dict) -> dict | None:
 def _open_margin(home: dict, away: dict) -> float | None:
     try:
         v = float(((home.get("open") or {}).get("pointSpread") or {}).get("american"))
-        return -v   # home spread -3.5 -> home margin line +3.5
+        return -v  # home spread -3.5 -> home margin line +3.5
     except (TypeError, ValueError):
         return None
 
@@ -652,7 +652,7 @@ def market_close(market: str, side: str, g: dict, game_lines: list[dict]):
         if cs is not None:
             return (cs if side == "home" else -cs), "ledger_close"
     rows = [r for r in game_lines if not str(r.get("in_progress", "")).strip().lower() in ("1", "true")]
-    rows = [r for r in rows if _ts(r.get("ts")) is not None and _ts(r["ts"]) <= cut]
+    rows = [r for r in rows if _ts(r.get("ts")) is not None and _ts(r.get("ts")) <= cut]
     rows.sort(key=lambda r: _ts(r["ts"]))
     for r in reversed(rows):
         if market == "total":
@@ -721,7 +721,7 @@ def upsert_pick(rows: dict, pick: dict, now: str) -> None:
     rows[pick["pick_id"]] = base
 
 
-# =============================== run / grade ===============================
+# ======================= run / grade =======================
 def _league_slug(league: str) -> str:
     return "nfl" if league == "NFL" else "college-football"
 
@@ -784,11 +784,11 @@ def game_label(f: dict) -> str:
 def splash_moneyline_quote(f, rows, now):
     """Fresh supplied quotes only, with known future kickoff. Never mutate the Ledger."""
     clock = _ts(now)
-      # FIX(issue-8): Match Splash board rows by either record_id or ledger_record_id so repository-schedule
+    # FIX(issue-8): Match Splash board rows by either record_id or ledger_record_id so repository-schedule
     # references (repo-game:...) linked to Airtable Ledger rows still supply Splash quotes.
     # REVERT: matches = [r for r in rows if r.get("record_id") == f.get("_id") and _ts(r.get("captured_at_utc"))]
     matches = [r for r in rows if (r.get("record_id") == f.get("_id") or r.get("ledger_record_id") == f.get("_id")) and _ts(r.get("captured_at_utc"))]
-  if not matches or clock is None or f.get("Home Score") is not None:
+    if not matches or clock is None or f.get("Home Score") is not None:
         return None
     row = max(matches, key=lambda r: _ts(r["captured_at_utc"]))
     captured = _ts(row["captured_at_utc"])
@@ -883,13 +883,13 @@ def run(games: list[dict], mparams: dict, today: dt.date, odds_lookup, lines_row
                                          "price": c["price"], "proj": "", "prob": c["prob"], "edge": c["edge"], "edge_unit": "prob",
                                          "tier": c["tier"], "units": c["units"], "factors": f"break-even {c['break_even_prob']:.3f}; same-game {c['same_game']}",
                                          "legs_json": json.dumps(c["legs"])}, now)
-    # combos that dropped out of the top list before kickoff are retired, not graded
-    started_ids = {g["game_id"] for g in doc_games if g["frozen"]}
-    for pid, r in picks_rows.items():
-        if r["market"] in ("parlay", "teaser") and str(r.get("frozen")) != "1" and not r.get("result"):
-            gids = set((r.get("game_ids") or "").split("+"))
-            if pid not in seen_combo_ids and not (gids & started_ids):
-                r["frozen"], r["result"] = "1", "retired"
+        # combos that dropped out of the top list before kickoff are retired, not graded
+        started_ids = {g["game_id"] for g in doc_games if g["frozen"]}
+        for pid, r in picks_rows.items():
+            if r["market"] in ("parlay", "teaser") and str(r.get("frozen")) != "1" and not r.get("result"):
+                gids = set((r.get("game_ids") or "").split("+"))
+                if pid not in seen_combo_ids and not (gids & started_ids):
+                    r["frozen"], r["result"] = "1", "retired"
     return {"generated_at": now, "date": today.isoformat(), "games": doc_games, "combos": combos_doc, "new_lines": new_lines}
 
 

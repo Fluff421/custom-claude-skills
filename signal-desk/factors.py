@@ -28,13 +28,13 @@ FACTOR_VERSION = 5
 # game, tagged "[priced: ...]" by context_sync) adds no QB points: the line set after that game has priced it.
 # New absences still count, and picks they push above Lean are capped at Lean (picks.py, markets.py).
 
-# --- prior point values: spread points lost when a typical STARTER at the position is out -------------
+# --- prior point values: spread points lost when a typical STARTER at the position is out -----------------
 # Assumptions, not measurements. League-specific. See MODEL.md "Factors".
 POS_POINTS = {
     "NFL": {"QB": 4.0, "OL": 0.8, "WR": 0.8, "TE": 0.5, "RB": 0.5, "DL": 0.8, "LB": 0.4, "DB": 0.6, "ST": 0.2},
     "NCAAF": {"QB": 3.5, "OL": 0.7, "WR": 0.6, "TE": 0.4, "RB": 0.4, "DL": 0.6, "LB": 0.3, "DB": 0.5, "ST": 0.1},
 }
-TEAM_CAP = {"NFL": 9.0, "NCAAF": 8.0}  # most a single team's injury list can move the margin
+TEAM_CAP = {"NFL": 9.0, "NCAAF": 8.0} # most a single team's injury list can move the margin
 # Probability the player misses the game, by reported status.
 STATUS_WEIGHT = {"out": 1.0, "ir": 1.0, "doubtful": 0.75, "questionable": 0.25, "dtd": 0.2, "probable": 0.05}
 # Lists include backups and depth players we cannot tell apart from starters. Non-QB listings are
@@ -43,9 +43,9 @@ STATUS_WEIGHT = {"out": 1.0, "ir": 1.0, "doubtful": 0.75, "questionable": 0.25, 
 # backup value: injury lists name backups and long-term IR quarterbacks, and they used to stack at 4 points each.
 NON_QB_STARTER_PROB = 0.6
 QB_UNVERIFIED_POINTS = {"NFL": 0.5, "NCAAF": 0.5}
-STALE_DAYS = 10          # aggregator-only entry older than this is mostly stale
+STALE_DAYS = 10 # aggregator-only entry older than this is mostly stale
 STALE_DISCOUNT = 0.3
-LOOKAHEAD_POINTS = {"NFL": 0.5, "NCAAF": 1.0}  # prior: points lost by the team flagged as looking ahead
+LOOKAHEAD_POINTS = {"NFL": 0.5, "NCAAF": 1.0} # prior: points lost by the team flagged as looking ahead
 
 POS_MAP = {
     "QB": "QB", "OL": "OL", "OT": "OL", "OG": "OL", "G": "OL", "T": "OL", "C": "OL", "IOL": "OL",
@@ -60,9 +60,10 @@ STATUS_MAP = {
     "doubtful": "doubtful", "d": "doubtful", "questionable": "questionable", "q": "questionable",
     "day-to-day": "dtd", "day to day": "dtd", "probable": "probable", "p": "probable",
 }
-_SIDES = re.compile(r"AWAY[^:|]*:(.*?)\s\|\sHOME[^:|]*:(.*)$", re.S)
+
+_SIDES = re.compile(r"AWAY[^:]*:(.*?)\s\|\sHOME[^:]*:(.*)$", re.S)
 _ESPN_ENTRY = re.compile(r"^(?P<name>.+?)\s\((?P<pos>[A-Za-z]{1,4})\)\s(?P<st>[A-Za-z][A-Za-z \-]*)$")
-_AUTO_ENTRY = re.compile(r"^(?P<name>.+?)\s(?P<pos>[A-Z]{1,4})\s(?P<st>OUT|IR|D|Q|P)\b(?P<rest>.*)$")
+_AUTO_ENTRY = re.compile(r"^(?P<name>.+?)\s\((?P<pos>[A-Za-z]{1,4})\)\s(?P<st>OUT|IR|D|Q|P)\b(?P<rest>.*)$")
 _DATE_TAG = re.compile(r"\[(?:C|both[^\]]*?Covers\s\w+)?\s*([A-Z][a-z]{2})\s(\d{1,2})\]")
 
 
@@ -85,12 +86,12 @@ def _entries(chunk: str, today: dt.date) -> list[dict]:
             continue
         weight = STATUS_WEIGHT[st]
         stale = False
-        if auto and "[C " in e and "both" not in e:  # Covers-only entry: carries its own old date
+        if auto and "[C " in e and "both" not in e: # Covers-only entry: carries its own old date
             d = re.search(r"\[C\s([A-Z][a-z]{2})\s(\d{1,2})\]", e)
             if d:
                 try:
                     when = dt.datetime.strptime(f"{d.group(1)} {d.group(2)} {today.year}", "%b %d %Y").date()
-                    if when > today:  # Dec entries read in January, etc.
+                    if when > today: # Dec entries read in January, etc.
                         when = when.replace(year=today.year - 1)
                     stale = (today - when).days > STALE_DAYS
                 except ValueError:
@@ -140,12 +141,12 @@ def compute(fields: dict, today: dt.date, now_iso: str, scale_inj: float = 1.0, 
     try:
         model = float(fields["Home FPI"]) - float(fields["Away FPI"]) + float(
             fields.get("HFA") if fields.get("HFA") is not None else (2.5 if fields.get("League") == "NCAAF" else 2.0))
-      # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None so shadow
-       # factor records (Factor Detail) are still computed and saved for ESPN-line games.
-       # REVERT: vegas = float(fields["Vegas Implied Home Margin"])
+        # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None so shadow
+        # factor records (Factor Detail) are still computed and saved for ESPN-line games.
+        # REVERT: vegas = float(fields["Vegas Implied Home Margin"])
         vg = fields.get("Vegas Implied Home Margin")
-      if vg is None and fields.get("ESPN Spread (Home)") is not None:
-          vg = -float(fields["ESPN Spread (Home)"])
+        if vg is None and fields.get("ESPN Spread (Home)") is not None:
+            vg = -float(fields["ESPN Spread (Home)"])
         vegas = float(vg)
     except (KeyError, TypeError, ValueError):
         return None
@@ -161,7 +162,7 @@ def compute(fields: dict, today: dt.date, now_iso: str, scale_inj: float = 1.0, 
             inj[side] = [e for e in inj[side] if e["pos"] != "QB"]
             if side in qb_out_new:
                 inj[side].append({"name": "QB (starter check)", "pos": "QB", "status": "out", "weight": qbf[side], "stale": False})
-        else:  # no starter check: at most one listed QB per team, valued as a backup
+        else: # no starter check: at most one listed QB per team, valued as a backup
             qbs = [e for e in inj[side] if e["pos"] == "QB"]
             if qbs:
                 keep = max(qbs, key=lambda e: e["weight"] * (STALE_DISCOUNT if e["stale"] else 1.0))
@@ -169,7 +170,7 @@ def compute(fields: dict, today: dt.date, now_iso: str, scale_inj: float = 1.0, 
     inj["parsed"] = inj["parsed"] or bool(qbf)
     h_pts, h_det = team_points(inj["home"], league)
     a_pts, a_det = team_points(inj["away"], league)
-    inj_adj = (a_pts - h_pts) * scale_inj  # away injuries help home, home injuries hurt home
+    inj_adj = (a_pts - h_pts) * scale_inj # away injuries help home, home injuries hurt home
     la = lookahead_side(fields.get("Look-Ahead Note"))
     pts = LOOKAHEAD_POINTS.get(league, 0.0)
     la_raw = (pts if la["away"] else 0.0) - (pts if la["home"] else 0.0)
@@ -188,7 +189,7 @@ def compute(fields: dict, today: dt.date, now_iso: str, scale_inj: float = 1.0, 
         "home_qb_listed": any(e["pos"] == "QB" for e in inj["home"]), "away_qb_listed": any(e["pos"] == "QB" for e in inj["away"]),
         "lookahead": la, "situ_points": pts, "situ_raw": round(situ_raw, 2), "situ_parts": {k: round(v, 2) for k, v in parts.items()}, "weather_sev": sev, "scales": sc,
         "qb_feed": qbf, "qb_priced": priced, "qb_out_new": qb_out_new, "qb_unverified": {sd: next(e["name"] for e in inj[sd] if e.get("unverified"))
-                                           for sd in ("home", "away") if any(e.get("unverified") for e in inj[sd])}, "weather": fields.get("Weather Note") or "", "scale_inj": scale_inj, "scale_situ": scale_situ, "model": round(model, 2), "vegas": vegas,
+                                              for sd in ("home", "away") if any(e.get("unverified") for e in inj[sd])}, "weather": fields.get("Weather Note") or "", "scale_inj": scale_inj, "scale_situ": scale_situ, "model": round(model, 2), "vegas": vegas,
         "note": "prior weights, unverified; see MODEL.md Factors",
     }
     return {

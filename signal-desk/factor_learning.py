@@ -3,11 +3,11 @@
 Three questions, all answered from graded games with final scores, all gated by sample minimums:
 
 1. Market blend k: is the FPI model adding information beyond the Splash line?
-       (actual_margin - vegas) = k * (model_margin - vegas) + noise
+      (actual_margin - vegas) = k * (model_margin - vegas) + noise
    k near 0 means the line already contains what the model knows; k near 1 means the model is as good
    as the market. A weak prior (k ~ 0.3 +/- 0.3) is combined with the data, then clipped to [0, 1].
 2. Factor scales: do the prior injury and situational points help? A joint regression of
-       (actual_margin - model_margin) = s_inj * inj_pts + s_situ * situ_pts + noise
+      (actual_margin - model_margin) = s_inj * inj_pts + s_situ * situ_pts + noise
    with each scale shrunk toward 1.0 (prior sd 0.5), clipped to [0, 1.5].
 3. Scorecard: base vs adjusted margin error and ATS direction on the same games.
 
@@ -36,14 +36,14 @@ def game_rows(fs: list[dict]) -> list[dict]:
     """Normalise graded ledger rows that have scores, FPI, HFA and a line."""
     out = []
     for f in fs:
-           # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None.
-            # REVERT: vg = _num(f.get("Vegas Implied Home Margin"))
+        # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None.
+        # REVERT: vg = _num(f.get("Vegas Implied Home Margin"))
         vg = _num(f.get("Vegas Implied Home Margin"))
-          if vg is None:
+        if vg is None:
             espn_sp = _num(f.get("ESPN Spread (Home)"))
-         vg = -espn_sp if espn_sp is not None else None
-          hs, as_, hf, af = (_num(f.get("Home Score")), _num(f.get("Away Score")), _num(f.get("Home FPI")),
-                     _num(f.get("Away FPI")))
+            vg = -espn_sp if espn_sp is not None else None
+        hs, as_, hf, af = (_num(f.get("Home Score")), _num(f.get("Away Score")), _num(f.get("Home FPI")),
+                           _num(f.get("Away FPI")))
         if None in (hs, as_, hf, af, vg):
             continue
         hfa = _num(f.get("HFA"))
@@ -195,7 +195,7 @@ def scorecard(rows: list[dict]) -> dict:
 def summary_text(league: str, mb: dict, fs_: dict, sc: dict, now: str) -> str:
     lines = [f"{league} factor scorecard {now} (shadow; picks unchanged)"]
     lines.append("market blend: " + (f"k={mb['k']} (raw {mb['k_raw']} +/- {mb['k_raw_se']}, n={mb['n']}); 0 = line already has what the model knows"
-                                      if mb.get("ok") else mb.get("why", "n/a")))
+                                     if mb.get("ok") else mb.get("why", "n/a")))
     if fs_.get("ok"):
         parts = [f"{k} {fs_['scale_' + k]} (sd {fs_['scale_' + k + '_sd']})" for k in ["inj"] + list(FACTOR_KEYS) if f"scale_{k}" in fs_]
         skipped = [k for k in FACTOR_KEYS if f"scale_{k}" not in fs_]
