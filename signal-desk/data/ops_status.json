@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01T20:09:32Z",
+ "generated_at_utc": "2026-12-01T20:11:25Z",
  "generated_for_central_date": "2026-12-01",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -616,7 +616,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T06:07:35Z",
-   "age_h": 14.0,
+   "age_h": 14.1,
    "status": "missed"
   },
   {
@@ -625,7 +625,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-01T05:00:34Z",
-   "age_h": 15.1,
+   "age_h": 15.2,
    "status": "missed"
   },
   {

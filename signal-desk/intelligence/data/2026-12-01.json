@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T20:10:27+00:00",
+ "generated_at": "2026-12-01T20:12:01+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Tennessee Titans",
@@ -8437,7 +8437,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-01T20:10:10+00:00",
+   "generated_at": "2026-12-01T20:11:51+00:00",
    "date": "2026-12-01",
    "games": [
     {
@@ -9329,7 +9329,7 @@
        "market": "total",
        "side": "under",
        "line": 46.5,
-       "price": -110.0,
+       "price": -114.0,
        "proj": 45.31,
        "prob": 0.5544,
        "edge": 1.19,
@@ -10979,10 +10979,10 @@
      "date": "2026-12-06",
      "frozen": false,
      "line": -5.5,
-     "total_line": 52.5,
+     "total_line": 53.5,
      "model_margin": -7.699999999999999,
      "blend_margin": -6.205,
-     "proj_total": 51.10757142857143,
+     "proj_total": 51.80757142857143,
      "factors": [
       "injuries: home -0.63, away -0.3",
       "QB: HOME QB PLAYING Michael Penix Jr. [auto espn 2026-12-01] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-01]",
@@ -11013,15 +11013,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 52.5,
+       "line": 53.5,
        "price": -108.0,
-       "proj": 51.11,
-       "prob": 0.5637,
-       "edge": 1.39,
+       "proj": 51.81,
+       "prob": 0.5773,
+       "edge": 1.69,
        "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Under 52.5",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Under 53.5",
        "game_id": "recYM5m4Um4hkDYIJ",
        "game": "Detroit Lions @ Atlanta Falcons",
        "priority": "primary",
@@ -11075,13 +11075,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 52.5,
-       "line": 58.5,
+       "base_line": 53.5,
+       "line": 59.5,
        "price": 0.0,
-       "prob": 0.7701,
+       "prob": 0.7791,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 52.5 -> 58.5",
+       "selection": "Under 53.5 -> 59.5",
        "game_id": "recYM5m4Um4hkDYIJ",
        "game": "Detroit Lions @ Atlanta Falcons",
        "priority": "secondary",
@@ -12027,24 +12027,36 @@
          "grade_market": "moneyline"
         },
         {
-         "game_id": "recvTgAkjClCxU3ov",
+         "game_id": "recMATdFBXdwaLhEj",
          "market_kind": "total",
-         "side": "over",
-         "prob": 0.5748,
-         "price": -104.0,
+         "side": "under",
+         "prob": 0.6258,
+         "price": -117.0,
          "pro_favorite": false,
-         "selection": "Over 38.5",
-         "game": "Philadelphia Eagles @ Arizona Cardinals",
-         "line": 38.5,
+         "selection": "Under 47.5",
+         "game": "Jacksonville Jaguars @ Chicago Bears",
+         "line": 47.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5773,
+         "price": -108.0,
+         "pro_favorite": false,
+         "selection": "Under 53.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 53.5,
          "grade_market": "total"
         }
        ],
-       "n_legs": 2,
-       "prob": 0.5742,
-       "price": 109,
-       "break_even_prob": 0.4796,
-       "break_even_price": 109,
-       "edge": 0.0946,
+       "n_legs": 3,
+       "prob": 0.3609,
+       "price": 280,
+       "break_even_prob": 0.2634,
+       "break_even_price": 280,
+       "edge": 0.0976,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -12052,6 +12064,63 @@
       }
      ],
      "teaser": [
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "recMATdFBXdwaLhEj",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.81,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 47.5 -> 53.5",
+         "game": "Jacksonville Jaguars @ Chicago Bears",
+         "line": 53.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 47.5
+        },
+        {
+         "game_id": "recCxEWbggtSRzwKb",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7865,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 35.5 -> 29.5",
+         "game": "Miami Dolphins @ Denver Broncos",
+         "line": 29.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 35.5
+        },
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7791,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 53.5 -> 59.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 59.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 53.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4963,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.1117,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
       {
        "market": "teaser",
        "legs": [
@@ -12127,36 +12196,36 @@
          "base_line": 47.5
         },
         {
-         "game_id": "recCxEWbggtSRzwKb",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7865,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 35.5 -> 29.5",
-         "game": "Miami Dolphins @ Denver Broncos",
-         "line": 29.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 35.5
-        },
-        {
          "game_id": "recYM5m4Um4hkDYIJ",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.7701,
+         "prob": 0.7791,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 52.5 -> 58.5",
+         "selection": "Under 53.5 -> 59.5",
          "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 58.5,
+         "line": 59.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 52.5
+         "base_line": 53.5
+        },
+        {
+         "game_id": "recvTgAkjClCxU3ov",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7775,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 38.5 -> 32.5",
+         "game": "Philadelphia Eagles @ Arizona Cardinals",
+         "line": 32.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 38.5
         }
        ],
        "n_legs": 3,
-       "prob": 0.4906,
+       "prob": 0.4907,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
@@ -12275,63 +12344,6 @@
        "break_even_prob": 0.3846,
        "break_even_price": 160,
        "edge": 0.102,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "recMATdFBXdwaLhEj",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.81,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
-         "game": "Jacksonville Jaguars @ Chicago Bears",
-         "line": 53.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 47.5
-        },
-        {
-         "game_id": "recCxEWbggtSRzwKb",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7865,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 35.5 -> 29.5",
-         "game": "Miami Dolphins @ Denver Broncos",
-         "line": 29.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 35.5
-        },
-        {
-         "game_id": "recSD2x2EHJlrmRRR",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7632,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 43.5 -> 49.5",
-         "game": "Kansas City Chiefs @ Los Angeles Rams",
-         "line": 49.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 43.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4862,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1016,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -14251,5 +14263,5 @@
    "NFL teaser_leg: n=126, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)"
   ]
  },
- "narrative_sha256": "20ccbb1c38b7d8ebdfd2966ca56af7086126ea58bdcc401a27074263e5b0115e"
+ "narrative_sha256": "8bcb72df226090debcf9a48b9300e7617c253deb00bf4a7c8fe75d697a78c758"
 }
