@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -300 | 74% | -1.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Minnesota Vikings -6.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 43.5 | 52% | +0.3 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -311 | 76% | +0.5% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -306 | 76% | +0.8% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -14.5 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 35.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1340 | 100% | +6.8% | Strong Play | 1 |
