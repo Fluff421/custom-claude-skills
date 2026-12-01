@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T01:41:13+00:00",
+ "generated_at": "2026-12-01T02:01:05+00:00",
  "upcoming_best": [
   {
    "game": "Miami Dolphins @ Denver Broncos",
@@ -87,13 +87,12 @@
    "tier": "Lean",
    "pick": "Pittsburgh Steelers +3 (spread)",
    "units": 0.5,
-   "prob": 0.5601,
-   "adj_edge": 7.1,
+   "prob": 0.561,
+   "adj_edge": 7.2,
    "why": [
     "injuries: home loses 0.63 pts, away loses 2.52 pts",
     "travel +0.3 pts to home",
-    "weather -0.1 pts to home",
-    "weather: 56F, wind 13mph, precip 44% | sev=0.25 | open-meteo"
+    "weather: 50F, Mostly cloudy | no severity"
    ]
   },
   {
@@ -170,7 +169,7 @@
     "revenge -0.3 pts to home",
     "look-ahead +0.5 pts to home",
     "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-01] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-01]",
-    "weather: 51F, Cloudy | no severity"
+    "weather: 54F, wind 7mph, precip 34% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -2279,7 +2278,7 @@
    "graded": 71,
    "graded_with_factor_record": 20,
    "brier": 0.257,
-   "last_calibrated": "2026-12-01T01:37:28.000Z",
+   "last_calibrated": "2026-12-01T01:59:03.000Z",
    "scorecard": "NFL factor scorecard 2026-12-01 (shadow; picks unchanged)\nmarket blend: k=0.305 (raw 0.322 +/- 0.535, n=71); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 20\nmargin RMSE base 11.05 vs adjusted 11.04 vs line 10.98 (n=20); ATS base 0.55 vs adjusted 0.65 (n=20)"
   },
   {
@@ -2299,7 +2298,7 @@
    "graded": 316,
    "graded_with_factor_record": 62,
    "brier": 0.2541,
-   "last_calibrated": "2026-12-01T01:37:28.000Z",
+   "last_calibrated": "2026-12-01T01:59:03.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-01 (shadow; picks unchanged)\nmarket blend: k=0.063 (raw -0.189 +/- 0.309, n=308); 0 = line already has what the model knows\nfactor scales: inj 1.02 (sd 0.499), lookahead 1.09 (sd 0.495), rest 0.99 (sd 0.499), travel 0.99 (sd 0.499), revenge 0.988 (sd 0.499), n=60; not enough non-zero games yet: weather\nmargin RMSE base 16.95 vs adjusted 16.83 vs line 16.74 (n=60); ATS base 0.5 vs adjusted 0.5 (n=60)"
   }
  ],
@@ -5385,7 +5384,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-01T01:40:52+00:00",
+   "generated_at": "2026-12-01T02:00:49+00:00",
    "date": "2026-11-30",
    "games": [
     {
@@ -5597,7 +5596,7 @@
        "prob": 0.7355,
        "edge": -0.0152,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -5881,7 +5880,7 @@
        "prob": 0.999,
        "edge": 0.0666,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
@@ -6019,7 +6018,7 @@
        "prob": 0.3175,
        "edge": 0.005,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6160,7 +6159,7 @@
        "prob": 0.7235,
        "edge": -0.0154,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6303,7 +6302,7 @@
        "prob": 0.3194,
        "edge": 0.0069,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6440,7 +6439,7 @@
        "prob": 0.6703,
        "edge": 0.0163,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6580,7 +6579,7 @@
        "prob": 0.2702,
        "edge": 0.017,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6668,7 +6667,7 @@
       "look-ahead +0.5 to home",
       "injuries: home -1.08, away -1.96",
       "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-01] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-01]",
-      "weather: 51F, Cloudy | no severity"
+      "weather: 54F, wind 7mph, precip 34% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "away QB questionable -0.4",
@@ -6721,7 +6720,7 @@
        "prob": 0.803,
        "edge": 0.0287,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6861,7 +6860,7 @@
        "prob": 0.3207,
        "edge": 0.0309,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -6999,7 +6998,7 @@
        "prob": 0.4088,
        "edge": -0.0079,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7135,18 +7134,18 @@
        "side": "away",
        "team": "Jacksonville Jaguars",
        "line": 0.0,
-       "price": 157.0,
+       "price": 159.0,
        "price_estimated": false,
        "proj": 2.46,
        "prob": 0.3975,
-       "edge": 0.0084,
+       "edge": 0.0114,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML +157",
+       "selection": "Jacksonville Jaguars ML +159",
        "game_id": "recMATdFBXdwaLhEj",
        "game": "Jacksonville Jaguars @ Chicago Bears",
        "priority": "primary",
@@ -7281,7 +7280,7 @@
        "prob": 0.5698,
        "edge": -0.017,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7422,7 +7421,7 @@
        "prob": 0.1784,
        "edge": -0.0018,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7562,7 +7561,7 @@
        "prob": 0.4579,
        "edge": -0.016,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7703,7 +7702,7 @@
        "prob": 0.3084,
        "edge": 0.0143,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7843,7 +7842,7 @@
        "prob": 0.8668,
        "edge": -0.0155,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7981,7 +7980,7 @@
        "prob": 0.5663,
        "edge": -0.0205,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8122,7 +8121,7 @@
        "prob": 0.7561,
        "edge": 0.03,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -8263,7 +8262,7 @@
        "prob": 0.8593,
        "edge": 0.0216,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8403,7 +8402,7 @@
        "prob": 0.1858,
        "edge": -0.0103,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8542,7 +8541,7 @@
        "prob": 0.3324,
        "edge": -0.0185,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8684,7 +8683,7 @@
        "prob": 0.2595,
        "edge": -0.0137,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8765,17 +8764,15 @@
      "line": -3.0,
      "total_line": 40.5,
      "model_margin": 2.0,
-     "blend_margin": -0.8345000000000002,
-     "proj_total": 40.48842857142858,
+     "blend_margin": -0.8039999999999998,
+     "proj_total": 41.23842857142858,
      "factors": [
       "travel +0.3 to home",
-      "weather -0.1 to home",
       "injuries: home -0.63, away -2.52",
       "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-01] | AWAY QB PLAYING C.J. Stroud [auto espn 2026-12-01]",
-      "weather: 56F, wind 13mph, precip 44% | sev=0.25 | open-meteo"
+      "weather: 50F, Mostly cloudy | no severity"
      ],
      "total_factor_why": [
-      "weather -0.8",
       "injuries -0.5"
      ],
      "picks": [
@@ -8786,8 +8783,8 @@
        "line": 3.0,
        "price": -118.0,
        "proj": 2.0,
-       "prob": 0.5601,
-       "edge": 7.1,
+       "prob": 0.561,
+       "edge": 7.2,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
@@ -8799,16 +8796,16 @@
       },
       {
        "market": "total",
-       "side": "under",
+       "side": "over",
        "line": 40.5,
-       "price": -111.0,
-       "proj": 40.49,
-       "prob": 0.5005,
-       "edge": 0.01,
+       "price": -108.0,
+       "proj": 41.24,
+       "prob": 0.5338,
+       "edge": 0.74,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 40.5",
+       "selection": "Over 40.5",
        "game_id": "reczLR1Jl00vxTUoE",
        "game": "Houston Texans @ Pittsburgh Steelers",
        "priority": "primary",
@@ -8821,11 +8818,11 @@
        "line": 0.0,
        "price": 128.0,
        "price_estimated": false,
-       "proj": -0.83,
-       "prob": 0.4651,
-       "edge": 0.0265,
+       "proj": -0.8,
+       "prob": 0.4663,
+       "edge": 0.0277,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8846,8 +8843,8 @@
        "base_line": 3.0,
        "line": 9.0,
        "price": 0.0,
-       "prob": 0.7527,
-       "push": 0.023,
+       "prob": 0.7534,
+       "push": 0.0229,
        "crosses": [
         7
        ],
@@ -8861,14 +8858,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "under",
+       "side": "over",
        "base_line": 40.5,
-       "line": 46.5,
+       "line": 34.5,
        "price": 0.0,
-       "prob": 0.7261,
+       "prob": 0.7498,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 40.5 -> 46.5",
+       "selection": "Over 40.5 -> 34.5",
        "game_id": "reczLR1Jl00vxTUoE",
        "game": "Houston Texans @ Pittsburgh Steelers",
        "priority": "secondary",
@@ -8880,22 +8877,22 @@
       {
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "prob": 0.4602
+       "prob": 0.4611
       },
       {
        "team": "Houston Texans",
        "line": -6.0,
-       "prob": 0.3093
+       "prob": 0.3085
       },
       {
        "team": "Pittsburgh Steelers",
        "line": 6.0,
-       "prob": 0.658
+       "prob": 0.6588
       },
       {
        "team": "Houston Texans",
        "line": 0.0,
-       "prob": 0.5113
+       "prob": 0.5104
       }
      ]
     }
@@ -11378,5 +11375,5 @@
    "NFL teaser_leg: n=124, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "a8f942fe727bca484f8b736ac11a6cebbe4bc41bdfed8f2a1beb1cf0054ccfa5"
+ "narrative_sha256": "dd01c1dcdab1a1fb9a4db40b3f35a1c26ce3942443072a7d2917352b95a6fb0b"
 }

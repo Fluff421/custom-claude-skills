@@ -13,7 +13,7 @@ Overall graded picks: 193-188 (Brier 0.2546).
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-11-30 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 50.0% |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | Lean | Tennessee Titans +5.5 (spread) | 0.5 | 53.1% | 3.6 |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | Lean | New Orleans Saints +7 (spread) | 0.5 | 52.9% | 3.4 |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +3 (spread) | 0.5 | 56.0% | 7.1 |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +3 (spread) | 0.5 | 56.1% | 7.2 |
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 54.2% | 4.9 |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | Lean | Jacksonville Jaguars +3.5 (spread) | 0.5 | 52.9% | -3.4 |
 - Miami Dolphins @ Denver Broncos: injuries: home loses 0.36 pts, away loses 1.68 pts; travel +0.5 pts to home; look-ahead -0.5 pts to home; weather: 34F, wind 4mph, precip 24% | sev=0.00 | open-meteo
@@ -21,7 +21,7 @@ Overall graded picks: 193-188 (Brier 0.2546).
 - Carolina Panthers @ Tampa Bay Buccaneers: weather: 67F, wind 5mph, precip 10% | sev=0.00 | open-meteo
 - Washington Commanders @ Tennessee Titans: injuries: home loses 0.93 pts, away loses 0.9 pts; look-ahead +0.5 pts to home; weather +0.1 pts to home; weather: 66F, wind 16mph, precip 62% | sev=0.60 | open-meteo
 - Green Bay Packers @ New Orleans Saints: injuries: home loses 2.35 pts, away loses 0.78 pts; look-ahead +0.5 pts to home; QB: HOME QB QUESTIONABLE Tyler Shough -> Spencer Rattler [auto espn 2026-12-01] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-01]; weather: indoor | sev=0.00
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.63 pts, away loses 2.52 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 56F, wind 13mph, precip 44% | sev=0.25 | open-meteo
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.63 pts, away loses 2.52 pts; travel +0.3 pts to home; weather: 50F, Mostly cloudy | no severity
 - Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 1.32 pts, away loses 1.32 pts; travel +0.5 pts to home; weather: 63F, wind 14mph, precip 41% | sev=0.25 | open-meteo
 - Jacksonville Jaguars @ Chicago Bears: injuries: home loses 2.32 pts, away loses 1.91 pts; QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-12-01] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-12-01]; weather: 46F, wind 14mph, precip 47% | sev=0.25 | open-meteo
 
@@ -123,8 +123,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k 0.305, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 71 (20 with factor records); last calibrated 2026-12-01T01:37:28.000Z
-- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-01T01:37:28.000Z
+- NFL: sigma 12.38, market k 0.305, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 71 (20 with factor records); last calibrated 2026-12-01T01:59:03.000Z
+- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-01T01:59:03.000Z
 
 ## What changes automatically, and how close each change is
 
