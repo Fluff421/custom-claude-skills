@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:38:48+00:00",
+ "generated_at": "2026-12-01T19:44:01+00:00",
  "date": "2026-12-01",
  "games": [
   {
@@ -1278,10 +1278,10 @@
    "league": "NCAAF",
    "date": "2026-12-05",
    "frozen": false,
-   "line": 7.5,
+   "line": 7.0,
    "total_line": 54.5,
    "model_margin": -0.2999999999999998,
-   "blend_margin": 6.9897,
+   "blend_margin": 6.5212,
    "proj_total": 56.637600000000006,
    "factors": [
     "revenge -0.3 to home",
@@ -1297,7 +1297,7 @@
      "side": "away",
      "team": "North Texas",
      "line": 7.5,
-     "price": -118.0,
+     "price": -105.0,
      "proj": -0.2999999999999998,
      "prob": 0.5136,
      "edge": -8.1,
@@ -1356,13 +1356,13 @@
      "kind": "spread",
      "side": "away",
      "team": "North Texas",
-     "base_line": 7.5,
-     "line": 13.5,
+     "base_line": 7.0,
+     "line": 13.0,
      "price": 0.0,
-     "prob": 0.6247,
-     "push": 0,
+     "prob": 0.6162,
+     "push": 0.0231,
      "crosses": [],
-     "selection": "North Texas +7.5 -> +13.5",
+     "selection": "North Texas +7 -> +13",
      "game_id": "recM4uPRkpro0YY5p",
      "game": "North Texas @ UTSA",
      "priority": "secondary",
@@ -1390,23 +1390,23 @@
    "alt_spreads": [
     {
      "team": "UTSA",
-     "line": -10.5,
-     "prob": 0.3938
+     "line": -10.0,
+     "prob": 0.382
     },
     {
      "team": "North Texas",
-     "line": 4.5,
-     "prob": 0.441
+     "line": 4.0,
+     "prob": 0.4281
     },
     {
      "team": "UTSA",
-     "line": -4.5,
-     "prob": 0.559
+     "line": -4.0,
+     "prob": 0.5469
     },
     {
      "team": "North Texas",
-     "line": 10.5,
-     "prob": 0.6062
+     "line": 10.0,
+     "prob": 0.5895
     }
    ]
   },

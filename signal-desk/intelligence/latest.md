@@ -271,16 +271,93 @@ Each pick is graded against the line you locked, not the early-week import. A ga
 | 2026-11-13 23:00Z | Florida State @ Pittsburgh | parlay/spread | Pittsburgh -3.5 | -3.5 | 0.0 | home No Play | Loss | Loss |
 | 2026-11-13 23:00Z | Illinois @ UCLA | parlay/spread | Illinois 10.5 | 10.5 | 0.0 | away No Play | Win | Win |
 | 2026-11-13 23:00Z | Houston @ Colorado | parlay/spread | Houston -9.5 | -10.5 | 1.0 | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Las Vegas Raiders @ Cleveland Browns | parlay/total | Las Vegas Raiders / Cleveland Browns 39.5 | 37.5 | -2.0 | over No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Las Vegas Raiders @ Cleveland Browns | parlay/spread | Cleveland Browns -5.5 |  |  | home No Play | Loss | Loss |
+| 2026-12-01 19:41Z | New England Patriots @ Los Angeles Chargers | teaser/teaser_leg | New England Patriots / Los Angeles Chargers 41.5 | 36.5 |  |  | Loss | pending |
+| 2026-12-01 19:41Z | Washington Commanders @ Arizona Cardinals | teaser/teaser_leg | Washington Commanders / Arizona Cardinals 35.5 | 42.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Seattle Seahawks @ San Francisco 49ers | teaser/teaser_leg | Seattle Seahawks / San Francisco 49ers 36.5 | 40.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Washington Commanders @ Arizona Cardinals | parlay/spread | Washington Commanders -7.0 |  |  | home Lean | Win | Loss |
+| 2026-12-01 19:41Z | Seattle Seahawks @ San Francisco 49ers | parlay/spread | San Francisco 49ers 1.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | New England Patriots @ Los Angeles Chargers | parlay/spread | New England Patriots -3.0 |  |  | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | Tennessee Titans @ Jacksonville Jaguars | parlay/total | Tennessee Titans / Jacksonville Jaguars 48.5 | 47.5 | -1.0 | under No Play | Win | Loss |
+| 2026-12-01 19:41Z | New Orleans Saints @ Cincinnati Bengals | parlay/total | New Orleans Saints / Cincinnati Bengals 48.5 | 48.5 | 0.0 | under No Play | Loss | Win |
+| 2026-12-01 19:41Z | Baltimore Ravens @ Houston Texans | parlay/total | Baltimore Ravens / Houston Texans 47.5 | 47.5 | 0.0 | over No Play | Loss | Win |
+| 2026-12-01 19:41Z | Tennessee Titans @ Jacksonville Jaguars | parlay/spread | Jacksonville Jaguars -14.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | New York Jets @ Miami Dolphins | parlay/spread | New York Jets -5.5 |  |  | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | New Orleans Saints @ Cincinnati Bengals | parlay/spread | Cincinnati Bengals -9.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | Baltimore Ravens @ Houston Texans | teaser/teaser_leg | Houston Texans -0.5 |  |  |  | Win | pending |
+| 2026-12-01 19:41Z | New York Giants @ Indianapolis Colts | teaser/teaser_leg | New York Giants 0.5 |  |  |  | Win | pending |
+| 2026-12-01 19:41Z | Atlanta Falcons @ Minnesota Vikings | teaser/teaser_leg | Minnesota Vikings -1.0 |  |  |  | Win | pending |
+| 2026-12-01 19:41Z | Washington @ Oregon | parlay/spread | Washington 14.5 |  |  | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | Arizona State @ Arizona | parlay/spread | Arizona -8.5 |  |  | home No Play | Win | Win |
+| 2026-12-01 19:41Z | Auburn @ Alabama | parlay/spread | Alabama -14.5 |  |  | home No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Baylor @ Houston | parlay/spread | Baylor 3.5 |  |  | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Cincinnati @ BYU | parlay/spread | BYU -16.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | Michigan State @ Rutgers | parlay/spread | Michigan State -2.5 |  |  | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Georgia Tech @ Georgia | parlay/spread | Georgia Tech 35.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Oklahoma @ Missouri | parlay/spread | Missouri -1.5 |  |  | away No Play | Loss | Win |
+| 2026-12-01 19:41Z | UTEP @ Northern Illinois | parlay/spread | UTEP 4.5 |  |  | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | UMass @ Bowling Green | parlay/spread | UMass 3.5 | 3.5 | 0.0 |  | pending | pending |
+| 2026-12-01 19:41Z | Jacksonville State @ Delaware | parlay/spread | Jacksonville State 2.5 |  |  | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Tulane @ South Florida | parlay/spread | Tulane 6.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | USC @ UCLA | parlay/spread | USC -5.5 |  |  | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | Duke @ Wake Forest | parlay/spread | Wake Forest -14.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | SMU @ Stanford | parlay/spread | SMU -7.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Minnesota @ Wisconsin | parlay/spread | Minnesota 7.5 |  |  | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Texas @ Texas A&M | parlay/spread | Texas -11.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | West Virginia @ Utah | parlay/spread | West Virginia 24.5 |  |  | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Kansas City Chiefs @ Buffalo Bills | parlay/total | Kansas City Chiefs / Buffalo Bills 46.5 | 45.5 | -1.0 | under Lean | Loss | Win |
+| 2026-12-01 19:41Z | Kansas City Chiefs @ Buffalo Bills | parlay/spread | Buffalo Bills -2.5 |  |  | home No Play | Win | Win |
+| 2026-12-01 19:41Z | TCU @ Texas Tech | parlay/total | TCU / Texas Tech 47.5 | 46.5 | -1.0 | over No Play | Win | Win |
+| 2026-12-01 19:41Z | TCU @ Texas Tech | parlay/spread | Texas Tech -14.5 |  |  | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | Philadelphia Eagles @ Dallas Cowboys | parlay/spread | Dallas Cowboys -8.5 |  |  | home No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Philadelphia Eagles @ Dallas Cowboys | parlay/total | Philadelphia Eagles / Dallas Cowboys 47.5 | 49.5 | 2.0 | over No Play | Win | Win |
+| 2026-12-01 19:41Z | Pittsburgh Steelers @ Cincinnati Bengals | parlay/total | Pittsburgh Steelers / Cincinnati Bengals 49.5 | 48.5 | -1.0 | under No Play | Win | Loss |
+| 2026-12-01 19:41Z | Pittsburgh Steelers @ Cincinnati Bengals | parlay/spread | Cincinnati Bengals -3.5 | -3.5 | 0.0 | home No Play | Win | Win |
+| 2026-12-01 19:41Z | Seattle Seahawks @ Las Vegas Raiders | parlay/total | Seattle Seahawks / Las Vegas Raiders 40.5 | 43.5 | 3.0 | over Lean | Loss | Loss |
+| 2026-12-01 19:41Z | Seattle Seahawks @ Las Vegas Raiders | parlay/spread | Las Vegas Raiders 6.5 | 3.5 | 3.0 | home No Play | Loss | Loss |
+| 2026-12-01 19:41Z | San Francisco 49ers @ Dallas Cowboys | parlay/spread | San Francisco 49ers -4.5 | -4.5 | 0.0 | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | Kansas City Chiefs @ Atlanta Falcons | parlay/total | Kansas City Chiefs / Atlanta Falcons 47.5 | 45.5 | 2.0 | under No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Jacksonville Jaguars @ Tennessee Titans | parlay/total | Jacksonville Jaguars / Tennessee Titans 46.5 | 46.5 | 0.0 | under No Play | Win | Loss |
+| 2026-12-01 19:41Z | Miami Dolphins @ Indianapolis Colts | parlay/total | Miami Dolphins / Indianapolis Colts 37.5 | 40.5 | 3.0 | over Lean | Win | Win |
+| 2026-12-01 19:41Z | Los Angeles Rams @ Arizona Cardinals | parlay/total | Los Angeles Rams / Arizona Cardinals 38.5 | 40.5 | 2.0 | over Lean | Win | Win |
+| 2026-12-01 19:41Z | Carolina Panthers @ New Orleans Saints | parlay/total | Carolina Panthers / New Orleans Saints 48.5 | 47.5 | -1.0 | over No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Carolina Panthers @ New Orleans Saints | parlay/spread | New Orleans Saints -1.5 | -1.5 | 0.0 | away No Play | Loss | Win |
+| 2026-12-01 19:41Z | Minnesota Vikings @ Green Bay Packers | teaser/teaser_leg | Green Bay Packers 3.5 | -4.5 |  |  | Loss | pending |
+| 2026-12-01 19:41Z | Miami Dolphins @ Indianapolis Colts | teaser/teaser_leg | Miami Dolphins 9.5 | 2.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Houston Texans @ Cleveland Browns | teaser/teaser_leg | Cleveland Browns 10.5 | 4.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Buffalo Bills @ New York Jets | teaser/teaser_leg | Buffalo Bills -1.5 | -7.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Los Angeles Rams @ Arizona Cardinals | teaser/teaser_leg | Los Angeles Rams -3.5 | -9.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Jacksonville Jaguars @ Tennessee Titans | teaser/teaser_leg | Jacksonville Jaguars -4.5 | -10.5 |  |  | Win | pending |
+| 2026-12-01 19:41Z | Ole Miss @ Oklahoma | parlay/spread | Ole Miss 2.5 | -1.5 | 4.0 | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Kansas City Chiefs @ Atlanta Falcons | parlay/spread | Kansas City Chiefs -3.5 | -3.5 | 0.0 | away No Play | Win | Win |
+| 2026-12-01 19:41Z | San Francisco 49ers @ Dallas Cowboys | parlay/spread | San Francisco 49ers -4.5 | -4.5 | 0.0 | home No Play | Win | Loss |
+| 2026-12-01 19:41Z | South Carolina @ Arkansas | parlay/spread | South Carolina -7.5 | -7.5 | 0.0 | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Texas @ LSU | parlay/spread | Texas 4.5 | 3.5 | 1.0 | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Texas Tech @ Oklahoma State | parlay/spread | Oklahoma State -3.5 | -3.5 | 0.0 | away No Play | Loss | Win |
+| 2026-12-01 19:41Z | Minnesota @ Penn State | parlay/spread | Minnesota 10.5 | 8.5 | 2.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Baylor @ BYU | parlay/spread | Baylor 7.5 | 7.5 | 0.0 | away No Play | Loss | Loss |
+| 2026-12-01 19:41Z | Utah @ Arizona | parlay/spread | Arizona 1.5 | 2.5 | -1.0 | away No Play | Win | Loss |
+| 2026-12-01 19:41Z | California @ Virginia | parlay/spread | California 11.5 | 10.5 | 1.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Michigan @ Oregon | parlay/spread | Michigan 10.5 | 11.5 | -1.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Missouri @ Georgia | parlay/spread | Missouri 15.5 | 15.5 | 0.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Kansas @ West Virginia | parlay/spread | West Virginia -2.5 | -2.5 | 0.0 | away No Play | Loss | Win |
+| 2026-12-01 19:41Z | USC @ Indiana | parlay/spread | USC 9.5 | 7.5 | 2.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Boston College @ Notre Dame | parlay/spread | Boston College 29.5 | 28.5 | 1.0 | home No Play | Loss | Win |
+| 2026-12-01 19:41Z | Florida @ Kentucky | parlay/spread | Florida 3.5 | 3.5 | 0.0 | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Alabama @ Vanderbilt | parlay/spread | Alabama -14.5 | -15.5 | 1.0 | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Tennessee @ Texas A&M | parlay/spread | Tennessee -1.5 | -2.5 | 1.0 | away No Play | Win | Win |
+| 2026-12-01 19:41Z | Georgia Tech @ Clemson | parlay/spread | Georgia Tech 14.5 | 13.5 | 1.0 | away No Play | Win | Win |
 
-Your teasers and parlays: parlay 2026-11-05 02:53Z -> Loss (model 0.081 vs break-even 0.0753); parlay 2026-11-08 17:36Z -> Loss (model 0.0756 vs break-even 0.0753); teaser 2026-11-08 17:36Z -> Loss (model 0.3155 vs break-even 0.3846); teaser 2026-11-08 17:36Z -> Win (model 0.3197 vs break-even 0.3846); parlay 2026-11-08 17:36Z -> Loss (model 0.1528 vs break-even 0.1437); parlay 2026-11-09 00:07Z -> Loss (model 0.1008 vs break-even 0.1437); teaser 2026-11-09 00:07Z -> Win (model 0.2928 vs break-even 0.3846); parlay 2026-11-09 00:07Z -> Loss (model 0.3918 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.2634 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.1288 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.1396 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.1361 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.2613 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Win (model 0.2539 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.0646 vs break-even 0.0753); parlay 2026-11-09 01:23Z -> Win (model 0.2415 vs break-even 0.2744); parlay 2026-11-13 23:00Z -> Loss (model 0.132 vs break-even 0.125)
+Your teasers and parlays: parlay 2026-11-05 02:53Z -> Loss (model 0.081 vs break-even 0.0753); parlay 2026-11-08 17:36Z -> Loss (model 0.0756 vs break-even 0.0753); teaser 2026-11-08 17:36Z -> Loss (model 0.3155 vs break-even 0.3846); teaser 2026-11-08 17:36Z -> Win (model 0.3197 vs break-even 0.3846); parlay 2026-11-08 17:36Z -> Loss (model 0.1528 vs break-even 0.1437); parlay 2026-11-09 00:07Z -> Loss (model 0.1008 vs break-even 0.1437); teaser 2026-11-09 00:07Z -> Win (model 0.2928 vs break-even 0.3846); parlay 2026-11-09 00:07Z -> Loss (model 0.3918 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.2634 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.1288 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.1396 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.1361 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> Loss (model 0.2613 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Win (model 0.2539 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> Loss (model 0.0646 vs break-even 0.0753); parlay 2026-11-09 01:23Z -> Win (model 0.2415 vs break-even 0.2744); parlay 2026-11-13 23:00Z -> Loss (model 0.132 vs break-even 0.125); parlay 2026-12-01 19:41Z -> Loss (model 0.2621 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> Loss (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Win (model 0.1486 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1171 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Win (model 0.1289 vs break-even 0.1437); teaser 2026-12-01 19:41Z -> Win (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Loss (model 0.0637 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.0639 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Loss (model 0.1311 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1292 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.2019 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Win (model 0.2459 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Loss (model 0.2492 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Win (model 0.2221 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Loss (model 0.1535 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0894 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.2479 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> Loss (model n/a vs break-even n/a); teaser 2026-12-01 19:41Z -> Win (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Loss (model 0.1398 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1284 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1277 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0635 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.1273 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Win (model 0.1287 vs break-even 0.1437)
 
 By market:
 
 | Market | Graded | You W-L | Model W-L at your line | Went against model |
 |---|---|---|---|---|
-| spread | 54 | 33-21 | 28-26 | 23 |
-| total | 10 | 4-6 | 5-5 | 5 |
-| teaser_leg | 9 | 8-1 | 0-0 | 0 |
+| spread | 104 | 60-44 | 53-51 | 49 |
+| total | 24 | 11-13 | 12-12 | 11 |
+| teaser_leg | 21 | 18-3 | 0-0 | 0 |
 
 Timing (when in the week you locked), small samples are noise until about 30 graded:
 
