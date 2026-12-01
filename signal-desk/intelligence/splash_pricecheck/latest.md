@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-01 20:39Z
+# Pick-time check at the newest Splash lines, 2026-12-01 21:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -12,7 +12,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 53.4% | 1.24 |  |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 53.5% | 1.3 |  |
 | Indiana @ UCLA | 2026-12-05 | total | Over 38.5 | Lean | 53.3% | 2.74 |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | spread | New Orleans Saints +6.5 | Lean | 53.5% | 1.3 |  |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.61 |  |

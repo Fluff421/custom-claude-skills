@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-01T20:38:09Z",
+ "generated_at_utc": "2026-12-01T21:38:22Z",
  "generated_for_central_date": "2026-12-01",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -80,6 +80,18 @@
    "file": "espn-sync.yml",
    "runs": [
     {
+     "run_id": 46748962441,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46748962441",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-01T21:27:02Z",
+     "conclusion": "success",
+     "health": "unknown",
+     "reasons": [
+      "log not readable; conclusion=success is not proof of health"
+     ],
+     "log_read_error": "IncompleteRead(12086 bytes read)"
+    },
+    {
      "run_id": 46714865082,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46714865082",
      "event": "workflow_dispatch",
@@ -132,29 +144,11 @@
       "rows_changed": 14,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46616558273,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46616558273",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-01T09:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 24,
-      "rows_changed": 14,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "unknown"
   },
   {
    "workflow": "Pick Engine",
@@ -261,6 +255,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 46750827132,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46750827132",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-01T21:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 30,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46739701537,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46739701537",
      "event": "workflow_dispatch",
@@ -297,22 +307,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46716833548",
      "event": "workflow_dispatch",
      "created_at": "2026-12-01T18:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 30,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46705230283,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46705230283",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-01T17:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -605,7 +599,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T05:57:44Z",
-   "age_h": 14.7,
+   "age_h": 15.7,
    "status": "missed"
   },
   {
@@ -614,7 +608,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-01T06:07:35Z",
-   "age_h": 14.5,
+   "age_h": 15.5,
    "status": "missed"
   },
   {
@@ -623,7 +617,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-01T05:00:34Z",
-   "age_h": 15.6,
+   "age_h": 16.6,
    "status": "missed"
   },
   {
@@ -632,7 +626,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T01:54:28Z",
-   "age_h": 18.7,
+   "age_h": 19.7,
    "status": "ok"
   },
   {
@@ -641,7 +635,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-01T04:15:46Z",
-   "age_h": 16.4,
+   "age_h": 17.4,
    "status": "ok"
   },
   {
@@ -651,7 +645,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-01T02:54:29Z",
-   "age_h": 17.7,
+   "age_h": 18.7,
    "status": "ok"
   },
   {
@@ -661,7 +655,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-01T02:57:16Z",
-   "age_h": 17.7,
+   "age_h": 18.7,
    "status": "ok"
   }
  ],
