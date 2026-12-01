@@ -784,10 +784,10 @@ def game_label(f: dict) -> str:
 def splash_moneyline_quote(f, rows, now):
     """Fresh supplied quotes only, with known future kickoff. Never mutate the Ledger."""
     clock = _ts(now)
-  # FIX(issue-8): Match Splash board rows by either record_id or ledger_record_id so repository-schedule
-# references (repo-game:...) linked to Airtable Ledger rows still supply Splash quotes.
-# REVERT: matches = [r for r in rows if r.get("record_id") == f.get("_id") and _ts(r.get("captured_at_utc"))]
-matches = [r for r in rows if (r.get("record_id") == f.get("_id") or r.get("ledger_record_id") == f.get("_id")) and _ts(r.get("captured_at_utc"))]
+      # FIX(issue-8): Match Splash board rows by either record_id or ledger_record_id so repository-schedule
+    # references (repo-game:...) linked to Airtable Ledger rows still supply Splash quotes.
+    # REVERT: matches = [r for r in rows if r.get("record_id") == f.get("_id") and _ts(r.get("captured_at_utc"))]
+    matches = [r for r in rows if (r.get("record_id") == f.get("_id") or r.get("ledger_record_id") == f.get("_id")) and _ts(r.get("captured_at_utc"))]
   if not matches or clock is None or f.get("Home Score") is not None:
         return None
     row = max(matches, key=lambda r: _ts(r["captured_at_utc"]))
