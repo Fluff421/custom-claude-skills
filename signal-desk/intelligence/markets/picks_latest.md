@@ -2,8 +2,6 @@
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
-Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ Tampa Bay Buccaneers (2026-12-06)
-
 ## NCAAF
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
@@ -49,7 +47,7 @@ Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ 
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +3.3 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.4 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -252 (price estimated from the line) | 80% | +8.0% | No Play | 0 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -372 | 81% | +2.0% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.2 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 56% | +1.3 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -301 | 74% | -1.5% | No Play | 0 |
@@ -66,8 +64,8 @@ Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ 
 | Washington Commanders @ Tennessee Titans | total | Under 48.5 | 61% | +2.5 pts | Lean | 0.5 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +220 | 32% | +0.7% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.3 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 51% | +0.2 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -343 | 80% | +2.9% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -342 | 80% | +2.9% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3.5 (spread) | 53% | -3.4 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 47.5 | 59% | +1.9 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +164 | 40% | +1.9% | No Play | 0 |
@@ -76,7 +74,7 @@ Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ 
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +111 | 46% | -1.6% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 53% | -2.9 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 52.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -254 | 76% | +3.9% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -258 | 76% | +3.5% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +9.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 42.5 | 56% | +1.2 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -516 | 86% | +2.2% | No Play | 0 |
@@ -85,7 +83,7 @@ Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ 
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +185 | 33% | -1.8% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +7 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +266 | 26% | -1.4% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +267 | 26% | -1.3% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 56% | +7.2 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +128 | 47% | +2.8% | No Play | 0 |
@@ -93,7 +91,7 @@ Markets not yet posted (no pick until a line is listed): Los Angeles Chargers @ 
 ### NFL Best parlays
 
 - Denver Broncos ML -1380 + Under 48.5: model 61.3%, needs +106 to break even (reference payout +106), edge +12.6%, Max Play
-- Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -254: model 46.3%, needs +187 to break even (reference payout +187), edge +11.4%, Max Play
+- Denver Broncos ML -1380 + Under 48.5 + Detroit Lions ML -258: model 46.3%, needs +185 to break even (reference payout +185), edge +11.3%, Max Play
 - Denver Broncos ML -1380 + Under 48.5 + Under 47.5: model 36.0%, needs +300 to break even (reference payout +300), edge +11.0%, Max Play
 - Denver Broncos ML -1380 + Under 47.5: model 58.8%, needs +108 to break even (reference payout +108), edge +10.8%, Max Play
 - Denver Broncos ML -1380 + Under 48.5 + Under 52.5: model 35.7%, needs +296 to break even (reference payout +296), edge +10.4%, Max Play
