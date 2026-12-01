@@ -36,8 +36,8 @@ def game_rows(fs: list[dict]) -> list[dict]:
     """Normalise graded ledger rows that have scores, FPI, HFA and a line."""
     out = []
     for f in fs:
- # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None.
-  # REVERT: vg = _num(f.get("Vegas Implied Home Margin"))
+   # FIX(issue-5): Fall back to -ESPN Spread (Home) when Vegas Implied Home Margin is None.
+    # REVERT: vg = _num(f.get("Vegas Implied Home Margin"))
   vg = _num(f.get("Vegas Implied Home Margin"))
   if vg is None:
         espn_sp = _num(f.get("ESPN Spread (Home)"))
