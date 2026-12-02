@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T02:38:59.331845+00:00",
- "snapshot_age_hours": 8.4,
+ "generated_at": "2026-12-02T03:39:04.941549+00:00",
+ "snapshot_age_hours": 9.5,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -27,7 +27,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Rams +8.5 (teased)",
-     "prob": 0.7422
+     "prob": 0.7436
     }
    },
    "total": {
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "Los Angeles Rams ML +114",
     "tier": "No Play",
-    "prob": 0.4624,
-    "edge": -0.0049,
+    "prob": 0.4643,
+    "edge": -0.003,
     "model_ml_side": "home"
    }
   },
@@ -700,14 +700,14 @@
     "pick": "Under 43.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5234,
-    "edge": 0.51,
-    "proj": 42.99,
+    "prob": 0.5135,
+    "edge": 0.29,
+    "proj": 43.21,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7425
+     "prob": 0.7355
     }
    },
    "moneyline": {
@@ -993,28 +993,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos -9.5 (teased)",
-     "prob": 0.6715
+     "prob": 0.6666
     }
    },
    "total": {
     "pick": "Over 36.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.575,
-    "edge": 1.64,
-    "proj": 38.14,
+    "prob": 0.5787,
+    "edge": 1.72,
+    "proj": 38.22,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 30.5 (teased)",
-     "prob": 0.7777
+     "prob": 0.7801
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +900",
     "tier": "No Play",
-    "prob": 0.0895,
-    "edge": -0.0105,
+    "prob": 0.0918,
+    "edge": -0.0082,
     "model_ml_side": "home"
    }
   },
@@ -1036,8 +1036,8 @@
     "pick": "Arizona Cardinals +4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5227,
-    "edge": 0.7,
+    "prob": 0.5236,
+    "edge": 0.73,
     "proj": -2.3999999999999995,
     "import_side": "",
     "import_tier": "",
@@ -1163,8 +1163,8 @@
    "moneyline": {
     "pick": "Tennessee Titans ML +240",
     "tier": "No Play",
-    "prob": 0.3654,
-    "edge": 0.0713,
+    "prob": 0.3867,
+    "edge": 0.0926,
     "model_ml_side": "away"
    }
   },

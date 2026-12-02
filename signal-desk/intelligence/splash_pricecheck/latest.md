@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-02 02:38Z
+# Pick-time check at the newest Splash lines, 2026-12-02 03:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -17,7 +17,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | spread | New Orleans Saints +6.5 | Lean | 53.5% | 1.3 |  |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.61 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 62.6% | 2.78 |  |
-| Miami Dolphins @ Denver Broncos | 2026-12-06 | total | Over 36.5 | Lean | 57.5% | 1.64 |  |
+| Miami Dolphins @ Denver Broncos | 2026-12-06 | total | Over 36.5 | Lean | 57.9% | 1.72 |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.5% | 1.64 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | spread | Tennessee Titans +5.5 | Lean | 53.1% | 1.13 |  |
 
@@ -26,7 +26,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Game | Teased leg | Model win prob |
 |---|---|---|
 | Jacksonville Jaguars @ Chicago Bears | Under 53.5 (teased) | 81.0% |
-| Miami Dolphins @ Denver Broncos | Over 30.5 (teased) | 77.8% |
+| Miami Dolphins @ Denver Broncos | Over 30.5 (teased) | 78.0% |
 | Philadelphia Eagles @ Arizona Cardinals | Over 32.5 (teased) | 77.8% |
 | Washington Commanders @ Tennessee Titans | Under 53.5 (teased) | 77.3% |
 | Detroit Lions @ Atlanta Falcons | Under 58.5 (teased) | 77.0% |
