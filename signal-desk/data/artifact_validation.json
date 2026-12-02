@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T18:07:28.764651+00:00",
+  "checked_at": "2026-12-02T18:15:21.150884+00:00",
   "central_date": "2026-12-02",
   "ready": false,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.018,
+      "age_hours": 0.025,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 23.925,
+      "age_hours": 24.056,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,42 +26,42 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 23.901,
+      "age_hours": 24.101,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.018,
+      "age_hours": 0.026,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 2.507,
+      "age_hours": 2.638,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 2.574,
-      "age_hours": 2.574
+      "last_good_age_hours": 2.705,
+      "age_hours": 2.705
     },
     "espn-sync.yml": {
-      "age_hours": 2.674,
+      "age_hours": 2.805,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 2.566,
+      "age_hours": 2.697,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.907,
+      "age_hours": 6.039,
       "max_age_hours": 26
     }
   },
   "errors": [
-    "close_grade: age 2.51h outside [0, 2)h (5m clock tolerance)"
+    "close_grade: age 2.64h outside [0, 2)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 23.92h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 23.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 24.06h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 24.10h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
