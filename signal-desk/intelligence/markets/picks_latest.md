@@ -11,7 +11,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | North Dakota State @ New Mexico | moneyline | North Dakota State ML +230 | 32% | +1.5% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +9.5 (spread) | 51% | -4.9 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 44.5 | 53% | +2.1 pts | No Play | 0 |
-| Texas @ Georgia | moneyline | Texas ML +275 | 27% | +0.4% | No Play | 0 |
+| Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.5% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +7 (spread) | 51% | -7.6 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 54.5 | 53% | +2.1 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +225 | 33% | +2.4% | No Play | 0 |
@@ -25,7 +25,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +500 | 21% | +3.9% | Lean | 0.5 |
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
-| Toledo @ Buffalo | total | Over 48.5 | 51% | +0.8 pts | No Play | 0 |
+| Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +235 | 31% | +1.0% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 51% | +4.7 pts | No Play | 0 |
 | San Diego State @ Boise State | total | Under 57.5 | 51% | +1.0 pts | No Play | 0 |
@@ -56,13 +56,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -269 | 76% | +2.6% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 56% | +1.3 pts | No Play | 0 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | +6.1% | Strong Play | 1 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1580 | 100% | +5.9% | Lean | 0.5 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6.5 (spread) | 52% | +2.5 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Over 45.5 | 52% | +0.4 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -287 | 73% | -0.7% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +4.5 (spread) | 53% | +3.0 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +185 | 35% | -0.2% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +187 | 35% | +0.1% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -6.5 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 55% | +1.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -296 | 78% | +3.7% | Lean | 0.5 |
@@ -90,11 +90,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Denver Broncos ML -1520 + Under 54.5: model 59.0%, needs +104 to break even (reference payout +104), edge +10.1%, Max Play
-- Denver Broncos ML -1520 + Cincinnati Bengals ML -296 + Under 54.5: model 46.3%, needs +173 to break even (reference payout +173), edge +9.7%, Max Play
-- Denver Broncos ML -1520 + Over 38.5: model 57.4%, needs +109 to break even (reference payout +109), edge +9.6%, Max Play
-- Denver Broncos ML -1520 + Cincinnati Bengals ML -296 + Over 38.5: model 45.1%, needs +180 to break even (reference payout +180), edge +9.3%, Max Play
-- Denver Broncos ML -1520 + Under 45.5: model 57.1%, needs +108 to break even (reference payout +108), edge +9.1%, Max Play
+- Denver Broncos ML -1580 + Under 54.5: model 59.0%, needs +104 to break even (reference payout +104), edge +10.0%, Max Play
+- Denver Broncos ML -1580 + Cincinnati Bengals ML -296 + Under 54.5: model 46.3%, needs +173 to break even (reference payout +173), edge +9.7%, Max Play
+- Denver Broncos ML -1580 + Over 38.5: model 57.4%, needs +109 to break even (reference payout +109), edge +9.5%, Max Play
+- Denver Broncos ML -1580 + Cincinnati Bengals ML -296 + Over 38.5: model 45.1%, needs +179 to break even (reference payout +179), edge +9.2%, Max Play
+- Denver Broncos ML -1580 + Under 45.5: model 57.1%, needs +108 to break even (reference payout +108), edge +9.0%, Max Play
 
 ### NFL Best 6-point teasers
 
