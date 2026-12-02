@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-02T10:53:54Z",
+ "generated_at_utc": "2026-12-02T11:38:05Z",
  "generated_for_central_date": "2026-12-02",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -223,6 +223,11 @@
    ],
    "skipped_chains": [
     {
+     "run_id": 46868069671,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46868069671",
+     "created_at": "2026-12-02T11:07:33Z"
+    },
+    {
      "run_id": 46647304864,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46647304864",
      "created_at": "2026-12-01T12:33:26Z"
@@ -255,6 +260,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 46872967437,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46872967437",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-02T11:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 30,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 46862976905,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46862976905",
@@ -302,22 +323,6 @@
       "calibration_upserts": 30,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46834122692,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46834122692",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-02T07:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 30,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -328,6 +333,32 @@
    "workflow": "NCAAF Injury Pull",
    "file": "injury-pull.yml",
    "runs": [
+    {
+     "run_id": 46868009431,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46868009431",
+     "event": "schedule",
+     "created_at": "2026-12-02T11:07:11Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: DraftEdge parsed 450 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: source data-refresh timestamp age 5.26h outside 0..4h"
+      ],
+      "mode": "LIVE",
+      "injury_games_expected": 0,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 0,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: DraftEdge parsed 450 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: source data-refresh timestamp age 5.26h outside 0..4h"
+     ]
+    },
     {
      "run_id": 46852117944,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46852117944",
@@ -381,37 +412,11 @@
       "injury_games_independent": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46647241795,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46647241795",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-01T12:33:02Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: DraftEdge parsed 452 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2026-12-04', 'texast"
-      ],
-      "mode": "LIVE",
-      "injury_games_expected": 0,
-      "injury_games_covered": 0,
-      "injury_games_not_yet_due": 0,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 0,
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: DraftEdge parsed 452 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2026-12-04', 'texas"
-     ]
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "failed"
   },
   {
    "workflow": "Context & Calibrate",
@@ -489,6 +494,20 @@
    "file": "snapshot.yml",
    "runs": [
     {
+     "run_id": 46870359963,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46870359963",
+     "event": "schedule",
+     "created_at": "2026-12-02T11:21:15Z",
+     "conclusion": "success",
+     "health": "warn",
+     "reasons": [
+      "no summary lines found in log"
+     ],
+     "summary": {
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 46734485148,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46734485148",
      "event": "workflow_dispatch",
@@ -526,24 +545,11 @@
       "mode": "LIVE",
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 46715992574,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46715992574",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-01T18:32:42Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "warn"
   },
   {
    "workflow": "BIM Grader",
@@ -576,7 +582,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-02T03:16:09Z",
-   "age_h": 7.6,
+   "age_h": 8.4,
    "status": "missed"
   },
   {
@@ -585,7 +591,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-02T03:35:31Z",
-   "age_h": 7.3,
+   "age_h": 8.0,
    "status": "missed"
   },
   {
@@ -594,7 +600,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-02T00:18:51Z",
-   "age_h": 10.6,
+   "age_h": 11.3,
    "status": "missed"
   },
   {
@@ -603,7 +609,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-02T10:47:07Z",
-   "age_h": 0.1,
+   "age_h": 0.8,
    "status": "ok"
   },
   {
@@ -611,9 +617,9 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-01T04:15:46Z",
-   "age_h": 30.6,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-02T11:21:15Z",
+   "age_h": 0.3,
+   "status": "ok"
   },
   {
    "workflow": "BIM Grader",
@@ -622,7 +628,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-01T02:54:29Z",
-   "age_h": 32.0,
+   "age_h": 32.7,
    "status": "ok"
   },
   {
@@ -630,9 +636,9 @@
    "file": "injury-pull.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-01T02:57:16Z",
-   "age_h": 31.9,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-02T11:07:11Z",
+   "age_h": 0.5,
+   "status": "ok"
   }
  ],
  "how_to_read": "workflow health: ok / warn / degraded / failed / unknown. 'success' conclusions are judged from log text, not trusted. Postponed games and schedule_health: ok / missed per workflow (last SCHEDULED run vs tolerated gap; manual runs do not count). same-day games can appear in the ledger_health lists; they are leads, not verdicts."
