@@ -11,7 +11,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | North Dakota State @ New Mexico | moneyline | North Dakota State ML +230 | 32% | +1.5% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +9.5 (spread) | 51% | -4.9 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 44.5 | 53% | +2.1 pts | No Play | 0 |
-| Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.5% | No Play | 0 |
+| Texas @ Georgia | moneyline | Texas ML +275 | 27% | +0.4% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +7 (spread) | 51% | -7.6 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 54.5 | 53% | +2.1 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +225 | 33% | +2.4% | No Play | 0 |
@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -300 | 74% | -1.3% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +6.5 (spread) | 50% | -0.5 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -269 | 76% | +2.6% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -270 | 76% | +2.5% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 56% | +1.3 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1580 | 100% | +5.9% | Lean | 0.5 |
@@ -62,7 +62,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -287 | 73% | -0.7% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +4.5 (spread) | 53% | +3.0 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +187 | 35% | +0.1% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +188 | 35% | +0.2% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -6.5 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 55% | +1.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -297 | 78% | +3.6% | Lean | 0.5 |
