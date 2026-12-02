@@ -61,10 +61,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +181 | 35% | -0.7% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.0 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 56% | +1.2 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -329 | 80% | +3.1% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -330 | 80% | +3.1% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 52% | -2.7 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 45.5 | 57% | +1.6 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -157 | 59% | -1.8% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +134 | 41% | -2.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +2.5 (spread) | 55% | +6.6 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +106 | 47% | -1.2% | No Play | 0 |
@@ -87,10 +87,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Denver Broncos ML -1340 + Under 54.5: model 59.1%, needs +110 to break even (reference payout +110), edge +11.4%, Max Play
-- Denver Broncos ML -1340 + Cincinnati Bengals ML -329 + Under 54.5: model 47.2%, needs +174 to break even (reference payout +174), edge +10.6%, Max Play
+- Denver Broncos ML -1340 + Cincinnati Bengals ML -330 + Under 54.5: model 47.2%, needs +173 to break even (reference payout +173), edge +10.6%, Max Play
 - Denver Broncos ML -1340 + Over 38.5: model 57.9%, needs +111 to break even (reference payout +111), edge +10.4%, Max Play
 - Denver Broncos ML -1340 + Under 54.5 + Over 38.5: model 34.2%, needs +312 to break even (reference payout +312), edge +9.9%, Max Play
-- Denver Broncos ML -1340 + Cincinnati Bengals ML -329 + Over 38.5: model 46.2%, needs +175 to break even (reference payout +175), edge +9.8%, Max Play
+- Denver Broncos ML -1340 + Cincinnati Bengals ML -330 + Over 38.5: model 46.2%, needs +175 to break even (reference payout +175), edge +9.8%, Max Play
 
 ### NFL Best 6-point teasers
 
