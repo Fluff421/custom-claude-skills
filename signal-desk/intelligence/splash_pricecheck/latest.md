@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-02 12:00Z
+# Pick-time check at the newest Splash lines, 2026-12-02 12:22Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -33,7 +33,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Miami Dolphins @ Denver Broncos | Over 30.5 (teased) | 76.6% |
 | Buffalo Bills @ New England Patriots | Over 37.5 (teased) | 76.0% |
 | Dallas Cowboys @ Seattle Seahawks | Under 57.5 (teased) | 75.6% |
+| Houston Texans @ Pittsburgh Steelers | Under 46.5 (teased) | 75.0% |
 | Indiana @ UCLA | Over 32.5 (teased) | 74.9% |
-| Kansas City Chiefs @ Los Angeles Rams | Los Angeles Rams +8.5 (teased) | 74.5% |
 
 All games and markets are in latest.json.

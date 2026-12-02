@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T12:00:54.550565+00:00",
- "snapshot_age_hours": 17.8,
+ "generated_at": "2026-12-02T12:22:10.788676+00:00",
+ "snapshot_age_hours": 18.2,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -127,29 +127,29 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Georgia Southern +3.5 (teased)",
-     "prob": 0.6574
+     "prob": 0.6615
     }
    },
    "total": {
     "pick": "Under 53.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5138,
-    "edge": 1.13,
-    "proj": 52.37,
+    "prob": 0.5047,
+    "edge": 0.38,
+    "proj": 53.12,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 59.5 (teased)",
-     "prob": 0.7082
+     "prob": 0.6883
     }
    },
    "moneyline": {
-    "pick": "Louisiana Tech ML +122",
+    "pick": "Georgia Southern ML -146",
     "tier": "No Play",
-    "prob": 0.437,
-    "edge": -0.0135,
-    "model_ml_side": "away"
+    "prob": 0.5842,
+    "edge": -0.0093,
+    "model_ml_side": "home"
    }
   },
   {
@@ -220,35 +220,35 @@
     "pick": "Boise State -16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.09,
+    "prob": 0.5035,
+    "edge": 0.13,
     "proj": 18.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Boise State -10.5 (teased)",
-     "prob": 0.6462
+     "prob": 0.6431
     }
    },
    "total": {
     "pick": "Under 57.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5272,
-    "edge": 2.23,
-    "proj": 55.27,
+    "prob": 0.504,
+    "edge": 0.33,
+    "proj": 57.17,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
-     "prob": 0.7366
+     "prob": 0.6868
     }
    },
    "moneyline": {
     "pick": "Boise State ML -781",
     "tier": "No Play",
-    "prob": 0.8814,
-    "edge": -0.0051,
+    "prob": 0.8733,
+    "edge": -0.0132,
     "model_ml_side": "home"
    }
   },
@@ -277,28 +277,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Utah +3.5 (teased)",
-     "prob": 0.659
+     "prob": 0.6582
     }
    },
    "total": {
     "pick": "Under 61.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5117,
-    "edge": 0.96,
-    "proj": 60.54,
+    "prob": 0.5091,
+    "edge": 0.75,
+    "proj": 60.75,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 67.5 (teased)",
-     "prob": 0.7037
+     "prob": 0.6981
     }
    },
    "moneyline": {
     "pick": "Texas Tech ML +122",
     "tier": "No Play",
-    "prob": 0.4291,
-    "edge": -0.0214,
+    "prob": 0.433,
+    "edge": -0.0174,
     "model_ml_side": "home"
    }
   },
@@ -536,35 +536,35 @@
     "pick": "Wake Forest +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5012,
+    "prob": 0.501,
     "edge": -0.04,
     "proj": 3.3999999999999986,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Wake Forest +9.5 (teased)",
-     "prob": 0.6654
+     "prob": 0.6652
     }
    },
    "total": {
-    "pick": "Under 58.5",
-    "side": "under",
+    "pick": "Over 58.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5079,
-    "edge": 0.64,
-    "proj": 57.86,
+    "prob": 0.5029,
+    "edge": 0.23,
+    "proj": 58.73,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 64.5 (teased)",
-     "prob": 0.6952
+     "pick": "Over 52.5 (teased)",
+     "prob": 0.6842
     }
    },
    "moneyline": {
     "pick": "Wake Forest ML +140",
     "tier": "No Play",
-    "prob": 0.4132,
-    "edge": -0.0035,
+    "prob": 0.4124,
+    "edge": -0.0043,
     "model_ml_side": "away"
    }
   },
@@ -850,14 +850,14 @@
     "pick": "Under 40.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5064,
-    "edge": 0.14,
-    "proj": 40.36,
+    "prob": 0.5339,
+    "edge": 0.74,
+    "proj": 39.76,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 46.5 (teased)",
-     "prob": 0.7304
+     "prob": 0.7498
     }
    },
    "moneyline": {

@@ -10,7 +10,7 @@ Overall graded picks: 193-189 (Brier 0.2546).
 |---|---|---|---|---|---|---|
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 54.1% | 5.3 |
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 53.7% | 4.8 |
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.21 pts, away loses 0.79 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 57F, wind 14mph, precip 95% | sev=0.40 | open-meteo
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.21 pts, away loses 0.79 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 58F, wind 16mph, precip 95% | sev=0.60 | open-meteo
 - Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.84 pts, away loses 0.72 pts; travel +0.5 pts to home; weather: 58F, wind 3mph, precip 20% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -16.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -6.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
@@ -111,8 +111,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k 0.282, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 72 (20 with factor records); last calibrated 2026-12-02T10:52:31.000Z
-- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-02T10:52:31.000Z
+- NFL: sigma 12.38, market k 0.282, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 72 (20 with factor records); last calibrated 2026-12-02T12:19:49.000Z
+- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-02T12:19:49.000Z
 
 ## What changes automatically, and how close each change is
 
