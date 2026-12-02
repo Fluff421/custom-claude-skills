@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-02 08:53Z
+# Pick-time check at the newest Splash lines, 2026-12-02 09:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -10,14 +10,13 @@ Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | Alabama A&M @ Prairie View A&M | 2026-12-05 | repo-game:fbe31abff9f1bd9164db2451 | Repository schedule reference only; verified model inputs are unavailable. |
 
-8 Lean-or-better plays at the current Splash lines (25 games checked).
+7 Lean-or-better plays at the current Splash lines (25 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 53.5% | 1.3 |  |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 53.6% | 1.33 |  |
 | Indiana @ UCLA | 2026-12-05 | total | Over 38.5 | Lean | 53.3% | 2.74 |  |
-| Green Bay Packers @ New Orleans Saints | 2026-12-06 | spread | New Orleans Saints +6.5 | Lean | 53.5% | 1.3 |  |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.61 |  |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.64 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 62.6% | 2.78 |  |
 | Miami Dolphins @ Denver Broncos | 2026-12-06 | total | Over 36.5 | Lean | 57.9% | 1.72 |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.5% | 1.64 |  |
