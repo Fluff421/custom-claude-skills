@@ -9,9 +9,9 @@ Overall graded picks: 193-189 (Brier 0.2546).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 54.1% | 5.3 |
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 53.6% | 4.7 |
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.21 pts, away loses 0.79 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 59F, wind 14mph, precip 83% | sev=0.40 | open-meteo
-- Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.84 pts, away loses 0.72 pts; travel +0.5 pts to home; weather -0.1 pts to home; weather: 64F, wind 12mph, precip 45% | sev=0.25 | open-meteo
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +2.5 (spread) | 0.5 | 53.7% | 4.8 |
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.21 pts, away loses 0.79 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 57F, wind 14mph, precip 95% | sev=0.40 | open-meteo
+- Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.84 pts, away loses 0.72 pts; travel +0.5 pts to home; weather: 58F, wind 3mph, precip 20% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -16.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -6.5 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
 
@@ -111,8 +111,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NFL: sigma 12.38, market k 0.282, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 72 (20 with factor records); last calibrated 2026-12-01T20:07:07.000Z
-- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-01T20:07:07.000Z
+- NFL: sigma 12.38, market k 0.282, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 72 (20 with factor records); last calibrated 2026-12-02T10:52:31.000Z
+- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-02T10:52:31.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -140,20 +140,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -2500 | 100% | Lean | 0.5 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -307 | 79% | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | total | Under 46.5 | 61% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -307 | 78% | Lean | 0.5 |
+| Jacksonville Jaguars @ Chicago Bears | total | Under 46.5 | 59% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +500 | 21% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 57% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -2500 + Under 46.5 | model 61.2%, needs -105 to break even, edge +10.0%, Max Play
-- NFL parlay: Denver Broncos ML -2500 + Cincinnati Bengals ML -307 + Under 46.5 | model 48.2%, needs +159 to break even, edge +9.6%, Max Play
-- NFL parlay: Denver Broncos ML -2500 + Under 46.5 + Under 54.5 | model 36.1%, needs +274 to break even, edge +9.4%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 36.5 -> 30.5 | model 49.3%, needs +160 to break even, edge +10.8%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 38.5 -> 32.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Over 36.5 -> 30.5 + Over 38.5 -> 32.5 | model 48.6%, needs +160 to break even, edge +10.2%, Max Play
+- NFL parlay: Denver Broncos ML -2500 + Under 54.5 | model 59.0%, needs -101 to break even, edge +8.9%, Max Play
+- NFL parlay: Denver Broncos ML -2500 + Cincinnati Bengals ML -307 + Under 54.5 | model 46.3%, needs +164 to break even, edge +8.5%, Max Play
+- NFL parlay: Denver Broncos ML -2500 + Over 38.5 | model 57.4%, needs +104 to break even, edge +8.4%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 46.5 -> 52.5 + Over 38.5 -> 32.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 46.5 -> 52.5 + Over 42.5 -> 36.5 | model 47.5%, needs +160 to break even, edge +9.1%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 46.5 -> 52.5 + Over 36.5 -> 30.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 - NCAAF parlay: Over 38.5 + Indiana ML +500 | model 10.0%, needs +1071 to break even, edge +1.5%, No Play
 
 ## Results and learning by market

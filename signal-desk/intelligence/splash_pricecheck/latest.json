@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T10:39:37.685445+00:00",
- "snapshot_age_hours": 16.5,
+ "generated_at": "2026-12-02T10:54:41.959318+00:00",
+ "snapshot_age_hours": 16.7,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -20,35 +20,35 @@
     "pick": "Los Angeles Rams +2.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.536,
-    "edge": 1.33,
+    "prob": 0.5367,
+    "edge": 1.35,
     "proj": 1.9000000000000004,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Rams +8.5 (teased)",
-     "prob": 0.7443
+     "prob": 0.745
     }
    },
    "total": {
     "pick": "Under 43.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5534,
-    "edge": 1.17,
-    "proj": 42.33,
+    "prob": 0.5191,
+    "edge": 0.42,
+    "proj": 43.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7632
+     "prob": 0.7394
     }
    },
    "moneyline": {
     "pick": "Los Angeles Rams ML +114",
     "tier": "No Play",
-    "prob": 0.4653,
-    "edge": -0.002,
+    "prob": 0.4662,
+    "edge": -0.0011,
     "model_ml_side": "home"
    }
   },
@@ -220,35 +220,35 @@
     "pick": "Boise State -16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5079,
-    "edge": 0.3,
+    "prob": 0.5069,
+    "edge": 0.26,
     "proj": 18.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Boise State -10.5 (teased)",
-     "prob": 0.6472
+     "prob": 0.6462
     }
    },
    "total": {
     "pick": "Under 57.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5123,
-    "edge": 1.0,
-    "proj": 56.5,
+    "prob": 0.5272,
+    "edge": 2.23,
+    "proj": 55.27,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
-     "prob": 0.705
+     "prob": 0.7366
     }
    },
    "moneyline": {
     "pick": "Boise State ML -781",
     "tier": "No Play",
-    "prob": 0.8838,
-    "edge": -0.0027,
+    "prob": 0.8814,
+    "edge": -0.0051,
     "model_ml_side": "home"
    }
   },
@@ -536,35 +536,35 @@
     "pick": "Wake Forest +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.501,
+    "prob": 0.5012,
     "edge": -0.04,
     "proj": 3.3999999999999986,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Wake Forest +9.5 (teased)",
-     "prob": 0.6652
+     "prob": 0.6654
     }
    },
    "total": {
-    "pick": "Over 58.5",
-    "side": "over",
+    "pick": "Under 58.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5029,
-    "edge": 0.23,
-    "proj": 58.73,
+    "prob": 0.5079,
+    "edge": 0.64,
+    "proj": 57.86,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 52.5 (teased)",
-     "prob": 0.6842
+     "pick": "Under 64.5 (teased)",
+     "prob": 0.6952
     }
    },
    "moneyline": {
     "pick": "Wake Forest ML +140",
     "tier": "No Play",
-    "prob": 0.4124,
-    "edge": -0.0043,
+    "prob": 0.4132,
+    "edge": -0.0035,
     "model_ml_side": "away"
    }
   },
@@ -686,35 +686,35 @@
     "pick": "Cincinnati Bengals -7.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5164,
-    "edge": -0.51,
+    "prob": 0.5127,
+    "edge": -0.39,
     "proj": -10.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cincinnati Bengals -1.5 (teased)",
-     "prob": 0.6937
+     "prob": 0.6906
     }
    },
    "total": {
     "pick": "Under 43.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5135,
-    "edge": 0.29,
-    "proj": 43.21,
+    "prob": 0.5683,
+    "edge": 1.49,
+    "proj": 42.01,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7355
+     "prob": 0.7732
     }
    },
    "moneyline": {
     "pick": "Cleveland Browns ML +290",
     "tier": "No Play",
-    "prob": 0.2785,
-    "edge": 0.0221,
+    "prob": 0.2818,
+    "edge": 0.0254,
     "model_ml_side": "away"
    }
   },
@@ -900,14 +900,14 @@
     "pick": "Under 47.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.6258,
-    "edge": 2.78,
-    "proj": 44.72,
+    "prob": 0.5991,
+    "edge": 2.18,
+    "proj": 45.32,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.81
+     "prob": 0.7933
     }
    },
    "moneyline": {
@@ -936,35 +936,35 @@
     "pick": "Tampa Bay Buccaneers -6.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5281,
-    "edge": 0.87,
+    "prob": 0.5263,
+    "edge": 0.82,
     "proj": 8.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers -0.5 (teased)",
-     "prob": 0.7029
+     "prob": 0.7014
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5448,
-    "edge": 0.98,
-    "proj": 41.48,
+    "prob": 0.5105,
+    "edge": 0.23,
+    "proj": 40.73,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7574
+     "prob": 0.7333
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +280",
     "tier": "No Play",
-    "prob": 0.2668,
-    "edge": 0.0037,
+    "prob": 0.2684,
+    "edge": 0.0053,
     "model_ml_side": "home"
    }
   },
@@ -986,35 +986,35 @@
     "pick": "Denver Broncos -15.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5136,
-    "edge": 0.42,
+    "prob": 0.5118,
+    "edge": 0.37,
     "proj": 16.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos -9.5 (teased)",
-     "prob": 0.6674
+     "prob": 0.6658
     }
    },
    "total": {
     "pick": "Over 36.5",
     "side": "over",
-    "tier": "Lean",
-    "prob": 0.5787,
-    "edge": 1.72,
-    "proj": 38.22,
+    "tier": "No Play",
+    "prob": 0.5583,
+    "edge": 1.27,
+    "proj": 37.77,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 30.5 (teased)",
-     "prob": 0.7801
+     "prob": 0.7665
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +900",
     "tier": "No Play",
-    "prob": 0.0914,
-    "edge": -0.0086,
+    "prob": 0.0922,
+    "edge": -0.0078,
     "model_ml_side": "home"
    }
   },
