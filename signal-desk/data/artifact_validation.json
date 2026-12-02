@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T23:38:53.830830+00:00",
+  "checked_at": "2026-12-02T00:20:21.172389+00:00",
   "central_date": "2026-12-01",
-  "ready": true,
+  "ready": false,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -14,52 +14,54 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.014,
+      "age_hours": 0.01,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 5.448,
+      "age_hours": 6.139,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 5.401,
+      "age_hours": 6.1,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.014,
+      "age_hours": 0.01,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.031,
+      "age_hours": 0.025,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 5.741,
-      "age_hours": 5.741
+      "last_good_age_hours": 6.432,
+      "age_hours": 6.432
     },
     "espn-sync.yml": {
-      "age_hours": 2.198,
+      "age_hours": 2.889,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 3.514,
+      "age_hours": 4.205,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 3.657,
+      "age_hours": 4.348,
       "max_age_hours": 26
     }
   },
-  "errors": [],
+  "errors": [
+    "picks.yml: age 4.21h outside [0, 4)h (5m clock tolerance)"
+  ],
   "warnings": [
-    "splash_board: 5.45h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 5.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 6.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 6.10h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true

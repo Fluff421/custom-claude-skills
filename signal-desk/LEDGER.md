@@ -1,8 +1,8 @@
 # Signal Desk Ledger
 
-Auto-generated from the Airtable Signal Desk Ledger by signal-desk/snapshot.py (2026-12-01). Do not edit by hand.
+Auto-generated from the Airtable Signal Desk Ledger by signal-desk/snapshot.py (2026-12-02). Do not edit by hand.
 
-388 graded picks as of 2026-12-01.
+388 graded picks as of 2026-12-02.
 
 ATS: 192-187-6 (n=385)
 ML: 0-0-0 (n=0)
