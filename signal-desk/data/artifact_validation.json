@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-02T18:41:21.632554+00:00",
+  "checked_at": "2026-12-02T19:39:00.988786+00:00",
   "central_date": "2026-12-02",
-  "ready": false,
+  "ready": true,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -14,58 +14,53 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.021,
+      "age_hours": 0.012,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 24.489,
+      "age_hours": 25.45,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 24.501,
+      "age_hours": 25.4,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.021,
+      "age_hours": 0.012,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.751,
+      "age_hours": 0.033,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
-      "status": "degraded",
-      "last_good_age_hours": 3.139,
-      "age_hours": 0.855
+      "status": "ok",
+      "last_good_age_hours": 1.1,
+      "age_hours": 1.1
     },
     "espn-sync.yml": {
-      "age_hours": 3.239,
+      "age_hours": 1.2,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 3.131,
+      "age_hours": 1.093,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 6.472,
+      "age_hours": 7.433,
       "max_age_hours": 26
     }
   },
-  "errors": [
-    "close_grade: latest run is not healthy, successful and LIVE"
-  ],
+  "errors": [],
   "warnings": [
-    "splash_board: 24.49h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 24.50h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "injury-pull.yml: latest run is not healthy, successful and LIVE; last good pull 3.14h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
+    "splash_board: 25.45h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 25.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
-  "degraded": [
-    "injury_data"
-  ],
+  "degraded": [],
   "paper_picks_only": true
 }
