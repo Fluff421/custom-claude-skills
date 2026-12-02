@@ -1,9 +1,9 @@
-# Self-review NFL QB starters 2026-12-01
+# Self-review 2026-12-01 21:46 CT
 
-- Did I cover every game in picks_latest.json? 14/14 games (28 rows).
-- games_checked / games_expected: 14/14
-- Official sources: Pelissero/NBC for Shough out indefinitely (AC joint); Yahoo/ESPN injury roundups for Herbert, Watson, Burrow, Purdy, Williams.
-- Official NFL team injury reports for Week 13 mostly not published as of this run (first reports due Wed).
-- verified=true only for Saints starter change.
-- Classification uses starter_out / starter_questionable / starter_playing / unknown per V3 rules.
-- Read-back matches.
+Did I cover every game in picks_latest.json? 14/14 (NFL)
+
+Verified rows: 4 (Chiefs Mahomes, Rams Stafford, Chargers Herbert, Bucs Mayfield)
+Unknown: 24
+
+Official NFL.com injuries page still on Week 12 as of check. Most Week 13 reports due Wednesday.
+Sources opened: chiefs.com injury report, chargers.com update, buccaneers.com depth chart, nfl.com/injuries.
