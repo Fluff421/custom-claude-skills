@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-12-02T05:38:59+00:00",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T06:39:15+00:00",
  "upcoming_best": [
   {
    "game": "Green Bay Packers @ New Orleans Saints",
@@ -55,9 +55,9 @@
   {
    "game": "San Diego State @ Boise State",
    "pick": "Boise State -16.5 (spread)",
-   "prob": 0.5035,
+   "prob": 0.5079,
    "why": [
-    "injuries: home loses 0.05 pts, away loses 0.27 pts",
+    "injuries: home loses 0.42 pts, away loses 3.27 pts",
     "revenge +0.3 pts to home",
     "weather -0.5 pts to home",
     "weather: 38F, wind 14mph, precip 17% | sev=0.25 | open-meteo"
@@ -183,10 +183,10 @@
   },
   {
    "game": "Louisiana Tech @ Georgia Southern",
-   "pick": "Georgia Southern -2.5 (spread)",
-   "prob": 0.5038,
+   "pick": "Louisiana Tech +2.5 (spread)",
+   "prob": 0.5007,
    "why": [
-    "injuries: home loses 0.19 pts, away loses 0.18 pts",
+    "injuries: home loses 3.36 pts, away loses 0.72 pts",
     "revenge -0.3 pts to home",
     "weather: 67F, Cloudy | no severity"
    ]
@@ -246,9 +246,9 @@
   {
    "game": "Texas Tech @ Utah",
    "pick": "Utah -2.5 (spread)",
-   "prob": 0.5002,
+   "prob": 0.501,
    "why": [
-    "injuries: home loses 0.02 pts, away loses 0.21 pts",
+    "injuries: home loses 0.28 pts, away loses 1.01 pts",
     "revenge +0.3 pts to home",
     "weather: indoor | sev=0.00"
    ]
@@ -2018,48 +2018,6 @@
    ],
    "model_error": 8.1,
    "cover_margin": 9.5
-  },
-  {
-   "game": "Kent State @ Eastern Michigan",
-   "date": "2026-11-24",
-   "league": "NCAAF",
-   "tier": "No Play",
-   "pick": "Eastern Michigan -6.5 (spread)",
-   "grade": "Loss",
-   "units": 0,
-   "prob": 0.5077,
-   "clv": 0,
-   "actual_home_margin": 5,
-   "model_margin": 9.6,
-   "line_margin": null,
-   "closing_spread_home": -6.5,
-   "notes": [
-    "no factor record (game predates shadow factors)",
-    "pick covered by -1.5 points"
-   ],
-   "model_error": -4.6,
-   "cover_margin": -1.5
-  },
-  {
-   "game": "Miami (OH) @ Western Michigan",
-   "date": "2026-11-24",
-   "league": "NCAAF",
-   "tier": "No Play",
-   "pick": "Western Michigan -7.5 (spread)",
-   "grade": "Loss",
-   "units": 0,
-   "prob": 0.5015,
-   "clv": -3,
-   "actual_home_margin": -4,
-   "model_margin": 7.7,
-   "line_margin": null,
-   "closing_spread_home": -4.5,
-   "notes": [
-    "no factor record (game predates shadow factors)",
-    "pick covered by -11.5 points"
-   ],
-   "model_error": -11.7,
-   "cover_margin": -11.5
   }
  ],
  "tiers": [
@@ -8432,8 +8390,8 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-02T05:38:41+00:00",
-   "date": "2026-12-01",
+   "generated_at": "2026-12-02T06:38:58+00:00",
+   "date": "2026-12-02",
    "games": [
     {
      "game_id": "rec0jIlRbFurXmARg",
@@ -9342,18 +9300,18 @@
        "side": "home",
        "team": "Tennessee Titans",
        "line": 0.0,
-       "price": 196.0,
+       "price": 195.0,
        "price_estimated": false,
        "proj": -3.65,
        "prob": 0.3491,
-       "edge": 0.0113,
+       "edge": 0.0101,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tennessee Titans ML +196",
+       "selection": "Tennessee Titans ML +195",
        "game_id": "recHv3oRpy800oKNI",
        "game": "Washington Commanders @ Tennessee Titans",
        "priority": "primary",
@@ -9482,18 +9440,18 @@
        "side": "away",
        "team": "Texas",
        "line": 0.0,
-       "price": 285.0,
+       "price": 275.0,
        "price_estimated": false,
        "proj": 9.19,
        "prob": 0.2702,
-       "edge": 0.0104,
+       "edge": 0.0035,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Texas ML +285",
+       "selection": "Texas ML +275",
        "game_id": "recIkOPI1w68jfSfT",
        "game": "Texas @ Georgia",
        "priority": "primary",
@@ -10133,43 +10091,43 @@
      "line": 2.5,
      "total_line": 52.5,
      "model_margin": 5.1,
-     "blend_margin": 2.6449,
-     "proj_total": 52.4164,
+     "blend_margin": 2.4748,
+     "proj_total": 51.6744,
      "factors": [
       "revenge -0.3 to home",
-      "injuries: home -0.19, away -0.18",
+      "injuries: home -3.36, away -0.72",
       "weather: 67F, Cloudy | no severity"
      ],
      "total_factor_why": [
-      "injuries -0.1"
+      "injuries -0.8"
      ],
      "picks": [
       {
        "market": "spread",
-       "side": "home",
-       "team": "Georgia Southern",
-       "line": -2.5,
-       "price": -115.0,
+       "side": "away",
+       "team": "Louisiana Tech",
+       "line": 2.5,
+       "price": -105.0,
        "proj": 5.1,
-       "prob": 0.5038,
-       "edge": 2.3,
+       "prob": 0.5007,
+       "edge": -0.4,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Georgia Southern -2.5 (spread)",
+       "selection": "Louisiana Tech +2.5 (spread)",
        "game_id": "recMB6t7PronKZ9nv",
        "game": "Louisiana Tech @ Georgia Southern",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       },
       {
        "market": "total",
        "side": "under",
        "line": 52.5,
        "price": -110.0,
-       "proj": 52.42,
-       "prob": 0.501,
-       "edge": 0.08,
+       "proj": 51.67,
+       "prob": 0.5101,
+       "edge": 0.83,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10181,42 +10139,43 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "Georgia Southern",
+       "side": "away",
+       "team": "Louisiana Tech",
        "line": 0.0,
-       "price": -142.0,
+       "price": 120.0,
        "price_estimated": false,
-       "proj": 2.64,
-       "prob": 0.5698,
-       "edge": -0.017,
+       "proj": 2.47,
+       "prob": 0.4345,
+       "edge": -0.02,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Georgia Southern ML -142",
+       "selection": "Louisiana Tech ML +120",
        "game_id": "recMB6t7PronKZ9nv",
        "game": "Louisiana Tech @ Georgia Southern",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "home",
-       "team": "Georgia Southern",
-       "base_line": -2.5,
-       "line": 3.5,
+       "side": "away",
+       "team": "Louisiana Tech",
+       "base_line": 2.5,
+       "line": 8.5,
        "price": 0.0,
-       "prob": 0.6128,
+       "prob": 0.6157,
        "push": 0,
        "crosses": [
-        3
+        3,
+        7
        ],
-       "selection": "Georgia Southern -2.5 -> +3.5 (crosses 3)",
+       "selection": "Louisiana Tech +2.5 -> +8.5 (crosses 3 and 7)",
        "game_id": "recMB6t7PronKZ9nv",
        "game": "Louisiana Tech @ Georgia Southern",
        "priority": "secondary",
@@ -10230,7 +10189,7 @@
        "base_line": 52.5,
        "line": 58.5,
        "price": 0.0,
-       "prob": 0.6261,
+       "prob": 0.6402,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 52.5 -> 58.5",
@@ -10245,22 +10204,22 @@
       {
        "team": "Georgia Southern",
        "line": -5.5,
-       "prob": 0.4213
+       "prob": 0.4168
       },
       {
        "team": "Louisiana Tech",
        "line": -0.5,
-       "prob": 0.4192
+       "prob": 0.4234
       },
       {
        "team": "Georgia Southern",
        "line": 0.5,
-       "prob": 0.5808
+       "prob": 0.5766
       },
       {
        "team": "Louisiana Tech",
        "line": 5.5,
-       "prob": 0.5787
+       "prob": 0.5832
       }
      ]
     },
@@ -10466,18 +10425,18 @@
        "side": "away",
        "team": "Kansas City Chiefs",
        "line": 0.0,
-       "price": -128.0,
+       "price": -130.0,
        "price_estimated": false,
        "proj": -1.2,
        "prob": 0.5503,
-       "edge": -0.0111,
+       "edge": -0.0149,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kansas City Chiefs ML -128",
+       "selection": "Kansas City Chiefs ML -130",
        "game_id": "recSD2x2EHJlrmRRR",
        "game": "Kansas City Chiefs @ Los Angeles Rams",
        "priority": "primary",
@@ -10694,17 +10653,17 @@
      "line": 16.5,
      "total_line": 57.5,
      "model_margin": 18.5,
-     "blend_margin": 16.6323,
-     "proj_total": 57.1706,
+     "blend_margin": 16.7961,
+     "proj_total": 56.4966,
      "factors": [
       "revenge +0.3 to home",
       "weather -0.5 to home",
-      "injuries: home -0.05, away -0.27",
+      "injuries: home -0.42, away -3.27",
       "weather: 38F, wind 14mph, precip 17% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
       "weather -0.9",
-      "injuries -0.1"
+      "injuries -0.7"
      ],
      "picks": [
       {
@@ -10714,8 +10673,8 @@
        "line": -16.5,
        "price": -118.0,
        "proj": 18.5,
-       "prob": 0.5035,
-       "edge": 2.1,
+       "prob": 0.5079,
+       "edge": 4.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10730,9 +10689,9 @@
        "side": "under",
        "line": 57.5,
        "price": -110.0,
-       "proj": 57.17,
-       "prob": 0.504,
-       "edge": 0.33,
+       "proj": 56.5,
+       "prob": 0.5123,
+       "edge": 1.0,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10744,25 +10703,25 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "San Diego State",
+       "side": "home",
+       "team": "Boise State",
        "line": 0.0,
-       "price": 550.0,
+       "price": -800.0,
        "price_estimated": false,
-       "proj": 16.63,
-       "prob": 0.1332,
-       "edge": -0.0207,
+       "proj": 16.8,
+       "prob": 0.8696,
+       "edge": -0.0193,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "San Diego State ML +550",
+       "selection": "Boise State ML -800",
        "game_id": "recUPiBFmVyqivWtB",
        "game": "San Diego State @ Boise State",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -10774,7 +10733,7 @@
        "base_line": 16.5,
        "line": 22.5,
        "price": 0.0,
-       "prob": 0.6144,
+       "prob": 0.6118,
        "push": 0,
        "crosses": [],
        "selection": "San Diego State +16.5 -> +22.5",
@@ -10791,7 +10750,7 @@
        "base_line": 57.5,
        "line": 63.5,
        "price": 0.0,
-       "prob": 0.6308,
+       "prob": 0.6435,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 57.5 -> 63.5",
@@ -10806,22 +10765,22 @@
       {
        "team": "Boise State",
        "line": -19.5,
-       "prob": 0.4107
+       "prob": 0.4148
       },
       {
        "team": "San Diego State",
        "line": 13.5,
-       "prob": 0.4302
+       "prob": 0.4257
       },
       {
        "team": "Boise State",
        "line": -13.5,
-       "prob": 0.5698
+       "prob": 0.5743
       },
       {
        "team": "San Diego State",
        "line": 19.5,
-       "prob": 0.5893
+       "prob": 0.5852
       }
      ]
     },
@@ -10834,16 +10793,16 @@
      "line": 2.5,
      "total_line": 61.5,
      "model_margin": 2.1000000000000014,
-     "blend_margin": 2.5063,
-     "proj_total": 60.7544,
+     "blend_margin": 2.5378,
+     "proj_total": 60.542399999999994,
      "factors": [
       "revenge +0.3 to home",
-      "injuries: home -0.02, away -0.21",
+      "injuries: home -0.28, away -1.01",
       "QB: HOME QB PLAYING Devon Dampier [verified 2026-12-01] | AWAY QB PLAYING Thomas Castellanos [verified 2026-12-01]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
-      "injuries -0.0"
+      "injuries -0.3"
      ],
      "picks": [
       {
@@ -10853,8 +10812,8 @@
        "line": -2.5,
        "price": -118.0,
        "proj": 2.1000000000000014,
-       "prob": 0.5002,
-       "edge": 0.1,
+       "prob": 0.501,
+       "edge": 0.6,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10869,9 +10828,9 @@
        "side": "under",
        "line": 61.5,
        "price": -108.0,
-       "proj": 60.75,
-       "prob": 0.5091,
-       "edge": 0.75,
+       "proj": 60.54,
+       "prob": 0.5117,
+       "edge": 0.96,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10888,9 +10847,9 @@
        "line": 0.0,
        "price": 124.0,
        "price_estimated": false,
-       "proj": 2.51,
-       "prob": 0.4337,
-       "edge": -0.0127,
+       "proj": 2.54,
+       "prob": 0.4329,
+       "edge": -0.0136,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -10913,7 +10872,7 @@
        "base_line": 2.5,
        "line": 8.5,
        "price": 0.0,
-       "prob": 0.6152,
+       "prob": 0.6147,
        "push": 0,
        "crosses": [
         3,
@@ -10933,7 +10892,7 @@
        "base_line": 61.5,
        "line": 67.5,
        "price": 0.0,
-       "prob": 0.6387,
+       "prob": 0.6426,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 61.5 -> 67.5",
@@ -10948,22 +10907,22 @@
       {
        "team": "Utah",
        "line": -5.5,
-       "prob": 0.4176
+       "prob": 0.4184
       },
       {
        "team": "Texas Tech",
        "line": -0.5,
-       "prob": 0.4226
+       "prob": 0.4218
       },
       {
        "team": "Utah",
        "line": 0.5,
-       "prob": 0.5774
+       "prob": 0.5782
       },
       {
        "team": "Texas Tech",
        "line": 5.5,
-       "prob": 0.5824
+       "prob": 0.5816
       }
      ]
     },
@@ -11168,18 +11127,18 @@
        "side": "away",
        "team": "Buffalo Bills",
        "line": 0.0,
-       "price": -493.0,
+       "price": -489.0,
        "price_estimated": false,
        "proj": -9.3,
        "prob": 0.8559,
-       "edge": 0.0246,
+       "edge": 0.0257,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Buffalo Bills ML -493",
+       "selection": "Buffalo Bills ML -489",
        "game_id": "rechWH7U8r8QWnKSX",
        "game": "Buffalo Bills @ New England Patriots",
        "priority": "primary",
@@ -11731,18 +11690,18 @@
        "side": "home",
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "price": 116.0,
+       "price": 115.0,
        "price_estimated": false,
        "proj": -1.03,
        "prob": 0.4568,
-       "edge": -0.0062,
+       "edge": -0.0084,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Pittsburgh Steelers ML +116",
+       "selection": "Pittsburgh Steelers ML +115",
        "game_id": "reczLR1Jl00vxTUoE",
        "game": "Houston Texans @ Pittsburgh Steelers",
        "priority": "primary",
@@ -14300,5 +14259,5 @@
    "NFL teaser_leg: n=126, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)"
   ]
  },
- "narrative_sha256": "8d87528bd1697e0639d188eb19178edff372d01a64ca987602f17143aab40974"
+ "narrative_sha256": "40217da2900f308df1b7caad071ffd1865367886656947e7b95e246b147f68f7"
 }

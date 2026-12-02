@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-01
+# Signal Desk intelligence report, 2026-12-02
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.
 
