@@ -145,16 +145,16 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 57% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -2200 | 100% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -2400 | 100% | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -306 | 79% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 46.5 | 61% | Lean | 0.5 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +500 | 21% | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 57% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -2200 + Under 46.5 | model 61.2%, needs +106 to break even, edge +12.7%, Max Play
-- NFL parlay: Denver Broncos ML -2200 + Cincinnati Bengals ML -306 + Under 46.5 | model 48.3%, needs +173 to break even, edge +11.7%, Max Play
-- NFL parlay: Denver Broncos ML -2200 + Under 46.5 + Under 54.5 | model 36.1%, needs +295 to break even, edge +10.8%, Max Play
+- NFL parlay: Denver Broncos ML -2400 + Under 46.5 | model 61.2%, needs +105 to break even, edge +12.5%, Max Play
+- NFL parlay: Denver Broncos ML -2400 + Cincinnati Bengals ML -306 + Under 46.5 | model 48.3%, needs +172 to break even, edge +11.6%, Max Play
+- NFL parlay: Denver Broncos ML -2400 + Under 46.5 + Under 54.5 | model 36.1%, needs +294 to break even, edge +10.8%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 36.5 -> 30.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 38.5 -> 32.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 42.5 -> 36.5 | model 48.6%, needs +160 to break even, edge +10.1%, Max Play

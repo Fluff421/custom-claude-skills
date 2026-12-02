@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T01:38:48.909037+00:00",
+  "checked_at": "2026-12-02T02:38:32.777532+00:00",
   "central_date": "2026-12-01",
   "ready": false,
   "policy": {
@@ -14,54 +14,54 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.014,
+      "age_hours": 0.01,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 7.447,
+      "age_hours": 8.442,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 7.401,
+      "age_hours": 8.4,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.014,
+      "age_hours": 0.01,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.03,
+      "age_hours": 0.025,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 7.739,
-      "age_hours": 7.739
+      "last_good_age_hours": 8.735,
+      "age_hours": 8.735
     },
     "espn-sync.yml": {
-      "age_hours": 1.196,
+      "age_hours": 2.192,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 5.513,
+      "age_hours": 6.509,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.656,
+      "age_hours": 6.651,
       "max_age_hours": 26
     }
   },
   "errors": [
-    "picks.yml: age 5.51h outside [0, 4)h (5m clock tolerance)"
+    "picks.yml: age 6.51h outside [0, 4)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 7.45h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 7.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 8.44h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 8.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
