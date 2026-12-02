@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-02 18:21Z
+# Pick-time check at the newest Splash lines, 2026-12-02 18:28Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -16,7 +16,7 @@ Warning: the newest Splash snapshot is 24 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|---|---|---|---|
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 53.7% | 1.35 |  |
 | Indiana @ UCLA | 2026-12-05 | total | Over 38.5 | Lean | 53.3% | 2.74 |  |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.64 |  |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.2% | 1.55 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 59.9% | 2.18 |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.5% | 1.64 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | spread | Tennessee Titans +5.5 | Lean | 53.1% | 1.13 |  |
