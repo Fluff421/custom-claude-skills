@@ -25,7 +25,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +500 | 21% | +3.9% | Lean | 0.5 |
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
-| Toledo @ Buffalo | total | Over 48.5 | 51% | +0.8 pts | No Play | 0 |
+| Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +235 | 31% | +1.0% | No Play | 0 |
 | San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 51% | +4.7 pts | No Play | 0 |
 | San Diego State @ Boise State | total | Under 57.5 | 51% | +1.0 pts | No Play | 0 |
