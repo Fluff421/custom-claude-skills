@@ -20,7 +20,7 @@ on:
       - .github/workflows/picks.yml
       - .github/workflows/signal-desk-ci.yml
   schedule:
-    - cron: "47 */3 * * *"
+    - cron: "47 */2 * * *"
   # Re-price after Context or the injury producer finishes, so changed QB/injury inputs
   # reach the picks without waiting for the next 3-hourly slot (GitHub often delays that slot by hours).
   workflow_run:
