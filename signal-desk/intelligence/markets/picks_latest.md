@@ -15,24 +15,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | North Texas @ UTSA | spread | North Texas +7 (spread) | 51% | -7.6 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 54.5 | 53% | +2.1 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +225 | 33% | +2.4% | No Play | 0 |
-| Wake Forest @ Miami | spread | Wake Forest +3.5 (spread) | 50% | -0.7 pts | No Play | 0 |
-| Wake Forest @ Miami | total | Under 56.5 | 50% | +0.0 pts | No Play | 0 |
+| Wake Forest @ Miami | spread | Wake Forest +3.5 (spread) | 50% | -0.6 pts | No Play | 0 |
+| Wake Forest @ Miami | total | Over 56.5 | 51% | +0.8 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +140 | 41% | -0.8% | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | spread | Louisiana Tech +2.5 (spread) | 50% | -0.4 pts | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | total | Under 52.5 | 51% | +0.8 pts | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | moneyline | Louisiana Tech ML +120 | 43% | -2.0% | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | spread | Georgia Southern -2.5 (spread) | 50% | +2.3 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | total | Under 52.5 | 50% | +0.1 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | moneyline | Georgia Southern ML -142 | 57% | -1.7% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +2.2 pts | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +500 | 21% | +3.9% | Lean | 0.5 |
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +235 | 31% | +1.0% | No Play | 0 |
-| San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 51% | +4.1 pts | No Play | 0 |
-| San Diego State @ Boise State | total | Under 57.5 | 53% | +2.2 pts | No Play | 0 |
-| San Diego State @ Boise State | moneyline | Boise State ML -800 | 87% | -2.0% | No Play | 0 |
-| Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.6 pts | No Play | 0 |
-| Texas Tech @ Utah | total | Under 61.5 | 51% | +1.0 pts | No Play | 0 |
-| Texas Tech @ Utah | moneyline | Texas Tech ML +124 | 43% | -1.4% | No Play | 0 |
+| San Diego State @ Boise State | spread | Boise State -16.5 (spread) | 50% | +2.1 pts | No Play | 0 |
+| San Diego State @ Boise State | total | Under 57.5 | 50% | +0.3 pts | No Play | 0 |
+| San Diego State @ Boise State | moneyline | San Diego State ML +550 | 13% | -2.1% | No Play | 0 |
+| Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Texas Tech @ Utah | total | Under 61.5 | 51% | +0.8 pts | No Play | 0 |
+| Texas Tech @ Utah | moneyline | Texas Tech ML +124 | 43% | -1.3% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Jacksonville State +13.5 (spread) | 50% | -1.4 pts | No Play | 0 |
 | Jacksonville State @ Liberty | total | Under 50.5 | 52% | +1.4 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +410 | 19% | -1.0% | No Play | 0 |
@@ -85,7 +85,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Green Bay Packers @ New Orleans Saints | total | Over 43.5 | 51% | +0.3 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -303 | 74% | -1.0% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +2.5 (spread) | 54% | +5.3 pts | Lean | 0.5 |
-| Houston Texans @ Pittsburgh Steelers | total | Over 39.5 | 51% | +0.2 pts | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | total | Under 39.5 | 52% | +0.4 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +116 | 46% | -0.5% | No Play | 0 |
 
 ### NFL Best parlays

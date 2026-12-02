@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:00:08+00:00",
+ "generated_at": "2026-12-02T12:20:10+00:00",
  "date": "2026-12-02",
  "games": [
   {
@@ -18,7 +18,7 @@
     "weather -0.2 to home",
     "injuries: home -0.22, away -0.75",
     "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-02] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-02] [priced: DJ Uiagalelei led passing 2026-11-29]",
-    "weather: 83F, wind 10mph, precip 1% | sev=0.25 | open-meteo"
+    "weather: 86F, wind 10mph, precip 1% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.8",
@@ -160,7 +160,7 @@
     "travel +0.5 to home",
     "injuries: home -0.39, away -0.88",
     "QB: HOME QB PLAYING Sam Darnold [auto espn 2026-12-02] | AWAY QB PLAYING Dak Prescott [auto espn 2026-12-02]",
-    "weather: 38F, wind 3mph, precip 2% | sev=0.00 | open-meteo"
+    "weather: 39F, wind 2mph, precip 2% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.2"
@@ -444,7 +444,7 @@
     "weather -0.2 to home",
     "injuries: home -0.09, away -0.42",
     "QB: HOME QB PLAYING Bo Nix [auto espn 2026-12-02] | AWAY QB PLAYING Kyle McCord [auto espn 2026-12-02]",
-    "weather: 29F, wind 3mph, precip 45% | sev=0.15 | open-meteo"
+    "weather: 30F, wind 3mph, precip 45% | sev=0.15 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.4",
@@ -583,7 +583,7 @@
    "factors": [
     "revenge -0.3 to home",
     "injuries: home -0.64, away -0.55",
-    "weather: 47F, wind 6mph, precip 2% | sev=0.00 | open-meteo"
+    "weather: 49F, wind 5mph, precip 2% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.2"
@@ -866,7 +866,7 @@
     "weather +0.1 to home",
     "injuries: home -0.39, away -0.75",
     "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-02] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-12-02]",
-    "weather: 67F, wind 15mph, precip 94% | sev=0.40 | open-meteo"
+    "weather: 67F, wind 12mph, precip 94% | sev=0.40 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.2",
@@ -1148,7 +1148,7 @@
     "weather +0.4 to home",
     "injuries: home -0.36, away -1.24",
     "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-02] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-02]",
-    "weather: 52F, wind 8mph, precip 64% | sev=0.40 | open-meteo"
+    "weather: 54F, wind 8mph, precip 64% | sev=0.40 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.2",
@@ -1423,16 +1423,14 @@
    "line": 3.5,
    "total_line": 56.5,
    "model_margin": 3.3999999999999986,
-   "blend_margin": 3.4559,
-   "proj_total": 56.4598,
+   "blend_margin": 3.4622,
+   "proj_total": 57.3348,
    "factors": [
     "revenge -0.3 to home",
-    "weather -0.1 to home",
     "injuries: home -0.27, away -0.05",
-    "weather: 68F, wind 10mph, precip 1% | sev=0.25 | open-meteo"
+    "weather: 71F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
-    "weather -0.9",
     "injuries -0.1"
    ],
    "picks": [
@@ -1443,8 +1441,8 @@
      "line": 3.5,
      "price": -115.0,
      "proj": 3.3999999999999986,
-     "prob": 0.5012,
-     "edge": -0.7,
+     "prob": 0.501,
+     "edge": -0.6,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1456,16 +1454,16 @@
     },
     {
      "market": "total",
-     "side": "under",
+     "side": "over",
      "line": 56.5,
-     "price": -105.0,
-     "proj": 56.46,
-     "prob": 0.5005,
-     "edge": 0.04,
+     "price": -115.0,
+     "proj": 57.33,
+     "prob": 0.5102,
+     "edge": 0.83,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Under 56.5",
+     "selection": "Over 56.5",
      "game_id": "recM9Z8ub0Jdse82u",
      "game": "Wake Forest @ Miami",
      "priority": "primary",
@@ -1479,8 +1477,8 @@
      "price": 140.0,
      "price_estimated": false,
      "proj": 3.46,
-     "prob": 0.409,
-     "edge": -0.0077,
+     "prob": 0.4088,
+     "edge": -0.0079,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -1503,7 +1501,7 @@
      "base_line": 3.5,
      "line": 9.5,
      "price": 0.0,
-     "prob": 0.6157,
+     "prob": 0.6156,
      "push": 0,
      "crosses": [
       7
@@ -1518,14 +1516,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "under",
+     "side": "over",
      "base_line": 56.5,
-     "line": 62.5,
+     "line": 50.5,
      "price": 0.0,
-     "prob": 0.6252,
+     "prob": 0.6403,
      "push": 0.0,
      "crosses": [],
-     "selection": "Under 56.5 -> 62.5",
+     "selection": "Over 56.5 -> 50.5",
      "game_id": "recM9Z8ub0Jdse82u",
      "game": "Wake Forest @ Miami",
      "priority": "secondary",
@@ -1537,22 +1535,22 @@
     {
      "team": "Miami",
      "line": -6.5,
-     "prob": 0.4145
+     "prob": 0.4147
     },
     {
      "team": "Wake Forest",
      "line": 0.5,
-     "prob": 0.4231
+     "prob": 0.423
     },
     {
      "team": "Miami",
      "line": -0.5,
-     "prob": 0.5769
+     "prob": 0.577
     },
     {
      "team": "Wake Forest",
      "line": 6.5,
-     "prob": 0.5855
+     "prob": 0.5853
     }
    ]
   },
@@ -1571,7 +1569,7 @@
     "weather -0.0 to home",
     "injuries: home -1.55, away -1.32",
     "QB: HOME QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-12-02] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-12-02]",
-    "weather: 45F, wind 15mph, precip 89% | sev=0.40 | open-meteo"
+    "weather: 48F, wind 14mph, precip 89% | sev=0.40 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.2",
@@ -1708,43 +1706,43 @@
    "line": 2.5,
    "total_line": 52.5,
    "model_margin": 5.1,
-   "blend_margin": 2.4748,
-   "proj_total": 51.6744,
+   "blend_margin": 2.6449,
+   "proj_total": 52.4164,
    "factors": [
     "revenge -0.3 to home",
-    "injuries: home -3.36, away -0.72",
-    "weather: 69F, wind 6mph, precip 49% | sev=0.00 | open-meteo"
+    "injuries: home -0.19, away -0.18",
+    "weather: 68F, Cloudy | no severity"
    ],
    "total_factor_why": [
-    "injuries -0.8"
+    "injuries -0.1"
    ],
    "picks": [
     {
      "market": "spread",
-     "side": "away",
-     "team": "Louisiana Tech",
-     "line": 2.5,
-     "price": -105.0,
+     "side": "home",
+     "team": "Georgia Southern",
+     "line": -2.5,
+     "price": -115.0,
      "proj": 5.1,
-     "prob": 0.5007,
-     "edge": -0.4,
+     "prob": 0.5038,
+     "edge": 2.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Louisiana Tech +2.5 (spread)",
+     "selection": "Georgia Southern -2.5 (spread)",
      "game_id": "recMB6t7PronKZ9nv",
      "game": "Louisiana Tech @ Georgia Southern",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     },
     {
      "market": "total",
      "side": "under",
      "line": 52.5,
      "price": -110.0,
-     "proj": 51.67,
-     "prob": 0.5101,
-     "edge": 0.83,
+     "proj": 52.42,
+     "prob": 0.501,
+     "edge": 0.08,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1756,43 +1754,42 @@
     },
     {
      "market": "moneyline",
-     "side": "away",
-     "team": "Louisiana Tech",
+     "side": "home",
+     "team": "Georgia Southern",
      "line": 0.0,
-     "price": 120.0,
+     "price": -142.0,
      "price_estimated": false,
-     "proj": 2.47,
-     "prob": 0.4345,
-     "edge": -0.02,
+     "proj": 2.64,
+     "prob": 0.5698,
+     "edge": -0.017,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Louisiana Tech ML +120",
+     "selection": "Georgia Southern ML -142",
      "game_id": "recMB6t7PronKZ9nv",
      "game": "Louisiana Tech @ Georgia Southern",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     }
    ],
    "teaser_legs": [
     {
      "market": "teaser_leg",
      "kind": "spread",
-     "side": "away",
-     "team": "Louisiana Tech",
-     "base_line": 2.5,
-     "line": 8.5,
+     "side": "home",
+     "team": "Georgia Southern",
+     "base_line": -2.5,
+     "line": 3.5,
      "price": 0.0,
-     "prob": 0.6157,
+     "prob": 0.6128,
      "push": 0,
      "crosses": [
-      3,
-      7
+      3
      ],
-     "selection": "Louisiana Tech +2.5 -> +8.5 (crosses 3 and 7)",
+     "selection": "Georgia Southern -2.5 -> +3.5 (crosses 3)",
      "game_id": "recMB6t7PronKZ9nv",
      "game": "Louisiana Tech @ Georgia Southern",
      "priority": "secondary",
@@ -1806,7 +1803,7 @@
      "base_line": 52.5,
      "line": 58.5,
      "price": 0.0,
-     "prob": 0.6402,
+     "prob": 0.6261,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 52.5 -> 58.5",
@@ -1821,22 +1818,22 @@
     {
      "team": "Georgia Southern",
      "line": -5.5,
-     "prob": 0.4168
+     "prob": 0.4213
     },
     {
      "team": "Louisiana Tech",
      "line": -0.5,
-     "prob": 0.4234
+     "prob": 0.4192
     },
     {
      "team": "Georgia Southern",
      "line": 0.5,
-     "prob": 0.5766
+     "prob": 0.5808
     },
     {
      "team": "Louisiana Tech",
      "line": 5.5,
-     "prob": 0.5832
+     "prob": 0.5787
     }
    ]
   },
@@ -2268,17 +2265,17 @@
    "line": 16.5,
    "total_line": 57.5,
    "model_margin": 18.5,
-   "blend_margin": 16.7583,
-   "proj_total": 55.2716,
+   "blend_margin": 16.6323,
+   "proj_total": 57.1706,
    "factors": [
     "revenge +0.3 to home",
-    "weather -1.1 to home",
-    "injuries: home -0.42, away -3.27",
-    "weather: 38F, wind 15mph, precip 3% | sev=0.60 | open-meteo"
+    "weather -0.5 to home",
+    "injuries: home -0.05, away -0.27",
+    "weather: 38F, wind 15mph, precip 3% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
-    "weather -2.1",
-    "injuries -0.7"
+    "weather -0.9",
+    "injuries -0.1"
    ],
    "picks": [
     {
@@ -2288,8 +2285,8 @@
      "line": -16.5,
      "price": -118.0,
      "proj": 18.5,
-     "prob": 0.5069,
-     "edge": 4.1,
+     "prob": 0.5035,
+     "edge": 2.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2304,9 +2301,9 @@
      "side": "under",
      "line": 57.5,
      "price": -110.0,
-     "proj": 55.27,
-     "prob": 0.5272,
-     "edge": 2.23,
+     "proj": 57.17,
+     "prob": 0.504,
+     "edge": 0.33,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2318,25 +2315,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "Boise State",
+     "side": "away",
+     "team": "San Diego State",
      "line": 0.0,
-     "price": -800.0,
+     "price": 550.0,
      "price_estimated": false,
-     "proj": 16.76,
-     "prob": 0.8691,
-     "edge": -0.0198,
+     "proj": 16.63,
+     "prob": 0.1332,
+     "edge": -0.0207,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Boise State ML -800",
+     "selection": "San Diego State ML +550",
      "game_id": "recUPiBFmVyqivWtB",
      "game": "San Diego State @ Boise State",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -2348,7 +2345,7 @@
      "base_line": 16.5,
      "line": 22.5,
      "price": 0.0,
-     "prob": 0.6124,
+     "prob": 0.6144,
      "push": 0,
      "crosses": [],
      "selection": "San Diego State +16.5 -> +22.5",
@@ -2365,7 +2362,7 @@
      "base_line": 57.5,
      "line": 63.5,
      "price": 0.0,
-     "prob": 0.6656,
+     "prob": 0.6308,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 57.5 -> 63.5",
@@ -2380,22 +2377,22 @@
     {
      "team": "Boise State",
      "line": -19.5,
-     "prob": 0.4139
+     "prob": 0.4107
     },
     {
      "team": "San Diego State",
      "line": 13.5,
-     "prob": 0.4267
+     "prob": 0.4302
     },
     {
      "team": "Boise State",
      "line": -13.5,
-     "prob": 0.5733
+     "prob": 0.5698
     },
     {
      "team": "San Diego State",
      "line": 19.5,
-     "prob": 0.5861
+     "prob": 0.5893
     }
    ]
   },
@@ -2408,16 +2405,16 @@
    "line": 2.5,
    "total_line": 61.5,
    "model_margin": 2.1000000000000014,
-   "blend_margin": 2.5378,
-   "proj_total": 60.542399999999994,
+   "blend_margin": 2.5063,
+   "proj_total": 60.7544,
    "factors": [
     "revenge +0.3 to home",
-    "injuries: home -0.28, away -1.01",
+    "injuries: home -0.02, away -0.21",
     "QB: HOME QB PLAYING Devon Dampier [verified 2026-12-01] | AWAY QB PLAYING Thomas Castellanos [verified 2026-12-01]",
     "weather: indoor | sev=0.00"
    ],
    "total_factor_why": [
-    "injuries -0.3"
+    "injuries -0.0"
    ],
    "picks": [
     {
@@ -2427,8 +2424,8 @@
      "line": -2.5,
      "price": -118.0,
      "proj": 2.1000000000000014,
-     "prob": 0.501,
-     "edge": 0.6,
+     "prob": 0.5002,
+     "edge": 0.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2443,9 +2440,9 @@
      "side": "under",
      "line": 61.5,
      "price": -108.0,
-     "proj": 60.54,
-     "prob": 0.5117,
-     "edge": 0.96,
+     "proj": 60.75,
+     "prob": 0.5091,
+     "edge": 0.75,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2462,9 +2459,9 @@
      "line": 0.0,
      "price": 124.0,
      "price_estimated": false,
-     "proj": 2.54,
-     "prob": 0.4329,
-     "edge": -0.0136,
+     "proj": 2.51,
+     "prob": 0.4337,
+     "edge": -0.0127,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2487,7 +2484,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.6147,
+     "prob": 0.6152,
      "push": 0,
      "crosses": [
       3,
@@ -2507,7 +2504,7 @@
      "base_line": 61.5,
      "line": 67.5,
      "price": 0.0,
-     "prob": 0.6426,
+     "prob": 0.6387,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 61.5 -> 67.5",
@@ -2522,22 +2519,22 @@
     {
      "team": "Utah",
      "line": -5.5,
-     "prob": 0.4184
+     "prob": 0.4176
     },
     {
      "team": "Texas Tech",
      "line": -0.5,
-     "prob": 0.4218
+     "prob": 0.4226
     },
     {
      "team": "Utah",
      "line": 0.5,
-     "prob": 0.5782
+     "prob": 0.5774
     },
     {
      "team": "Texas Tech",
      "line": 5.5,
-     "prob": 0.5816
+     "prob": 0.5824
     }
    ]
   },
@@ -2696,7 +2693,7 @@
     "revenge -0.3 to home",
     "injuries: home -0.33, away -0.09",
     "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-02] | AWAY QB PLAYING Josh Allen [auto espn 2026-12-02]",
-    "weather: 41F, wind 5mph, precip 4% | sev=0.00 | open-meteo"
+    "weather: 38F, wind 6mph, precip 4% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.1"
@@ -2835,7 +2832,7 @@
     "revenge +0.3 to home",
     "weather -0.5 to home",
     "injuries: home -0.13, away -0.37",
-    "weather: 54F, wind 6mph, precip 87% | sev=0.40 | open-meteo"
+    "weather: 53F, wind 5mph, precip 87% | sev=0.40 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.4",
@@ -3252,16 +3249,16 @@
    "total_line": 39.5,
    "model_margin": 2.0,
    "blend_margin": -1.0054000000000003,
-   "proj_total": 39.66092857142857,
+   "proj_total": 39.06092857142857,
    "factors": [
     "travel +0.3 to home",
     "weather -0.1 to home",
     "injuries: home -0.21, away -0.79",
     "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-02] | AWAY QB PLAYING C.J. Stroud [auto espn 2026-12-02]",
-    "weather: 57F, wind 14mph, precip 95% | sev=0.40 | open-meteo"
+    "weather: 58F, wind 16mph, precip 95% | sev=0.60 | open-meteo"
    ],
    "total_factor_why": [
-    "weather -1.2",
+    "weather -1.8",
     "injuries -0.1"
    ],
    "picks": [
@@ -3285,16 +3282,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 39.5,
-     "price": -103.0,
-     "proj": 39.66,
-     "prob": 0.5074,
-     "edge": 0.16,
+     "price": -116.0,
+     "proj": 39.06,
+     "prob": 0.5201,
+     "edge": 0.44,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 39.5",
+     "selection": "Under 39.5",
      "game_id": "reczLR1Jl00vxTUoE",
      "game": "Houston Texans @ Pittsburgh Steelers",
      "priority": "primary",
@@ -3348,14 +3345,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 39.5,
-     "line": 33.5,
+     "line": 45.5,
      "price": 0.0,
-     "prob": 0.7311,
+     "prob": 0.7402,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 39.5 -> 33.5",
+     "selection": "Under 39.5 -> 45.5",
      "game_id": "reczLR1Jl00vxTUoE",
      "game": "Houston Texans @ Pittsburgh Steelers",
      "priority": "secondary",
