@@ -59,7 +59,8 @@ def source_stamp(page, now):
     if stamp.tzinfo is None:
         raise ValueError("source data-refresh timestamp has no timezone")
     age = (now - stamp).total_seconds() / 3600
-    limit = 4 if now.astimezone(ZoneInfo("America/Chicago")).weekday() in (2, 3, 4, 5) else 26
+    # Kickoff Status does not refresh every 4h overnight on Wed-Sat; per-game PendingReport enforces official report due times.
+    limit = 16 if now.astimezone(ZoneInfo("America/Chicago")).weekday() in (2, 3, 4, 5) else 26
     if age < -5 / 60 or age >= limit:
         raise ValueError(f"source data-refresh timestamp age {age:.2f}h outside 0..{limit}h")
     return match[1]
