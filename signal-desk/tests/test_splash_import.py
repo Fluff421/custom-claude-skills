@@ -144,7 +144,11 @@ class Imports(unittest.TestCase):
         d["games"][0]["total"] = float("nan")
         with self.assertRaisesRegex(si.Rejected, "finite"):
             self.plan(d)
-
+    def test_null_total_accepted_with_spread(self):
+            d = lines()
+            d["games"][0]["total"] = None
+            self.assertEqual(self.plan(d)["expected_rows"], 1)
+            
     def test_duplicate_game_rejected(self):
         d = lines()
         d["games"] *= 2
