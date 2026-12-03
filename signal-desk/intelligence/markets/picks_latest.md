@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -278 | 78% | +4.3% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -274 | 78% | +4.6% | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +6.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 52% | +0.4 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -284 | 73% | -1.0% | No Play | 0 |
@@ -90,9 +90,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Denver Broncos ML -1380 + Under 54.5: model 59.3%, needs +109 to break even (reference payout +109), edge +11.5%, Max Play
-- Tampa Bay Buccaneers ML -278 + Denver Broncos ML -1380 + Under 54.5: model 46.2%, needs +185 to break even (reference payout +185), edge +11.1%, Max Play
+- Tampa Bay Buccaneers ML -274 + Denver Broncos ML -1380 + Under 54.5: model 46.2%, needs +186 to break even (reference payout +186), edge +11.2%, Max Play
 - Denver Broncos ML -1380 + Over 38.5: model 57.8%, needs +110 to break even (reference payout +110), edge +10.3%, Max Play
-- Tampa Bay Buccaneers ML -278 + Denver Broncos ML -1380 + Over 38.5: model 45.0%, needs +186 to break even (reference payout +186), edge +10.1%, Max Play
+- Tampa Bay Buccaneers ML -274 + Denver Broncos ML -1380 + Over 38.5: model 45.0%, needs +187 to break even (reference payout +187), edge +10.2%, Max Play
 - Denver Broncos ML -1380 + Under 54.5 + Detroit Lions ML -250: model 44.2%, needs +193 to break even (reference payout +193), edge +10.1%, Max Play
 
 ### NFL Best 6-point teasers
