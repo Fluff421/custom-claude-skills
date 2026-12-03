@@ -49,7 +49,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -294 | 74% | -0.4% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 54% | +0.9 pts | No Play | 0 |
-| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -289 | 74% | -0.4% | No Play | 0 |
+| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -290 | 74% | -0.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.1 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.2 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -322 | 77% | +0.4% | No Play | 0 |
@@ -69,8 +69,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Chicago Bears | total | Under 45.5 | 55% | +1.0 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -157 | 60% | -1.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +1.5 (spread) | 54% | +5.1 pts | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Rams | total | Under 42.5 | 51% | +0.2 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +100 | 50% | -0.3% | No Play | 0 |
+| Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
+| Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -103 | 50% | -1.0% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -4.5 (spread) | 53% | -3.1 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -242 | 72% | +1.1% | No Play | 0 |
@@ -79,7 +79,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -523 | 86% | +2.1% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +3.0 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 35% | -0.3% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +183 | 35% | -0.4% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 53% | -2.9 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 59% | +1.9 pts | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -278 | 75% | +1.8% | No Play | 0 |
