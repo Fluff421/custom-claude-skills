@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-02
+# Signal Desk intelligence report, 2026-12-03
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.
 
@@ -13,7 +13,7 @@ Overall graded picks: 193-189 (Brier 0.2546).
 - Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.45 pts, away loses 1.05 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 58F, wind 16mph, precip 95% | sev=0.60 | open-meteo
 - Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.48 pts, away loses 1.68 pts; travel +0.5 pts to home; weather: 58F, wind 3mph, precip 20% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
+Tracking picks (paper, 0u): 23. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -131,7 +131,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 24 of 24 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Dallas Cowboys @ Seattle Seahawks; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans; Texas @ Georgia
+- 25 of 25 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Minnesota Vikings @ New England Patriots; Dallas Cowboys @ Seattle Seahawks; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans
 - NCAAF quarterback checks cover 1 of 10 games (comes from the Grok feed only)
 
 ## Every bet type (paper)

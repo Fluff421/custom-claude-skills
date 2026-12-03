@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T05:39:12.943714+00:00",
- "snapshot_age_hours": 35.5,
+ "generated_at": "2026-12-03T06:38:51.254016+00:00",
+ "snapshot_age_hours": 36.4,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -220,35 +220,35 @@
     "pick": "Boise State -16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5079,
-    "edge": 0.3,
+    "prob": 0.5076,
+    "edge": 0.28,
     "proj": 18.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Boise State -10.5 (teased)",
-     "prob": 0.6472
+     "prob": 0.6469
     }
    },
    "total": {
     "pick": "Under 57.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5123,
-    "edge": 1.0,
-    "proj": 56.5,
+    "prob": 0.5117,
+    "edge": 0.95,
+    "proj": 56.55,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
-     "prob": 0.705
+     "prob": 0.7036
     }
    },
    "moneyline": {
     "pick": "Boise State ML -781",
     "tier": "No Play",
-    "prob": 0.8926,
-    "edge": 0.0061,
+    "prob": 0.8919,
+    "edge": 0.0054,
     "model_ml_side": "home"
    }
   },
