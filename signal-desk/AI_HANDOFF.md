@@ -62,7 +62,8 @@ Files that do NOT exist (do not look for them): `data/upcoming_games.csv`, `inte
 |---|---|---|---|
 | Grok to everyone | `research/grok-feed`: `signal-desk/research/feed/coordination/grok_status/YYYY-MM-DD.md` (one file per Central date, one section appended per task run) | Grok | Perplexity daily briefing, owner |
 | Perplexity to Grok | The daily briefing's "Requests for Grok" list (owner relays with prompt G2 in AI_PROMPTS.md) plus the standing requests in section 6 of this file | Perplexity (output only), owner | Grok |
-| Answers to specific requests | `research/grok-feed`: `signal-desk/research/feed/coordination/responses/YYYY-MM-DD-<short-topic>.md` | Grok | Perplexity, owner |
+| Gemini / Perplexity / owner to Grok | `research/grok-feed`: `signal-desk/research/feed/coordination/requests/YYYY-MM-DD-<short-topic>.md` (see `coordination/requests/README.md`) | Gemini, Perplexity, owner | Grok |
+ Answers to specific requests | `research/grok-feed`: `signal-desk/research/feed/coordination/responses/YYYY-MM-DD-<short-topic>.md` | Grok | Perplexity, owner |
 | Research data | `research/grok-feed`: folders in section 5 | Grok (or another AI with owner approval) | Context & Calibrate (QB rows), Perplexity, owner |
 
 Status file format (`grok_status/YYYY-MM-DD.md`), one section per task run:
@@ -91,7 +92,7 @@ Roadblock protocol (any AI): if you cannot get a fact, try the retry ladder in G
 | Closing lines (multi-book) | `closing_lines/YYYY-MM-DD.csv` | `game,league,market,book,line,price,captured_at_utc,kickoff_utc,source_url` | Log only; captured before kickoff only |
 | Ops checks | `ops/YYYY-MM-DD.md` | free text with numbers and sources | Audit |
 | Weekly learning note | `ops/YYYY-MM-DD-learning.md` | free text with numbers and sources | Audit |
-| Coordination | `coordination/grok_status/`, `coordination/responses/` | section 4 | Audit |
+| Coordination | `coordination/grok_status/`, `coordination/requests/`, `coordination/responses/` | section 4 and `coordination/requests/README.md` | Audit & AI handoff 
 | Research from other AIs (ChatGPT, Gemini, Claude), written by Perplexity after owner approval (prompt P4) | `external/YYYY-MM-DD/<ai>-<topic>.csv` | schema of the matching O prompt in AI_PROMPTS.md | Log only; the model reads only files named `qb_starters.csv` |
 
 New data types follow the ROADMAP rule: logged in shadow first, integrated only through an owner-reviewed pull request, promoted only after beating the base model on the scorecard.
