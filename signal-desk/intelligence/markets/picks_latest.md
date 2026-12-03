@@ -64,7 +64,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +174 | 38% | +1.3% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 56% | +1.3 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -332 | 80% | +3.5% | Lean | 0.5 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -333 | 80% | +3.4% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 53% | -3.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 45.5 | 57% | +1.5 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +132 | 41% | -2.0% | No Play | 0 |
@@ -90,10 +90,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Denver Broncos ML -1340 + Under 54.5: model 59.0%, needs +110 to break even (reference payout +110), edge +11.4%, Max Play
-- Denver Broncos ML -1340 + Cincinnati Bengals ML -332 + Under 54.5: model 47.4%, needs +173 to break even (reference payout +173), edge +10.8%, Max Play
+- Denver Broncos ML -1340 + Cincinnati Bengals ML -333 + Under 54.5: model 47.4%, needs +173 to break even (reference payout +173), edge +10.8%, Max Play
 - Tampa Bay Buccaneers ML -308 + Denver Broncos ML -1340 + Under 54.5: model 46.6%, needs +178 to break even (reference payout +178), edge +10.6%, Max Play
 - Denver Broncos ML -1340 + Over 38.5: model 57.9%, needs +111 to break even (reference payout +111), edge +10.5%, Max Play
-- Denver Broncos ML -1340 + Cincinnati Bengals ML -332 + Over 38.5: model 46.5%, needs +174 to break even (reference payout +174), edge +10.1%, Max Play
+- Denver Broncos ML -1340 + Cincinnati Bengals ML -333 + Over 38.5: model 46.5%, needs +174 to break even (reference payout +174), edge +10.1%, Max Play
 
 ### NFL Best 6-point teasers
 
