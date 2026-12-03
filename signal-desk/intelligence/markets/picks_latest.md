@@ -13,8 +13,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Georgia | total | Over 43.5 | 52% | +1.9 pts | No Play | 0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.3% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +6.5 (spread) | 51% | -7.1 pts | No Play | 0 |
-| North Texas @ UTSA | total | Over 54.5 | 53% | +2.1 pts | No Play | 0 |
-| North Texas @ UTSA | moneyline | North Texas ML +180 | 39% | +3.3% | Lean | 0.5 |
+| North Texas @ UTSA | total | Over 56.5 | 52% | +1.5 pts | No Play | 0 |
+| North Texas @ UTSA | moneyline | North Texas ML +170 | 39% | +2.0% | No Play | 0 |
 | Wake Forest @ Miami | spread | Miami -3 (spread) | 50% | +1.1 pts | No Play | 0 |
 | Wake Forest @ Miami | total | Under 57.5 | 50% | +0.1 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +136 | 42% | -0.5% | No Play | 0 |
@@ -37,10 +37,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville State @ Liberty | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +390 | 20% | -0.2% | No Play | 0 |
 
-### NCAAF Best parlays
-
-- North Texas ML +180 + Indiana ML +470: model 8.1%, needs +1496 to break even (reference payout +1496), edge +1.8%, No Play
-
 ## NFL
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
@@ -56,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -289 | 74% | -0.4% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -0.8 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.2 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -316 | 77% | +1.1% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -314 | 77% | +1.2% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1380 | 100% | +6.7% | Strong Play | 1 |
