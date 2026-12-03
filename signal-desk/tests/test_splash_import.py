@@ -149,6 +149,14 @@ class Imports(unittest.TestCase):
             d["games"][0]["total"] = None
             self.assertEqual(self.plan(d)["expected_rows"], 1)
             
+    def test_repo_schedule_accepts_null_total(self):
+        d = lines()
+        d["games"][0]["total"] = None
+        cat = si.rs.RepositorySchedule({"games": []}, [], si.matching, dump=d, digest="abc")
+        cat.resolve(d["games"][0])
+        self.assertIsNone(cat.state["games"][0]["early_total"])
+        self.assertEqual(cat.state["games"][0]["early_home_margin"], 6.5)
+        
     def test_duplicate_game_rejected(self):
         d = lines()
         d["games"] *= 2
