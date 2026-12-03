@@ -1,4 +1,4 @@
-# Signal Desk: every bet, every game (2026-12-02)
+# Signal Desk: every bet, every game (2026-12-03)
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
@@ -10,7 +10,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | North Dakota State @ New Mexico | total | Over 39.5 | 51% | +0.8 pts | No Play | 0 |
 | North Dakota State @ New Mexico | moneyline | North Dakota State ML +230 | 32% | +1.5% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +8.5 (spread) | 50% | -2.8 pts | No Play | 0 |
-| Texas @ Georgia | total | Over 44.5 | 52% | +1.6 pts | No Play | 0 |
+| Texas @ Georgia | total | Over 43.5 | 52% | +1.9 pts | No Play | 0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.3% | No Play | 0 |
 | North Texas @ UTSA | spread | North Texas +6.5 (spread) | 51% | -7.1 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 54.5 | 53% | +2.1 pts | No Play | 0 |
@@ -27,9 +27,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
 | Toledo @ Buffalo | total | Over 48.5 | 51% | +0.8 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +235 | 31% | +1.0% | No Play | 0 |
-| San Diego State @ Boise State | spread | Boise State -17.5 (spread) | 51% | +3.7 pts | No Play | 0 |
-| San Diego State @ Boise State | total | Under 57.5 | 51% | +1.0 pts | No Play | 0 |
-| San Diego State @ Boise State | moneyline | Boise State ML -800 | 88% | -0.6% | No Play | 0 |
+| San Diego State @ Boise State | spread | Boise State -17.5 (spread) | 51% | +3.5 pts | No Play | 0 |
+| San Diego State @ Boise State | total | Under 57.5 | 51% | +0.9 pts | No Play | 0 |
+| San Diego State @ Boise State | moneyline | Boise State ML -800 | 88% | -0.7% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.6 pts | No Play | 0 |
 | Texas Tech @ Utah | total | Under 61.5 | 51% | +1.0 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -135 | 57% | -0.7% | No Play | 0 |
@@ -44,6 +44,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.9 pts | No Play | 0 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -309 | 79% | +3.4% | Lean | 0.5 |
+| Minnesota Vikings @ New England Patriots | spread | New England Patriots +6.5 (spread) | 51% | +0.9 pts | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | total | Under 39.5 | 51% | +0.2 pts | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -294 | 75% | +0.5% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 54% | +0.9 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -290 | 74% | -0.5% | No Play | 0 |
@@ -58,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -297 | 73% | -1.5% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +175 | 38% | +1.5% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +174 | 38% | +1.3% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 56% | +1.3 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -332 | 80% | +3.5% | Lean | 0.5 |
@@ -76,7 +79,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -516 | 86% | +2.3% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 52% | +2.5 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +183 | 34% | -1.0% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 34% | -0.9% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +5.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +228 | 29% | -1.6% | No Play | 0 |

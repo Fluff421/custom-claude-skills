@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T05:38:37+00:00",
- "date": "2026-12-02",
+ "generated_at": "2026-12-03T06:33:42+00:00",
+ "date": "2026-12-03",
  "games": [
   {
    "game_id": "rec0jIlRbFurXmARg",
@@ -142,6 +142,144 @@
      "team": "Los Angeles Chargers",
      "line": 9.5,
      "prob": 0.5996
+    }
+   ]
+  },
+  {
+   "game_id": "rec6qq34fiFNhuG8H",
+   "game": "Minnesota Vikings @ New England Patriots",
+   "league": "NFL",
+   "date": "2026-12-10",
+   "frozen": false,
+   "line": -6.5,
+   "total_line": 39.5,
+   "model_margin": -5.4,
+   "blend_margin": -6.2462,
+   "proj_total": 39.2825,
+   "factors": [
+    "injuries: home -0.82, away -0.63"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "New England Patriots",
+     "line": 6.5,
+     "price": -113.0,
+     "proj": -5.4,
+     "prob": 0.5082,
+     "edge": 0.9,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New England Patriots +6.5 (spread)",
+     "game_id": "rec6qq34fiFNhuG8H",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 39.5,
+     "price": -117.0,
+     "proj": 39.28,
+     "prob": 0.51,
+     "edge": 0.22,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 39.5",
+     "game_id": "rec6qq34fiFNhuG8H",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Minnesota Vikings",
+     "line": 0.0,
+     "price": -294.0,
+     "price_estimated": false,
+     "proj": -6.25,
+     "prob": 0.751,
+     "edge": 0.0048,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Minnesota Vikings ML -294",
+     "game_id": "rec6qq34fiFNhuG8H",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "New England Patriots",
+     "base_line": 6.5,
+     "line": 12.5,
+     "price": 0.0,
+     "prob": 0.7188,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "New England Patriots +6.5 -> +12.5 (crosses 7)",
+     "game_id": "rec6qq34fiFNhuG8H",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 39.5,
+     "line": 45.5,
+     "price": 0.0,
+     "prob": 0.7329,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 39.5 -> 45.5",
+     "game_id": "rec6qq34fiFNhuG8H",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "New England Patriots",
+     "line": 3.5,
+     "prob": 0.4359
+    },
+    {
+     "team": "Minnesota Vikings",
+     "line": -9.5,
+     "prob": 0.3683
+    },
+    {
+     "team": "New England Patriots",
+     "line": 9.5,
+     "prob": 0.6317
+    },
+    {
+     "team": "Minnesota Vikings",
+     "line": -3.5,
+     "prob": 0.5641
     }
    ]
   },
@@ -911,18 +1049,18 @@
      "side": "home",
      "team": "Tennessee Titans",
      "line": 0.0,
-     "price": 175.0,
+     "price": 174.0,
      "price_estimated": false,
      "proj": -2.94,
      "prob": 0.3781,
-     "edge": 0.0145,
+     "edge": 0.0132,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Tennessee Titans ML +175",
+     "selection": "Tennessee Titans ML +174",
      "game_id": "recHv3oRpy800oKNI",
      "game": "Washington Commanders @ Tennessee Titans",
      "priority": "primary",
@@ -998,10 +1136,10 @@
    "date": "2026-12-05",
    "frozen": false,
    "line": 8.5,
-   "total_line": 44.5,
+   "total_line": 43.5,
    "model_margin": 4.899999999999999,
    "blend_margin": 8.3236,
-   "proj_total": 46.117999999999995,
+   "proj_total": 45.418,
    "factors": [
     "revenge -0.3 to home",
     "injuries: home -0.91, away -1.95",
@@ -1032,15 +1170,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 44.5,
-     "price": -105.0,
-     "proj": 46.12,
-     "prob": 0.5198,
-     "edge": 1.62,
+     "line": 43.5,
+     "price": -115.0,
+     "proj": 45.42,
+     "prob": 0.5235,
+     "edge": 1.92,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 44.5",
+     "selection": "Over 43.5",
      "game_id": "recIkOPI1w68jfSfT",
      "game": "Texas @ Georgia",
      "priority": "primary",
@@ -1092,13 +1230,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 44.5,
-     "line": 38.5,
+     "base_line": 43.5,
+     "line": 37.5,
      "price": 0.0,
-     "prob": 0.6547,
+     "prob": 0.6601,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 44.5 -> 38.5",
+     "selection": "Over 43.5 -> 37.5",
      "game_id": "recIkOPI1w68jfSfT",
      "game": "Texas @ Georgia",
      "priority": "secondary",
@@ -2265,12 +2403,12 @@
    "line": 17.5,
    "total_line": 57.5,
    "model_margin": 18.5,
-   "blend_margin": 17.7331,
-   "proj_total": 56.4966,
+   "blend_margin": 17.7205,
+   "proj_total": 56.5466,
    "factors": [
     "revenge +0.3 to home",
     "weather -0.5 to home",
-    "injuries: home -0.42, away -3.27",
+    "injuries: home -0.42, away -3.02",
     "weather: 38F, wind 15mph, precip 3% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
@@ -2285,8 +2423,8 @@
      "line": -17.5,
      "price": -105.0,
      "proj": 18.5,
-     "prob": 0.5062,
-     "edge": 3.7,
+     "prob": 0.5059,
+     "edge": 3.5,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2301,9 +2439,9 @@
      "side": "under",
      "line": 57.5,
      "price": -110.0,
-     "proj": 56.5,
-     "prob": 0.5123,
-     "edge": 1.0,
+     "proj": 56.55,
+     "prob": 0.5117,
+     "edge": 0.95,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2320,9 +2458,9 @@
      "line": 0.0,
      "price": -800.0,
      "price_estimated": false,
-     "proj": 17.73,
-     "prob": 0.8825,
-     "edge": -0.0064,
+     "proj": 17.72,
+     "prob": 0.8823,
+     "edge": -0.0066,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2345,7 +2483,7 @@
      "base_line": 17.5,
      "line": 23.5,
      "price": 0.0,
-     "prob": 0.6125,
+     "prob": 0.6127,
      "push": 0,
      "crosses": [],
      "selection": "San Diego State +17.5 -> +23.5",
@@ -2362,7 +2500,7 @@
      "base_line": 57.5,
      "line": 63.5,
      "price": 0.0,
-     "prob": 0.6435,
+     "prob": 0.6425,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 57.5 -> 63.5",
@@ -2377,22 +2515,22 @@
     {
      "team": "Boise State",
      "line": -20.5,
-     "prob": 0.4139
+     "prob": 0.4135
     },
     {
      "team": "San Diego State",
      "line": 14.5,
-     "prob": 0.4303
+     "prob": 0.4306
     },
     {
      "team": "Boise State",
      "line": -14.5,
-     "prob": 0.5697
+     "prob": 0.5694
     },
     {
      "team": "San Diego State",
      "line": 20.5,
-     "prob": 0.5861
+     "prob": 0.5865
     }
    ]
   },
@@ -3018,18 +3156,18 @@
      "side": "home",
      "team": "Arizona Cardinals",
      "line": 0.0,
-     "price": 183.0,
+     "price": 184.0,
      "price_estimated": false,
      "proj": -3.79,
      "prob": 0.3435,
-     "edge": -0.0099,
+     "edge": -0.0086,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Arizona Cardinals ML +183",
+     "selection": "Arizona Cardinals ML +184",
      "game_id": "recvTgAkjClCxU3ov",
      "game": "Philadelphia Eagles @ Arizona Cardinals",
      "priority": "primary",
