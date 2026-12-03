@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas Tech @ Utah | total | Under 61.5 | 51% | +1.0 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -135 | 57% | -0.7% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Jacksonville State +13.5 (spread) | 50% | -1.0 pts | No Play | 0 |
-| Jacksonville State @ Liberty | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
+| Jacksonville State @ Liberty | total | Under 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +410 | 19% | -1.1% | No Play | 0 |
 
 ## NFL
@@ -52,22 +52,22 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -290 | 74% | -0.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.1 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.2 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -322 | 77% | +0.4% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -323 | 77% | +0.4% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1380 | 100% | +6.7% | Strong Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6.5 (spread) | 52% | +2.7 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Under 46.5 | 53% | +0.6 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -296 | 73% | -1.5% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -297 | 73% | -1.6% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 52% | +2.1 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 44.5 | 56% | +1.3 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +170 | 38% | +0.9% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +175 | 38% | +1.6% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 56% | +1.3 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -341 | 80% | +3.0% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | total | Under 41.5 | 54% | +1.0 pts | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -365 | 80% | +1.8% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 45.5 | 55% | +1.0 pts | No Play | 0 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -158 | 60% | -1.2% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -157 | 60% | -1.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +1.5 (spread) | 54% | +5.1 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML -103 | 50% | -1.0% | No Play | 0 |
