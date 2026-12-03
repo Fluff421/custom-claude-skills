@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Jacksonville Jaguars ML +138 | 40% | -1.9% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +1.5 (spread) | 54% | +5.1 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Rams | moneyline | Kansas City Chiefs ML -108 | 50% | -1.7% | No Play | 0 |
+| Kansas City Chiefs @ Los Angeles Rams | moneyline | Kansas City Chiefs ML -110 | 50% | -2.1% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -247 | 75% | +3.7% | Lean | 0.5 |
