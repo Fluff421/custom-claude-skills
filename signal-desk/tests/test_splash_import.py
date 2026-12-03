@@ -152,7 +152,7 @@ class Imports(unittest.TestCase):
     def test_repo_schedule_accepts_null_total(self):
         d = lines()
         d["games"][0]["total"] = None
-        cat = si.rs.RepositorySchedule({"games": []}, [], si.matching, dump=d, digest="abc")
+        cat = si.rs.RepositorySchedule(si.rs.load(pathlib.Path("/nonexistent-schedule.json")), [], si.matching, dump=d, digest="abc")
         cat.resolve(d["games"][0])
         self.assertIsNone(cat.state["games"][0]["early_total"])
         self.assertEqual(cat.state["games"][0]["early_home_margin"], 6.5)
