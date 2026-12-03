@@ -46,10 +46,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -308 | 79% | +3.5% | Lean | 0.5 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 54% | +0.9 pts | No Play | 0 |
-| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -296 | 74% | -0.9% | No Play | 0 |
+| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -290 | 74% | -0.5% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.1 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.2 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -323 | 77% | +0.4% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -322 | 77% | +0.4% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 56% | +1.2 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1340 | 100% | +6.8% | Strong Play | 1 |
@@ -64,22 +64,22 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -336 | 80% | +3.2% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 52% | -2.7 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 45.5 | 57% | +1.6 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -158 | 59% | -1.9% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -157 | 59% | -1.8% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | spread | Los Angeles Rams +1.5 (spread) | 54% | +5.6 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Rams | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | moneyline | Los Angeles Rams ML +103 | 50% | +1.1% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | +2.0 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -244 | 72% | +0.9% | No Play | 0 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -247 | 72% | +0.6% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +9.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 42.5 | 56% | +1.3 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -513 | 86% | +2.4% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -516 | 86% | +2.3% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 52% | +2.7 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Philadelphia Eagles ML -203 | 65% | -1.6% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +6 (spread) | 51% | +1.6 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -280 | 72% | -1.2% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +228 | 29% | -1.6% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +2.5 (spread) | 54% | +5.3 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Under 38.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +115 | 46% | -0.7% | No Play | 0 |

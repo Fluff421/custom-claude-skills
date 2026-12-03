@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-03T01:38:03Z",
+ "generated_at_utc": "2026-12-03T02:37:57Z",
  "generated_for_central_date": "2026-12-02",
  "graded_picks_csv_rows": 388,
  "ledger_health": {
@@ -261,6 +261,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 47021144056,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47021144056",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-03T02:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 30,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47013037673,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47013037673",
      "event": "workflow_dispatch",
@@ -297,22 +313,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46996238192",
      "event": "workflow_dispatch",
      "created_at": "2026-12-02T23:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 30,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 46986759938,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/46986759938",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-02T22:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -550,7 +550,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-02T03:16:09Z",
-   "age_h": 22.4,
+   "age_h": 23.4,
    "status": "missed"
   },
   {
@@ -559,7 +559,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-02T03:35:31Z",
-   "age_h": 22.0,
+   "age_h": 23.0,
    "status": "missed"
   },
   {
@@ -568,7 +568,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-02T21:59:55Z",
-   "age_h": 3.6,
+   "age_h": 4.6,
    "status": "missed"
   },
   {
@@ -577,7 +577,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-02T10:47:07Z",
-   "age_h": 14.8,
+   "age_h": 15.8,
    "status": "ok"
   },
   {
@@ -586,7 +586,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-02T11:59:26Z",
-   "age_h": 13.6,
+   "age_h": 14.6,
    "status": "ok"
   },
   {
@@ -595,7 +595,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-01T02:54:29Z",
-   "age_h": 46.7,
+   "age_h": 47.7,
    "status": "missed"
   },
   {
@@ -604,8 +604,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-02T21:57:20Z",
-   "age_h": 3.7,
-   "status": "ok"
+   "age_h": 4.7,
+   "status": "missed"
   }
  ],
  "how_to_read": "workflow health: ok / warn / degraded / failed / unknown. 'success' conclusions are judged from log text, not trusted. Postponed games and schedule_health: ok / missed per workflow (last SCHEDULED run vs tolerated gap; manual runs do not count). same-day games can appear in the ledger_health lists; they are leads, not verdicts."
