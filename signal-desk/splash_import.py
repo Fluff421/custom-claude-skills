@@ -285,7 +285,8 @@ def plan(d, games, previous, log, now, prior_sources=None, matcher=None):
                  and g.get("date_code", code) == code, "game source/date_code conflicts with its dump")
             away, home = number(g.get("away_spread"), "away spread"), number(g.get("home_spread"), "home spread")
             need(away == -home, "away_spread must equal -home_spread")
-            number(g.get("total"), "total")
+            if g.get("total") is not None:
+                number(g.get("total"), "total")
             f = resolve(g, games)
             need(f["_id"] not in ids, "duplicate game in dump")
             ids.add(f["_id"])
