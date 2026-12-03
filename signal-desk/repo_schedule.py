@@ -140,7 +140,7 @@ class RepositorySchedule:
                  "league": g["league"], "date_central": g["kickoff_central"][:10],
                  "away_team": g["away_team"], "home_team": g["home_team"],
                  "kickoff_central": g["kickoff_central"],
-                 "early_home_margin": -float(g["home_spread"]), "early_total": float(g["total"]),
+                 "early_home_margin": -float(g["home_spread"]), "early_total": None if g.get("total") is None else float(g["total"]),
                  "first_source": self._source(g), "captures": [],
                  "ledger_record_id": None}
             rows.append(r)
