@@ -4233,6 +4233,722 @@
           "kickoff_central": "2026-12-05 13:00",
           "away_team": "Alabama A&M",
           "home_team": "Prairie View A&M"
+        },
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 13:00",
+          "away_team": "Alabama A&M (AAMU)",
+          "home_team": "Prairie View A&M (PV)"
+        }
+      ],
+      "ledger_record_id": null,
+      "display_away_team": "Alabama A&M (AAMU)",
+      "display_home_team": "Prairie View A&M (PV)",
+      "name_observations": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 13:00",
+          "away_team": "Alabama A&M (AAMU)",
+          "home_team": "Prairie View A&M (PV)"
+        }
+      ]
+    },
+    {
+      "reference_id": "repo-game:6ece09d6efb5499db322dc84",
+      "league": "NFL",
+      "date_central": "2026-12-03",
+      "away_team": "Chiefs (KC)",
+      "home_team": "Rams (LA)",
+      "kickoff_central": "2026-12-03 19:15",
+      "early_home_margin": -1.5,
+      "early_total": null,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-03 19:15",
+        "away_team": "Chiefs (KC)",
+        "home_team": "Rams (LA)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-03 19:15",
+          "away_team": "Chiefs (KC)",
+          "home_team": "Rams (LA)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:ec1ae6d9075f01a6d6e7ff1e",
+      "league": "NCAAF",
+      "date_central": "2026-12-04",
+      "away_team": "Jacksonville State (JVST)",
+      "home_team": "Liberty (LIB)",
+      "kickoff_central": "2026-12-04 17:00",
+      "early_home_margin": 12.5,
+      "early_total": 51.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-04 17:00",
+        "away_team": "Jacksonville State (JVST)",
+        "home_team": "Liberty (LIB)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-04 17:00",
+          "away_team": "Jacksonville State (JVST)",
+          "home_team": "Liberty (LIB)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:191cb424652f621a1ff4b013",
+      "league": "NCAAF",
+      "date_central": "2026-12-04",
+      "away_team": "Louisiana Tech (LT)",
+      "home_team": "Georgia Southern (GASO)",
+      "kickoff_central": "2026-12-04 18:00",
+      "early_home_margin": 3.5,
+      "early_total": 52.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-04 18:00",
+        "away_team": "Louisiana Tech (LT)",
+        "home_team": "Georgia Southern (GASO)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-04 18:00",
+          "away_team": "Louisiana Tech (LT)",
+          "home_team": "Georgia Southern (GASO)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:b4b844ef2b36df90c31169d3",
+      "league": "NCAAF",
+      "date_central": "2026-12-04",
+      "away_team": "San Diego State (SDSU)",
+      "home_team": "Boise State (BSU)",
+      "kickoff_central": "2026-12-04 19:00",
+      "early_home_margin": 16.5,
+      "early_total": 57.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-04 19:00",
+        "away_team": "San Diego State (SDSU)",
+        "home_team": "Boise State (BSU)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-04 19:00",
+          "away_team": "San Diego State (SDSU)",
+          "home_team": "Boise State (BSU)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:baa3d73cf917b81eb12e0992",
+      "league": "NCAAF",
+      "date_central": "2026-12-04",
+      "away_team": "Texas Tech (TTU)",
+      "home_team": "Utah (UTAH)",
+      "kickoff_central": "2026-12-04 19:00",
+      "early_home_margin": 2.5,
+      "early_total": 61.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-04 19:00",
+        "away_team": "Texas Tech (TTU)",
+        "home_team": "Utah (UTAH)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-04 19:00",
+          "away_team": "Texas Tech (TTU)",
+          "home_team": "Utah (UTAH)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:fd10b012813ffc54968cac14",
+      "league": "NCAAF",
+      "date_central": "2026-12-04",
+      "away_team": "North Dakota State (NDSU)",
+      "home_team": "New Mexico (UNM)",
+      "kickoff_central": "2026-12-04 20:00",
+      "early_home_margin": 9.5,
+      "early_total": 39.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-04 20:00",
+        "away_team": "North Dakota State (NDSU)",
+        "home_team": "New Mexico (UNM)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-04 20:00",
+          "away_team": "North Dakota State (NDSU)",
+          "home_team": "New Mexico (UNM)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:f76846a12d62ce9a2267a6e2",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "Toledo (TOL)",
+      "home_team": "Buffalo (BUFF)",
+      "kickoff_central": "2026-12-05 11:00",
+      "early_home_margin": -7.5,
+      "early_total": 49.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-05 11:00",
+        "away_team": "Toledo (TOL)",
+        "home_team": "Buffalo (BUFF)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 11:00",
+          "away_team": "Toledo (TOL)",
+          "home_team": "Buffalo (BUFF)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:3fbbdc110cabc29e3e6ef94d",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "Wake Forest (WAKE)",
+      "home_team": "Miami (FL) (MIA)",
+      "kickoff_central": "2026-12-05 11:00",
+      "early_home_margin": 3.5,
+      "early_total": 57.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-05 11:00",
+        "away_team": "Wake Forest (WAKE)",
+        "home_team": "Miami (FL) (MIA)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 11:00",
+          "away_team": "Wake Forest (WAKE)",
+          "home_team": "Miami (FL) (MIA)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:a3841464a18d482fac122e04",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "Texas (TEX)",
+      "home_team": "Georgia (UGA)",
+      "kickoff_central": "2026-12-05 15:00",
+      "early_home_margin": 8.5,
+      "early_total": 43.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-05 15:00",
+        "away_team": "Texas (TEX)",
+        "home_team": "Georgia (UGA)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 15:00",
+          "away_team": "Texas (TEX)",
+          "home_team": "Georgia (UGA)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:36dda8185bcb484623f1b960",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "North Texas (UNT)",
+      "home_team": "UTSA",
+      "kickoff_central": "2026-12-05 19:00",
+      "early_home_margin": 6.5,
+      "early_total": 54.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-05 19:00",
+        "away_team": "North Texas (UNT)",
+        "home_team": "UTSA"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 19:00",
+          "away_team": "North Texas (UNT)",
+          "home_team": "UTSA"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:171c7dc54276362b90f97ceb",
+      "league": "NCAAF",
+      "date_central": "2026-12-05",
+      "away_team": "UCLA",
+      "home_team": "Indiana (IND)",
+      "kickoff_central": "2026-12-05 19:00",
+      "early_home_margin": 13.5,
+      "early_total": 38.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-05 19:00",
+        "away_team": "UCLA",
+        "home_team": "Indiana (IND)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-05 19:00",
+          "away_team": "UCLA",
+          "home_team": "Indiana (IND)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:b3ec6d0491fca9ea107aed4f",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Commanders (WAS)",
+      "home_team": "Titans (TEN)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": -3.5,
+      "early_total": 42.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Commanders (WAS)",
+        "home_team": "Titans (TEN)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Commanders (WAS)",
+          "home_team": "Titans (TEN)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:1320d81d962e2703da45fba8",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Bengals (CIN)",
+      "home_team": "Browns (CLE)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": -7.0,
+      "early_total": 42.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Bengals (CIN)",
+        "home_team": "Browns (CLE)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Bengals (CIN)",
+          "home_team": "Browns (CLE)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:7e051a994bc53b7e12884323",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Packers (GB)",
+      "home_team": "Saints (NO)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": -6.5,
+      "early_total": 43.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Packers (GB)",
+        "home_team": "Saints (NO)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Packers (GB)",
+          "home_team": "Saints (NO)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:eb3d613c6913acec1019e61c",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Chargers (LAC)",
+      "home_team": "Buccaneers (TB)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": 6.5,
+      "early_total": 40.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Chargers (LAC)",
+        "home_team": "Buccaneers (TB)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Chargers (LAC)",
+          "home_team": "Buccaneers (TB)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:1b076411a048c714aa8579d6",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Lions (DET)",
+      "home_team": "Falcons (ATL)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": -5.5,
+      "early_total": 54.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Lions (DET)",
+        "home_team": "Falcons (ATL)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Lions (DET)",
+          "home_team": "Falcons (ATL)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:8c74bae31606c74a568d9109",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "49ers (SF)",
+      "home_team": "Giants (NYG)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": -6.5,
+      "early_total": 46.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "49ers (SF)",
+        "home_team": "Giants (NYG)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "49ers (SF)",
+          "home_team": "Giants (NYG)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:d0e894d5cd15042e08d075fa",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Jaguars (JAC)",
+      "home_team": "Bears (CHI)",
+      "kickoff_central": "2026-12-06 12:00",
+      "early_home_margin": 3.0,
+      "early_total": 44.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 12:00",
+        "away_team": "Jaguars (JAC)",
+        "home_team": "Bears (CHI)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 12:00",
+          "away_team": "Jaguars (JAC)",
+          "home_team": "Bears (CHI)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:0963c0bb772c9f2309b2f734",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Dolphins (MIA)",
+      "home_team": "Broncos (DEN)",
+      "kickoff_central": "2026-12-06 15:05",
+      "early_home_margin": 16.5,
+      "early_total": 36.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 15:05",
+        "away_team": "Dolphins (MIA)",
+        "home_team": "Broncos (DEN)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 15:05",
+          "away_team": "Dolphins (MIA)",
+          "home_team": "Broncos (DEN)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:0f1333434f2b5fc286056048",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Eagles (PHI)",
+      "home_team": "Cardinals (ARI)",
+      "kickoff_central": "2026-12-06 15:05",
+      "early_home_margin": -4.5,
+      "early_total": 38.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 15:05",
+        "away_team": "Eagles (PHI)",
+        "home_team": "Cardinals (ARI)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 15:05",
+          "away_team": "Eagles (PHI)",
+          "home_team": "Cardinals (ARI)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:7a1b8c116ddb919fbabf7098",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Bills (BUF)",
+      "home_team": "Patriots (NE)",
+      "kickoff_central": "2026-12-06 15:25",
+      "early_home_margin": -9.5,
+      "early_total": 43.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 15:25",
+        "away_team": "Bills (BUF)",
+        "home_team": "Patriots (NE)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 15:25",
+          "away_team": "Bills (BUF)",
+          "home_team": "Patriots (NE)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:a06f72f0197a9ac508201617",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Panthers (CAR)",
+      "home_team": "Vikings (MIN)",
+      "kickoff_central": "2026-12-06 15:25",
+      "early_home_margin": 6.5,
+      "early_total": 43.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 15:25",
+        "away_team": "Panthers (CAR)",
+        "home_team": "Vikings (MIN)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 15:25",
+          "away_team": "Panthers (CAR)",
+          "home_team": "Vikings (MIN)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:761e6ca03b16939c13dcf8ff",
+      "league": "NFL",
+      "date_central": "2026-12-06",
+      "away_team": "Texans (HOU)",
+      "home_team": "Steelers (PIT)",
+      "kickoff_central": "2026-12-06 19:20",
+      "early_home_margin": -2.5,
+      "early_total": 37.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-06 19:20",
+        "away_team": "Texans (HOU)",
+        "home_team": "Steelers (PIT)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-06 19:20",
+          "away_team": "Texans (HOU)",
+          "home_team": "Steelers (PIT)"
+        }
+      ],
+      "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:9f862c6242d4696917be8b17",
+      "league": "NFL",
+      "date_central": "2026-12-07",
+      "away_team": "Cowboys (DAL)",
+      "home_team": "Seahawks (SEA)",
+      "kickoff_central": "2026-12-07 19:15",
+      "early_home_margin": 6.5,
+      "early_total": 51.5,
+      "first_source": {
+        "date_code": "SPL-L-20261203-1629",
+        "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+        "extracted_at_utc": "2026-12-03T22:29:00Z",
+        "kickoff_central": "2026-12-07 19:15",
+        "away_team": "Cowboys (DAL)",
+        "home_team": "Seahawks (SEA)"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261203-1629",
+          "input_sha256": "f0fe437034802837aa8b8f413b35a1583285aadafb44e63f21e4d720e2d94650",
+          "extracted_at_utc": "2026-12-03T22:29:00Z",
+          "kickoff_central": "2026-12-07 19:15",
+          "away_team": "Cowboys (DAL)",
+          "home_team": "Seahawks (SEA)"
         }
       ],
       "ledger_record_id": null
