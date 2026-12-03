@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T14:39:27.428109+00:00",
- "snapshot_age_hours": 44.5,
+ "generated_at": "2026-12-03T15:08:49.167082+00:00",
+ "snapshot_age_hours": 44.9,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -70,35 +70,35 @@
     "pick": "Jacksonville State +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5023,
-    "edge": -0.09,
+    "prob": 0.5017,
+    "edge": -0.06,
     "proj": 12.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville State +19.5 (teased)",
-     "prob": 0.67
+     "prob": 0.6694
     }
    },
    "total": {
     "pick": "Under 51.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5203,
-    "edge": 1.66,
-    "proj": 49.84,
+    "prob": 0.5032,
+    "edge": 0.26,
+    "proj": 51.24,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
-     "prob": 0.7221
+     "prob": 0.6849
     }
    },
    "moneyline": {
     "pick": "Jacksonville State ML +390",
     "tier": "No Play",
-    "prob": 0.1916,
-    "edge": -0.0125,
+    "prob": 0.1894,
+    "edge": -0.0147,
     "model_ml_side": "away"
    }
   },
@@ -220,35 +220,35 @@
     "pick": "Boise State -16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5064,
-    "edge": 0.24,
+    "prob": 0.5076,
+    "edge": 0.28,
     "proj": 18.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Boise State -10.5 (teased)",
-     "prob": 0.6458
+     "prob": 0.6469
     }
    },
    "total": {
     "pick": "Under 57.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5266,
-    "edge": 2.18,
-    "proj": 55.32,
+    "prob": 0.5117,
+    "edge": 0.95,
+    "proj": 56.55,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
-     "prob": 0.7354
+     "prob": 0.7036
     }
    },
    "moneyline": {
     "pick": "Boise State ML -781",
     "tier": "No Play",
-    "prob": 0.8893,
-    "edge": 0.0028,
+    "prob": 0.8919,
+    "edge": 0.0054,
     "model_ml_side": "home"
    }
   },
