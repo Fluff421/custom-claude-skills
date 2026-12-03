@@ -8,12 +8,14 @@ Overall graded picks: 193-189 (Brier 0.2546).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 54.1% | 5.3 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | Lean | Tampa Bay Buccaneers -6 (spread) | 0.5 | 52.8% | 3.6 |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +2.5 (spread) | 0.5 | 54.4% | 5.7 |
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | Lean | Los Angeles Rams +1.5 (spread) | 0.5 | 53.9% | 5.1 |
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.45 pts, away loses 1.05 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 59F, wind 14mph, precip 94% | sev=0.40 | open-meteo
+- Los Angeles Chargers @ Tampa Bay Buccaneers: injuries: home loses 0.27 pts, away loses 0.78 pts; travel +0.7 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-03] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-03] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 83F, wind 10mph, precip 1% | sev=0.00 | open-meteo
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.09 pts, away loses 1.05 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 59F, wind 14mph, precip 94% | sev=0.40 | open-meteo
 - Kansas City Chiefs @ Los Angeles Rams: injuries: home loses 0.48 pts, away loses 1.68 pts; travel +0.5 pts to home; weather: 60F, wind 3mph, precip 18% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 23. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
+Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Jacksonville State +13.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> New Mexico -7 (spread)
 
 ## Recently closed (last 7 days)
 

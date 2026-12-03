@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T17:39:26.322672+00:00",
- "snapshot_age_hours": 47.5,
+ "generated_at": "2026-12-03T18:38:55.784057+00:00",
+ "snapshot_age_hours": 48.4,
  "games": [
   {
    "game": "Kansas City Chiefs @ Los Angeles Rams",
@@ -613,8 +613,8 @@
    "moneyline": {
     "pick": "New England Patriots ML +430",
     "tier": "No Play",
-    "prob": 0.2251,
-    "edge": 0.0364,
+    "prob": 0.2422,
+    "edge": 0.0535,
     "model_ml_side": "away"
    }
   },
@@ -763,8 +763,8 @@
    "moneyline": {
     "pick": "Atlanta Falcons ML +205",
     "tier": "No Play",
-    "prob": 0.332,
-    "edge": 0.0041,
+    "prob": 0.3119,
+    "edge": -0.0159,
     "model_ml_side": "away"
    }
   },
@@ -836,35 +836,35 @@
     "pick": "Pittsburgh Steelers +3",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5444,
-    "edge": 1.64,
+    "prob": 0.5474,
+    "edge": 1.75,
     "proj": 2.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +9 (teased)",
-     "prob": 0.7396
+     "prob": 0.7424
     }
    },
    "total": {
     "pick": "Under 40.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5098,
-    "edge": 0.21,
-    "proj": 40.29,
+    "prob": 0.5073,
+    "edge": 0.16,
+    "proj": 40.34,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 46.5 (teased)",
-     "prob": 0.7328
+     "prob": 0.7311
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML +124",
     "tier": "No Play",
-    "prob": 0.471,
-    "edge": 0.0246,
+    "prob": 0.4748,
+    "edge": 0.0284,
     "model_ml_side": "home"
    }
   },
@@ -963,8 +963,8 @@
    "moneyline": {
     "pick": "Los Angeles Chargers ML +280",
     "tier": "No Play",
-    "prob": 0.2761,
-    "edge": 0.013,
+    "prob": 0.2856,
+    "edge": 0.0224,
     "model_ml_side": "home"
    }
   },
