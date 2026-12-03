@@ -61,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -297 | 73% | -1.5% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +175 | 38% | +1.5% | No Play | 0 |
+| Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +174 | 38% | +1.3% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 42.5 | 56% | +1.3 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -332 | 80% | +3.5% | Lean | 0.5 |
@@ -77,9 +77,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ New England Patriots | spread | New England Patriots +9.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 42.5 | 56% | +1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -515 | 86% | +2.3% | No Play | 0 |
-| Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 52% | +2.5 pts | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +3.0 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 34% | -0.9% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 35% | -0.3% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | New Orleans Saints +5.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | moneyline | New Orleans Saints ML +228 | 29% | -1.6% | No Play | 0 |
