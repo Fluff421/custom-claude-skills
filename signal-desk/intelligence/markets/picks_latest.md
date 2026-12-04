@@ -74,7 +74,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -160 | 60% | -1.6% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 52% | -2.4 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | +2.0 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -249 | 75% | +3.5% | Lean | 0.5 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -250 | 75% | +3.4% | Lean | 0.5 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -0.7 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.7 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -531 | 84% | -0.5% | No Play | 0 |
@@ -93,7 +93,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Denver Broncos ML -1340 + Under 54.5: model 59.3%, needs +110 to break even (reference payout +110), edge +11.6%, Max Play
 - Tampa Bay Buccaneers ML -291 + Denver Broncos ML -1340 + Under 54.5: model 46.3%, needs +182 to break even (reference payout +182), edge +10.8%, Max Play
 - Denver Broncos ML -1340 + Over 38.5: model 57.8%, needs +111 to break even (reference payout +111), edge +10.3%, Max Play
-- Denver Broncos ML -1340 + Under 54.5 + Detroit Lions ML -249: model 44.2%, needs +194 to break even (reference payout +194), edge +10.2%, Max Play
+- Denver Broncos ML -1340 + Under 54.5 + Detroit Lions ML -250: model 44.2%, needs +194 to break even (reference payout +194), edge +10.1%, Max Play
 - Denver Broncos ML -1340 + Under 54.5 + Over 38.5: model 34.3%, needs +312 to break even (reference payout +312), edge +10.0%, Max Play
 
 ### NFL Best 6-point teasers
