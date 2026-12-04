@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:39:07.087607+00:00",
- "snapshot_age_hours": 22.2,
+ "generated_at": "2026-12-04T20:50:53.329770+00:00",
+ "snapshot_age_hours": 22.4,
  "games": [
   {
    "game": "Jacksonville State (JVST) @ Liberty (LIB)",
@@ -860,35 +860,35 @@
     "pick": "Cincinnati Bengals -7.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5201,
-    "edge": -0.62,
+    "prob": 0.5114,
+    "edge": -0.35,
     "proj": -10.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cincinnati Bengals -1.5 (teased)",
-     "prob": 0.6968
+     "prob": 0.6895
     }
    },
    "total": {
     "pick": "Under 43.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.6291,
-    "edge": 2.85,
-    "proj": 40.65,
+    "prob": 0.652,
+    "edge": 3.38,
+    "proj": 40.12,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.812
+     "prob": 0.8258
     }
    },
    "moneyline": {
     "pick": "Cleveland Browns ML +290",
     "tier": "No Play",
-    "prob": 0.2653,
-    "edge": 0.0089,
+    "prob": 0.2732,
+    "edge": 0.0168,
     "model_ml_side": "away"
    }
   },
@@ -926,35 +926,35 @@
     "pick": "Detroit Lions -5.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5201,
-    "edge": -0.62,
+    "prob": 0.5288,
+    "edge": -0.89,
     "proj": -7.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Detroit Lions +0.5 (teased)",
-     "prob": 0.694
+     "prob": 0.7014
     }
    },
    "total": {
     "pick": "Under 52.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5663,
-    "edge": 1.45,
-    "proj": 51.05,
+    "tier": "Lean",
+    "prob": 0.5901,
+    "edge": 1.98,
+    "proj": 50.52,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 58.5 (teased)",
-     "prob": 0.7719
+     "prob": 0.7874
     }
    },
    "moneyline": {
-    "pick": "Atlanta Falcons ML +205",
+    "pick": "Detroit Lions ML -250",
     "tier": "No Play",
-    "prob": 0.3102,
-    "edge": -0.0176,
+    "prob": 0.6982,
+    "edge": -0.0161,
     "model_ml_side": "away"
    }
   },
@@ -1072,14 +1072,14 @@
     "pick": "Under 40.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5366,
-    "edge": 0.8,
-    "proj": 39.7,
+    "prob": 0.5091,
+    "edge": 0.2,
+    "proj": 40.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 46.5 (teased)",
-     "prob": 0.7517
+     "prob": 0.7323
     }
    },
    "moneyline": {

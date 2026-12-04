@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-04 20:39Z
+# Pick-time check at the newest Splash lines, 2026-12-04 20:50Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -33,11 +33,12 @@ Warning: the newest Splash snapshot is 22 hours old. Paste a fresh File 1 dump b
 | Texans (HOU) @ Steelers (PIT) | 2026-12-06 | repo-game:761e6ca03b16939c13dcf8ff | Repository schedule reference only; verified model inputs are unavailable. |
 | Cowboys (DAL) @ Seahawks (SEA) | 2026-12-07 | repo-game:9f862c6242d4696917be8b17 | Repository schedule reference only; verified model inputs are unavailable. |
 
-8 Lean-or-better plays at the current Splash lines (47 games checked).
+9 Lean-or-better plays at the current Splash lines (47 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | total | Under 43.5 | Lean | 62.9% | 2.85 |  |
+| Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | total | Under 43.5 | Lean | 65.2% | 3.38 |  |
+| Detroit Lions @ Atlanta Falcons | 2026-12-06 | total | Under 52.5 | Lean | 59.0% | 1.98 |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | total | Under 44.5 | Lean | 60.1% | 2.22 |  |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.1% | 1.54 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 57.4% | 1.62 |  |
@@ -56,13 +57,13 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 
 | Game | Teased leg | Model win prob |
 |---|---|---|
-| Cincinnati Bengals @ Cleveland Browns | Under 49.5 (teased) | 81.2% |
+| Cincinnati Bengals @ Cleveland Browns | Under 49.5 (teased) | 82.6% |
 | Washington Commanders @ Tennessee Titans | Under 53.5 (teased) | 80.1% |
 | Green Bay Packers @ New Orleans Saints | Under 50.5 (teased) | 79.4% |
+| Detroit Lions @ Atlanta Falcons | Under 58.5 (teased) | 78.7% |
 | Philadelphia Eagles @ Arizona Cardinals | Over 32.5 (teased) | 77.9% |
 | Jacksonville Jaguars @ Chicago Bears | Under 53.5 (teased) | 77.7% |
 | Miami Dolphins @ Denver Broncos | Over 30.5 (teased) | 77.6% |
-| Detroit Lions @ Atlanta Falcons | Under 58.5 (teased) | 77.2% |
 | Dallas Cowboys @ Seattle Seahawks | Under 57.5 (teased) | 75.9% |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | Over 34.5 (teased) | 75.8% |
 | Buffalo Bills @ New England Patriots | Over 37.5 (teased) | 75.3% |
