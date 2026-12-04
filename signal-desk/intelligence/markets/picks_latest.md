@@ -32,7 +32,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Diego State @ Boise State | moneyline | Boise State ML -800 | 88% | -0.7% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.6 pts | No Play | 0 |
 | Texas Tech @ Utah | total | Under 61.5 | 51% | +1.0 pts | No Play | 0 |
-| Texas Tech @ Utah | moneyline | Utah ML -142 | 57% | -2.0% | No Play | 0 |
+| Texas Tech @ Utah | moneyline | Utah ML -135 | 57% | -0.7% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Liberty -12.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Jacksonville State @ Liberty | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +380 | 20% | -0.6% | No Play | 0 |
@@ -80,7 +80,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -512 | 84% | -0.0% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +177 | 35% | -1.1% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +176 | 35% | -1.2% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 53% | -3.1 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 59% | +1.9 pts | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -266 | 76% | +2.9% | No Play | 0 |
