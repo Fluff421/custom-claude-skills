@@ -71,7 +71,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -345 | 80% | +2.8% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 52% | -1.7 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -160 | 60% | -1.1% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -161 | 60% | -1.2% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -5.5 (spread) | 52% | -2.3 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -249 | 75% | +3.4% | Lean | 0.5 |

@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-04 08:39Z
+# Pick-time check at the newest Splash lines, 2026-12-04 09:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -37,11 +37,11 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 |---|---|---|---|---|---|---|---|
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | total | Under 43.5 | Lean | 57.2% | 1.58 |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | total | Under 44.5 | Lean | 60.1% | 2.22 |  |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.64 |  |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.61 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 57.4% | 1.62 |  |
 | Miami Dolphins @ Denver Broncos | 2026-12-06 | total | Over 36.5 | Lean | 57.7% | 1.7 |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.8% | 1.71 |  |
-| Washington Commanders @ Tennessee Titans | 2026-12-06 | spread | Tennessee Titans +5.5 | Lean | 53.1% | 1.13 |  |
+| Washington Commanders @ Tennessee Titans | 2026-12-06 | spread | Tennessee Titans +5.5 | Lean | 53.0% | 1.1 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | total | Under 47.5 | Lean | 59.9% | 2.18 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
