@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T21:41:34.110328+00:00",
- "snapshot_age_hours": 23.2,
+ "generated_at": "2026-12-04T22:39:08.532403+00:00",
+ "snapshot_age_hours": 24.2,
  "games": [
   {
    "game": "Jacksonville State (JVST) @ Liberty (LIB)",
@@ -226,7 +226,7 @@
    "splash_home_margin": 16.5,
    "splash_total": 57.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 55.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recUPiBFmVyqivWtB",
    "model_status": "",
@@ -251,8 +251,8 @@
     "prob": 0.5117,
     "edge": 0.95,
     "proj": 56.55,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 63.5 (teased)",
      "prob": 0.7036
@@ -292,7 +292,7 @@
    "splash_home_margin": 2.5,
    "splash_total": 61.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 62.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recVGgdgoE6MCkV1n",
    "model_status": "",
@@ -317,8 +317,8 @@
     "prob": 0.5103,
     "edge": 0.84,
     "proj": 60.66,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 67.5 (teased)",
      "prob": 0.7007
