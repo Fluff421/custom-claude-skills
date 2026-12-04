@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T23:59:17.389398+00:00",
- "snapshot_age_hours": 1.5,
+ "generated_at": "2026-12-04T00:03:27.504955+00:00",
+ "snapshot_age_hours": 1.6,
  "games": [
   {
    "game": "Chiefs (KC) @ Rams (LA)",
@@ -19,6 +19,56 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "record_id": "recSD2x2EHJlrmRRR",
+   "league": "NFL",
+   "date": "2026-12-03",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": 43.5,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recSD2x2EHJlrmRRR",
+   "model_status": "",
+   "spread": {
+    "pick": "Los Angeles Rams +2.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5466,
+    "edge": 1.72,
+    "proj": 1.9000000000000004,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Los Angeles Rams +8.5 (teased)",
+     "prob": 0.754
+    }
+   },
+   "total": {
+    "pick": "Under 43.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5232,
+    "edge": 0.51,
+    "proj": 42.99,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7423
+    }
+   },
+   "moneyline": {
+    "pick": "Los Angeles Rams ML +114",
+    "tier": "No Play",
+    "prob": 0.501,
+    "edge": 0.0337,
+    "model_ml_side": "home"
+   }
+  },
+  {
    "game": "Jacksonville State (JVST) @ Liberty (LIB)",
    "record_id": "repo-game:ec1ae6d9075f01a6d6e7ff1e",
    "league": "NCAAF",
@@ -33,6 +83,56 @@
    "ledger_record_id": null,
    "model_status": "unpriced",
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Jacksonville State @ Liberty",
+   "record_id": "recimm2GUT8IMPjl1",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 13.5,
+   "splash_total": 51.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recimm2GUT8IMPjl1",
+   "model_status": "",
+   "spread": {
+    "pick": "Jacksonville State +13.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5017,
+    "edge": -0.06,
+    "proj": 12.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Jacksonville State +19.5 (teased)",
+     "prob": 0.6694
+    }
+   },
+   "total": {
+    "pick": "Under 51.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5032,
+    "edge": 0.26,
+    "proj": 51.24,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 57.5 (teased)",
+     "prob": 0.6849
+    }
+   },
+   "moneyline": {
+    "pick": "Jacksonville State ML +390",
+    "tier": "No Play",
+    "prob": 0.2023,
+    "edge": -0.0018,
+    "model_ml_side": "away"
+   }
   },
   {
    "game": "Louisiana Tech (LT) @ Georgia Southern (GASO)",
@@ -51,36 +151,54 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
-   "game": "San Diego State (SDSU) @ Boise State (BSU)",
-   "record_id": "repo-game:b4b844ef2b36df90c31169d3",
+   "game": "Louisiana Tech @ Georgia Southern",
+   "record_id": "recMB6t7PronKZ9nv",
    "league": "NCAAF",
    "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 16.5,
-   "splash_total": 57.5,
-   "import_home_margin": 16.5,
-   "import_total": 57.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Texas Tech (TTU) @ Utah (UTAH)",
-   "record_id": "repo-game:baa3d73cf917b81eb12e0992",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
    "splash_home_margin": 2.5,
-   "splash_total": 61.5,
-   "import_home_margin": 2.5,
-   "import_total": 61.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "splash_total": 53.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recMB6t7PronKZ9nv",
+   "model_status": "",
+   "spread": {
+    "pick": "Louisiana Tech +2.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5007,
+    "edge": -0.03,
+    "proj": 5.1,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Louisiana Tech +8.5 (teased)",
+     "prob": 0.6654
+    }
+   },
+   "total": {
+    "pick": "Under 53.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5138,
+    "edge": 1.13,
+    "proj": 52.37,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 59.5 (teased)",
+     "prob": 0.7082
+    }
+   },
+   "moneyline": {
+    "pick": "Georgia Southern ML -146",
+    "tier": "No Play",
+    "prob": 0.5722,
+    "edge": -0.0213,
+    "model_ml_side": "away"
+   }
   },
   {
    "game": "North Dakota State (NDSU) @ New Mexico (UNM)",
@@ -99,6 +217,386 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
+   "game": "North Dakota State @ New Mexico",
+   "record_id": "recDKPoSGGbMcuzjN",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 39.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recDKPoSGGbMcuzjN",
+   "model_status": "",
+   "spread": {
+    "pick": "New Mexico -6.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.504,
+    "edge": 0.15,
+    "proj": 9.6,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "New Mexico -0.5 (teased)",
+     "prob": 0.6564
+    }
+   },
+   "total": {
+    "pick": "Over 39.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5103,
+    "edge": 0.84,
+    "proj": 40.34,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 33.5 (teased)",
+     "prob": 0.7005
+    }
+   },
+   "moneyline": {
+    "pick": "New Mexico ML -275",
+    "tier": "No Play",
+    "prob": 0.7328,
+    "edge": -0.0005,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "San Diego State (SDSU) @ Boise State (BSU)",
+   "record_id": "repo-game:b4b844ef2b36df90c31169d3",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 16.5,
+   "splash_total": 57.5,
+   "import_home_margin": 16.5,
+   "import_total": 57.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "San Diego State @ Boise State",
+   "record_id": "recUPiBFmVyqivWtB",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 16.5,
+   "splash_total": 57.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recUPiBFmVyqivWtB",
+   "model_status": "",
+   "spread": {
+    "pick": "Boise State -16.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5076,
+    "edge": 0.28,
+    "proj": 18.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Boise State -10.5 (teased)",
+     "prob": 0.6469
+    }
+   },
+   "total": {
+    "pick": "Under 57.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5117,
+    "edge": 0.95,
+    "proj": 56.55,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 63.5 (teased)",
+     "prob": 0.7036
+    }
+   },
+   "moneyline": {
+    "pick": "Boise State ML -781",
+    "tier": "No Play",
+    "prob": 0.8919,
+    "edge": 0.0054,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Texas Tech (TTU) @ Utah (UTAH)",
+   "record_id": "repo-game:baa3d73cf917b81eb12e0992",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 2.5,
+   "splash_total": 61.5,
+   "import_home_margin": 2.5,
+   "import_total": 61.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Texas Tech @ Utah",
+   "record_id": "recVGgdgoE6MCkV1n",
+   "league": "NCAAF",
+   "date": "2026-12-04",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 2.5,
+   "splash_total": 61.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recVGgdgoE6MCkV1n",
+   "model_status": "",
+   "spread": {
+    "pick": "Utah -2.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.501,
+    "edge": 0.04,
+    "proj": 2.1000000000000014,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Utah +3.5 (teased)",
+     "prob": 0.659
+    }
+   },
+   "total": {
+    "pick": "Under 61.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5117,
+    "edge": 0.96,
+    "proj": 60.54,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 67.5 (teased)",
+     "prob": 0.7037
+    }
+   },
+   "moneyline": {
+    "pick": "Texas Tech ML +122",
+    "tier": "No Play",
+    "prob": 0.4291,
+    "edge": -0.0214,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
+   "record_id": "repo-game:fbe31abff9f1bd9164db2451",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 1.5,
+   "splash_total": 49.5,
+   "import_home_margin": 1.5,
+   "import_total": 49.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Indiana @ UCLA",
+   "record_id": "recNAow3hOfkY5MX6",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -14.5,
+   "splash_total": 38.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recNAow3hOfkY5MX6",
+   "model_status": "",
+   "spread": {
+    "pick": "UCLA +14.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5022,
+    "edge": 0.08,
+    "proj": -11.100000000000001,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "UCLA +20.5 (teased)",
+     "prob": 0.6693
+    }
+   },
+   "total": {
+    "pick": "Over 38.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5245,
+    "edge": 2.0,
+    "proj": 40.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 32.5 (teased)",
+     "prob": 0.7308
+    }
+   },
+   "moneyline": {
+    "pick": "UCLA ML +500",
+    "tier": "No Play",
+    "prob": 0.1795,
+    "edge": 0.0128,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "North Texas (UNT) @ UTSA",
+   "record_id": "repo-game:36dda8185bcb484623f1b960",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 54.5,
+   "import_home_margin": 6.5,
+   "import_total": 54.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "North Texas @ UTSA",
+   "record_id": "recM4uPRkpro0YY5p",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 7.5,
+   "splash_total": 54.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recM4uPRkpro0YY5p",
+   "model_status": "",
+   "spread": {
+    "pick": "North Texas +7.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5136,
+    "edge": -0.51,
+    "proj": -0.2999999999999998,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "North Texas +13.5 (teased)",
+     "prob": 0.6781
+    }
+   },
+   "total": {
+    "pick": "Over 54.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5261,
+    "edge": 2.14,
+    "proj": 56.64,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 48.5 (teased)",
+     "prob": 0.7343
+    }
+   },
+   "moneyline": {
+    "pick": "North Texas ML +240",
+    "tier": "No Play",
+    "prob": 0.3854,
+    "edge": 0.0913,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Texas (TEX) @ Georgia (UGA)",
+   "record_id": "repo-game:a3841464a18d482fac122e04",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 8.5,
+   "splash_total": 43.5,
+   "import_home_margin": 8.5,
+   "import_total": 43.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Texas @ Georgia",
+   "record_id": "recIkOPI1w68jfSfT",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 9.5,
+   "splash_total": 44.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recIkOPI1w68jfSfT",
+   "model_status": "",
+   "spread": {
+    "pick": "Texas +9.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5064,
+    "edge": -0.24,
+    "proj": 4.899999999999999,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Texas +15.5 (teased)",
+     "prob": 0.6743
+    }
+   },
+   "total": {
+    "pick": "Over 44.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5198,
+    "edge": 1.62,
+    "proj": 46.12,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7211
+    }
+   },
+   "moneyline": {
+    "pick": "Texas ML +290",
+    "tier": "No Play",
+    "prob": 0.3048,
+    "edge": 0.0484,
+    "model_ml_side": "away"
+   }
+  },
+  {
    "game": "Toledo (TOL) @ Buffalo (BUFF)",
    "record_id": "repo-game:f76846a12d62ce9a2267a6e2",
    "league": "NCAAF",
@@ -109,6 +607,72 @@
    "splash_total": 49.5,
    "import_home_margin": -7.5,
    "import_total": 49.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Toledo @ Buffalo",
+   "record_id": "recSYwhveiN986FPf",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -7.5,
+   "splash_total": 49.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recSYwhveiN986FPf",
+   "model_status": "",
+   "spread": {
+    "pick": "Toledo -7.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5007,
+    "edge": -0.03,
+    "proj": -7.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Toledo -1.5 (teased)",
+     "prob": 0.654
+    }
+   },
+   "total": {
+    "pick": "Over 49.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5063,
+    "edge": 0.51,
+    "proj": 50.01,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 43.5 (teased)",
+     "prob": 0.6918
+    }
+   },
+   "moneyline": {
+    "pick": "Buffalo ML +230",
+    "tier": "No Play",
+    "prob": 0.3057,
+    "edge": 0.0027,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "UCLA @ Indiana (IND)",
+   "record_id": "repo-game:171c7dc54276362b90f97ceb",
+   "league": "NCAAF",
+   "date": "2026-12-05",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": 13.5,
+   "splash_total": 38.5,
+   "import_home_margin": 13.5,
+   "import_total": 38.5,
    "reference_origin": "repository",
    "ledger_record_id": null,
    "model_status": "unpriced",
@@ -131,80 +695,66 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
-   "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
-   "record_id": "repo-game:fbe31abff9f1bd9164db2451",
+   "game": "Wake Forest @ Miami",
+   "record_id": "recM9Z8ub0Jdse82u",
    "league": "NCAAF",
    "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 1.5,
-   "splash_total": 49.5,
-   "import_home_margin": 1.5,
-   "import_total": 49.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 3.5,
+   "splash_total": 58.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recM9Z8ub0Jdse82u",
+   "model_status": "",
+   "spread": {
+    "pick": "Miami -3.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.501,
+    "edge": 0.04,
+    "proj": 3.3999999999999986,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Miami +2.5 (teased)",
+     "prob": 0.6514
+    }
+   },
+   "total": {
+    "pick": "Under 58.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.505,
+    "edge": 0.41,
+    "proj": 58.09,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 64.5 (teased)",
+     "prob": 0.6891
+    }
+   },
+   "moneyline": {
+    "pick": "Wake Forest ML +140",
+    "tier": "No Play",
+    "prob": 0.4122,
+    "edge": -0.0045,
+    "model_ml_side": "home"
+   }
   },
   {
-   "game": "Texas (TEX) @ Georgia (UGA)",
-   "record_id": "repo-game:a3841464a18d482fac122e04",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 8.5,
-   "splash_total": 43.5,
-   "import_home_margin": 8.5,
-   "import_total": 43.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "North Texas (UNT) @ UTSA",
-   "record_id": "repo-game:36dda8185bcb484623f1b960",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 54.5,
-   "import_home_margin": 6.5,
-   "import_total": 54.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "UCLA @ Indiana (IND)",
-   "record_id": "repo-game:171c7dc54276362b90f97ceb",
-   "league": "NCAAF",
-   "date": "2026-12-05",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 13.5,
-   "splash_total": 38.5,
-   "import_home_margin": 13.5,
-   "import_total": 38.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Commanders (WAS) @ Titans (TEN)",
-   "record_id": "repo-game:b3ec6d0491fca9ea107aed4f",
+   "game": "49ers (SF) @ Giants (NYG)",
+   "record_id": "repo-game:8c74bae31606c74a568d9109",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261203-1629",
    "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 42.5,
-   "import_home_margin": -3.5,
-   "import_total": 42.5,
+   "splash_home_margin": -6.5,
+   "splash_total": 46.5,
+   "import_home_margin": -6.5,
+   "import_total": 46.5,
    "reference_origin": "repository",
    "ledger_record_id": null,
    "model_status": "unpriced",
@@ -227,20 +777,120 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
-   "game": "Packers (GB) @ Saints (NO)",
-   "record_id": "repo-game:7e051a994bc53b7e12884323",
+   "game": "Bills (BUF) @ Patriots (NE)",
+   "record_id": "repo-game:7a1b8c116ddb919fbabf7098",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261203-1629",
    "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": -6.5,
+   "splash_home_margin": -9.5,
    "splash_total": 43.5,
-   "import_home_margin": -6.5,
+   "import_home_margin": -9.5,
    "import_total": 43.5,
    "reference_origin": "repository",
    "ledger_record_id": null,
    "model_status": "unpriced",
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Buffalo Bills @ New England Patriots",
+   "record_id": "rechWH7U8r8QWnKSX",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -9.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rechWH7U8r8QWnKSX",
+   "model_status": "",
+   "spread": {
+    "pick": "New England Patriots +9.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5027,
+    "edge": 0.08,
+    "proj": -8.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "New England Patriots +15.5 (teased)",
+     "prob": 0.7156
+    }
+   },
+   "total": {
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5434,
+    "edge": 0.95,
+    "proj": 44.45,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7564
+    }
+   },
+   "moneyline": {
+    "pick": "New England Patriots ML +430",
+    "tier": "No Play",
+    "prob": 0.243,
+    "edge": 0.0543,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Carolina Panthers @ Minnesota Vikings",
+   "record_id": "recB9pdwEXdmmB2aW",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recB9pdwEXdmmB2aW",
+   "model_status": "",
+   "spread": {
+    "pick": "Carolina Panthers +6.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5027,
+    "edge": -0.08,
+    "proj": 6.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Carolina Panthers +12.5 (teased)",
+     "prob": 0.7143
+    }
+   },
+   "total": {
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.503,
+    "edge": 0.06,
+    "proj": 43.56,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7279
+    }
+   },
+   "moneyline": {
+    "pick": "Carolina Panthers ML +235",
+    "tier": "No Play",
+    "prob": 0.2943,
+    "edge": -0.0042,
+    "model_ml_side": "home"
+   }
   },
   {
    "game": "Chargers (LAC) @ Buccaneers (TB)",
@@ -259,52 +909,120 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
-   "game": "Lions (DET) @ Falcons (ATL)",
-   "record_id": "repo-game:1b076411a048c714aa8579d6",
+   "game": "Cincinnati Bengals @ Cleveland Browns",
+   "record_id": "recKNzVMtX7fwo5rY",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -7.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recKNzVMtX7fwo5rY",
+   "model_status": "",
+   "spread": {
+    "pick": "Cincinnati Bengals -7.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5173,
+    "edge": -0.54,
+    "proj": -10.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Cincinnati Bengals -1.5 (teased)",
+     "prob": 0.6945
+    }
+   },
+   "total": {
+    "pick": "Under 43.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.5719,
+    "edge": 1.57,
+    "proj": 41.93,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7756
+    }
+   },
+   "moneyline": {
+    "pick": "Cleveland Browns ML +290",
+    "tier": "No Play",
+    "prob": 0.2684,
+    "edge": 0.012,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Commanders (WAS) @ Titans (TEN)",
+   "record_id": "repo-game:b3ec6d0491fca9ea107aed4f",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261203-1629",
    "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": -3.5,
+   "splash_total": 42.5,
+   "import_home_margin": -3.5,
+   "import_total": 42.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Detroit Lions @ Atlanta Falcons",
+   "record_id": "recYM5m4Um4hkDYIJ",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
    "splash_home_margin": -5.5,
-   "splash_total": 54.5,
-   "import_home_margin": -5.5,
-   "import_total": 54.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "49ers (SF) @ Giants (NYG)",
-   "record_id": "repo-game:8c74bae31606c74a568d9109",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": -6.5,
-   "splash_total": 46.5,
-   "import_home_margin": -6.5,
-   "import_total": 46.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Jaguars (JAC) @ Bears (CHI)",
-   "record_id": "repo-game:d0e894d5cd15042e08d075fa",
-   "league": "NFL",
-   "date": "2026-12-06",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 3.0,
-   "splash_total": 44.5,
-   "import_home_margin": 3.0,
-   "import_total": 44.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "splash_total": 52.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recYM5m4Um4hkDYIJ",
+   "model_status": "",
+   "spread": {
+    "pick": "Detroit Lions -5.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5218,
+    "edge": -0.68,
+    "proj": -7.699999999999999,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Detroit Lions +0.5 (teased)",
+     "prob": 0.6955
+    }
+   },
+   "total": {
+    "pick": "Under 52.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5663,
+    "edge": 1.45,
+    "proj": 51.05,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 58.5 (teased)",
+     "prob": 0.7719
+    }
+   },
+   "moneyline": {
+    "pick": "Atlanta Falcons ML +205",
+    "tier": "No Play",
+    "prob": 0.3094,
+    "edge": -0.0185,
+    "model_ml_side": "away"
+   }
   },
   {
    "game": "Dolphins (MIA) @ Broncos (DEN)",
@@ -339,15 +1057,297 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
-   "game": "Bills (BUF) @ Patriots (NE)",
-   "record_id": "repo-game:7a1b8c116ddb919fbabf7098",
+   "game": "Green Bay Packers @ New Orleans Saints",
+   "record_id": "recvWoRSnSbCM54uu",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -6.5,
+   "splash_total": 44.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recvWoRSnSbCM54uu",
+   "model_status": "",
+   "spread": {
+    "pick": "Green Bay Packers -6.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5173,
+    "edge": -0.54,
+    "proj": -5.2,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Green Bay Packers -0.5 (teased)",
+     "prob": 0.6937
+    }
+   },
+   "total": {
+    "pick": "Under 44.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.6006,
+    "edge": 2.21,
+    "proj": 42.29,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 50.5 (teased)",
+     "prob": 0.7942
+    }
+   },
+   "moneyline": {
+    "pick": "New Orleans Saints ML +260",
+    "tier": "No Play",
+    "prob": 0.3052,
+    "edge": 0.0274,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Houston Texans @ Pittsburgh Steelers",
+   "record_id": "reczLR1Jl00vxTUoE",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -3.0,
+   "splash_total": 40.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "reczLR1Jl00vxTUoE",
+   "model_status": "",
+   "spread": {
+    "pick": "Pittsburgh Steelers +3",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5451,
+    "edge": 1.66,
+    "proj": 2.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Pittsburgh Steelers +9 (teased)",
+     "prob": 0.7403
+    }
+   },
+   "total": {
+    "pick": "Under 40.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5095,
+    "edge": 0.21,
+    "proj": 40.29,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 46.5 (teased)",
+     "prob": 0.7326
+    }
+   },
+   "moneyline": {
+    "pick": "Pittsburgh Steelers ML +124",
+    "tier": "No Play",
+    "prob": 0.4719,
+    "edge": 0.0255,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Jacksonville Jaguars @ Chicago Bears",
+   "record_id": "recMATdFBXdwaLhEj",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 3.5,
+   "splash_total": 47.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recMATdFBXdwaLhEj",
+   "model_status": "",
+   "spread": {
+    "pick": "Jacksonville Jaguars +3.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5245,
+    "edge": -0.76,
+    "proj": 0.39999999999999947,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Jacksonville Jaguars +9.5 (teased)",
+     "prob": 0.7291
+    }
+   },
+   "total": {
+    "pick": "Under 47.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.5739,
+    "edge": 1.62,
+    "proj": 45.88,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 53.5 (teased)",
+     "prob": 0.7769
+    }
+   },
+   "moneyline": {
+    "pick": "Jacksonville Jaguars ML +160",
+    "tier": "No Play",
+    "prob": 0.4258,
+    "edge": 0.0411,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Jaguars (JAC) @ Bears (CHI)",
+   "record_id": "repo-game:d0e894d5cd15042e08d075fa",
    "league": "NFL",
    "date": "2026-12-06",
    "snapshot_id": "SPL-L-20261203-1629",
    "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": -9.5,
+   "splash_home_margin": 3.0,
+   "splash_total": 44.5,
+   "import_home_margin": 3.0,
+   "import_total": 44.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Lions (DET) @ Falcons (ATL)",
+   "record_id": "repo-game:1b076411a048c714aa8579d6",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": -5.5,
+   "splash_total": 54.5,
+   "import_home_margin": -5.5,
+   "import_total": 54.5,
+   "reference_origin": "repository",
+   "ledger_record_id": null,
+   "model_status": "unpriced",
+   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+   "record_id": "rec0jIlRbFurXmARg",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 40.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec0jIlRbFurXmARg",
+   "model_status": "",
+   "spread": {
+    "pick": "Tampa Bay Buccaneers -6.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5281,
+    "edge": 0.87,
+    "proj": 8.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Tampa Bay Buccaneers -0.5 (teased)",
+     "prob": 0.7029
+    }
+   },
+   "total": {
+    "pick": "Over 40.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5443,
+    "edge": 0.97,
+    "proj": 41.47,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.757
+    }
+   },
+   "moneyline": {
+    "pick": "Los Angeles Chargers ML +280",
+    "tier": "No Play",
+    "prob": 0.2856,
+    "edge": 0.0224,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Miami Dolphins @ Denver Broncos",
+   "record_id": "recCxEWbggtSRzwKb",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 15.5,
+   "splash_total": 36.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recCxEWbggtSRzwKb",
+   "model_status": "",
+   "spread": {
+    "pick": "Denver Broncos -15.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5173,
+    "edge": 0.54,
+    "proj": 16.7,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Denver Broncos -9.5 (teased)",
+     "prob": 0.6707
+    }
+   },
+   "total": {
+    "pick": "Over 36.5",
+    "side": "over",
+    "tier": "Lean",
+    "prob": 0.5774,
+    "edge": 1.7,
+    "proj": 38.2,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 30.5 (teased)",
+     "prob": 0.7792
+    }
+   },
+   "moneyline": {
+    "pick": "Miami Dolphins ML +900",
+    "tier": "No Play",
+    "prob": 0.0899,
+    "edge": -0.0101,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Packers (GB) @ Saints (NO)",
+   "record_id": "repo-game:7e051a994bc53b7e12884323",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261203-1629",
+   "captured_at_central": "2026-12-03 16:29:00 CST",
+   "splash_home_margin": -6.5,
    "splash_total": 43.5,
-   "import_home_margin": -9.5,
+   "import_home_margin": -6.5,
    "import_total": 43.5,
    "reference_origin": "repository",
    "ledger_record_id": null,
@@ -371,6 +1371,106 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
+   "game": "Philadelphia Eagles @ Arizona Cardinals",
+   "record_id": "recvTgAkjClCxU3ov",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -4.5,
+   "splash_total": 38.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recvTgAkjClCxU3ov",
+   "model_status": "",
+   "spread": {
+    "pick": "Arizona Cardinals +4.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5291,
+    "edge": 0.9,
+    "proj": -1.8999999999999995,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Arizona Cardinals +10.5 (teased)",
+     "prob": 0.7378
+    }
+   },
+   "total": {
+    "pick": "Over 38.5",
+    "side": "over",
+    "tier": "Lean",
+    "prob": 0.5788,
+    "edge": 1.73,
+    "proj": 40.23,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 32.5 (teased)",
+     "prob": 0.7801
+    }
+   },
+   "moneyline": {
+    "pick": "Arizona Cardinals ML +180",
+    "tier": "No Play",
+    "prob": 0.3885,
+    "edge": 0.0314,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "San Francisco 49ers @ New York Giants",
+   "record_id": "recFcVUgAmNUlqca5",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -5.5,
+   "splash_total": 46.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recFcVUgAmNUlqca5",
+   "model_status": "",
+   "spread": {
+    "pick": "New York Giants +5.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5154,
+    "edge": 0.48,
+    "proj": -5.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "New York Giants +11.5 (teased)",
+     "prob": 0.7259
+    }
+   },
+   "total": {
+    "pick": "Under 46.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5287,
+    "edge": 0.63,
+    "proj": 45.87,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 52.5 (teased)",
+     "prob": 0.7462
+    }
+   },
+   "moneyline": {
+    "pick": "New York Giants ML +225",
+    "tier": "No Play",
+    "prob": 0.3245,
+    "edge": 0.0168,
+    "model_ml_side": "away"
+   }
+  },
+  {
    "game": "Texans (HOU) @ Steelers (PIT)",
    "record_id": "repo-game:761e6ca03b16939c13dcf8ff",
    "league": "NFL",
@@ -387,6 +1487,56 @@
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
   },
   {
+   "game": "Washington Commanders @ Tennessee Titans",
+   "record_id": "recHv3oRpy800oKNI",
+   "league": "NFL",
+   "date": "2026-12-06",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": -5.5,
+   "splash_total": 47.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recHv3oRpy800oKNI",
+   "model_status": "",
+   "spread": {
+    "pick": "Tennessee Titans +5.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5322,
+    "edge": 1.18,
+    "proj": -2.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Tennessee Titans +11.5 (teased)",
+     "prob": 0.744
+    }
+   },
+   "total": {
+    "pick": "Under 47.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.6002,
+    "edge": 2.2,
+    "proj": 45.3,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 53.5 (teased)",
+     "prob": 0.794
+    }
+   },
+   "moneyline": {
+    "pick": "Tennessee Titans ML +240",
+    "tier": "No Play",
+    "prob": 0.4101,
+    "edge": 0.116,
+    "model_ml_side": "away"
+   }
+  },
+  {
    "game": "Cowboys (DAL) @ Seahawks (SEA)",
    "record_id": "repo-game:9f862c6242d4696917be8b17",
    "league": "NFL",
@@ -401,6 +1551,56 @@
    "ledger_record_id": null,
    "model_status": "unpriced",
    "reason": "Repository schedule reference only; verified model inputs are unavailable."
+  },
+  {
+   "game": "Dallas Cowboys @ Seattle Seahawks",
+   "record_id": "recAPquLKDg6YOnul",
+   "league": "NFL",
+   "date": "2026-12-07",
+   "snapshot_id": "SPL-L-20261201-1212",
+   "captured_at_central": "2026-12-01 12:12:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 51.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "recAPquLKDg6YOnul",
+   "model_status": "",
+   "spread": {
+    "pick": "Dallas Cowboys +6.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5191,
+    "edge": -0.59,
+    "proj": 3.3,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Dallas Cowboys +12.5 (teased)",
+     "prob": 0.7277
+    }
+   },
+   "total": {
+    "pick": "Under 51.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5431,
+    "edge": 0.94,
+    "proj": 50.56,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 57.5 (teased)",
+     "prob": 0.7562
+    }
+   },
+   "moneyline": {
+    "pick": "Dallas Cowboys ML +265",
+    "tier": "No Play",
+    "prob": 0.3193,
+    "edge": 0.0453,
+    "model_ml_side": "home"
+   }
   }
  ]
 }
