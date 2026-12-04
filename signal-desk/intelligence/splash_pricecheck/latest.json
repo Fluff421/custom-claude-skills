@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T17:39:38.225219+00:00",
- "snapshot_age_hours": 19.2,
+ "generated_at": "2026-12-04T18:38:30.127427+00:00",
+ "snapshot_age_hours": 20.2,
  "games": [
   {
    "game": "Jacksonville State (JVST) @ Liberty (LIB)",
@@ -314,21 +314,21 @@
     "pick": "Under 61.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5117,
-    "edge": 0.96,
-    "proj": 60.54,
+    "prob": 0.5103,
+    "edge": 0.84,
+    "proj": 60.66,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 67.5 (teased)",
-     "prob": 0.7037
+     "prob": 0.7007
     }
    },
    "moneyline": {
     "pick": "Texas Tech ML +122",
     "tier": "No Play",
-    "prob": 0.4291,
-    "edge": -0.0214,
+    "prob": 0.4475,
+    "edge": -0.003,
     "model_ml_side": "home"
    }
   },
@@ -741,38 +741,38 @@
    "ledger_record_id": "rechWH7U8r8QWnKSX",
    "model_status": "",
    "spread": {
-    "pick": "New England Patriots +9.5",
-    "side": "home",
+    "pick": "Buffalo Bills -9.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5026,
-    "edge": 0.08,
+    "prob": 0.5035,
+    "edge": -0.11,
     "proj": -8.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "New England Patriots +15.5 (teased)",
-     "prob": 0.7155
+     "pick": "Buffalo Bills -3.5 (teased)",
+     "prob": 0.6636
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5434,
-    "edge": 0.95,
-    "proj": 44.45,
+    "prob": 0.5391,
+    "edge": 0.85,
+    "proj": 44.35,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7564
+     "prob": 0.7534
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +430",
     "tier": "No Play",
-    "prob": 0.243,
-    "edge": 0.0543,
+    "prob": 0.2377,
+    "edge": 0.0491,
     "model_ml_side": "away"
    }
   },
@@ -794,35 +794,35 @@
     "pick": "Carolina Panthers +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5035,
-    "edge": -0.11,
+    "prob": 0.5044,
+    "edge": -0.14,
     "proj": 5.800000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Carolina Panthers +12.5 (teased)",
-     "prob": 0.7149
+     "prob": 0.7156
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5038,
-    "edge": 0.08,
-    "proj": 43.58,
+    "prob": 0.5047,
+    "edge": 0.1,
+    "proj": 43.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7285
+     "prob": 0.7291
     }
    },
    "moneyline": {
     "pick": "Carolina Panthers ML +235",
     "tier": "No Play",
-    "prob": 0.2952,
-    "edge": -0.0034,
+    "prob": 0.296,
+    "edge": -0.0025,
     "model_ml_side": "home"
    }
   },
@@ -953,8 +953,8 @@
    "moneyline": {
     "pick": "Atlanta Falcons ML +205",
     "tier": "No Play",
-    "prob": 0.3303,
-    "edge": 0.0024,
+    "prob": 0.3102,
+    "edge": -0.0176,
     "model_ml_side": "away"
    }
   },
@@ -1240,35 +1240,35 @@
     "pick": "Denver Broncos -15.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5157,
-    "edge": 0.49,
+    "prob": 0.5227,
+    "edge": 0.7,
     "proj": 16.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos -9.5 (teased)",
-     "prob": 0.6693
+     "prob": 0.6756
     }
    },
    "total": {
     "pick": "Over 36.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.5774,
-    "edge": 1.7,
-    "proj": 38.2,
+    "prob": 0.572,
+    "edge": 1.58,
+    "proj": 38.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 30.5 (teased)",
-     "prob": 0.7792
+     "prob": 0.7757
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +900",
     "tier": "No Play",
-    "prob": 0.0903,
-    "edge": -0.0097,
+    "prob": 0.0872,
+    "edge": -0.0128,
     "model_ml_side": "home"
    }
   },
@@ -1322,35 +1322,35 @@
     "pick": "Arizona Cardinals +4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5253,
-    "edge": 0.79,
+    "prob": 0.5244,
+    "edge": 0.76,
     "proj": -2.0999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Arizona Cardinals +10.5 (teased)",
-     "prob": 0.7348
+     "prob": 0.7342
     }
    },
    "total": {
     "pick": "Over 38.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.5782,
-    "edge": 1.71,
-    "proj": 40.21,
+    "prob": 0.5776,
+    "edge": 1.7,
+    "proj": 40.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
-     "prob": 0.7797
+     "prob": 0.7793
     }
    },
    "moneyline": {
     "pick": "Arizona Cardinals ML +180",
     "tier": "No Play",
-    "prob": 0.3858,
-    "edge": 0.0286,
+    "prob": 0.3848,
+    "edge": 0.0277,
     "model_ml_side": "away"
    }
   },
@@ -1399,8 +1399,8 @@
    "moneyline": {
     "pick": "New York Giants ML +225",
     "tier": "No Play",
-    "prob": 0.3245,
-    "edge": 0.0168,
+    "prob": 0.3145,
+    "edge": 0.0068,
     "model_ml_side": "away"
    }
   },
@@ -1438,35 +1438,35 @@
     "pick": "Tennessee Titans +5.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.528,
-    "edge": 1.06,
+    "prob": 0.5265,
+    "edge": 1.0,
     "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +11.5 (teased)",
-     "prob": 0.7408
+     "prob": 0.7394
     }
    },
    "total": {
     "pick": "Under 47.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5992,
-    "edge": 2.18,
-    "proj": 45.32,
+    "prob": 0.6119,
+    "edge": 2.46,
+    "proj": 45.04,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.7933
+     "prob": 0.8014
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +240",
     "tier": "No Play",
-    "prob": 0.4073,
-    "edge": 0.1132,
+    "prob": 0.4055,
+    "edge": 0.1114,
     "model_ml_side": "away"
    }
   },
