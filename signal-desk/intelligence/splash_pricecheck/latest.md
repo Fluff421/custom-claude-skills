@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-04 19:54Z
+# Pick-time check at the newest Splash lines, 2026-12-04 20:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 21 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 22 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 24 games are unpriced; stored owner lines are not model recommendations.
 
@@ -45,6 +45,12 @@ Warning: the newest Splash snapshot is 21 hours old. Paste a fresh File 1 dump b
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.8% | 1.7 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | spread | Tennessee Titans +5.5 | Lean | 52.6% | 1.0 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | total | Under 47.5 | Lean | 61.2% | 2.46 |  |
+
+Tier or side changed since the early-week line:
+
+| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
+|---|---|---|---|---|---|---|---|
+| Jacksonville State @ Liberty | 2026-12-04 | total | Under 51.5 | No Play | 50.3% | 0.26 | was over No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
