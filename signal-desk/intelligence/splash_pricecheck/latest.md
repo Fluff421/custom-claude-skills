@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-04 03:39Z
+# Pick-time check at the newest Splash lines, 2026-12-04 04:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -32,11 +32,10 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Texans (HOU) @ Steelers (PIT) | 2026-12-06 | repo-game:761e6ca03b16939c13dcf8ff | Repository schedule reference only; verified model inputs are unavailable. |
 | Cowboys (DAL) @ Seahawks (SEA) | 2026-12-07 | repo-game:9f862c6242d4696917be8b17 | Repository schedule reference only; verified model inputs are unavailable. |
 
-9 Lean-or-better plays at the current Splash lines (49 games checked).
+8 Lean-or-better plays at the current Splash lines (48 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-03 | spread | Los Angeles Rams +2.5 | Lean | 54.7% | 1.72 |  |
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06 | total | Under 43.5 | Lean | 57.2% | 1.58 |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | total | Under 44.5 | Lean | 60.1% | 2.22 |  |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.64 |  |
