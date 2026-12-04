@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wake Forest @ Miami | total | Under 57.5 | 50% | +0.1 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +136 | 42% | -0.5% | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | spread | Louisiana Tech +3 (spread) | 50% | -0.9 pts | No Play | 0 |
-| Louisiana Tech @ Georgia Southern | total | Under 51.5 | 51% | +0.5 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | total | Under 50.5 | 50% | +0.2 pts | No Play | 0 |
 | Louisiana Tech @ Georgia Southern | moneyline | Louisiana Tech ML +136 | 42% | -0.1% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 52% | +2.0 pts | No Play | 0 |
@@ -77,7 +77,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -246 | 72% | +0.8% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -0.7 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -528 | 84% | -0.4% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -529 | 84% | -0.5% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +2.9 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +173 | 35% | -2.0% | No Play | 0 |
