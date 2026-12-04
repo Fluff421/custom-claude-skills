@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04T21:38:07Z",
+ "generated_at_utc": "2026-12-04T21:40:18Z",
  "generated_for_central_date": "2026-12-04",
  "graded_picks_csv_rows": 389,
  "ledger_health": {
@@ -549,7 +549,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T15:11:23Z",
-   "age_h": 6.4,
+   "age_h": 6.5,
    "status": "missed"
   },
   {
@@ -584,8 +584,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-04T21:13:20Z",
-   "age_h": 0.4,
+   "last_scheduled_run_utc": "2026-12-04T21:40:11Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -594,7 +594,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-04T13:43:07Z",
-   "age_h": 7.9,
+   "age_h": 8.0,
    "status": "missed"
   },
   {
@@ -603,7 +603,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T13:48:12Z",
-   "age_h": 7.8,
+   "age_h": 7.9,
    "status": "missed"
   }
  ],
