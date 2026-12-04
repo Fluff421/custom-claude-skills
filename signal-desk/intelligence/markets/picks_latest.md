@@ -32,7 +32,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Diego State @ Boise State | moneyline | Boise State ML -850 | 88% | -1.2% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -2.5 (spread) | 50% | +0.6 pts | No Play | 0 |
 | Texas Tech @ Utah | total | Under 61.5 | 51% | +1.0 pts | No Play | 0 |
-| Texas Tech @ Utah | moneyline | Utah ML -135 | 57% | -0.7% | No Play | 0 |
+| Texas Tech @ Utah | moneyline | Utah ML -130 | 57% | +0.2% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Liberty -11.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Jacksonville State @ Liberty | total | Under 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Jacksonville State @ Liberty | moneyline | Jacksonville State ML +380 | 22% | +1.2% | No Play | 0 |
@@ -90,11 +90,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Denver Broncos ML -1460 + Under 42.5: model 61.5%, needs +107 to break even (reference payout +107), edge +13.1%, Max Play
-- Tampa Bay Buccaneers ML -295 + Denver Broncos ML -1460 + Under 42.5: model 48.0%, needs +177 to break even (reference payout +177), edge +11.9%, Max Play
-- Denver Broncos ML -1460 + Under 42.5 + Under 54.5: model 36.5%, needs +304 to break even (reference payout +304), edge +11.7%, Max Play
+- Denver Broncos ML -1460 + Under 42.5: model 61.5%, needs +103 to break even (reference payout +103), edge +12.3%, Max Play
 - Denver Broncos ML -1460 + Under 54.5: model 59.3%, needs +109 to break even (reference payout +109), edge +11.3%, Max Play
-- Denver Broncos ML -1460 + Under 42.5 + Over 38.5: model 35.6%, needs +305 to break even (reference payout +305), edge +10.9%, Max Play
+- Denver Broncos ML -1460 + Under 42.5 + Under 54.5: model 36.5%, needs +297 to break even (reference payout +297), edge +11.3%, Max Play
+- Tampa Bay Buccaneers ML -295 + Denver Broncos ML -1460 + Under 42.5: model 48.0%, needs +172 to break even (reference payout +172), edge +11.2%, Max Play
+- Denver Broncos ML -1460 + Under 42.5 + Over 38.5: model 35.6%, needs +298 to break even (reference payout +298), edge +10.5%, Max Play
 
 ### NFL Best 6-point teasers
 

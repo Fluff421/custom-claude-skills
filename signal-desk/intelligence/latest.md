@@ -13,7 +13,7 @@ Overall graded picks: 193-190 (Brier 0.2547).
 - Los Angeles Chargers @ Tampa Bay Buccaneers: injuries: home loses 0.09 pts, away loses 0.76 pts; travel +0.7 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-04] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 85F, wind 10mph, precip 0% | sev=0.00 | open-meteo
 - Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.41 pts, away loses 0.99 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 60F, wind 16mph, precip 95% | sev=0.60 | open-meteo
 
-Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Liberty -12.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> North Dakota State +9.5 (spread)
+Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Liberty -11.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> North Dakota State +9.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -140,7 +140,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -296 | 78% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -295 | 78% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 58% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1460 | 100% | Strong Play | 1.0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 31% | Lean | 0.5 |
@@ -149,9 +149,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Detroit Lions @ Atlanta Falcons | total | Under 54.5 | 59% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 38.5 | 58% | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 59% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1460 + Under 42.5 | model 61.5%, needs +107 to break even, edge +13.1%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -296 + Denver Broncos ML -1460 + Under 42.5 | model 48.0%, needs +177 to break even, edge +11.8%, Max Play
-- NFL parlay: Denver Broncos ML -1460 + Under 42.5 + Under 54.5 | model 36.5%, needs +304 to break even, edge +11.7%, Max Play
+- NFL parlay: Denver Broncos ML -1460 + Under 42.5 | model 61.5%, needs +103 to break even, edge +12.3%, Max Play
+- NFL parlay: Denver Broncos ML -1460 + Under 54.5 | model 59.3%, needs +109 to break even, edge +11.3%, Max Play
+- NFL parlay: Denver Broncos ML -1460 + Under 42.5 + Under 54.5 | model 36.5%, needs +297 to break even, edge +11.3%, Max Play
 - NFL teaser: Under 42.5 -> 48.5 + Under 54.5 -> 60.5 + Under 43.5 -> 49.5 | model 49.9%, needs +160 to break even, edge +11.4%, Max Play
 - NFL teaser: Under 42.5 -> 48.5 + Under 54.5 -> 60.5 + Over 38.5 -> 32.5 | model 49.5%, needs +160 to break even, edge +11.0%, Max Play
 - NFL teaser: Under 42.5 -> 48.5 + Under 54.5 -> 60.5 + Over 36.5 -> 30.5 | model 49.5%, needs +160 to break even, edge +11.0%, Max Play
