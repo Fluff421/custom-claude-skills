@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-04T06:38:59.972978+00:00",
+  "checked_at": "2026-12-04T07:38:39.250310+00:00",
   "central_date": "2026-12-04",
-  "ready": false,
+  "ready": true,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -14,50 +14,52 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.014,
+      "age_hours": 0.009,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 8.167,
+      "age_hours": 9.161,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 8.201,
+      "age_hours": 9.2,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.014,
+      "age_hours": 0.009,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.033,
+      "age_hours": 0.027,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 0.099,
-      "age_hours": 0.099
+      "last_good_age_hours": 1.094,
+      "age_hours": 1.094
     },
     "espn-sync.yml": {
-      "age_hours": 0.199,
+      "age_hours": 1.194,
+      "max_age_hours": 4
+    },
+    "picks.yml": {
+      "age_hours": 1.088,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 15.62,
+      "age_hours": 16.614,
       "max_age_hours": 26
     }
   },
-  "errors": [
-    "picks.yml: required producer evidence is missing"
-  ],
+  "errors": [],
   "warnings": [
-    "splash_board: 8.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 8.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 9.16h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 9.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
