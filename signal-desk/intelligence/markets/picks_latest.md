@@ -31,7 +31,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Diego State @ Boise State | total | Under 57.5 | 51% | +0.9 pts | No Play | 0 |
 | San Diego State @ Boise State | moneyline | Boise State ML -850 | 88% | -1.2% | No Play | 0 |
 | Texas Tech @ Utah | spread | Utah -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
-| Texas Tech @ Utah | total | Under 61.5 | 51% | +0.8 pts | No Play | 0 |
+| Texas Tech @ Utah | total | Under 62.5 | 51% | +1.1 pts | No Play | 0 |
 | Texas Tech @ Utah | moneyline | Utah ML -120 | 54% | -0.3% | No Play | 0 |
 | Jacksonville State @ Liberty | spread | Liberty -11.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Jacksonville State @ Liberty | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
@@ -47,7 +47,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6 (spread) | 53% | +3.9 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -303 | 78% | +2.9% | No Play | 0 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -304 | 78% | +2.8% | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +6 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 52% | +0.4 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -284 | 73% | -0.5% | No Play | 0 |
@@ -56,7 +56,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -293 | 74% | -0.7% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.0 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.2 pts | No Play | 0 |
-| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -315 | 77% | +1.0% | No Play | 0 |
+| Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -314 | 77% | +1.0% | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | spread | Denver Broncos -16.5 (spread) | 51% | +1.6 pts | No Play | 0 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 57% | +1.6 pts | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1560 | 100% | +5.9% | Lean | 0.5 |
@@ -68,7 +68,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +169 | 37% | +0.2% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.8 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 41.5 | 60% | +2.2 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -360 | 80% | +2.2% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -361 | 80% | +2.2% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 51% | -1.7 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -166 | 61% | -1.8% | No Play | 0 |
