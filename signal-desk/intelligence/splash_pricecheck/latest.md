@@ -1,12 +1,11 @@
-# Pick-time check at the newest Splash lines, 2026-12-04 05:39Z
+# Pick-time check at the newest Splash lines, 2026-12-04 06:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-25 games are unpriced; stored owner lines are not model recommendations.
+24 games are unpriced; stored owner lines are not model recommendations.
 
 | Game | Date | Reference | Status |
 |---|---|---|---|
-| Chiefs (KC) @ Rams (LA) | 2026-12-03 | repo-game:6ece09d6efb5499db322dc84 | Repository schedule reference only; verified model inputs are unavailable. |
 | Jacksonville State (JVST) @ Liberty (LIB) | 2026-12-04 | repo-game:ec1ae6d9075f01a6d6e7ff1e | Repository schedule reference only; verified model inputs are unavailable. |
 | Louisiana Tech (LT) @ Georgia Southern (GASO) | 2026-12-04 | repo-game:191cb424652f621a1ff4b013 | Repository schedule reference only; verified model inputs are unavailable. |
 | North Dakota State (NDSU) @ New Mexico (UNM) | 2026-12-04 | repo-game:fd10b012813ffc54968cac14 | Repository schedule reference only; verified model inputs are unavailable. |
@@ -32,7 +31,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Texans (HOU) @ Steelers (PIT) | 2026-12-06 | repo-game:761e6ca03b16939c13dcf8ff | Repository schedule reference only; verified model inputs are unavailable. |
 | Cowboys (DAL) @ Seahawks (SEA) | 2026-12-07 | repo-game:9f862c6242d4696917be8b17 | Repository schedule reference only; verified model inputs are unavailable. |
 
-8 Lean-or-better plays at the current Splash lines (48 games checked).
+8 Lean-or-better plays at the current Splash lines (47 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
