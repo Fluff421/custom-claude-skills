@@ -18,6 +18,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wake Forest @ Miami | spread | Miami -3 (spread) | 50% | +1.1 pts | No Play | 0 |
 | Wake Forest @ Miami | total | Under 57.5 | 50% | +0.1 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +130 | 42% | -1.6% | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | spread | Louisiana Tech +3.5 (spread) | 50% | -1.4 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | total | Under 50.5 | 50% | +0.2 pts | No Play | 0 |
+| Louisiana Tech @ Georgia Southern | moneyline | Louisiana Tech ML +142 | 41% | -0.3% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Indiana @ UCLA | total | Over 38.5 | 52% | +2.0 pts | No Play | 0 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | +3.2% | Lean | 0.5 |
@@ -47,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -281 | 73% | -0.8% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.2 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 55% | +1.0 pts | No Play | 0 |
-| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -295 | 74% | -0.9% | No Play | 0 |
+| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -294 | 74% | -0.8% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.5 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -329 | 76% | -0.3% | No Play | 0 |

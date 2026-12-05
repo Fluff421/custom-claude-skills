@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-04T23:38:01Z",
+ "generated_at_utc": "2026-12-05T00:38:08Z",
  "generated_for_central_date": "2026-12-04",
  "graded_picks_csv_rows": 389,
  "ledger_health": {
   "games_today_or_later": 24,
-  "games_before_today": 79,
+  "games_before_today": 55,
   "checks": {
    "upcoming_no_espn_event_id": {
     "count": 0,
@@ -80,6 +80,24 @@
    "file": "espn-sync.yml",
    "runs": [
     {
+     "run_id": 47454444523,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47454444523",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-05T00:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 19,
+      "rows_changed": 14,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47440081803,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47440081803",
      "event": "schedule",
@@ -132,24 +150,6 @@
       "rows_changed": 17,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 47364951572,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47364951572",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-04T15:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 24,
-      "rows_changed": 24,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -160,6 +160,21 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 47455226547,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47455226547",
+     "event": "workflow_run",
+     "created_at": "2026-12-05T00:33:26Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47440436447,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47440436447",
@@ -195,21 +210,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47422483802",
      "event": "workflow_run",
      "created_at": "2026-12-04T20:49:29Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47410927840,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47410927840",
-     "event": "workflow_run",
-     "created_at": "2026-12-04T19:41:32Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -303,6 +303,24 @@
    "file": "injury-pull.yml",
    "runs": [
     {
+     "run_id": 47455175844,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47455175844",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-05T00:33:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "injury_games_expected": 5,
+      "injury_games_covered": 3,
+      "injury_games_not_yet_due": 2,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47440371857,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47440371857",
      "event": "schedule",
@@ -343,24 +361,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47398915289",
      "event": "workflow_dispatch",
      "created_at": "2026-12-04T18:33:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "injury_games_expected": 10,
-      "injury_games_covered": 7,
-      "injury_games_not_yet_due": 3,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47366052149,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47366052149",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-04T15:33:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -416,20 +416,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47133595018",
      "event": "schedule",
      "created_at": "2026-12-03T15:01:49Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "rows_updated": 25,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47103434002,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47103434002",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-03T12:13:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -550,7 +536,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T22:39:24Z",
-   "age_h": 1.0,
+   "age_h": 2.0,
    "status": "ok"
   },
   {
@@ -559,7 +545,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T19:27:35Z",
-   "age_h": 4.2,
+   "age_h": 5.2,
    "status": "missed"
   },
   {
@@ -568,7 +554,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-04T19:52:48Z",
-   "age_h": 3.8,
+   "age_h": 4.8,
    "status": "missed"
   },
   {
@@ -577,7 +563,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-04T20:44:42Z",
-   "age_h": 2.9,
+   "age_h": 3.9,
    "status": "ok"
   },
   {
@@ -586,7 +572,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-04T21:40:11Z",
-   "age_h": 2.0,
+   "age_h": 3.0,
    "status": "ok"
   },
   {
@@ -595,7 +581,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-04T22:05:50Z",
-   "age_h": 1.5,
+   "age_h": 2.5,
    "status": "ok"
   },
   {
@@ -604,7 +590,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T22:41:22Z",
-   "age_h": 0.9,
+   "age_h": 1.9,
    "status": "ok"
   }
  ],
