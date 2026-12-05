@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T19:39:18.053127+00:00",
- "snapshot_age_hours": 45.2,
+ "generated_at": "2026-12-05T20:32:04.835451+00:00",
+ "snapshot_age_hours": 46.1,
  "games": [
   {
    "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
@@ -316,8 +316,8 @@
     "pick": "Miami -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5005,
-    "edge": 0.02,
+    "prob": 0.5016,
+    "edge": 0.06,
     "proj": 3.3999999999999986,
     "import_side": "",
     "import_tier": "",
@@ -330,14 +330,14 @@
     "pick": "Under 58.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.505,
-    "edge": 0.41,
-    "proj": 58.09,
+    "prob": 0.5038,
+    "edge": 0.31,
+    "proj": 58.19,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 64.5 (teased)",
-     "prob": 0.6891
+     "prob": 0.6862
     }
    },
    "moneyline": {
@@ -728,35 +728,35 @@
     "pick": "Pittsburgh Steelers +3",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5444,
-    "edge": 1.68,
+    "prob": 0.5437,
+    "edge": 1.65,
     "proj": 1.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +9 (teased)",
-     "prob": 0.7407
+     "prob": 0.74
     }
    },
    "total": {
     "pick": "Under 40.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5181,
-    "edge": 0.4,
-    "proj": 40.1,
+    "tier": "Lean",
+    "prob": 0.5999,
+    "edge": 2.2,
+    "proj": 38.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 46.5 (teased)",
-     "prob": 0.7388
+     "prob": 0.7938
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML +124",
     "tier": "No Play",
-    "prob": 0.4971,
-    "edge": 0.0507,
+    "prob": 0.4962,
+    "edge": 0.0497,
     "model_ml_side": "home"
    }
   },
@@ -792,14 +792,14 @@
     "pick": "Under 47.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5789,
-    "edge": 1.73,
-    "proj": 45.77,
+    "prob": 0.6058,
+    "edge": 2.33,
+    "proj": 45.17,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.7802
+     "prob": 0.7975
     }
    },
    "moneyline": {
@@ -1108,35 +1108,35 @@
     "pick": "Tennessee Titans +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5297,
-    "edge": 0.92,
+    "prob": 0.5288,
+    "edge": 0.89,
     "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +11.5 (teased)",
-     "prob": 0.7373
+     "prob": 0.7367
     }
    },
    "total": {
     "pick": "Under 47.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.6112,
-    "edge": 2.45,
-    "proj": 45.05,
+    "prob": 0.5843,
+    "edge": 1.85,
+    "proj": 45.65,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.8009
+     "prob": 0.7837
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +240",
     "tier": "No Play",
-    "prob": 0.4027,
-    "edge": 0.1086,
+    "prob": 0.4018,
+    "edge": 0.1076,
     "model_ml_side": "away"
    }
   },
