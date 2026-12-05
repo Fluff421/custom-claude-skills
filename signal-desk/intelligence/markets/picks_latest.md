@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | North Dakota State @ New Mexico | spread | North Dakota State +9.5 (spread) | 50% | -0.6 pts | No Play | 0 |
 | North Dakota State @ New Mexico | total | Over 37.5 | 52% | +1.4 pts | No Play | 0 |
-| North Dakota State @ New Mexico | moneyline | North Dakota State ML +270 | 29% | +1.5% | No Play | 0 |
+| North Dakota State @ New Mexico | moneyline | North Dakota State ML +270 | 26% | -0.6% | No Play | 0 |
 | Texas @ Georgia | spread | Texas +7.5 (spread) | 50% | -1.8 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 43.5 | 52% | +1.9 pts | No Play | 0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 31% | +4.5% | Lean | 0.5 |
@@ -27,12 +27,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +245 | 31% | +1.9% | No Play | 0 |
-| San Diego State @ Boise State | spread | Boise State -17.5 (spread) | 51% | +3.5 pts | No Play | 0 |
-| San Diego State @ Boise State | total | Under 55.5 | 50% | +0.3 pts | No Play | 0 |
-| San Diego State @ Boise State | moneyline | Boise State ML -800 | 87% | -1.9% | No Play | 0 |
-| Texas Tech @ Utah | spread | Utah -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
-| Texas Tech @ Utah | total | Under 62.5 | 51% | +1.1 pts | No Play | 0 |
-| Texas Tech @ Utah | moneyline | Utah ML -115 | 54% | +0.8% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -59,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1540 | 100% | +6.0% | Lean | 0.5 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Under 45.5 | 52% | +0.5 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -290 | 74% | -0.3% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -292 | 74% | -0.5% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 51% | +1.4 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 43.5 | 56% | +1.2 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +169 | 37% | -0.1% | No Play | 0 |
@@ -74,13 +68,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -535 | 84% | -0.1% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -534 | 84% | -0.1% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +156 | 38% | -1.1% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -276 | 75% | +1.4% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -275 | 75% | +1.5% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 54% | +5.0 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 36.5 | 54% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +112 | 49% | +2.2% | No Play | 0 |
