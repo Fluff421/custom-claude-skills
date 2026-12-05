@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T07:39:08+00:00",
+ "generated_at": "2026-12-05T08:38:45+00:00",
  "upcoming_best": [
   {
    "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
@@ -202,7 +202,7 @@
   {
    "game": "Navy @ Army",
    "pick": "Navy +1.5 (spread)",
-   "prob": 0.5002,
+   "prob": 0.5003,
    "why": [
     "injuries: home loses 0.2 pts, away loses 0.23 pts"
    ]
@@ -220,7 +220,7 @@
   {
    "game": "North Texas @ UTSA",
    "pick": "North Texas +4.5 (spread)",
-   "prob": 0.5085,
+   "prob": 0.5087,
    "why": [
     "injuries: home loses 0.07 pts, away loses 0.09 pts",
     "revenge -0.3 pts to home",
@@ -7905,7 +7905,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-05T07:38:55+00:00",
+   "generated_at": "2026-12-05T08:38:32+00:00",
    "date": "2026-12-05",
    "games": [
     {
@@ -9102,18 +9102,18 @@
        "side": "away",
        "team": "Cincinnati Bengals",
        "line": 0.0,
-       "price": -356.0,
+       "price": -355.0,
        "price_estimated": false,
        "proj": -7.57,
        "prob": 0.7984,
-       "edge": 0.0177,
+       "edge": 0.0182,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Cincinnati Bengals ML -356",
+       "selection": "Cincinnati Bengals ML -355",
        "game_id": "recKNzVMtX7fwo5rY",
        "game": "Cincinnati Bengals @ Cleveland Browns",
        "priority": "primary",
@@ -9188,8 +9188,8 @@
      "frozen": false,
      "line": 4.5,
      "total_line": 57.5,
-     "model_margin": -0.2999999999999998,
-     "blend_margin": 4.1787,
+     "model_margin": -0.3999999999999999,
+     "blend_margin": 4.1724,
      "proj_total": 58.7376,
      "factors": [
       "revenge -0.3 to home",
@@ -9206,9 +9206,9 @@
        "team": "North Texas",
        "line": 4.5,
        "price": -110.0,
-       "proj": -0.2999999999999998,
-       "prob": 0.5085,
-       "edge": -5.1,
+       "proj": -0.3999999999999999,
+       "prob": 0.5087,
+       "edge": -5.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9242,9 +9242,9 @@
        "line": 0.0,
        "price": 170.0,
        "price_estimated": false,
-       "proj": 4.18,
-       "prob": 0.3904,
-       "edge": 0.02,
+       "proj": 4.17,
+       "prob": 0.3905,
+       "edge": 0.0201,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -9267,7 +9267,7 @@
        "base_line": 4.5,
        "line": 10.5,
        "price": 0.0,
-       "prob": 0.6225,
+       "prob": 0.6226,
        "push": 0,
        "crosses": [
         7
@@ -9301,22 +9301,22 @@
       {
        "team": "UTSA",
        "line": -7.5,
-       "prob": 0.4006
+       "prob": 0.4005
       },
       {
        "team": "North Texas",
        "line": 1.5,
-       "prob": 0.4295
+       "prob": 0.4297
       },
       {
        "team": "UTSA",
        "line": -1.5,
-       "prob": 0.5705
+       "prob": 0.5703
       },
       {
        "team": "North Texas",
        "line": 7.5,
-       "prob": 0.5994
+       "prob": 0.5995
       }
      ]
     },
@@ -9887,8 +9887,8 @@
      "frozen": false,
      "line": 1.5,
      "total_line": 40.5,
-     "model_margin": 1.4,
-     "blend_margin": 1.4937,
+     "model_margin": 1.2999999999999998,
+     "blend_margin": 1.4874,
      "proj_total": 40.414,
      "factors": [
       "injuries: home -0.2, away -0.23"
@@ -9903,9 +9903,9 @@
        "team": "Navy",
        "line": 1.5,
        "price": -115.0,
-       "proj": 1.4,
-       "prob": 0.5002,
-       "edge": -0.1,
+       "proj": 1.2999999999999998,
+       "prob": 0.5003,
+       "edge": -0.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9940,8 +9940,8 @@
        "price": -115.0,
        "price_estimated": false,
        "proj": 1.49,
-       "prob": 0.5396,
-       "edge": 0.0048,
+       "prob": 0.5395,
+       "edge": 0.0046,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -9964,7 +9964,7 @@
        "base_line": 1.5,
        "line": 7.5,
        "price": 0.0,
-       "prob": 0.6157,
+       "prob": 0.6158,
        "push": 0,
        "crosses": [
         3,
@@ -9999,22 +9999,22 @@
       {
        "team": "Army",
        "line": -4.5,
-       "prob": 0.4167
+       "prob": 0.4165
       },
       {
        "team": "Navy",
        "line": -1.5,
-       "prob": 0.4236
+       "prob": 0.4238
       },
       {
        "team": "Army",
        "line": 1.5,
-       "prob": 0.5764
+       "prob": 0.5762
       },
       {
        "team": "Navy",
        "line": 4.5,
-       "prob": 0.5833
+       "prob": 0.5835
       }
      ]
     },
@@ -10220,18 +10220,18 @@
        "side": "away",
        "team": "Buffalo Bills",
        "line": 0.0,
-       "price": -522.0,
+       "price": -523.0,
        "price_estimated": false,
        "proj": -8.85,
        "prob": 0.8415,
-       "edge": 0.0023,
+       "edge": 0.002,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Buffalo Bills ML -522",
+       "selection": "Buffalo Bills ML -523",
        "game_id": "rechWH7U8r8QWnKSX",
        "game": "Buffalo Bills @ New England Patriots",
        "priority": "primary",
