@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T21:39:04.568558+00:00",
- "snapshot_age_hours": 47.2,
+ "generated_at": "2026-12-05T22:39:06.689746+00:00",
+ "snapshot_age_hours": 48.2,
  "games": [
   {
    "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
@@ -28,7 +28,7 @@
    "splash_home_margin": -14.5,
    "splash_total": 38.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 40.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recNAow3hOfkY5MX6",
    "model_status": "",
@@ -53,8 +53,8 @@
     "prob": 0.5246,
     "edge": 2.02,
     "proj": 40.52,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
      "prob": 0.7313
@@ -94,7 +94,7 @@
    "splash_home_margin": 7.5,
    "splash_total": 54.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 57.5,
    "reference_origin": "airtable",
    "ledger_record_id": "recM4uPRkpro0YY5p",
    "model_status": "",
@@ -119,8 +119,8 @@
     "prob": 0.5261,
     "edge": 2.14,
     "proj": 56.64,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 48.5 (teased)",
      "prob": 0.7343
