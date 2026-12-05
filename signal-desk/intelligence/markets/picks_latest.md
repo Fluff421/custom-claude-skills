@@ -9,7 +9,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Georgia | spread | Texas +8.5 (spread) | 50% | -2.9 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 43.5 | 52% | +1.9 pts | No Play | 0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.3% | No Play | 0 |
-| North Texas @ UTSA | spread | North Texas +4.5 (spread) | 51% | -5.1 pts | No Play | 0 |
+| North Texas @ UTSA | spread | North Texas +4.5 (spread) | 51% | -5.2 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 57.5 | 52% | +1.2 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +170 | 39% | +2.0% | No Play | 0 |
 | Wake Forest @ Miami | spread | Miami -3 (spread) | 50% | +1.1 pts | No Play | 0 |
@@ -21,7 +21,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
 | Toledo @ Buffalo | total | Over 49.5 | 51% | +0.5 pts | No Play | 0 |
 | Toledo @ Buffalo | moneyline | Buffalo ML +245 | 31% | +1.9% | No Play | 0 |
-| Navy @ Army | spread | Navy +1.5 (spread) | 50% | -0.1 pts | No Play | 0 |
+| Navy @ Army | spread | Navy +1.5 (spread) | 50% | -0.2 pts | No Play | 0 |
 | Navy @ Army | total | Under 40.5 | 50% | +0.1 pts | No Play | 0 |
 | Navy @ Army | moneyline | Army ML -115 | 54% | +0.5% | No Play | 0 |
 
@@ -52,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +169 | 37% | -0.1% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 40.5 | 61% | +2.5 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -356 | 80% | +1.8% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -355 | 80% | +1.8% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 51% | -0.8 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -167 | 62% | -1.0% | No Play | 0 |
@@ -61,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -522 | 84% | +0.2% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -523 | 84% | +0.2% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +156 | 38% | -1.1% | No Play | 0 |
