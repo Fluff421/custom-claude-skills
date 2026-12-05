@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:38:14+00:00",
+ "generated_at": "2026-12-05T04:38:31+00:00",
  "date": "2026-12-04",
  "games": [
   {
@@ -346,18 +346,18 @@
      "side": "home",
      "team": "Seattle Seahawks",
      "line": 0.0,
-     "price": -295.0,
+     "price": -294.0,
      "price_estimated": false,
      "proj": 5.9,
      "prob": 0.7383,
-     "edge": -0.0086,
+     "edge": -0.0079,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Seattle Seahawks ML -295",
+     "selection": "Seattle Seahawks ML -294",
      "game_id": "recAPquLKDg6YOnul",
      "game": "Dallas Cowboys @ Seattle Seahawks",
      "priority": "primary",
@@ -908,18 +908,18 @@
      "side": "away",
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "price": -299.0,
+     "price": -298.0,
      "price_estimated": false,
      "proj": -5.82,
      "prob": 0.7352,
-     "edge": -0.0142,
+     "edge": -0.0135,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Francisco 49ers ML -299",
+     "selection": "San Francisco 49ers ML -298",
      "game_id": "recFcVUgAmNUlqca5",
      "game": "San Francisco 49ers @ New York Giants",
      "priority": "primary",
@@ -1137,10 +1137,10 @@
    "league": "NCAAF",
    "date": "2026-12-05",
    "frozen": false,
-   "line": 7.5,
+   "line": 8.5,
    "total_line": 43.5,
    "model_margin": 4.899999999999999,
-   "blend_margin": 7.3803,
+   "blend_margin": 8.3173,
    "proj_total": 45.432,
    "factors": [
     "revenge -0.3 to home",
@@ -1156,7 +1156,7 @@
      "side": "away",
      "team": "Texas",
      "line": 7.5,
-     "price": -105.0,
+     "price": -115.0,
      "proj": 4.899999999999999,
      "prob": 0.5032,
      "edge": -1.9,
@@ -1193,15 +1193,15 @@
      "line": 0.0,
      "price": 275.0,
      "price_estimated": false,
-     "proj": 7.38,
-     "prob": 0.3115,
-     "edge": 0.0448,
+     "proj": 8.32,
+     "prob": 0.2897,
+     "edge": 0.0231,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
-     "tier": "Lean",
-     "units": 0.5,
+     "tier": "No Play",
+     "units": 0.0,
      "selection": "Texas ML +275",
      "game_id": "recIkOPI1w68jfSfT",
      "game": "Texas @ Georgia",
@@ -1215,13 +1215,13 @@
      "kind": "spread",
      "side": "away",
      "team": "Texas",
-     "base_line": 7.5,
-     "line": 13.5,
+     "base_line": 8.5,
+     "line": 14.5,
      "price": 0.0,
-     "prob": 0.6182,
+     "prob": 0.6214,
      "push": 0,
      "crosses": [],
-     "selection": "Texas +7.5 -> +13.5",
+     "selection": "Texas +8.5 -> +14.5",
      "game_id": "recIkOPI1w68jfSfT",
      "game": "Texas @ Georgia",
      "priority": "secondary",
@@ -1249,23 +1249,23 @@
    "alt_spreads": [
     {
      "team": "Georgia",
-     "line": -10.5,
-     "prob": 0.4037
+     "line": -11.5,
+     "prob": 0.4027
     },
     {
      "team": "Texas",
-     "line": 4.5,
-     "prob": 0.4309
+     "line": 5.5,
+     "prob": 0.4318
     },
     {
      "team": "Georgia",
-     "line": -4.5,
-     "prob": 0.5691
+     "line": -5.5,
+     "prob": 0.5682
     },
     {
      "team": "Texas",
-     "line": 10.5,
-     "prob": 0.5963
+     "line": 11.5,
+     "prob": 0.5973
     }
    ]
   },
@@ -2278,7 +2278,7 @@
      "side": "home",
      "team": "Boise State",
      "line": -17.5,
-     "price": -102.0,
+     "price": -110.0,
      "proj": 18.5,
      "prob": 0.5059,
      "edge": 3.5,
@@ -2310,25 +2310,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "Boise State",
+     "side": "away",
+     "team": "San Diego State",
      "line": 0.0,
-     "price": -850.0,
-     "price_estimated": false,
+     "price": 711,
+     "price_estimated": true,
      "proj": 17.72,
-     "prob": 0.8823,
-     "edge": -0.0124,
+     "prob": 0.1177,
+     "edge": -0.0056,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "estimated",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Boise State ML -850",
+     "selection": "San Diego State ML +711 (price estimated from the line)",
      "game_id": "recUPiBFmVyqivWtB",
      "game": "San Diego State @ Boise State",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -3903,47 +3903,7 @@
    ]
   },
   "NCAAF": {
-   "parlay": [
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "recIkOPI1w68jfSfT",
-       "market_kind": "moneyline",
-       "side": "away",
-       "prob": 0.3115,
-       "price": 275.0,
-       "pro_favorite": false,
-       "selection": "Texas ML +275",
-       "game": "Texas @ Georgia",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      },
-      {
-       "game_id": "recNAow3hOfkY5MX6",
-       "market_kind": "moneyline",
-       "side": "away",
-       "prob": 0.207,
-       "price": 470.0,
-       "pro_favorite": false,
-       "selection": "Indiana ML +470",
-       "game": "Indiana @ UCLA",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.0645,
-     "price": 2038,
-     "break_even_prob": 0.0468,
-     "break_even_price": 2038,
-     "edge": 0.0177,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    }
-   ],
+   "parlay": [],
    "teaser": []
   }
  },
