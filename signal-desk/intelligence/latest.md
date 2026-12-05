@@ -140,9 +140,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -295 | 79% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -296 | 79% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | Strong Play | 1.0 |
-| Texas @ Georgia | moneyline | Texas ML +260 | 31% | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -325 | 81% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | Lean | 0.5 |
 | Navy @ Army | total | Over 38.5 | 56% | Strong Play | 1.0 |
@@ -151,13 +150,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1520 + Under 53.5 | model 61.1%, needs +107 to break even, edge +12.8%, Max Play
 - NFL parlay: Denver Broncos ML -1520 + Cincinnati Bengals ML -325 + Under 53.5 | model 49.3%, needs +171 to break even, edge +12.4%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -295 + Denver Broncos ML -1520 + Under 53.5 | model 48.2%, needs +177 to break even, edge +12.1%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -296 + Denver Broncos ML -1520 + Under 53.5 | model 48.2%, needs +177 to break even, edge +12.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 51.5 -> 57.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
-- NCAAF parlay: Texas ML +260 + Over 38.5 | model 17.6%, needs +587 to break even, edge +3.0%, Lean
 - NCAAF parlay: Indiana ML +470 + Over 38.5 | model 11.7%, needs +988 to break even, edge +2.5%, Lean
-- NCAAF parlay: Texas ML +260 + Indiana ML +470 | model 6.5%, needs +1952 to break even, edge +1.6%, No Play
 
 ## Results and learning by market
 
