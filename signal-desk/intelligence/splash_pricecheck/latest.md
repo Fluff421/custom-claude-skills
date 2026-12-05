@@ -1,18 +1,13 @@
-# Pick-time check at the newest Splash lines, 2026-12-05 05:39Z
+# Pick-time check at the newest Splash lines, 2026-12-05 06:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 31 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 32 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-24 games are unpriced; stored owner lines are not model recommendations.
+19 games are unpriced; stored owner lines are not model recommendations.
 
 | Game | Date | Reference | Status |
 |---|---|---|---|
-| Jacksonville State (JVST) @ Liberty (LIB) | 2026-12-04 | repo-game:ec1ae6d9075f01a6d6e7ff1e | Repository schedule reference only; verified model inputs are unavailable. |
-| Louisiana Tech (LT) @ Georgia Southern (GASO) | 2026-12-04 | repo-game:191cb424652f621a1ff4b013 | Repository schedule reference only; verified model inputs are unavailable. |
-| North Dakota State (NDSU) @ New Mexico (UNM) | 2026-12-04 | repo-game:fd10b012813ffc54968cac14 | Repository schedule reference only; verified model inputs are unavailable. |
-| San Diego State (SDSU) @ Boise State (BSU) | 2026-12-04 | repo-game:b4b844ef2b36df90c31169d3 | Repository schedule reference only; verified model inputs are unavailable. |
-| Texas Tech (TTU) @ Utah (UTAH) | 2026-12-04 | repo-game:baa3d73cf917b81eb12e0992 | Repository schedule reference only; verified model inputs are unavailable. |
 | Alabama A&M (AAMU) @ Prairie View A&M (PV) | 2026-12-05 | repo-game:fbe31abff9f1bd9164db2451 | Repository schedule reference only; verified model inputs are unavailable. |
 | North Texas (UNT) @ UTSA | 2026-12-05 | repo-game:36dda8185bcb484623f1b960 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texas (TEX) @ Georgia (UGA) | 2026-12-05 | repo-game:a3841464a18d482fac122e04 | Repository schedule reference only; verified model inputs are unavailable. |
@@ -33,7 +28,7 @@ Warning: the newest Splash snapshot is 31 hours old. Paste a fresh File 1 dump b
 | Texans (HOU) @ Steelers (PIT) | 2026-12-06 | repo-game:761e6ca03b16939c13dcf8ff | Repository schedule reference only; verified model inputs are unavailable. |
 | Cowboys (DAL) @ Seahawks (SEA) | 2026-12-07 | repo-game:9f862c6242d4696917be8b17 | Repository schedule reference only; verified model inputs are unavailable. |
 
-9 Lean-or-better plays at the current Splash lines (43 games checked).
+9 Lean-or-better plays at the current Splash lines (37 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|

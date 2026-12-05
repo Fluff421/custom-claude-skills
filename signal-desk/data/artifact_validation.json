@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T05:38:47.078540+00:00",
-  "central_date": "2026-12-04",
+  "checked_at": "2026-12-05T06:38:42.241791+00:00",
+  "central_date": "2026-12-05",
   "ready": true,
   "policy": {
     "narrative_hours": 4,
@@ -14,52 +14,52 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.008,
+      "age_hours": 0.012,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 31.163,
+      "age_hours": 32.162,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.0,
+      "age_hours": 0.001,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 31.2,
+      "age_hours": 32.201,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.008,
+      "age_hours": 0.012,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.029,
+      "age_hours": 0.028,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 2.096,
-      "age_hours": 2.096
+      "last_good_age_hours": 0.095,
+      "age_hours": 0.095
     },
     "espn-sync.yml": {
-      "age_hours": 2.196,
+      "age_hours": 0.195,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 2.088,
+      "age_hours": 0.089,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 8.901,
+      "age_hours": 9.9,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 31.16h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 31.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 32.16h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 32.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true

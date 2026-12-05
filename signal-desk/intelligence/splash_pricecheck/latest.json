@@ -1,137 +1,7 @@
 {
- "generated_at": "2026-12-05T05:39:04.031757+00:00",
- "snapshot_age_hours": 31.2,
+ "generated_at": "2026-12-05T06:38:40.308864+00:00",
+ "snapshot_age_hours": 32.2,
  "games": [
-  {
-   "game": "Jacksonville State (JVST) @ Liberty (LIB)",
-   "record_id": "repo-game:ec1ae6d9075f01a6d6e7ff1e",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 12.5,
-   "splash_total": 51.5,
-   "import_home_margin": 12.5,
-   "import_total": 51.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Louisiana Tech (LT) @ Georgia Southern (GASO)",
-   "record_id": "repo-game:191cb424652f621a1ff4b013",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 3.5,
-   "splash_total": 52.5,
-   "import_home_margin": 3.5,
-   "import_total": 52.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "North Dakota State (NDSU) @ New Mexico (UNM)",
-   "record_id": "repo-game:fd10b012813ffc54968cac14",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 9.5,
-   "splash_total": 39.5,
-   "import_home_margin": 9.5,
-   "import_total": 39.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "North Dakota State @ New Mexico",
-   "record_id": "recDKPoSGGbMcuzjN",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261201-1212",
-   "captured_at_central": "2026-12-01 12:12:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 39.5,
-   "import_home_margin": null,
-   "import_total": 38.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "recDKPoSGGbMcuzjN",
-   "model_status": "",
-   "spread": {
-    "pick": "New Mexico -6.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.504,
-    "edge": 0.15,
-    "proj": 9.6,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "New Mexico -0.5 (teased)",
-     "prob": 0.6564
-    }
-   },
-   "total": {
-    "pick": "Over 39.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5103,
-    "edge": 0.84,
-    "proj": 40.34,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 33.5 (teased)",
-     "prob": 0.7005
-    }
-   },
-   "moneyline": {
-    "pick": "New Mexico ML -275",
-    "tier": "No Play",
-    "prob": 0.7328,
-    "edge": -0.0005,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "San Diego State (SDSU) @ Boise State (BSU)",
-   "record_id": "repo-game:b4b844ef2b36df90c31169d3",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 16.5,
-   "splash_total": 57.5,
-   "import_home_margin": 16.5,
-   "import_total": 57.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Texas Tech (TTU) @ Utah (UTAH)",
-   "record_id": "repo-game:baa3d73cf917b81eb12e0992",
-   "league": "NCAAF",
-   "date": "2026-12-04",
-   "snapshot_id": "SPL-L-20261203-1629",
-   "captured_at_central": "2026-12-03 16:29:00 CST",
-   "splash_home_margin": 2.5,
-   "splash_total": 61.5,
-   "import_home_margin": 2.5,
-   "import_total": 61.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
   {
    "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
    "record_id": "repo-game:fbe31abff9f1bd9164db2451",
@@ -325,8 +195,8 @@
    "moneyline": {
     "pick": "Texas ML +290",
     "tier": "No Play",
-    "prob": 0.322,
-    "edge": 0.0656,
+    "prob": 0.3055,
+    "edge": 0.0491,
     "model_ml_side": "away"
    }
   },
