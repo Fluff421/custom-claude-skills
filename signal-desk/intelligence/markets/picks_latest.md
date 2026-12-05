@@ -47,7 +47,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | +6.1% | Strong Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6.5 (spread) | 52% | +2.4 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Over 46.5 | 50% | +0.1 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -306 | 74% | -1.8% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -307 | 74% | -1.8% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 51% | +1.4 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 42.5 | 54% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +168 | 37% | -0.2% | No Play | 0 |
@@ -56,22 +56,22 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -324 | 81% | +4.4% | Lean | 0.5 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 51% | -0.8 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -162 | 62% | -0.3% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -165 | 62% | -0.7% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -6.5 (spread) | 52% | -2.6 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | +2.5 pts | Lean | 0.5 |
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -498 | 84% | +0.9% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -509 | 84% | +0.6% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +163 | 38% | -0.1% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +165 | 38% | +0.2% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -273 | 75% | +1.7% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 53% | +4.7 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 36.5 | 54% | +0.8 pts | No Play | 0 |
-| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +112 | 49% | +1.9% | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +113 | 49% | +2.1% | No Play | 0 |
 
 ### NFL Best parlays
 

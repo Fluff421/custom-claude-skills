@@ -140,7 +140,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -297 | 79% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -294 | 79% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | Strong Play | 1.0 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 31% | Lean | 0.5 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -324 | 81% | Lean | 0.5 |
@@ -151,7 +151,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1520 + Under 53.5 | model 61.1%, needs +107 to break even, edge +12.8%, Max Play
 - NFL parlay: Denver Broncos ML -1520 + Cincinnati Bengals ML -324 + Under 53.5 | model 49.3%, needs +171 to break even, edge +12.4%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -297 + Denver Broncos ML -1520 + Under 53.5 | model 48.2%, needs +177 to break even, edge +12.1%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -294 + Denver Broncos ML -1520 + Under 53.5 | model 48.2%, needs +178 to break even, edge +12.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 51.5 -> 57.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 42.5 -> 48.5 | model 47.7%, needs +160 to break even, edge +9.2%, Max Play
