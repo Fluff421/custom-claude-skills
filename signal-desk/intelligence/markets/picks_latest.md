@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Texas @ Georgia | spread | Texas +7.5 (spread) | 50% | -2.0 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 44.5 | 52% | +1.6 pts | No Play | 0 |
-| Texas @ Georgia | moneyline | Texas ML +250 | 31% | +2.6% | No Play | 0 |
+| Texas @ Georgia | moneyline | Texas ML +260 | 31% | +3.4% | Lean | 0.5 |
 | North Texas @ UTSA | spread | North Texas +4.5 (spread) | 51% | -5.2 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 57.5 | 52% | +1.2 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +164 | 39% | +1.2% | No Play | 0 |
@@ -21,7 +21,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Texas ML +260 + Over 38.5: model 17.6%, needs +587 to break even (reference payout +587), edge +3.0%, Lean
 - Indiana ML +470 + Over 38.5: model 11.7%, needs +988 to break even (reference payout +988), edge +2.5%, Lean
+- Texas ML +260 + Indiana ML +470: model 6.5%, needs +1952 to break even (reference payout +1952), edge +1.6%, No Play
+- Texas ML +260 + Indiana ML +470 + Over 38.5: model 3.6%, needs +3817 to break even (reference payout +3817), edge +1.1%, No Play
 
 ## NFL
 
