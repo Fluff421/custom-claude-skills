@@ -32,13 +32,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6 (spread) | 53% | +4.8 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -297 | 79% | +4.1% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -294 | 79% | +4.3% | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +6 (spread) | 51% | +1.2 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 38.5 | 53% | +0.6 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -281 | 73% | -0.8% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.2 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 55% | +1.0 pts | No Play | 0 |
-| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -328 | 75% | -1.5% | No Play | 0 |
+| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -331 | 75% | -1.6% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.5 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -329 | 76% | -0.3% | No Play | 0 |
@@ -59,16 +59,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -162 | 62% | -0.3% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -6.5 (spread) | 52% | -2.6 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | +2.5 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -318 | 79% | +2.5% | No Play | 0 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -498 | 84% | +0.9% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
-| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +154 | 38% | -1.4% | No Play | 0 |
+| Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +163 | 38% | -0.1% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -272 | 75% | +1.7% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -273 | 75% | +1.7% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 53% | +4.7 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 36.5 | 54% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +112 | 49% | +1.9% | No Play | 0 |
@@ -77,9 +77,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Denver Broncos ML -1520 + Under 53.5: model 61.1%, needs +107 to break even (reference payout +107), edge +12.8%, Max Play
 - Denver Broncos ML -1520 + Cincinnati Bengals ML -324 + Under 53.5: model 49.3%, needs +171 to break even (reference payout +171), edge +12.4%, Max Play
-- Tampa Bay Buccaneers ML -297 + Denver Broncos ML -1520 + Under 53.5: model 48.2%, needs +177 to break even (reference payout +177), edge +12.1%, Max Play
+- Tampa Bay Buccaneers ML -294 + Denver Broncos ML -1520 + Under 53.5: model 48.2%, needs +178 to break even (reference payout +178), edge +12.2%, Max Play
 - Denver Broncos ML -1520 + Under 53.5 + Under 43.5: model 35.7%, needs +295 to break even (reference payout +295), edge +10.4%, Max Play
-- Denver Broncos ML -1520 + Under 53.5 + Over 37.5: model 36.0%, needs +286 to break even (reference payout +286), edge +10.1%, Max Play
+- Tampa Bay Buccaneers ML -294 + Denver Broncos ML -1520 + Cincinnati Bengals ML -324: model 63.7%, needs -115 to break even (reference payout -115), edge +10.2%, Max Play
 
 ### NFL Best 6-point teasers
 
