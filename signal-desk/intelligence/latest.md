@@ -2,7 +2,7 @@
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.
 
-Overall graded picks: 193-190 (Brier 0.2547).
+Overall graded picks: 193-191 (Brier 0.2547).
 
 ## Upcoming best bets (Lean and above)
 
@@ -13,12 +13,13 @@ Overall graded picks: 193-190 (Brier 0.2547).
 - Los Angeles Chargers @ Tampa Bay Buccaneers: injuries: home loses 0.36 pts, away loses 2.02 pts; travel +0.7 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-04] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 84F, wind 9mph, precip 1% | sev=0.00 | open-meteo
 - Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.8 pts, away loses 2.16 pts; travel +0.3 pts to home; weather -0.1 pts to home; weather: 59F, wind 14mph, precip 95% | sev=0.40 | open-meteo
 
-Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Jacksonville State @ Liberty -> Liberty -11.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> North Dakota State +9.5 (spread)
+Tracking picks (paper, 0u): 21. Examples: San Diego State @ Boise State -> Boise State -17.5 (spread); Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); North Dakota State @ New Mexico -> North Dakota State +9.5 (spread); Buffalo Bills @ New England Patriots -> Buffalo Bills -8.5 (spread)
 
 ## Recently closed (last 7 days)
 
 | Game | Tier | Pick | Result | Final home margin | Model | Line | CLV |
 |---|---|---|---|---|---|---|---|
+| Jacksonville State @ Liberty | No Play | Liberty -11.5 (spread) | Loss | -3 | 12.0 |  | 0 |
 | Kansas City Chiefs @ Los Angeles Rams | Lean | Los Angeles Rams +1.5 (spread) | Loss | -7 | 1.9 |  | 0 |
 | Carolina Panthers @ Tampa Bay Buccaneers | Lean | Tampa Bay Buccaneers -3 (spread) | Loss | -18 | 5.6 |  | 0.5 |
 | Washington Commanders @ Arizona Cardinals | Lean | Arizona Cardinals +6.5 (spread) | Loss | -10 | -2.8 |  | 0 |
@@ -48,9 +49,9 @@ Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise
 | Michigan State @ Rutgers | No Play | Michigan State -3 (spread) | Win | -4 | -3.2 |  | -0.5 |
 | San Diego State @ Washington State | No Play | Washington State +2.5 (spread) | Win | 6 | 2.4 |  | 6 |
 | Army @ Rice | No Play | Army -6.5 (spread) | Win | -18 | -8.5 |  | -2 |
-| Kansas State @ Iowa State | No Play | Kansas State +4.5 (spread) | Loss | 18 | 3.0 |  | -1 |
 
 ### Why each result happened
+- Jacksonville State @ Liberty (Loss): adjusted margin +12.5 (farther than base model); factors that pointed the wrong way: injuries +0.2, revenge +0.3; pick covered by -14.5 points
 - Kansas City Chiefs @ Los Angeles Rams (Loss): adjusted margin +3.6 (farther than base model); factors that pointed the wrong way: injuries +1.2, travel +0.5; pick covered by -5.5 points
 - Carolina Panthers @ Tampa Bay Buccaneers (Loss): no factor record (game predates shadow factors); pick covered by -21.0 points
 - Washington Commanders @ Arizona Cardinals (Loss): no factor record (game predates shadow factors); pick covered by -3.5 points
@@ -80,7 +81,6 @@ Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise
 - Michigan State @ Rutgers (Win): no factor record (game predates shadow factors); pick covered by +1.0 points
 - San Diego State @ Washington State (Win): no factor record (game predates shadow factors); pick covered by +8.5 points
 - Army @ Rice (Win): no factor record (game predates shadow factors); pick covered by +11.5 points
-- Kansas State @ Iowa State (Loss): no factor record (game predates shadow factors); pick covered by -13.5 points
 
 ## How accurate the system has been
 
@@ -89,7 +89,7 @@ Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise
 | NCAAF | Max Play | 4 | 7 | 0.364 | 0.3148 | -0.27 | 11 |
 | NCAAF | Strong Play | 3 | 8 | 0.273 | 0.3055 | 1.36 | 11 |
 | NCAAF | Lean | 18 | 20 | 0.474 | 0.2493 | -0.03 | 38 |
-| NCAAF | No Play | 134 | 118 | 0.532 | 0.25 | 0.34 | 256 |
+| NCAAF | No Play | 134 | 119 | 0.53 | 0.25 | 0.34 | 257 |
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 7 | 0.462 | 0.2601 | -0.5 | 13 |
 | NFL | Lean | 17 | 20 | 0.459 | 0.2618 | 0.17 | 38 |
@@ -97,13 +97,13 @@ Tracking picks (paper, 0u): 22. Examples: San Diego State @ Boise State -> Boise
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 15 | 0.375 | 0.2809 | 0.35 | 24 |
 | ALL | Lean | 35 | 40 | 0.467 | 0.2554 | 0.07 | 76 |
-| ALL | No Play | 143 | 127 | 0.53 | 0.2498 | 0.33 | 275 |
+| ALL | No Play | 143 | 128 | 0.528 | 0.2498 | 0.32 | 276 |
 
 By size of base edge:
 
 | Edge | W | L | Hit |
 |---|---|---|---|
-| 0-1 | 50 | 38 | 0.568 |
+| 0-1 | 50 | 39 | 0.562 |
 | 1-2.5 | 79 | 69 | 0.534 |
 | 2.5-4 | 37 | 46 | 0.446 |
 | 4-6 | 18 | 21 | 0.462 |
@@ -112,7 +112,7 @@ By size of base edge:
 ## What the learner currently believes
 
 - NFL: sigma 12.38, market k 0.271, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 73 (21 with factor records); last calibrated 2026-12-04T20:49:20.000Z
-- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 316 (62 with factor records); last calibrated 2026-12-04T20:49:20.000Z
+- NCAAF: sigma 15.01, market k 0.063, scales injury 1.02 / look-ahead 1.09 / rest 0.99 / travel 0.99 / revenge 0.988 / weather None; graded 317 (63 with factor records); last calibrated 2026-12-04T20:49:20.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -123,16 +123,16 @@ By size of base edge:
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 37/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
 | NFL | Market blend k (does the model add to the line) | 0.271 | >= 30 graded with scores | 73/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 21/30 | joint ridge regression toward 1.0; 0 switches the factor off |
-| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 316/30 | daily grid search; picks the sigma with the best Brier score |
+| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 317/30 | daily grid search; picks the sigma with the best Brier score |
 | NCAAF | Tier win-probability multipliers | {"Lean": 0.883} | >= 20 graded per tier | Lean 38/20, Strong Play 11/20, Max Play 11/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NCAAF | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 38/20, Strong Play 11/20, Max Play 11/20 | stays capped; Strong and Max remain paper picks regardless |
-| NCAAF | Market blend k (does the model add to the line) | 0.063 | >= 30 graded with scores | 308/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
-| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 1.02, 'scale_lookahead': 1.09, 'scale_rest': 0.99, 'scale_travel': 0.99, 'scale_revenge': 0.988, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 62/30 | joint ridge regression toward 1.0; 0 switches the factor off |
+| NCAAF | Market blend k (does the model add to the line) | 0.063 | >= 30 graded with scores | 309/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 1.02, 'scale_lookahead': 1.09, 'scale_rest': 0.99, 'scale_travel': 0.99, 'scale_revenge': 0.988, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 63/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 
 ## Data gaps right now
 
-- 24 of 24 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Minnesota Vikings @ New England Patriots; Dallas Cowboys @ Seattle Seahawks; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans
-- NCAAF quarterback checks cover 1 of 10 games (comes from the Grok feed only)
+- 23 of 23 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Tampa Bay Buccaneers; Minnesota Vikings @ New England Patriots; Dallas Cowboys @ Seattle Seahawks; Carolina Panthers @ Minnesota Vikings; Miami Dolphins @ Denver Broncos; North Dakota State @ New Mexico; San Francisco 49ers @ New York Giants; Washington Commanders @ Tennessee Titans
+- NCAAF quarterback checks cover 1 of 9 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -140,7 +140,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -298 | 79% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -299 | 79% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | total | Over 36.5 | 57% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1540 | 100% | Lean | 0.5 |
 | Texas @ Georgia | moneyline | Texas ML +275 | 31% | Lean | 0.5 |

@@ -2,9 +2,9 @@
 
 Auto-generated from the Airtable Signal Desk Ledger by signal-desk/snapshot.py (2026-12-05). Do not edit by hand.
 
-389 graded picks as of 2026-12-05.
+390 graded picks as of 2026-12-05.
 
-ATS: 192-188-6 (n=386)
+ATS: 192-189-6 (n=387)
 ML: 0-0-0 (n=0)
 Totals: 1-2-0 (n=3)
 
@@ -17,4 +17,4 @@ Flag: n < 30 for ml, totals.
 | Max Play | 6-8-0 | 42.9% | -0.11 | 14 |
 | Strong Play | 9-15-0 | 37.5% | +0.35 | 24 |
 | Lean | 35-40-1 | 46.7% | +0.07 | 76 |
-| No Play | 143-127-5 | 53.0% | +0.33 | 275 |
+| No Play | 143-128-5 | 52.8% | +0.32 | 276 |
