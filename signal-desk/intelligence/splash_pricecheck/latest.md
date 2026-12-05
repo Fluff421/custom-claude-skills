@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-05 17:39Z
+# Pick-time check at the newest Splash lines, 2026-12-05 18:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 43 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 44 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 19 games are unpriced; stored owner lines are not model recommendations.
 
@@ -34,9 +34,9 @@ Warning: the newest Splash snapshot is 43 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|---|---|---|---|
 | Detroit Lions @ Atlanta Falcons | 2026-12-06 | total | Under 52.5 | Lean | 59.8% | 2.15 |  |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06 | total | Under 44.5 | Lean | 59.8% | 2.14 |  |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.6% | 1.76 |  |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | spread | Pittsburgh Steelers +3 | Lean | 54.4% | 1.68 |  |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06 | total | Under 47.5 | Lean | 57.9% | 1.73 |  |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.3% | 1.25 |  |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.1% | 1.17 |  |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06 | total | Over 38.5 | Lean | 57.7% | 1.68 |  |
 | Washington Commanders @ Tennessee Titans | 2026-12-06 | total | Under 47.5 | Lean | 61.1% | 2.45 |  |
 
@@ -51,8 +51,8 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Philadelphia Eagles @ Arizona Cardinals | Over 32.5 (teased) | 77.9% |
 | Dallas Cowboys @ Seattle Seahawks | Under 57.5 (teased) | 75.9% |
 | Buffalo Bills @ New England Patriots | Over 37.5 (teased) | 75.4% |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | Over 34.5 (teased) | 75.0% |
-| Houston Texans @ Pittsburgh Steelers | Pittsburgh Steelers +9 (teased) | 74.3% |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | Over 34.5 (teased) | 75.1% |
 | Miami Dolphins @ Denver Broncos | Under 42.5 (teased) | 74.3% |
+| Houston Texans @ Pittsburgh Steelers | Pittsburgh Steelers +9 (teased) | 74.1% |
 
 All games and markets are in latest.json.
