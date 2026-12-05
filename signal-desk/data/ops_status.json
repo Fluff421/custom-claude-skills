@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-05T02:38:10Z",
+ "generated_at_utc": "2026-12-05T02:39:46Z",
  "generated_for_central_date": "2026-12-04",
  "graded_picks_csv_rows": 390,
  "ledger_health": {
@@ -56,8 +56,14 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 0,
-    "games": []
+    "count": 5,
+    "games": [
+     "North Dakota State @ New Mexico (NCAAF, 2026-12-04) (4 h)",
+     "Louisiana Tech @ Georgia Southern (NCAAF, 2026-12-04) (4 h)",
+     "San Diego State @ Boise State (NCAAF, 2026-12-04) (4 h)",
+     "Texas Tech @ Utah (NCAAF, 2026-12-04) (4 h)",
+     "Jacksonville State @ Liberty (NCAAF, 2026-12-04) (4 h)"
+    ]
    },
    "past_date_no_closing_line": {
     "count": 0,
@@ -230,6 +236,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 47468760647,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47468760647",
+     "event": "schedule",
+     "created_at": "2026-12-05T02:38:44Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 32,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47468596324,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47468596324",
      "event": "workflow_dispatch",
@@ -272,22 +294,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 1,
-      "leg_patches": 0,
-      "calibration_upserts": 31,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47439739722,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47439739722",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-04T22:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 2,
       "leg_patches": 0,
       "calibration_upserts": 31,
       "fpi_missing": 0
@@ -532,7 +538,7 @@
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T22:39:24Z",
    "age_h": 4.0,
-   "status": "ok"
+   "status": "missed"
   },
   {
    "workflow": "Pick Engine",
@@ -548,9 +554,9 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-04T19:52:48Z",
-   "age_h": 6.8,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-05T02:38:44Z",
+   "age_h": 0.0,
+   "status": "ok"
   },
   {
    "workflow": "Context & Calibrate",
@@ -576,7 +582,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-04T22:05:50Z",
-   "age_h": 4.5,
+   "age_h": 4.6,
    "status": "ok"
   },
   {
@@ -585,7 +591,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-04T22:41:22Z",
-   "age_h": 3.9,
+   "age_h": 4.0,
    "status": "ok"
   }
  ],
