@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T11:38:50+00:00",
+ "generated_at": "2026-12-05T12:21:28+00:00",
  "upcoming_best": [
   {
    "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
@@ -14,8 +14,8 @@
    "why": [
     "injuries: home loses 0.36 pts, away loses 2.26 pts",
     "travel +0.7 pts to home",
-    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-04] [priced: DJ Uiagalelei led passing 2026-11-29]",
-    "weather: 84F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
+    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-05] [priced: DJ Uiagalelei led passing 2026-11-29]",
+    "weather: 80F, wind 8mph, precip 2% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -31,7 +31,7 @@
     "injuries: home loses 0.8 pts, away loses 2.16 pts",
     "travel +0.3 pts to home",
     "weather -0.1 pts to home",
-    "weather: 59F, wind 14mph, precip 95% | sev=0.40 | open-meteo"
+    "weather: 56F, wind 13mph, precip 95% | sev=0.40 | open-meteo"
    ]
   }
  ],
@@ -39,20 +39,21 @@
   {
    "game": "Miami Dolphins @ Denver Broncos",
    "pick": "Denver Broncos -16.5 (spread)",
-   "prob": 0.5131,
+   "prob": 0.5035,
    "why": [
     "injuries: home loses 0.0 pts, away loses 1.44 pts",
     "travel +0.5 pts to home",
     "look-ahead -0.5 pts to home",
-    "weather: 32F, wind 4mph, precip 33% | sev=0.00 | open-meteo"
+    "weather -1.2 pts to home",
+    "weather: 26F, wind 8mph, precip 60%, snow 1.1cm | sev=0.70 | open-meteo"
    ]
   },
   {
    "game": "Indiana @ UCLA",
    "pick": "UCLA +14 (spread)",
-   "prob": 0.5013,
+   "prob": 0.5016,
    "why": [
-    "injuries: home loses 3.03 pts, away loses 1.22 pts",
+    "injuries: home loses 3.03 pts, away loses 1.14 pts",
     "travel -0.5 pts to home",
     "revenge +0.3 pts to home",
     "weather: indoor | sev=0.00"
@@ -61,14 +62,13 @@
   {
    "game": "Cincinnati Bengals @ Cleveland Browns",
    "pick": "Cincinnati Bengals -7 (spread)",
-   "prob": 0.5183,
+   "prob": 0.5279,
    "why": [
     "injuries: home loses 1.15 pts, away loses 1.18 pts",
     "revenge -0.3 pts to home",
     "look-ahead +0.5 pts to home",
-    "weather +1.0 pts to home",
-    "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-04]",
-    "weather: 56F, wind 24mph, precip 97% | sev=1.00 | open-meteo"
+    "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-05]",
+    "weather: 60F, Cloudy | no severity"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "why": [
     "injuries: home loses 1.35 pts, away loses 0.21 pts",
     "revenge -0.3 pts to home",
-    "weather: 38F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 38F, wind 6mph, precip 1% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -87,7 +87,7 @@
    "prob": 0.5227,
    "why": [
     "injuries: home loses 2.47 pts, away loses 0.99 pts",
-    "QB: HOME QB QUESTIONABLE Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-04] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-04]",
+    "QB: HOME QB QUESTIONABLE Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-05] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-05]",
     "weather: indoor | sev=0.00"
    ]
   },
@@ -114,15 +114,14 @@
   {
    "game": "San Francisco 49ers @ New York Giants",
    "pick": "New York Giants +6.5 (spread)",
-   "prob": 0.5218,
+   "prob": 0.5209,
    "why": [
     "injuries: home loses 1.05 pts, away loses 0.84 pts",
     "travel +0.7 pts to home",
     "revenge +0.3 pts to home",
     "look-ahead +0.5 pts to home",
-    "weather +0.1 pts to home",
-    "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Brock Purdy -> Mac Jones [auto espn 2026-12-04] [priced: Mac Jones led passing 2026-11-29]",
-    "weather: 47F, wind 11mph, precip 10% | sev=0.25 | open-meteo"
+    "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Brock Purdy -> Mac Jones [auto espn 2026-12-05] [priced: Mac Jones led passing 2026-11-29]",
+    "weather: 47F, Intermittent clouds | no severity"
    ]
   },
   {
@@ -133,7 +132,7 @@
     "injuries: home loses 1.35 pts, away loses 0.96 pts",
     "travel +0.3 pts to home",
     "look-ahead +0.5 pts to home",
-    "weather: 38F, Intermittent clouds | no severity"
+    "weather: 40F, wind 8mph, precip 31% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -143,14 +142,14 @@
    "why": [
     "injuries: home loses 4.18 pts, away loses 0.81 pts",
     "look-ahead +0.5 pts to home",
-    "QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-04] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-04]",
+    "QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-05] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-05]",
     "weather: indoor | sev=0.00"
    ]
   },
   {
    "game": "Texas @ Georgia",
    "pick": "Texas +8.5 (spread)",
-   "prob": 0.5049,
+   "prob": 0.5052,
    "why": [
     "injuries: home loses 0.91 pts, away loses 1.88 pts",
     "revenge -0.3 pts to home",
@@ -160,11 +159,11 @@
   {
    "game": "Wake Forest @ Miami",
    "pick": "Miami -3 (spread)",
-   "prob": 0.5018,
+   "prob": 0.5019,
    "why": [
     "injuries: home loses 1.27 pts, away loses 2.28 pts",
     "revenge -0.3 pts to home",
-    "weather: 66F, wind 4mph, precip 2% | sev=0.00 | open-meteo"
+    "weather: 65F, wind 5mph, precip 1% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -174,7 +173,7 @@
    "why": [
     "injuries: home loses 0.73 pts, away loses 1.25 pts",
     "travel +0.5 pts to home",
-    "weather: 48F, wind 10mph, precip 18% | sev=0.00 | open-meteo"
+    "weather: 50F, Intermittent clouds | no severity"
    ]
   },
   {
@@ -185,7 +184,7 @@
     "injuries: home loses 1.86 pts, away loses 1.68 pts",
     "look-ahead +0.5 pts to home",
     "weather +0.2 pts to home",
-    "weather: 70F, wind 15mph, precip 93% | sev=0.60 | open-meteo"
+    "weather: 68F, wind 16mph, precip 94% | sev=0.60 | open-meteo"
    ]
   },
   {
@@ -195,16 +194,18 @@
    "why": [
     "injuries: home loses 0.87 pts, away loses 1.14 pts",
     "travel +0.5 pts to home",
-    "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-04] [priced: Josh Johnson led passing 2026-11-29] | AWAY QB PLAYING Joe Milton III [auto espn 2026-12-04]",
+    "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-05] [priced: Josh Johnson led passing 2026-11-29] | AWAY QB PLAYING Joe Milton III [auto espn 2026-12-05]",
     "weather: indoor | sev=0.00"
    ]
   },
   {
    "game": "Navy @ Army",
-   "pick": "Navy +1.5 (spread)",
-   "prob": 0.5003,
+   "pick": "Army -1.5 (spread)",
+   "prob": 0.5002,
    "why": [
-    "injuries: home loses 0.2 pts, away loses 0.23 pts"
+    "injuries: home loses 0.2 pts, away loses 0.23 pts",
+    "revenge +0.3 pts to home",
+    "weather: 53F, Partly sunny | no severity"
    ]
   },
   {
@@ -214,13 +215,13 @@
    "why": [
     "injuries: home loses 0.51 pts, away loses 1.86 pts",
     "weather -0.0 pts to home",
-    "weather: 49F, wind 8mph, precip 99% | sev=0.40 | open-meteo"
+    "weather: 50F, wind 10mph, precip 95% | sev=0.40 | open-meteo"
    ]
   },
   {
    "game": "North Texas @ UTSA",
    "pick": "North Texas +4.5 (spread)",
-   "prob": 0.5087,
+   "prob": 0.509,
    "why": [
     "injuries: home loses 0.07 pts, away loses 0.09 pts",
     "revenge -0.3 pts to home",
@@ -1719,8 +1720,8 @@
    "graded": 73,
    "graded_with_factor_record": 21,
    "brier": 0.2574,
-   "last_calibrated": "2026-12-04T20:49:20.000Z",
-   "scorecard": "NFL factor scorecard 2026-12-04 (shadow; picks unchanged)\nmarket blend: k=0.271 (raw 0.179 +/- 0.534, n=73); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 21\nmargin RMSE base 10.95 vs adjusted 11.02 vs line 10.78 (n=21); ATS base 0.524 vs adjusted 0.619 (n=21)"
+   "last_calibrated": "2026-12-05T12:19:49.000Z",
+   "scorecard": "NFL factor scorecard 2026-12-05 (shadow; picks unchanged)\nmarket blend: k=0.271 (raw 0.179 +/- 0.534, n=73); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 21\nmargin RMSE base 10.95 vs adjusted 11.02 vs line 10.78 (n=21); ATS base 0.524 vs adjusted 0.619 (n=21)"
   },
   {
    "league": "NCAAF",
@@ -1729,18 +1730,18 @@
    "strong": null,
    "max": null,
    "tier_multipliers": "{\"Lean\": 0.883}",
-   "market_k": 0.063,
-   "scale_injury": 1.02,
-   "scale_lookahead": 1.09,
+   "market_k": 0.065,
+   "scale_injury": 0.944,
+   "scale_lookahead": 1.094,
    "scale_rest": 0.99,
    "scale_travel": 0.99,
-   "scale_revenge": 0.988,
+   "scale_revenge": 0.976,
    "scale_weather": null,
    "graded": 321,
    "graded_with_factor_record": 67,
    "brier": 0.2541,
-   "last_calibrated": "2026-12-04T20:49:20.000Z",
-   "scorecard": "NCAAF factor scorecard 2026-12-04 (shadow; picks unchanged)\nmarket blend: k=0.063 (raw -0.189 +/- 0.309, n=308); 0 = line already has what the model knows\nfactor scales: inj 1.02 (sd 0.499), lookahead 1.09 (sd 0.495), rest 0.99 (sd 0.499), travel 0.99 (sd 0.499), revenge 0.988 (sd 0.499), n=60; not enough non-zero games yet: weather\nmargin RMSE base 16.95 vs adjusted 16.83 vs line 16.74 (n=60); ATS base 0.5 vs adjusted 0.5 (n=60)"
+   "last_calibrated": "2026-12-05T12:19:49.000Z",
+   "scorecard": "NCAAF factor scorecard 2026-12-05 (shadow; picks unchanged)\nmarket blend: k=0.065 (raw -0.182 +/- 0.307, n=313); 0 = line already has what the model knows\nfactor scales: inj 0.944 (sd 0.496), lookahead 1.094 (sd 0.494), rest 0.99 (sd 0.499), travel 0.99 (sd 0.499), revenge 0.976 (sd 0.499), n=65; not enough non-zero games yet: weather\nmargin RMSE base 16.6 vs adjusted 16.58 vs line 16.42 (n=65); ATS base 0.477 vs adjusted 0.477 (n=65)"
   }
  ],
  "automatic_changes": [
@@ -1818,7 +1819,7 @@
   {
    "league": "NCAAF",
    "setting": "Market blend k (does the model add to the line)",
-   "now": 0.063,
+   "now": 0.065,
    "gate": ">= 30 graded with scores",
    "progress": "313/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
@@ -1827,11 +1828,11 @@
    "league": "NCAAF",
    "setting": "Factor scales (injury, look-ahead, rest, travel, revenge, weather)",
    "now": {
-    "scale_injury": 1.02,
-    "scale_lookahead": 1.09,
+    "scale_injury": 0.944,
+    "scale_lookahead": 1.094,
     "scale_rest": 0.99,
     "scale_travel": 0.99,
-    "scale_revenge": 0.988,
+    "scale_revenge": 0.976,
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
@@ -7905,7 +7906,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-05T11:38:34+00:00",
+   "generated_at": "2026-12-05T12:21:18+00:00",
    "date": "2026-12-05",
    "games": [
     {
@@ -7922,8 +7923,8 @@
      "factors": [
       "travel +0.7 to home",
       "injuries: home -0.36, away -2.26",
-      "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-04] [priced: DJ Uiagalelei led passing 2026-11-29]",
-      "weather: 84F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-05] [priced: DJ Uiagalelei led passing 2026-11-29]",
+      "weather: 80F, wind 8mph, precip 2% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.4"
@@ -7975,7 +7976,7 @@
        "prob": 0.7919,
        "edge": 0.0394,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -8064,8 +8065,8 @@
       "travel +0.3 to home",
       "look-ahead +0.5 to home",
       "injuries: home -1.35, away -0.96",
-      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-04] | AWAY QB PLAYING Kirk Cousins [auto espn 2026-12-04]",
-      "weather: 38F, Intermittent clouds | no severity"
+      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-05] | AWAY QB PLAYING Kirk Cousins [auto espn 2026-12-05]",
+      "weather: 40F, wind 8mph, precip 31% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.3"
@@ -8117,7 +8118,7 @@
        "prob": 0.7297,
        "edge": -0.0079,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8205,8 +8206,8 @@
      "factors": [
       "travel +0.5 to home",
       "injuries: home -0.73, away -1.25",
-      "QB: HOME QB PLAYING Sam Darnold [auto espn 2026-12-04] | AWAY QB PLAYING Dak Prescott [auto espn 2026-12-04]",
-      "weather: 48F, wind 10mph, precip 18% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Sam Darnold [auto espn 2026-12-05] | AWAY QB PLAYING Dak Prescott [auto espn 2026-12-05]",
+      "weather: 50F, Intermittent clouds | no severity"
      ],
      "total_factor_why": [
       "injuries -0.3"
@@ -8258,7 +8259,7 @@
        "prob": 0.7383,
        "edge": -0.0047,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8346,7 +8347,7 @@
      "factors": [
       "travel +0.3 to home",
       "injuries: home -0.96, away -0.38",
-      "QB: HOME QB PLAYING Kirk Cousins [auto espn 2026-12-04] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-04]",
+      "QB: HOME QB PLAYING Kirk Cousins [auto espn 2026-12-05] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-05]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -8399,7 +8400,7 @@
        "prob": 0.7637,
        "edge": -0.0032,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8480,16 +8481,18 @@
      "line": 16.5,
      "total_line": 36.5,
      "model_margin": 16.6,
-     "blend_margin": 16.9065,
-     "proj_total": 38.08442857142857,
+     "blend_margin": 16.6084,
+     "proj_total": 35.984428571428566,
      "factors": [
       "travel +0.5 to home",
       "look-ahead -0.5 to home",
+      "weather -1.2 to home",
       "injuries: home -0.0, away -1.44",
-      "QB: HOME QB PLAYING Bo Nix [auto espn 2026-12-04] | AWAY QB PLAYING Kyle McCord [auto espn 2026-12-04]",
-      "weather: 32F, wind 4mph, precip 33% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Bo Nix [auto espn 2026-12-05] | AWAY QB PLAYING Kyle McCord [auto espn 2026-12-05]",
+      "weather: 26F, wind 8mph, precip 60%, snow 1.1cm | sev=0.70 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -2.1",
       "injuries -0.2"
      ],
      "picks": [
@@ -8500,8 +8503,8 @@
        "line": -16.5,
        "price": -122.0,
        "proj": 16.6,
-       "prob": 0.5131,
-       "edge": 1.5,
+       "prob": 0.5035,
+       "edge": 0.4,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8513,16 +8516,16 @@
       },
       {
        "market": "total",
-       "side": "over",
+       "side": "under",
        "line": 36.5,
-       "price": -106.0,
-       "proj": 38.08,
-       "prob": 0.5724,
-       "edge": 1.58,
+       "price": -113.0,
+       "proj": 35.98,
+       "prob": 0.5236,
+       "edge": 0.52,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Over 36.5",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Under 36.5",
        "game_id": "recCxEWbggtSRzwKb",
        "game": "Miami Dolphins @ Denver Broncos",
        "priority": "primary",
@@ -8535,11 +8538,11 @@
        "line": 0.0,
        "price": -1560.0,
        "price_estimated": false,
-       "proj": 16.91,
+       "proj": 16.61,
        "prob": 0.999,
        "edge": 0.0592,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -8560,7 +8563,7 @@
        "base_line": 16.5,
        "line": 22.5,
        "price": 0.0,
-       "prob": 0.6945,
+       "prob": 0.703,
        "push": 0,
        "crosses": [],
        "selection": "Miami Dolphins +16.5 -> +22.5",
@@ -8573,14 +8576,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "over",
+       "side": "under",
        "base_line": 36.5,
-       "line": 30.5,
+       "line": 42.5,
        "price": 0.0,
-       "prob": 0.7759,
+       "prob": 0.7427,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 36.5 -> 30.5",
+       "selection": "Under 36.5 -> 42.5",
        "game_id": "recCxEWbggtSRzwKb",
        "game": "Miami Dolphins @ Denver Broncos",
        "priority": "secondary",
@@ -8592,22 +8595,22 @@
       {
        "team": "Denver Broncos",
        "line": -19.5,
-       "prob": 0.3912
+       "prob": 0.3819
       },
       {
        "team": "Miami Dolphins",
        "line": 13.5,
-       "prob": 0.4203
+       "prob": 0.4298
       },
       {
        "team": "Denver Broncos",
        "line": -13.5,
-       "prob": 0.5797
+       "prob": 0.5702
       },
       {
        "team": "Miami Dolphins",
        "line": 19.5,
-       "prob": 0.6088
+       "prob": 0.6181
       }
      ]
     },
@@ -8620,19 +8623,17 @@
      "line": -6.5,
      "total_line": 46.5,
      "model_margin": -5.4,
-     "blend_margin": -5.8225,
-     "proj_total": 45.79907142857142,
+     "blend_margin": -5.8496,
+     "proj_total": 46.54907142857143,
      "factors": [
       "travel +0.7 to home",
       "revenge +0.3 to home",
       "look-ahead +0.5 to home",
-      "weather +0.1 to home",
       "injuries: home -1.05, away -0.84",
-      "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Brock Purdy -> Mac Jones [auto espn 2026-12-04] [priced: Mac Jones led passing 2026-11-29]",
-      "weather: 47F, wind 11mph, precip 10% | sev=0.25 | open-meteo"
+      "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Brock Purdy -> Mac Jones [auto espn 2026-12-05] [priced: Mac Jones led passing 2026-11-29]",
+      "weather: 47F, Intermittent clouds | no severity"
      ],
      "total_factor_why": [
-      "weather -0.8",
       "injuries -0.3"
      ],
      "picks": [
@@ -8643,8 +8644,8 @@
        "line": 6.5,
        "price": -108.0,
        "proj": -5.4,
-       "prob": 0.5218,
-       "edge": 2.5,
+       "prob": 0.5209,
+       "edge": 2.4,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8656,16 +8657,16 @@
       },
       {
        "market": "total",
-       "side": "under",
+       "side": "over",
        "line": 46.5,
-       "price": -114.0,
-       "proj": 45.8,
-       "prob": 0.5321,
-       "edge": 0.7,
+       "price": -105.0,
+       "proj": 46.55,
+       "prob": 0.5023,
+       "edge": 0.05,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 46.5",
+       "selection": "Over 46.5",
        "game_id": "recFcVUgAmNUlqca5",
        "game": "San Francisco 49ers @ New York Giants",
        "priority": "primary",
@@ -8678,11 +8679,11 @@
        "line": 0.0,
        "price": -302.0,
        "price_estimated": false,
-       "proj": -5.82,
-       "prob": 0.7352,
-       "edge": -0.016,
+       "proj": -5.85,
+       "prob": 0.7362,
+       "edge": -0.015,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8703,7 +8704,7 @@
        "base_line": 6.5,
        "line": 12.5,
        "price": 0.0,
-       "prob": 0.73,
+       "prob": 0.7293,
        "push": 0,
        "crosses": [
         7
@@ -8718,14 +8719,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "under",
+       "side": "over",
        "base_line": 46.5,
-       "line": 52.5,
+       "line": 40.5,
        "price": 0.0,
-       "prob": 0.7486,
+       "prob": 0.7274,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 46.5 -> 52.5",
+       "selection": "Over 46.5 -> 40.5",
        "game_id": "recFcVUgAmNUlqca5",
        "game": "San Francisco 49ers @ New York Giants",
        "priority": "secondary",
@@ -8737,22 +8738,22 @@
       {
        "team": "New York Giants",
        "line": 3.5,
-       "prob": 0.4488
+       "prob": 0.4479
       },
       {
        "team": "San Francisco 49ers",
        "line": -9.5,
-       "prob": 0.3559
+       "prob": 0.3567
       },
       {
        "team": "New York Giants",
        "line": 9.5,
-       "prob": 0.6441
+       "prob": 0.6433
       },
       {
        "team": "San Francisco 49ers",
        "line": -3.5,
-       "prob": 0.5512
+       "prob": 0.5521
       }
      ]
     },
@@ -8771,8 +8772,8 @@
       "look-ahead +0.5 to home",
       "weather +0.2 to home",
       "injuries: home -1.86, away -1.68",
-      "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-04] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-12-04]",
-      "weather: 70F, wind 15mph, precip 93% | sev=0.60 | open-meteo"
+      "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-05] | AWAY QB PLAYING Jayden Daniels [auto espn 2026-12-05]",
+      "weather: 68F, wind 16mph, precip 94% | sev=0.60 | open-meteo"
      ],
      "total_factor_why": [
       "weather -1.8",
@@ -8825,7 +8826,7 @@
        "prob": 0.3706,
        "edge": -0.0011,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8908,7 +8909,7 @@
      "line": 8.5,
      "total_line": 43.5,
      "model_margin": 4.899999999999999,
-     "blend_margin": 8.3173,
+     "blend_margin": 8.305,
      "proj_total": 45.432,
      "factors": [
       "revenge -0.3 to home",
@@ -8926,8 +8927,8 @@
        "line": 8.5,
        "price": -115.0,
        "proj": 4.899999999999999,
-       "prob": 0.5049,
-       "edge": -2.9,
+       "prob": 0.5052,
+       "edge": -3,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8961,11 +8962,11 @@
        "line": 0.0,
        "price": 275.0,
        "price_estimated": false,
-       "proj": 8.32,
-       "prob": 0.2897,
-       "edge": 0.0231,
+       "proj": 8.3,
+       "prob": 0.29,
+       "edge": 0.0234,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8986,7 +8987,7 @@
        "base_line": 8.5,
        "line": 14.5,
        "price": 0.0,
-       "prob": 0.6214,
+       "prob": 0.6216,
        "push": 0,
        "crosses": [],
        "selection": "Texas +8.5 -> +14.5",
@@ -9018,22 +9019,22 @@
       {
        "team": "Georgia",
        "line": -11.5,
-       "prob": 0.4027
+       "prob": 0.4024
       },
       {
        "team": "Texas",
        "line": 5.5,
-       "prob": 0.4318
+       "prob": 0.4321
       },
       {
        "team": "Georgia",
        "line": -5.5,
-       "prob": 0.5682
+       "prob": 0.5679
       },
       {
        "team": "Texas",
        "line": 11.5,
-       "prob": 0.5973
+       "prob": 0.5976
       }
      ]
     },
@@ -9046,18 +9047,16 @@
      "line": -7.0,
      "total_line": 40.5,
      "model_margin": -10.4,
-     "blend_margin": -7.5691,
-     "proj_total": 37.99585714285714,
+     "blend_margin": -7.8671999999999995,
+     "proj_total": 40.99585714285714,
      "factors": [
       "revenge -0.3 to home",
       "look-ahead +0.5 to home",
-      "weather +1.0 to home",
       "injuries: home -1.15, away -1.18",
-      "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-04] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-04]",
-      "weather: 56F, wind 24mph, precip 97% | sev=1.00 | open-meteo"
+      "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-05]",
+      "weather: 60F, Cloudy | no severity"
      ],
      "total_factor_why": [
-      "weather -3.0",
       "away QB questionable -0.4",
       "injuries -0.3"
      ],
@@ -9069,8 +9068,8 @@
        "line": -7.0,
        "price": -111.0,
        "proj": -10.4,
-       "prob": 0.5183,
-       "edge": -2.1,
+       "prob": 0.5279,
+       "edge": -3.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9082,16 +9081,16 @@
       },
       {
        "market": "total",
-       "side": "under",
+       "side": "over",
        "line": 40.5,
-       "price": -109.0,
-       "proj": 38.0,
-       "prob": 0.6137,
-       "edge": 2.5,
+       "price": -110.0,
+       "proj": 41.0,
+       "prob": 0.5227,
+       "edge": 0.5,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Under 40.5",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 40.5",
        "game_id": "recKNzVMtX7fwo5rY",
        "game": "Cincinnati Bengals @ Cleveland Browns",
        "priority": "primary",
@@ -9104,11 +9103,11 @@
        "line": 0.0,
        "price": -355.0,
        "price_estimated": false,
-       "proj": -7.57,
-       "prob": 0.7984,
-       "edge": 0.0182,
+       "proj": -7.87,
+       "prob": 0.8087,
+       "edge": 0.0285,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9124,15 +9123,17 @@
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "home",
-       "team": "Cleveland Browns",
-       "base_line": 7.0,
-       "line": 13.0,
+       "side": "away",
+       "team": "Cincinnati Bengals",
+       "base_line": -7.0,
+       "line": -1.0,
        "price": 0.0,
-       "prob": 0.6825,
-       "push": 0.0263,
-       "crosses": [],
-       "selection": "Cleveland Browns +7 -> +13",
+       "prob": 0.6899,
+       "push": 0.0261,
+       "crosses": [
+        3
+       ],
+       "selection": "Cincinnati Bengals -7 -> -1 (crosses 3)",
        "game_id": "recKNzVMtX7fwo5rY",
        "game": "Cincinnati Bengals @ Cleveland Browns",
        "priority": "secondary",
@@ -9142,14 +9143,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "under",
+       "side": "over",
        "base_line": 40.5,
-       "line": 46.5,
+       "line": 34.5,
        "price": 0.0,
-       "prob": 0.8025,
+       "prob": 0.742,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 40.5 -> 46.5",
+       "selection": "Over 40.5 -> 34.5",
        "game_id": "recKNzVMtX7fwo5rY",
        "game": "Cincinnati Bengals @ Cleveland Browns",
        "priority": "secondary",
@@ -9161,22 +9162,22 @@
       {
        "team": "Cleveland Browns",
        "line": 4.0,
-       "prob": 0.3959
+       "prob": 0.3871
       },
       {
        "team": "Cincinnati Bengals",
        "line": -10.0,
-       "prob": 0.3726
+       "prob": 0.3815
       },
       {
        "team": "Cleveland Browns",
        "line": 10.0,
-       "prob": 0.5919
+       "prob": 0.5828
       },
       {
        "team": "Cincinnati Bengals",
        "line": -4.0,
-       "prob": 0.5735
+       "prob": 0.5826
       }
      ]
     },
@@ -9189,7 +9190,7 @@
      "line": 4.5,
      "total_line": 57.5,
      "model_margin": -0.3999999999999999,
-     "blend_margin": 4.1724,
+     "blend_margin": 4.162,
      "proj_total": 58.7376,
      "factors": [
       "revenge -0.3 to home",
@@ -9207,7 +9208,7 @@
        "line": 4.5,
        "price": -110.0,
        "proj": -0.3999999999999999,
-       "prob": 0.5087,
+       "prob": 0.509,
        "edge": -5.2,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -9242,11 +9243,11 @@
        "line": 0.0,
        "price": 170.0,
        "price_estimated": false,
-       "proj": 4.17,
-       "prob": 0.3905,
-       "edge": 0.0201,
+       "proj": 4.16,
+       "prob": 0.3908,
+       "edge": 0.0204,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9267,7 +9268,7 @@
        "base_line": 4.5,
        "line": 10.5,
        "price": 0.0,
-       "prob": 0.6226,
+       "prob": 0.6228,
        "push": 0,
        "crosses": [
         7
@@ -9301,22 +9302,22 @@
       {
        "team": "UTSA",
        "line": -7.5,
-       "prob": 0.4005
+       "prob": 0.4002
       },
       {
        "team": "North Texas",
        "line": 1.5,
-       "prob": 0.4297
+       "prob": 0.43
       },
       {
        "team": "UTSA",
        "line": -1.5,
-       "prob": 0.5703
+       "prob": 0.57
       },
       {
        "team": "North Texas",
        "line": 7.5,
-       "prob": 0.5995
+       "prob": 0.5998
       }
      ]
     },
@@ -9329,12 +9330,12 @@
      "line": 3.0,
      "total_line": 58.5,
      "model_margin": 3.3999999999999986,
-     "blend_margin": 3.0693,
+     "blend_margin": 3.0715,
      "proj_total": 58.0888,
      "factors": [
       "revenge -0.3 to home",
       "injuries: home -1.27, away -2.28",
-      "weather: 66F, wind 4mph, precip 2% | sev=0.00 | open-meteo"
+      "weather: 65F, wind 5mph, precip 1% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.7"
@@ -9347,7 +9348,7 @@
        "line": -3.0,
        "price": -108.0,
        "proj": 3.3999999999999986,
-       "prob": 0.5018,
+       "prob": 0.5019,
        "edge": 1.1,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -9383,10 +9384,10 @@
        "price": 130.0,
        "price_estimated": false,
        "proj": 3.07,
-       "prob": 0.4191,
-       "edge": -0.0156,
+       "prob": 0.4189,
+       "edge": -0.0159,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9407,7 +9408,7 @@
        "base_line": 3.0,
        "line": 9.0,
        "price": 0.0,
-       "prob": 0.6056,
+       "prob": 0.6057,
        "push": 0.0234,
        "crosses": [
         7
@@ -9441,22 +9442,22 @@
       {
        "team": "Miami",
        "line": -6.0,
-       "prob": 0.4049
+       "prob": 0.4048
       },
       {
        "team": "Wake Forest",
        "line": 0.0,
-       "prob": 0.4084
+       "prob": 0.4082
       },
       {
        "team": "Miami",
        "line": 0.0,
-       "prob": 0.5668
+       "prob": 0.567
       },
       {
        "team": "Wake Forest",
        "line": 6.0,
-       "prob": 0.5678
+       "prob": 0.5679
       }
      ]
     },
@@ -9474,8 +9475,8 @@
      "factors": [
       "weather -0.0 to home",
       "injuries: home -0.51, away -1.86",
-      "QB: HOME QB PLAYING Caleb Williams [auto espn 2026-12-04] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-12-04]",
-      "weather: 49F, wind 8mph, precip 99% | sev=0.40 | open-meteo"
+      "QB: HOME QB PLAYING Caleb Williams [auto espn 2026-12-05] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-12-05]",
+      "weather: 50F, wind 10mph, precip 95% | sev=0.40 | open-meteo"
      ],
      "total_factor_why": [
       "weather -1.2",
@@ -9528,7 +9529,7 @@
        "prob": 0.6156,
        "edge": -0.0098,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9611,16 +9612,16 @@
      "line": 14.0,
      "total_line": 38.5,
      "model_margin": -11.100000000000001,
-     "blend_margin": 12.2864,
-     "proj_total": 40.5,
+     "blend_margin": 12.2385,
+     "proj_total": 40.516,
      "factors": [
       "travel -0.5 to home",
       "revenge +0.3 to home",
-      "injuries: home -3.03, away -1.22",
+      "injuries: home -3.03, away -1.14",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
-      "injuries -0.9"
+      "injuries -0.8"
      ],
      "picks": [
       {
@@ -9630,8 +9631,8 @@
        "line": 14.0,
        "price": -110.0,
        "proj": -11.100000000000001,
-       "prob": 0.5013,
-       "edge": 0.8,
+       "prob": 0.5016,
+       "edge": 0.9,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9646,9 +9647,9 @@
        "side": "over",
        "line": 38.5,
        "price": -105.0,
-       "proj": 40.5,
-       "prob": 0.5245,
-       "edge": 2.0,
+       "proj": 40.52,
+       "prob": 0.5246,
+       "edge": 2.02,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9665,11 +9666,11 @@
        "line": 0.0,
        "price": 470.0,
        "price_estimated": false,
-       "proj": 12.29,
-       "prob": 0.207,
-       "edge": 0.0316,
+       "proj": 12.24,
+       "prob": 0.2079,
+       "edge": 0.0325,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -9690,8 +9691,8 @@
        "base_line": 14.0,
        "line": 20.0,
        "price": 0.0,
-       "prob": 0.6374,
-       "push": 0.0224,
+       "prob": 0.6382,
+       "push": 0.0223,
        "crosses": [],
        "selection": "Indiana +14 -> +20",
        "game_id": "recNAow3hOfkY5MX6",
@@ -9707,7 +9708,7 @@
        "base_line": 38.5,
        "line": 32.5,
        "price": 0.0,
-       "prob": 0.6616,
+       "prob": 0.6619,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 38.5 -> 32.5",
@@ -9722,22 +9723,22 @@
       {
        "team": "UCLA",
        "line": -17.0,
-       "prob": 0.3505
+       "prob": 0.3494
       },
       {
        "team": "Indiana",
        "line": 11.0,
-       "prob": 0.4685
+       "prob": 0.4697
       },
       {
        "team": "UCLA",
        "line": -11.0,
-       "prob": 0.5061
+       "prob": 0.5048
       },
       {
        "team": "Indiana",
        "line": 17.0,
-       "prob": 0.6239
+       "prob": 0.6251
       }
      ]
     },
@@ -9750,7 +9751,7 @@
      "line": -7.5,
      "total_line": 49.5,
      "model_margin": -7.4,
-     "blend_margin": -7.5252,
+     "blend_margin": -7.526,
      "proj_total": 50.012,
      "factors": [
       "revenge -0.3 to home",
@@ -9805,9 +9806,9 @@
        "price_estimated": false,
        "proj": -7.53,
        "prob": 0.3084,
-       "edge": 0.0186,
+       "edge": 0.0185,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9860,7 +9861,7 @@
       {
        "team": "Buffalo",
        "line": 4.5,
-       "prob": 0.4274
+       "prob": 0.4273
       },
       {
        "team": "Toledo",
@@ -9875,7 +9876,7 @@
       {
        "team": "Toledo",
        "line": -4.5,
-       "prob": 0.5726
+       "prob": 0.5727
       }
      ]
     },
@@ -9888,10 +9889,12 @@
      "line": 1.5,
      "total_line": 40.5,
      "model_margin": 1.2999999999999998,
-     "blend_margin": 1.4874,
-     "proj_total": 40.414,
+     "blend_margin": 1.5065,
+     "proj_total": 45.2455,
      "factors": [
-      "injuries: home -0.2, away -0.23"
+      "revenge +0.3 to home",
+      "injuries: home -0.2, away -0.23",
+      "weather: 53F, Partly sunny | no severity"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -9899,34 +9902,34 @@
      "picks": [
       {
        "market": "spread",
-       "side": "away",
-       "team": "Navy",
-       "line": 1.5,
-       "price": -115.0,
+       "side": "home",
+       "team": "Army",
+       "line": -1.5,
+       "price": -105.0,
        "proj": 1.2999999999999998,
-       "prob": 0.5003,
-       "edge": -0.2,
+       "prob": 0.5002,
+       "edge": 0.1,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Navy +1.5 (spread)",
+       "selection": "Army -1.5 (spread)",
        "game_id": "recUtiVsbwySzdJTC",
        "game": "Navy @ Army",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       },
       {
        "market": "total",
-       "side": "under",
+       "side": "over",
        "line": 40.5,
        "price": -110.0,
-       "proj": 40.41,
-       "prob": 0.5011,
-       "edge": 0.09,
+       "proj": 45.25,
+       "prob": 0.557,
+       "edge": 4.75,
        "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Under 40.5",
+       "tier": "Strong Play",
+       "units": 1.0,
+       "selection": "Over 40.5",
        "game_id": "recUtiVsbwySzdJTC",
        "game": "Navy @ Army",
        "priority": "primary",
@@ -9939,11 +9942,11 @@
        "line": 0.0,
        "price": -115.0,
        "price_estimated": false,
-       "proj": 1.49,
-       "prob": 0.5395,
-       "edge": 0.0046,
+       "proj": 1.51,
+       "prob": 0.54,
+       "edge": 0.0051,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9964,7 +9967,7 @@
        "base_line": 1.5,
        "line": 7.5,
        "price": 0.0,
-       "prob": 0.6158,
+       "prob": 0.6155,
        "push": 0,
        "crosses": [
         3,
@@ -9980,14 +9983,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "under",
+       "side": "over",
        "base_line": 40.5,
-       "line": 46.5,
+       "line": 34.5,
        "price": 0.0,
-       "prob": 0.6261,
+       "prob": 0.707,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 40.5 -> 46.5",
+       "selection": "Over 40.5 -> 34.5",
        "game_id": "recUtiVsbwySzdJTC",
        "game": "Navy @ Army",
        "priority": "secondary",
@@ -9999,22 +10002,22 @@
       {
        "team": "Army",
        "line": -4.5,
-       "prob": 0.4165
+       "prob": 0.417
       },
       {
        "team": "Navy",
        "line": -1.5,
-       "prob": 0.4238
+       "prob": 0.4233
       },
       {
        "team": "Army",
        "line": 1.5,
-       "prob": 0.5762
+       "prob": 0.5767
       },
       {
        "team": "Navy",
        "line": 4.5,
-       "prob": 0.5835
+       "prob": 0.583
       }
      ]
     },
@@ -10031,7 +10034,7 @@
      "proj_total": 51.05307142857143,
      "factors": [
       "injuries: home -2.47, away -0.99",
-      "QB: HOME QB QUESTIONABLE Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-04] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-04]",
+      "QB: HOME QB QUESTIONABLE Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-05] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-05]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -10085,7 +10088,7 @@
        "prob": 0.7856,
        "edge": 0.0254,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10173,8 +10176,8 @@
      "factors": [
       "revenge -0.3 to home",
       "injuries: home -1.35, away -0.21",
-      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-04] | AWAY QB PLAYING Josh Allen [auto espn 2026-12-04]",
-      "weather: 38F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-05] | AWAY QB PLAYING Josh Allen [auto espn 2026-12-05]",
+      "weather: 38F, wind 6mph, precip 1% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.2"
@@ -10226,7 +10229,7 @@
        "prob": 0.8415,
        "edge": 0.0023,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10312,7 +10315,7 @@
      "factors": [
       "travel +0.5 to home",
       "injuries: home -0.87, away -1.14",
-      "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-04] [priced: Josh Johnson led passing 2026-11-29] | AWAY QB PLAYING Joe Milton III [auto espn 2026-12-04]",
+      "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-05] [priced: Josh Johnson led passing 2026-11-29] | AWAY QB PLAYING Joe Milton III [auto espn 2026-12-05]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -10365,7 +10368,7 @@
        "prob": 0.3795,
        "edge": -0.0112,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10453,7 +10456,7 @@
      "factors": [
       "look-ahead +0.5 to home",
       "injuries: home -4.18, away -0.81",
-      "QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-04] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-04]",
+      "QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-05] | AWAY QB PLAYING Jordan Love [auto espn 2026-12-05]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -10507,7 +10510,7 @@
        "prob": 0.7484,
        "edge": 0.0158,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10596,8 +10599,8 @@
       "travel +0.3 to home",
       "weather -0.1 to home",
       "injuries: home -0.8, away -2.16",
-      "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-04] | AWAY QB PLAYING C.J. Stroud [auto espn 2026-12-04]",
-      "weather: 59F, wind 14mph, precip 95% | sev=0.40 | open-meteo"
+      "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-05] | AWAY QB PLAYING C.J. Stroud [auto espn 2026-12-05]",
+      "weather: 56F, wind 13mph, precip 95% | sev=0.40 | open-meteo"
      ],
      "total_factor_why": [
       "weather -1.2",
@@ -10650,7 +10653,7 @@
        "prob": 0.4939,
        "edge": 0.0222,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10772,96 +10775,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "recCxEWbggtSRzwKb",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.999,
-         "price": -1560.0,
-         "pro_favorite": true,
-         "selection": "Denver Broncos ML -1560",
-         "game": "Miami Dolphins @ Denver Broncos",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6137,
-         "price": -109.0,
-         "pro_favorite": false,
-         "selection": "Under 40.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 40.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.6131,
-       "price": 104,
-       "break_even_prob": 0.4901,
-       "break_even_price": 104,
-       "edge": 0.123,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "recCxEWbggtSRzwKb",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.999,
-         "price": -1560.0,
-         "pro_favorite": true,
-         "selection": "Denver Broncos ML -1560",
-         "game": "Miami Dolphins @ Denver Broncos",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6137,
-         "price": -109.0,
-         "pro_favorite": false,
-         "selection": "Under 40.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 40.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "recYM5m4Um4hkDYIJ",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6112,
-         "price": -106.0,
-         "pro_favorite": false,
-         "selection": "Under 53.5",
-         "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 53.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.3747,
-       "price": 297,
-       "break_even_prob": 0.2522,
-       "break_even_price": 297,
-       "edge": 0.1225,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec0jIlRbFurXmARg",
          "market_kind": "moneyline",
          "side": "home",
@@ -10913,17 +10826,56 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec0jIlRbFurXmARg",
+         "game_id": "recCxEWbggtSRzwKb",
          "market_kind": "moneyline",
          "side": "home",
-         "prob": 0.7919,
-         "price": -304.0,
+         "prob": 0.999,
+         "price": -1560.0,
          "pro_favorite": true,
-         "selection": "Tampa Bay Buccaneers ML -304",
-         "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+         "selection": "Denver Broncos ML -1560",
+         "game": "Miami Dolphins @ Denver Broncos",
          "line": 0.0,
          "grade_market": "moneyline"
         },
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6112,
+         "price": -106.0,
+         "pro_favorite": false,
+         "selection": "Under 53.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 53.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "recvWoRSnSbCM54uu",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.584,
+         "price": -110.0,
+         "pro_favorite": false,
+         "selection": "Under 43.5",
+         "game": "Green Bay Packers @ New Orleans Saints",
+         "line": 43.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.3566,
+       "price": 295,
+       "break_even_prob": 0.2533,
+       "break_even_price": 295,
+       "edge": 0.1033,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
         {
          "game_id": "recCxEWbggtSRzwKb",
          "market_kind": "moneyline",
@@ -10937,24 +10889,75 @@
          "grade_market": "moneyline"
         },
         {
-         "game_id": "recKNzVMtX7fwo5rY",
+         "game_id": "recYM5m4Um4hkDYIJ",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.6137,
-         "price": -109.0,
+         "prob": 0.6112,
+         "price": -106.0,
          "pro_favorite": false,
-         "selection": "Under 40.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 40.5,
+         "selection": "Under 53.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 53.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "recvTgAkjClCxU3ov",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5902,
+         "price": -116.0,
+         "pro_favorite": false,
+         "selection": "Over 37.5",
+         "game": "Philadelphia Eagles @ Arizona Cardinals",
+         "line": 37.5,
          "grade_market": "total"
         }
        ],
        "n_legs": 3,
-       "prob": 0.4855,
-       "price": 171,
-       "break_even_prob": 0.3688,
-       "break_even_price": 171,
-       "edge": 0.1167,
+       "prob": 0.3604,
+       "price": 285,
+       "break_even_prob": 0.2597,
+       "break_even_price": 285,
+       "edge": 0.1007,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec0jIlRbFurXmARg",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.7919,
+         "price": -304.0,
+         "pro_favorite": true,
+         "selection": "Tampa Bay Buccaneers ML -304",
+         "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6112,
+         "price": -106.0,
+         "pro_favorite": false,
+         "selection": "Under 53.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 53.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.484,
+       "price": 158,
+       "break_even_prob": 0.3872,
+       "break_even_price": 158,
+       "edge": 0.0968,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10962,234 +10965,6 @@
       }
      ],
      "teaser": [
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8025,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 40.5 -> 46.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 46.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 40.5
-        },
-        {
-         "game_id": "recYM5m4Um4hkDYIJ",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8009,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 53.5 -> 59.5",
-         "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 59.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 53.5
-        },
-        {
-         "game_id": "recvTgAkjClCxU3ov",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7875,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 37.5 -> 31.5",
-         "game": "Philadelphia Eagles @ Arizona Cardinals",
-         "line": 31.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 37.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.5061,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1215,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8025,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 40.5 -> 46.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 46.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 40.5
-        },
-        {
-         "game_id": "recYM5m4Um4hkDYIJ",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8009,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 53.5 -> 59.5",
-         "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 59.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 53.5
-        },
-        {
-         "game_id": "recvWoRSnSbCM54uu",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7835,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 43.5 -> 49.5",
-         "game": "Green Bay Packers @ New Orleans Saints",
-         "line": 49.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 43.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.5036,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.119,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8025,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 40.5 -> 46.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 46.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 40.5
-        },
-        {
-         "game_id": "recYM5m4Um4hkDYIJ",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8009,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 53.5 -> 59.5",
-         "game": "Detroit Lions @ Atlanta Falcons",
-         "line": 59.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 53.5
-        },
-        {
-         "game_id": "recCxEWbggtSRzwKb",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7759,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 36.5 -> 30.5",
-         "game": "Miami Dolphins @ Denver Broncos",
-         "line": 30.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 36.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4987,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1141,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "recKNzVMtX7fwo5rY",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8025,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 40.5 -> 46.5",
-         "game": "Cincinnati Bengals @ Cleveland Browns",
-         "line": 46.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 40.5
-        },
-        {
-         "game_id": "recvTgAkjClCxU3ov",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7875,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 37.5 -> 31.5",
-         "game": "Philadelphia Eagles @ Arizona Cardinals",
-         "line": 31.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 37.5
-        },
-        {
-         "game_id": "recvWoRSnSbCM54uu",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7835,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 43.5 -> 49.5",
-         "game": "Green Bay Packers @ New Orleans Saints",
-         "line": 49.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 43.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4951,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1105,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
       {
        "market": "teaser",
        "legs": [
@@ -11246,11 +11021,279 @@
        "tier": "Max Play",
        "units": 0.5,
        "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8009,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 53.5 -> 59.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 59.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 53.5
+        },
+        {
+         "game_id": "recvTgAkjClCxU3ov",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7875,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 37.5 -> 31.5",
+         "game": "Philadelphia Eagles @ Arizona Cardinals",
+         "line": 31.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 37.5
+        },
+        {
+         "game_id": "recHv3oRpy800oKNI",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7657,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 43.5 -> 49.5",
+         "game": "Washington Commanders @ Tennessee Titans",
+         "line": 49.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4829,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0983,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8009,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 53.5 -> 59.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 59.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 53.5
+        },
+        {
+         "game_id": "recvWoRSnSbCM54uu",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7835,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 43.5 -> 49.5",
+         "game": "Green Bay Packers @ New Orleans Saints",
+         "line": 49.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        },
+        {
+         "game_id": "recHv3oRpy800oKNI",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7657,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 43.5 -> 49.5",
+         "game": "Washington Commanders @ Tennessee Titans",
+         "line": 49.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4805,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0959,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8009,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 53.5 -> 59.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 59.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 53.5
+        },
+        {
+         "game_id": "recvTgAkjClCxU3ov",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7875,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 37.5 -> 31.5",
+         "game": "Philadelphia Eagles @ Arizona Cardinals",
+         "line": 31.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 37.5
+        },
+        {
+         "game_id": "recAPquLKDg6YOnul",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.759,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 51.5 -> 57.5",
+         "game": "Dallas Cowboys @ Seattle Seahawks",
+         "line": 57.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 51.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4787,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0941,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "recYM5m4Um4hkDYIJ",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8009,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 53.5 -> 59.5",
+         "game": "Detroit Lions @ Atlanta Falcons",
+         "line": 59.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 53.5
+        },
+        {
+         "game_id": "recvWoRSnSbCM54uu",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7835,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 43.5 -> 49.5",
+         "game": "Green Bay Packers @ New Orleans Saints",
+         "line": 49.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        },
+        {
+         "game_id": "recAPquLKDg6YOnul",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.759,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 51.5 -> 57.5",
+         "game": "Dallas Cowboys @ Seattle Seahawks",
+         "line": 57.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 51.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4763,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0917,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
       }
      ]
     },
     "NCAAF": {
-     "parlay": [],
+     "parlay": [
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "recNAow3hOfkY5MX6",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.2079,
+         "price": 470.0,
+         "pro_favorite": false,
+         "selection": "Indiana ML +470",
+         "game": "Indiana @ UCLA",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "recUtiVsbwySzdJTC",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.557,
+         "price": -110.0,
+         "pro_favorite": false,
+         "selection": "Over 40.5",
+         "game": "Navy @ Army",
+         "line": 40.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.1158,
+       "price": 988,
+       "break_even_prob": 0.0919,
+       "break_even_price": 988,
+       "edge": 0.0239,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      }
+     ],
      "teaser": []
     }
    },
@@ -11259,21 +11302,21 @@
   "scorecards": {
    "ALL": {
     "spread": {
-     "n": 317,
-     "wins": 159,
-     "losses": 158,
+     "n": 322,
+     "wins": 160,
+     "losses": 162,
      "pushes": 6,
-     "win_rate": 0.502,
+     "win_rate": 0.497,
      "units": -5.88,
-     "avg_clv": 0.31,
-     "n_clv": 310,
+     "avg_clv": 0.3,
+     "n_clv": 315,
      "brier": 0.2522,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 289,
-       "predicted": 0.51,
-       "actual": 0.498
+       "n": 294,
+       "predicted": 0.509,
+       "actual": 0.493
       },
       {
        "bucket": "55%-60%",
@@ -11314,73 +11357,73 @@
        "enough": true
       },
       "No Play": {
-       "n": 266,
-       "win_rate": 0.519,
+       "n": 271,
+       "win_rate": 0.513,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 315,
-       "win_rate_with": 0.502,
+       "n_with": 320,
+       "win_rate_with": 0.497,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 64,
-       "win_rate_with": 0.406,
-       "win_rate_without": 0.526,
+       "n_with": 65,
+       "win_rate_with": 0.4,
+       "win_rate_without": 0.521,
        "enough": true
       },
       "injuries": {
-       "n_with": 77,
-       "win_rate_with": 0.481,
+       "n_with": 82,
+       "win_rate_with": 0.463,
        "win_rate_without": 0.508,
        "enough": true
       },
       "rest": {
        "n_with": 21,
        "win_rate_with": 0.286,
-       "win_rate_without": 0.517,
+       "win_rate_without": 0.512,
        "enough": false
       },
       "travel": {
        "n_with": 24,
        "win_rate_with": 0.333,
-       "win_rate_without": 0.515,
+       "win_rate_without": 0.51,
        "enough": false
       },
       "revenge": {
-       "n_with": 37,
-       "win_rate_with": 0.432,
+       "n_with": 42,
+       "win_rate_with": 0.405,
        "win_rate_without": 0.511,
        "enough": true
       },
       "look-ahead": {
        "n_with": 29,
        "win_rate_with": 0.621,
-       "win_rate_without": 0.49,
+       "win_rate_without": 0.485,
        "enough": false
       }
      }
     },
     "total": {
-     "n": 323,
-     "wins": 161,
-     "losses": 162,
+     "n": 328,
+     "wins": 163,
+     "losses": 165,
      "pushes": 0,
-     "win_rate": 0.498,
+     "win_rate": 0.497,
      "units": 2.44,
      "avg_clv": 0.08,
-     "n_clv": 306,
+     "n_clv": 311,
      "brier": 0.2509,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 279,
-       "predicted": 0.517,
-       "actual": 0.498
+       "n": 284,
+       "predicted": 0.516,
+       "actual": 0.496
       },
       {
        "bucket": "55%-60%",
@@ -11403,73 +11446,73 @@
        "enough": true
       },
       "No Play": {
-       "n": 286,
-       "win_rate": 0.486,
+       "n": 291,
+       "win_rate": 0.485,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 321,
-       "win_rate_with": 0.498,
+       "n_with": 326,
+       "win_rate_with": 0.497,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 66,
-       "win_rate_with": 0.606,
+       "n_with": 67,
+       "win_rate_with": 0.597,
        "win_rate_without": 0.471,
        "enough": true
       },
       "injuries": {
-       "n_with": 77,
-       "win_rate_with": 0.455,
+       "n_with": 82,
+       "win_rate_with": 0.451,
        "win_rate_without": 0.512,
        "enough": true
       },
       "rest": {
        "n_with": 21,
        "win_rate_with": 0.286,
-       "win_rate_without": 0.513,
+       "win_rate_without": 0.511,
        "enough": false
       },
       "travel": {
        "n_with": 24,
        "win_rate_with": 0.625,
-       "win_rate_without": 0.488,
+       "win_rate_without": 0.487,
        "enough": false
       },
       "revenge": {
-       "n_with": 37,
-       "win_rate_with": 0.351,
+       "n_with": 42,
+       "win_rate_with": 0.357,
        "win_rate_without": 0.517,
        "enough": true
       },
       "look-ahead": {
        "n_with": 29,
        "win_rate_with": 0.414,
-       "win_rate_without": 0.507,
+       "win_rate_without": 0.505,
        "enough": false
       }
      }
     },
     "moneyline": {
-     "n": 323,
-     "wins": 116,
-     "losses": 207,
+     "n": 328,
+     "wins": 119,
+     "losses": 209,
      "pushes": 0,
-     "win_rate": 0.359,
+     "win_rate": 0.363,
      "units": 0.48,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.1886,
+     "brier": 0.1891,
      "calibration": [
       {
        "bucket": "0%-45%",
-       "n": 219,
+       "n": 222,
        "predicted": 0.294,
-       "actual": 0.237
+       "actual": 0.239
       },
       {
        "bucket": "45%-50%",
@@ -11479,9 +11522,9 @@
       },
       {
        "bucket": "50%-55%",
-       "n": 20,
+       "n": 21,
        "predicted": 0.538,
-       "actual": 0.45
+       "actual": 0.476
       },
       {
        "bucket": "55%-60%",
@@ -11497,9 +11540,9 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 36,
-       "predicted": 0.885,
-       "actual": 0.778
+       "n": 37,
+       "predicted": 0.884,
+       "actual": 0.784
       }
      ],
      "tiers": {
@@ -11522,67 +11565,67 @@
        "enough": false
       },
       "No Play": {
-       "n": 303,
-       "win_rate": 0.343,
+       "n": 308,
+       "win_rate": 0.347,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 321,
-       "win_rate_with": 0.358,
+       "n_with": 326,
+       "win_rate_with": 0.362,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 66,
-       "win_rate_with": 0.424,
-       "win_rate_without": 0.342,
+       "n_with": 67,
+       "win_rate_with": 0.433,
+       "win_rate_without": 0.345,
        "enough": true
       },
       "injuries": {
-       "n_with": 77,
-       "win_rate_with": 0.338,
+       "n_with": 82,
+       "win_rate_with": 0.354,
        "win_rate_without": 0.366,
        "enough": true
       },
       "rest": {
        "n_with": 21,
        "win_rate_with": 0.333,
-       "win_rate_without": 0.361,
+       "win_rate_without": 0.365,
        "enough": false
       },
       "travel": {
        "n_with": 24,
        "win_rate_with": 0.5,
-       "win_rate_without": 0.348,
+       "win_rate_without": 0.352,
        "enough": false
       },
       "revenge": {
-       "n_with": 37,
-       "win_rate_with": 0.351,
+       "n_with": 42,
+       "win_rate_with": 0.381,
        "win_rate_without": 0.36,
        "enough": true
       },
       "look-ahead": {
        "n_with": 29,
        "win_rate_with": 0.379,
-       "win_rate_without": 0.357,
+       "win_rate_without": 0.361,
        "enough": false
       }
      }
     },
     "teaser_leg": {
-     "n": 644,
-     "wins": 434,
-     "losses": 210,
+     "n": 654,
+     "wins": 441,
+     "losses": 213,
      "pushes": 2,
      "win_rate": 0.674,
      "units": null,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.222,
+     "brier": 0.2219,
      "calibration": [
       {
        "bucket": "55%-60%",
@@ -11592,9 +11635,9 @@
       },
       {
        "bucket": "60%-70%",
-       "n": 342,
+       "n": 352,
        "predicted": 0.637,
-       "actual": 0.652
+       "actual": 0.653
       },
       {
        "bucket": "70%-100%",
@@ -11605,7 +11648,7 @@
      ],
      "tiers": {
       "No Play": {
-       "n": 644,
+       "n": 654,
        "win_rate": 0.674,
        "units": 0,
        "enough": true
@@ -11613,20 +11656,20 @@
      },
      "factors": {
       "weather": {
-       "n_with": 640,
+       "n_with": 650,
        "win_rate_with": 0.675,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 132,
-       "win_rate_with": 0.765,
+       "n_with": 134,
+       "win_rate_with": 0.769,
        "win_rate_without": 0.65,
        "enough": true
       },
       "injuries": {
-       "n_with": 154,
-       "win_rate_with": 0.649,
+       "n_with": 164,
+       "win_rate_with": 0.652,
        "win_rate_without": 0.682,
        "enough": true
       },
@@ -11639,19 +11682,19 @@
       "travel": {
        "n_with": 48,
        "win_rate_with": 0.771,
-       "win_rate_without": 0.666,
+       "win_rate_without": 0.667,
        "enough": true
       },
       "revenge": {
-       "n_with": 74,
-       "win_rate_with": 0.541,
+       "n_with": 84,
+       "win_rate_with": 0.56,
        "win_rate_without": 0.691,
        "enough": true
       },
       "look-ahead": {
        "n_with": 58,
        "win_rate_with": 0.569,
-       "win_rate_without": 0.684,
+       "win_rate_without": 0.685,
        "enough": true
       }
      }
@@ -11838,21 +11881,21 @@
    },
    "NCAAF": {
     "spread": {
-     "n": 255,
-     "wins": 133,
-     "losses": 122,
+     "n": 260,
+     "wins": 134,
+     "losses": 126,
      "pushes": 4,
-     "win_rate": 0.522,
+     "win_rate": 0.515,
      "units": -1.52,
      "avg_clv": 0.37,
-     "n_clv": 251,
+     "n_clv": 256,
      "brier": 0.25,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 255,
+       "n": 260,
        "predicted": 0.508,
-       "actual": 0.522
+       "actual": 0.515
       }
      ],
      "tiers": {
@@ -11863,73 +11906,73 @@
        "enough": false
       },
       "No Play": {
-       "n": 250,
-       "win_rate": 0.528,
+       "n": 255,
+       "win_rate": 0.522,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 255,
-       "win_rate_with": 0.522,
+       "n_with": 260,
+       "win_rate_with": 0.515,
        "win_rate_without": null,
        "enough": true
       },
       "qb": {
-       "n_with": 2,
+       "n_with": 3,
        "win_rate_with": 0.0,
-       "win_rate_without": 0.526,
+       "win_rate_without": 0.521,
        "enough": false
       },
       "injuries": {
-       "n_with": 59,
-       "win_rate_with": 0.508,
+       "n_with": 64,
+       "win_rate_with": 0.484,
        "win_rate_without": 0.526,
        "enough": true
       },
       "rest": {
        "n_with": 16,
        "win_rate_with": 0.312,
-       "win_rate_without": 0.536,
+       "win_rate_without": 0.529,
        "enough": false
       },
       "travel": {
        "n_with": 17,
        "win_rate_with": 0.412,
-       "win_rate_without": 0.529,
+       "win_rate_without": 0.523,
        "enough": false
       },
       "revenge": {
-       "n_with": 33,
-       "win_rate_with": 0.485,
+       "n_with": 38,
+       "win_rate_with": 0.447,
        "win_rate_without": 0.527,
        "enough": true
       },
       "look-ahead": {
        "n_with": 26,
        "win_rate_with": 0.654,
-       "win_rate_without": 0.507,
+       "win_rate_without": 0.5,
        "enough": false
       }
      }
     },
     "total": {
-     "n": 259,
-     "wins": 123,
-     "losses": 136,
+     "n": 264,
+     "wins": 125,
+     "losses": 139,
      "pushes": 0,
-     "win_rate": 0.475,
+     "win_rate": 0.473,
      "units": 0.92,
-     "avg_clv": 0.09,
-     "n_clv": 250,
-     "brier": 0.2523,
+     "avg_clv": 0.08,
+     "n_clv": 255,
+     "brier": 0.2522,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 240,
+       "n": 245,
        "predicted": 0.515,
-       "actual": 0.483
+       "actual": 0.482
       },
       {
        "bucket": "55%-60%",
@@ -11952,73 +11995,73 @@
        "enough": true
       },
       "No Play": {
-       "n": 238,
-       "win_rate": 0.466,
+       "n": 243,
+       "win_rate": 0.465,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 259,
-       "win_rate_with": 0.475,
+       "n_with": 264,
+       "win_rate_with": 0.473,
        "win_rate_without": null,
        "enough": true
       },
       "qb": {
-       "n_with": 2,
-       "win_rate_with": 1.0,
+       "n_with": 3,
+       "win_rate_with": 0.667,
        "win_rate_without": 0.471,
        "enough": false
       },
       "injuries": {
-       "n_with": 59,
-       "win_rate_with": 0.373,
+       "n_with": 64,
+       "win_rate_with": 0.375,
        "win_rate_without": 0.505,
        "enough": true
       },
       "rest": {
        "n_with": 16,
        "win_rate_with": 0.188,
-       "win_rate_without": 0.494,
+       "win_rate_without": 0.492,
        "enough": false
       },
       "travel": {
        "n_with": 17,
        "win_rate_with": 0.529,
-       "win_rate_without": 0.471,
+       "win_rate_without": 0.47,
        "enough": false
       },
       "revenge": {
-       "n_with": 33,
-       "win_rate_with": 0.303,
+       "n_with": 38,
+       "win_rate_with": 0.316,
        "win_rate_without": 0.5,
        "enough": true
       },
       "look-ahead": {
        "n_with": 26,
        "win_rate_with": 0.346,
-       "win_rate_without": 0.489,
+       "win_rate_without": 0.487,
        "enough": false
       }
      }
     },
     "moneyline": {
-     "n": 259,
-     "wins": 89,
-     "losses": 170,
+     "n": 264,
+     "wins": 92,
+     "losses": 172,
      "pushes": 0,
-     "win_rate": 0.344,
+     "win_rate": 0.348,
      "units": 0.25,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.1893,
+     "brier": 0.19,
      "calibration": [
       {
        "bucket": "0%-45%",
-       "n": 190,
+       "n": 193,
        "predicted": 0.288,
-       "actual": 0.247
+       "actual": 0.249
       },
       {
        "bucket": "45%-50%",
@@ -12028,9 +12071,9 @@
       },
       {
        "bucket": "50%-55%",
-       "n": 16,
+       "n": 17,
        "predicted": 0.538,
-       "actual": 0.5
+       "actual": 0.529
       },
       {
        "bucket": "55%-60%",
@@ -12046,9 +12089,9 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 22,
-       "predicted": 0.912,
-       "actual": 0.818
+       "n": 23,
+       "predicted": 0.911,
+       "actual": 0.826
       }
      ],
      "tiers": {
@@ -12059,67 +12102,67 @@
        "enough": false
       },
       "No Play": {
-       "n": 257,
-       "win_rate": 0.342,
+       "n": 262,
+       "win_rate": 0.347,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 259,
-       "win_rate_with": 0.344,
+       "n_with": 264,
+       "win_rate_with": 0.348,
        "win_rate_without": null,
        "enough": true
       },
       "qb": {
-       "n_with": 2,
-       "win_rate_with": 0.5,
-       "win_rate_without": 0.342,
+       "n_with": 3,
+       "win_rate_with": 0.667,
+       "win_rate_without": 0.345,
        "enough": false
       },
       "injuries": {
-       "n_with": 59,
-       "win_rate_with": 0.373,
+       "n_with": 64,
+       "win_rate_with": 0.391,
        "win_rate_without": 0.335,
        "enough": true
       },
       "rest": {
        "n_with": 16,
        "win_rate_with": 0.375,
-       "win_rate_without": 0.342,
+       "win_rate_without": 0.347,
        "enough": false
       },
       "travel": {
        "n_with": 17,
        "win_rate_with": 0.588,
-       "win_rate_without": 0.326,
+       "win_rate_without": 0.332,
        "enough": false
       },
       "revenge": {
-       "n_with": 33,
-       "win_rate_with": 0.394,
+       "n_with": 38,
+       "win_rate_with": 0.421,
        "win_rate_without": 0.336,
        "enough": true
       },
       "look-ahead": {
        "n_with": 26,
        "win_rate_with": 0.423,
-       "win_rate_without": 0.335,
+       "win_rate_without": 0.34,
        "enough": false
       }
      }
     },
     "teaser_leg": {
-     "n": 516,
-     "wins": 336,
-     "losses": 180,
+     "n": 526,
+     "wins": 343,
+     "losses": 183,
      "pushes": 2,
-     "win_rate": 0.651,
+     "win_rate": 0.652,
      "units": null,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.2318,
+     "brier": 0.2314,
      "calibration": [
       {
        "bucket": "55%-60%",
@@ -12129,9 +12172,9 @@
       },
       {
        "bucket": "60%-70%",
-       "n": 333,
+       "n": 343,
        "predicted": 0.636,
-       "actual": 0.652
+       "actual": 0.653
       },
       {
        "bucket": "70%-100%",
@@ -12142,53 +12185,53 @@
      ],
      "tiers": {
       "No Play": {
-       "n": 516,
-       "win_rate": 0.651,
+       "n": 526,
+       "win_rate": 0.652,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 516,
-       "win_rate_with": 0.651,
+       "n_with": 526,
+       "win_rate_with": 0.652,
        "win_rate_without": null,
        "enough": true
       },
       "qb": {
-       "n_with": 4,
-       "win_rate_with": 0.75,
+       "n_with": 6,
+       "win_rate_with": 0.833,
        "win_rate_without": 0.65,
        "enough": false
       },
       "injuries": {
-       "n_with": 118,
-       "win_rate_with": 0.602,
+       "n_with": 128,
+       "win_rate_with": 0.609,
        "win_rate_without": 0.666,
        "enough": true
       },
       "rest": {
        "n_with": 32,
        "win_rate_with": 0.469,
-       "win_rate_without": 0.663,
+       "win_rate_without": 0.664,
        "enough": true
       },
       "travel": {
        "n_with": 34,
        "win_rate_with": 0.706,
-       "win_rate_without": 0.647,
+       "win_rate_without": 0.648,
        "enough": true
       },
       "revenge": {
-       "n_with": 66,
-       "win_rate_with": 0.53,
+       "n_with": 76,
+       "win_rate_with": 0.553,
        "win_rate_without": 0.669,
        "enough": true
       },
       "look-ahead": {
        "n_with": 52,
        "win_rate_with": 0.538,
-       "win_rate_without": 0.664,
+       "win_rate_without": 0.665,
        "enough": true
       }
      }
@@ -12883,28 +12926,6 @@
   },
   "changes": [
    {
-    "date": "2026-11-09",
-    "league": "NFL",
-    "market": "teaser_leg",
-    "setting": "probability shrink",
-    "old": "1.0",
-    "new": "1.15",
-    "evidence": "Brier 0.1742 -> gain 0.002 at shrink 1.2",
-    "sample_size": "38",
-    "source": "market_learning.py"
-   },
-   {
-    "date": "2026-11-10",
-    "league": "NFL",
-    "market": "spread",
-    "setting": "Sigma",
-    "old": "12.37",
-    "new": "12.38",
-    "evidence": "29 graded spread picks; learned residual SD, shrunk to prior, step-limited",
-    "sample_size": "689",
-    "source": "calibrate.py"
-   },
-   {
     "date": "2026-11-10",
     "league": "NCAAF",
     "market": "total",
@@ -13156,16 +13177,38 @@
     "evidence": "actual win rate / predicted for this tier (needs 20+ picks)",
     "sample_size": "38",
     "source": "calibrate.py"
+   },
+   {
+    "date": "2026-12-05",
+    "league": "NCAAF",
+    "market": "spread",
+    "setting": "Factor Scale Injury",
+    "old": "1.02",
+    "new": "0.944",
+    "evidence": "321 graded spread picks; Brier-based fit",
+    "sample_size": "65",
+    "source": "calibrate.py"
+   },
+   {
+    "date": "2026-12-05",
+    "league": "NCAAF",
+    "market": "spread",
+    "setting": "Factor Scale Revenge",
+    "old": "0.988",
+    "new": "0.976",
+    "evidence": "321 graded spread picks; Brier-based fit",
+    "sample_size": "65",
+    "source": "calibrate.py"
    }
   ],
   "notes": [
-   "NCAAF moneyline: n=259, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)",
-   "NCAAF total: n=259, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)",
-   "NCAAF teaser_leg: n=516, shrink 0.7 -> 0.7 (no meaningful gain; best 1.0, Brier gain 0.0016)",
+   "NCAAF moneyline: n=264, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0)",
+   "NCAAF total: n=264, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)",
+   "NCAAF teaser_leg: n=526, shrink 0.7 -> 0.7 (no meaningful gain; best 1.0, Brier gain 0.0017)",
    "NFL moneyline: n=64, shrink 1.3 -> 1.3 (no meaningful gain; best 1.1, Brier gain 0.0017)",
    "NFL total: n=64, shrink 1.15 -> 1.15 (no meaningful gain; best 1.3, Brier gain 0.0001)",
    "NFL teaser_leg: n=128, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "45bc5ca4f757c939a77c127d4db5d5ae6123a49d575585fb4030ae676a609135"
+ "narrative_sha256": "3e55a38291ace9970a72a2bf14543ef6ac3a28ab9b5d852f2407f2c5ed6f157e"
 }

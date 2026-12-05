@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-05T11:38:02Z",
+ "generated_at_utc": "2026-12-05T12:20:51Z",
  "generated_for_central_date": "2026-12-05",
  "graded_picks_csv_rows": 394,
  "ledger_health": {
@@ -157,6 +157,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 47519069996,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47519069996",
+     "event": "workflow_run",
+     "created_at": "2026-12-05T12:19:57Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47513308516,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47513308516",
      "event": "schedule",
@@ -197,21 +212,6 @@
      "summary": {
       "mode": "LIVE",
       "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47489537743,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47489537743",
-     "event": "workflow_run",
-     "created_at": "2026-12-05T06:33:21Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 1,
       "units_recapped": 0,
       "fpi_missing": 0
      }
@@ -380,6 +380,20 @@
    "file": "context-calibrate.yml",
    "runs": [
     {
+     "run_id": 47518452145,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47518452145",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-05T12:13:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 20,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 47421680858,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47421680858",
      "event": "schedule",
@@ -527,8 +541,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-05T08:11:14Z",
-   "age_h": 3.4,
-   "status": "ok"
+   "age_h": 4.2,
+   "status": "missed"
   },
   {
    "workflow": "Pick Engine",
@@ -536,7 +550,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-05T11:12:51Z",
-   "age_h": 0.4,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -545,7 +559,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-05T02:38:44Z",
-   "age_h": 9.0,
+   "age_h": 9.7,
    "status": "missed"
   },
   {
@@ -554,7 +568,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-04T20:44:42Z",
-   "age_h": 14.9,
+   "age_h": 15.6,
    "status": "ok"
   },
   {
@@ -563,7 +577,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-04T21:40:11Z",
-   "age_h": 14.0,
+   "age_h": 14.7,
    "status": "ok"
   },
   {
@@ -572,7 +586,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-05T03:44:10Z",
-   "age_h": 7.9,
+   "age_h": 8.6,
    "status": "missed"
   },
   {
@@ -581,8 +595,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-05T08:18:48Z",
-   "age_h": 3.3,
-   "status": "ok"
+   "age_h": 4.0,
+   "status": "missed"
   }
  ],
  "how_to_read": "workflow health: ok / warn / degraded / failed / unknown. 'success' conclusions are judged from log text, not trusted. Postponed games and schedule_health: ok / missed per workflow (last SCHEDULED run vs tolerated gap; manual runs do not count). same-day games can appear in the ledger_health lists; they are leads, not verdicts."
