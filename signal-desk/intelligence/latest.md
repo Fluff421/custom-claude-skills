@@ -8,10 +8,10 @@ Overall graded picks: 194-196 (Brier 0.2547).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | Lean | Tampa Bay Buccaneers -6 (spread) | 0.5 | 53.4% | 4.8 |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +1.5 (spread) | 0.5 | 53.3% | 4.6 |
-- Los Angeles Chargers @ Tampa Bay Buccaneers: injuries: home loses 0.36 pts, away loses 1.96 pts; travel +0.7 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-05] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 79F, wind 8mph, precip 1% | sev=0.00 | open-meteo
-- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.79 pts, away loses 1.92 pts; travel +0.3 pts to home; weather -0.2 pts to home; weather: 56F, wind 24mph, precip 92% | sev=1.00 | open-meteo
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06 | Lean | Tampa Bay Buccaneers -6 (spread) | 0.5 | 53.2% | 4.5 |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-06 | Lean | Pittsburgh Steelers +1.5 (spread) | 0.5 | 53.2% | 4.5 |
+- Los Angeles Chargers @ Tampa Bay Buccaneers: injuries: home loses 0.48 pts, away loses 1.78 pts; travel +0.7 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-05] | AWAY QB QUESTIONABLE Justin Herbert -> DJ Uiagalelei [auto espn 2026-12-05] [priced: DJ Uiagalelei led passing 2026-11-29]; weather: 79F, wind 8mph, precip 1% | sev=0.00 | open-meteo
+- Houston Texans @ Pittsburgh Steelers: injuries: home loses 0.91 pts, away loses 1.92 pts; travel +0.3 pts to home; weather -0.2 pts to home; weather: 56F, wind 24mph, precip 92% | sev=1.00 | open-meteo
 
 Tracking picks (paper, 0u): 16. Examples: Miami Dolphins @ Denver Broncos -> Denver Broncos -16.5 (spread); Indiana @ UCLA -> UCLA +14 (spread); Cincinnati Bengals @ Cleveland Browns -> Cincinnati Bengals -7 (spread); Buffalo Bills @ New England Patriots -> Buffalo Bills -8.5 (spread); Detroit Lions @ Atlanta Falcons -> Detroit Lions -6.5 (spread); Carolina Panthers @ Minnesota Vikings -> Carolina Panthers +7 (spread)
 
@@ -140,7 +140,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -296 | 79% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -295 | 79% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | Strong Play | 1.0 |
 | Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -325 | 81% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | Lean | 0.5 |
@@ -149,11 +149,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | Lean | 0.5 |
 - NFL parlay: Denver Broncos ML -1520 + Under 53.5 | model 61.1%, needs +107 to break even, edge +12.8%, Max Play
-- NFL parlay: Denver Broncos ML -1520 + Cincinnati Bengals ML -325 + Under 53.5 | model 49.3%, needs +171 to break even, edge +12.4%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -296 + Denver Broncos ML -1520 + Under 53.5 | model 48.2%, needs +177 to break even, edge +12.1%, Max Play
+- NFL parlay: Denver Broncos ML -1520 + Cincinnati Bengals ML -325 + Under 53.5 | model 49.2%, needs +171 to break even, edge +12.3%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -295 + Denver Broncos ML -1520 + Under 53.5 | model 48.0%, needs +177 to break even, edge +11.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 51.5 -> 57.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 51.5 -> 57.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 - NCAAF parlay: Indiana ML +470 + Over 38.5 | model 11.7%, needs +988 to break even, edge +2.5%, Lean
 
 ## Results and learning by market
