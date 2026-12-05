@@ -142,6 +142,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -298 | 79% | Lean | 0.5 |
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | Strong Play | 1.0 |
+| Texas @ Georgia | moneyline | Texas ML +275 | 31% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | Lean | 0.5 |
 | Navy @ Army | total | Over 40.5 | 56% | Strong Play | 1.0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | Lean | 0.5 |
@@ -153,7 +154,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 43.5 -> 49.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
+- NCAAF parlay: Texas ML +275 + Over 40.5 | model 17.4%, needs +616 to break even, edge +3.4%, Lean
 - NCAAF parlay: Indiana ML +470 + Over 40.5 | model 11.6%, needs +988 to break even, edge +2.4%, Lean
+- NCAAF parlay: Texas ML +275 + Indiana ML +470 | model 6.5%, needs +2038 to break even, edge +1.8%, No Play
 
 ## Results and learning by market
 

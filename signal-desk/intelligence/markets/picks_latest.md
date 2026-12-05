@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Texas @ Georgia | spread | Texas +8.5 (spread) | 51% | -3.0 pts | No Play | 0 |
 | Texas @ Georgia | total | Over 43.5 | 52% | +1.9 pts | No Play | 0 |
-| Texas @ Georgia | moneyline | Texas ML +275 | 29% | +2.3% | No Play | 0 |
+| Texas @ Georgia | moneyline | Texas ML +275 | 31% | +4.5% | Lean | 0.5 |
 | North Texas @ UTSA | spread | North Texas +4.5 (spread) | 51% | -5.2 pts | No Play | 0 |
 | North Texas @ UTSA | total | Over 57.5 | 52% | +1.2 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +170 | 39% | +2.0% | No Play | 0 |
@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wake Forest @ Miami | total | Under 58.5 | 50% | +0.4 pts | No Play | 0 |
 | Wake Forest @ Miami | moneyline | Wake Forest ML +130 | 42% | -1.6% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +0.9 pts | No Play | 0 |
-| Indiana @ UCLA | total | Over 38.5 | 52% | +2.0 pts | No Play | 0 |
+| Indiana @ UCLA | total | Over 39.5 | 52% | +1.7 pts | No Play | 0 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | +3.2% | Lean | 0.5 |
 | Toledo @ Buffalo | spread | Toledo -7.5 (spread) | 50% | -0.4 pts | No Play | 0 |
 | Toledo @ Buffalo | total | Over 48.5 | 51% | +0.8 pts | No Play | 0 |
@@ -27,7 +27,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Texas ML +275 + Over 40.5: model 17.4%, needs +616 to break even (reference payout +616), edge +3.4%, Lean
 - Indiana ML +470 + Over 40.5: model 11.6%, needs +988 to break even (reference payout +988), edge +2.4%, Lean
+- Texas ML +275 + Indiana ML +470: model 6.5%, needs +2038 to break even (reference payout +2038), edge +1.8%, No Play
+- Texas ML +275 + Indiana ML +470 + Over 40.5: model 3.6%, needs +3981 to break even (reference payout +3981), edge +1.2%, No Play
 
 ## NFL
 
@@ -41,7 +44,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -281 | 73% | -0.8% | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | spread | Dallas Cowboys +6.5 (spread) | 52% | -2.2 pts | No Play | 0 |
 | Dallas Cowboys @ Seattle Seahawks | total | Under 51.5 | 55% | +1.0 pts | No Play | 0 |
-| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -294 | 74% | -0.8% | No Play | 0 |
+| Dallas Cowboys @ Seattle Seahawks | moneyline | Seattle Seahawks ML -298 | 74% | -1.1% | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | spread | Carolina Panthers +7 (spread) | 51% | -1.5 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | total | Under 44.5 | 51% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Minnesota Vikings | moneyline | Minnesota Vikings ML -329 | 76% | -0.3% | No Play | 0 |
@@ -50,19 +53,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | +6.1% | Strong Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +6.5 (spread) | 52% | +2.4 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Over 46.5 | 50% | +0.1 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -309 | 74% | -1.9% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | San Francisco 49ers ML -306 | 74% | -1.8% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 51% | +1.4 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 43.5 | 56% | +1.2 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +169 | 37% | -0.1% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 53% | -3.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Over 40.5 | 52% | +0.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -354 | 81% | +2.9% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -356 | 81% | +2.8% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 51% | -0.8 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
-| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -165 | 62% | -0.7% | No Play | 0 |
+| Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -162 | 62% | -0.3% | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | spread | Detroit Lions -6.5 (spread) | 52% | -2.6 pts | No Play | 0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | +2.5 pts | Lean | 0.5 |
-| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
+| Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -316 | 79% | +2.6% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -503 | 84% | +0.7% | No Play | 0 |
@@ -74,7 +77,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -274 | 75% | +1.6% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 54% | +5.0 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Over 36.5 | 54% | +0.8 pts | No Play | 0 |
-| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +111 | 49% | +2.0% | No Play | 0 |
+| Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +112 | 49% | +2.2% | No Play | 0 |
 
 ### NFL Best parlays
 
