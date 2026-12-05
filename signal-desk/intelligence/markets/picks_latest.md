@@ -52,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +169 | 37% | -0.1% | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | spread | Cincinnati Bengals -7 (spread) | 52% | -2.1 pts | No Play | 0 |
 | Cincinnati Bengals @ Cleveland Browns | total | Under 40.5 | 61% | +2.5 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -356 | 80% | +1.8% | No Play | 0 |
+| Cincinnati Bengals @ Cleveland Browns | moneyline | Cincinnati Bengals ML -355 | 80% | +1.8% | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | spread | Jacksonville Jaguars +3 (spread) | 51% | -0.8 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | total | Under 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Jacksonville Jaguars @ Chicago Bears | moneyline | Chicago Bears ML -167 | 62% | -1.0% | No Play | 0 |
