@@ -44,3 +44,5 @@ date,league,market,setting,old,new,evidence,sample_size,source
 2026-12-01,NFL,spread,Tier multiplier Lean,0.866,0.844,actual win rate / predicted for this tier (needs 20+ picks),37,calibrate.py
 2026-12-04,NFL,spread,Market Blend K,0.282,0.271,73 graded spread picks; Brier-based fit,73,calibrate.py
 2026-12-04,NFL,spread,Tier multiplier Lean,0.844,0.822,actual win rate / predicted for this tier (needs 20+ picks),38,calibrate.py
+2026-12-05,NCAAF,spread,Factor Scale Injury,1.02,0.944,321 graded spread picks; Brier-based fit,65,calibrate.py
+2026-12-05,NCAAF,spread,Factor Scale Revenge,0.988,0.976,321 graded spread picks; Brier-based fit,65,calibrate.py
