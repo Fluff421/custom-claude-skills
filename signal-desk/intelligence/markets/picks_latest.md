@@ -61,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -317 | 79% | +2.5% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.3 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -521 | 84% | +0.3% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -522 | 84% | +0.2% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +156 | 38% | -1.1% | No Play | 0 |
