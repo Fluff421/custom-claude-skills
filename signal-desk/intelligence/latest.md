@@ -140,16 +140,16 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -304 | 79% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1560 | 100% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 79% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1540 | 100% | Lean | 0.5 |
 | Indiana @ UCLA | moneyline | Indiana ML +470 | 21% | Lean | 0.5 |
 | Navy @ Army | total | Over 40.5 | 56% | Strong Play | 1.0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1560 + Under 53.5 | model 61.1%, needs +107 to break even, edge +12.7%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -304 + Denver Broncos ML -1560 + Under 53.5 | model 48.4%, needs +175 to break even, edge +12.0%, Max Play
-- NFL parlay: Denver Broncos ML -1560 + Under 53.5 + Under 43.5 | model 35.7%, needs +295 to break even, edge +10.3%, Max Play
+- NFL parlay: Denver Broncos ML -1540 + Under 53.5 | model 61.1%, needs +107 to break even, edge +12.7%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -300 + Denver Broncos ML -1540 + Under 53.5 | model 48.4%, needs +176 to break even, edge +12.1%, Max Play
+- NFL parlay: Denver Broncos ML -1540 + Under 53.5 + Under 43.5 | model 35.7%, needs +295 to break even, edge +10.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 43.5 -> 49.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
