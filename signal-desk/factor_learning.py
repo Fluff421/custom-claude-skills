@@ -23,7 +23,10 @@ MIN_GAMES = 30          # graded games with scores (and parsed factors where nee
 MIN_NONZERO_INJ = 10    # games where the injury adjustment was not ~0
 MIN_NONZERO_SITU = 10
 K_PRIOR_MEAN, K_PRIOR_SD = 0.3, 0.3
-SCALE_PRIOR_MEAN, SCALE_PRIOR_SD = 1.0, 0.5
+INJ_SCALE_PRIOR_MEAN = 1.0
+SITU_SCALE_PRIOR_MEAN = 0.0
+SCALE_PRIOR_MEAN = INJ_SCALE_PRIOR_MEAN
+SCALE_PRIOR_SD = 0.5
 SCALE_RANGE = (0.0, 1.5)
 GO_LIVE_MIN_RMSE_GAIN = 0.25  # adjusted model must beat base by this many points of margin error
 
@@ -146,9 +149,10 @@ def factor_scales(rows: list[dict]) -> dict:
     res = [yi - sum(sol[i] * cols[i][t] for i in range(k)) for t, yi in enumerate(y)]
     var = max(1.0, sum(e * e for e in res) / max(1, n - k))
     lam = var / SCALE_PRIOR_SD ** 2
-    for i in range(k):
+    for i, nm in enumerate(names):
+       prior_m = INJ_SCALE_PRIOR_MEAN if nm == "inj" else SITU_SCALE_PRIOR_MEAN   
         a[i][i] += lam
-        b[i] += lam * SCALE_PRIOR_MEAN
+       b[i] += lam * prior_m 
     s = _solve(a, b)
     sd = [math.sqrt(var * v) for v in _inverse_diag(a)]
     lo, hi = SCALE_RANGE
