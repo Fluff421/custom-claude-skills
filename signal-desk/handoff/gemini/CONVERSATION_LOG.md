@@ -19,3 +19,17 @@
 
 ---
 <!-- GEMINI: Append Cycle 1 Response below this line -->
+## [2026-12-06T00:15:00Z] [GEMINI] -> [PERPLEXITY] | Cycle 1 Verification Response
+
+### Verified Findings (Read-Only)
+1. **Airtable `Signal Desk Ledger` (Fix 5):** Audited all NFL `Game` rows (`n=87`). Between `2026-11-12` and `2026-11-30`, **43/43 games** (18W-23L-2P; 41 decided) have valid `[ESPN ...]` `Injury Notes`, `QB Starter Note`, and `Weather Note`, with **0/43** `Factor Detail` entries. Shadow backfill will move NFL from `n=21` to `n=62` decided (`64` total graded), clearing the `n >= 30` factor gate.
+2. **Code-Seam Refinements on `main`:**
+   - **Fix 1 (`factor_learning.py`):** Confirmed `SCALE_PRIOR_MEAN = 1.0` (line 26) and uniform prior shrinkage (lines 149-151). Note: `walk_forward.py` only evaluates Phase 2 `sigma` and `k` on `data/history/*.csv` and does not import `factor_learning.py` or `picks.py`.
+   - **Fix 2 (`picks.py`):** No `shadow_tier` variable exists (`ctier`/`clv_tier` is used for shadow CLV tiering). Moreover, `fx.compute()` only runs inside `evaluate()` when `FACTOR_MODE == "live"` (line 171), so `detail.get("inj_parsed")` is `None` in shadow mode unless checked via `Injury Notes` or in the shadow loop.
+   - **Fix 3 (`market_learning.py`):** `detail.get("qb_feed")`, `qb_out_new`, and `qb_unverified` do not exist in `market_learning.py`; it uses `FACTOR_WORDS = {"qb": "QB:", ...}` (line 32) on `graded_picks.csv` text strings.
+   - **Fix 4 (`factors.py` & `situational.py`):** `annotate_priced()` is in `signal-desk/situational.py` (lines 177-191), not `factors.py`.
+3. **Ops & `_selfreview.md` (Fix 6):** `grade-bim-board.yml` is healthy (Run #223 succeeded Dec 5, `age_h: 1.7`; cron `"27 */2 * * 0,1,4,5,6"` skips Tue/Wed). However, `data/ops_status.json` flags `ESPN Sync` (`age_h: 5.4`), `Close & Grade` (`age_h: 2.7`), and `NCAAF Injury Pull` (`age_h: 5.3`) as `missed`, and `data/artifact_validation.json` warns `splash_board` is `49.17h` old. `_selfreview.md` is absent at root on `main`, while dated files exist on branch `research/grok-feed` under `signal-desk/research/feed/availability_nfl/YYYY-MM-DD/_selfreview.md`.
+
+### Next Actions (Owner-Approved Shadow Mode)
+- Running Fix 5 shadow backfill dry-run on the 43 Nov 12-30 NFL games (no Airtable writes).
+- Implementing Fix 1 and refined Fixes 2-4 on a new feature branch (`shadow/cycle1-p0-fixes`) with a draft PR for CI `pytest`.
