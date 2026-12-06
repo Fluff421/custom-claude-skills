@@ -174,7 +174,7 @@ _QB_PART = re.compile(r"^(HOME|AWAY) QB (OUT|QUESTIONABLE) (.+?)(?: -> .+?)? \["
 _PRICED = re.compile(r"(HOME|AWAY) QB [^|]*?\[priced: ([^\]]+)\]")
 
 
-def annotate_priced(note: str, passers: dict, norm) -> str:
+def annotate_priced(note: str, passers: dict, norm, line_move: float | None = None) -> str:
     """Tag OUT/QUESTIONABLE sides whose listed starter did not lead the team in passing last game.
 
     `passers` is {"home": ("Name", "YYYY-MM-DD")} for the team's last completed game. If someone else led
@@ -187,6 +187,8 @@ def annotate_priced(note: str, passers: dict, norm) -> str:
             pas = passers.get(m.group(1).lower())
             if pas and pas[0] and norm(pas[0]) != norm(m.group(3)):
                 part = f"{part} [priced: {pas[0]} led passing {pas[1]}]"
+            elif line_move is not None and abs(line_move) >= 2.0:
+                part = f"{part} [priced: line moved >=2.0 pts]"
         parts.append(part)
     return " | ".join(p for p in parts if p)
 
