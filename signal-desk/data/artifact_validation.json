@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:26:35.035052+00:00",
+  "checked_at": "2026-12-06T20:37:32.802533+00:00",
   "central_date": "2026-12-06",
   "ready": false,
   "policy": {
@@ -10,49 +10,49 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 14.795,
+      "age_hours": 14.977,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 14.802,
+      "age_hours": 14.985,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 69.96,
+      "age_hours": 70.142,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 14.789,
+      "age_hours": 14.972,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 69.989,
+      "age_hours": 70.172,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 14.803,
+      "age_hours": 14.985,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 14.826,
+      "age_hours": 15.009,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 16.893,
-      "age_hours": 16.893
+      "last_good_age_hours": 17.075,
+      "age_hours": 17.075
     },
     "espn-sync.yml": {
-      "age_hours": 14.924,
+      "age_hours": 15.107,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 16.888,
+      "age_hours": 17.071,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 24.029,
+      "age_hours": 24.212,
       "max_age_hours": 26
     }
   },
@@ -60,17 +60,17 @@
     "intelligence/data/2026-12-06.json: [Errno 2] No such file or directory: '/home/runner/work/custom-claude-skills/custom-claude-skills/signal-desk/intelligence/data/2026-12-06.json'",
     "narrative: latest.json must equal today's dated JSON (Central date)",
     "narrative: Markdown heading is not for today (Central date)",
-    "narrative: age 14.79h outside [0, 4)h (5m clock tolerance)",
-    "pricecheck: age 14.79h outside [0, 4)h (5m clock tolerance)",
-    "ops_export: age 14.80h outside [0, 4)h (5m clock tolerance)",
-    "close_grade: age 14.83h outside [0, 2)h (5m clock tolerance)",
-    "espn-sync.yml: age 14.92h outside [0, 4)h (5m clock tolerance)",
+    "narrative: age 14.98h outside [0, 4)h (5m clock tolerance)",
+    "pricecheck: age 14.97h outside [0, 4)h (5m clock tolerance)",
+    "ops_export: age 14.99h outside [0, 4)h (5m clock tolerance)",
+    "close_grade: age 15.01h outside [0, 2)h (5m clock tolerance)",
+    "espn-sync.yml: age 15.11h outside [0, 4)h (5m clock tolerance)",
     "espn-sync.yml: latest producer run is not healthy, successful and LIVE",
-    "picks.yml: age 16.89h outside [0, 4)h (5m clock tolerance)"
+    "picks.yml: age 17.07h outside [0, 4)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 69.96h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 69.99h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 70.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 70.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
