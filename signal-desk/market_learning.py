@@ -74,7 +74,7 @@ def _bins(rows: list[dict]) -> list[dict]:
 
 def has_qb_adj(detail: dict | None) -> bool:
   d = detail or {}
-    return bool(d.get("qb_out_new")) or bool(d.get("qb_unverified"))
+   return bool(d.get("qb_out_new")) or bool(d.get("qb_unverified"))
 
 def scorecard(rows: list[dict]) -> dict:
     dec = [r for r in rows if r["result"] in ("Win", "Loss")]
