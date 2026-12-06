@@ -210,7 +210,7 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
     ctier = cl.clv_tier(pred)
     if CLV_TIER_MODE == "live" and (cmodel or {}).get("ok") and ((CLV_PARAMS.get(league) or {}).get("forward") or {}).get("ready"):
         tier, tracking = ctier, ctier == "No Play"
-    factor_note += f" | pCLV {pred:+.2f} (CLV tier {ctier}, {'live' if CLV_TIER_MODE == 'live' else 'shadow'}")
+    factor_note += f" | pCLV {pred:+.2f} (CLV tier {ctier}, {'live' if CLV_TIER_MODE == 'live' else 'shadow'})"
     inj_parsed_flag = bool(((x or {}).get("detail") or {}).get("inj_parsed")) or bool((f.get("Injury Notes") or "").strip())
     if league == "NCAAF" and not inj_parsed_flag and abs(raw_edge) >= 4.0 and tier in ("Strong Play", "Max Play"):
         factor_note += f" | shadow_cap: NCAAF unverified injuries + |raw_edge|={abs(raw_edge):.1f} >= 4.0 (would cap {tier} -> Lean)"
