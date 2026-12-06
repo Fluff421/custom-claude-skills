@@ -46,13 +46,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Atlanta Falcons | moneyline | Detroit Lions ML -312 | 79% | +2.8% | No Play | 0 |
 | Buffalo Bills @ New England Patriots | spread | Buffalo Bills -8.5 (spread) | 51% | -1.5 pts | No Play | 0 |
 | Buffalo Bills @ New England Patriots | total | Over 44.5 | 53% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -484 | 84% | +1.5% | No Play | 0 |
+| Buffalo Bills @ New England Patriots | moneyline | Buffalo Bills ML -458 | 84% | +2.2% | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +2.2 pts | No Play | 0 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | moneyline | Arizona Cardinals ML +171 | 38% | +1.1% | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | spread | Green Bay Packers -5.5 (spread) | 52% | -2.5 pts | No Play | 0 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -268 | 75% | +2.0% | No Play | 0 |
+| Green Bay Packers @ New Orleans Saints | moneyline | Green Bay Packers ML -269 | 75% | +1.9% | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 53% | +4.6 pts | Lean | 0.5 |
 | Houston Texans @ Pittsburgh Steelers | total | Under 36.5 | 55% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +111 | 49% | +1.6% | No Play | 0 |
