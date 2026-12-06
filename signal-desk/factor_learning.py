@@ -151,7 +151,7 @@ def factor_scales(rows: list[dict]) -> dict:
     lam = var / SCALE_PRIOR_SD ** 2
     for i, nm in enumerate(names):
        prior_m = INJ_SCALE_PRIOR_MEAN if nm == "inj" else SITU_SCALE_PRIOR_MEAN   
-                  a[i][i] += lam
+              a[i][i] += lam
              b[i] += lam * prior_m 
     s = _solve(a, b)
     sd = [math.sqrt(var * v) for v in _inverse_diag(a)]
