@@ -72,6 +72,9 @@ def _bins(rows: list[dict]) -> list[dict]:
                         "actual": round(sum(r["result"] == "Win" for r in b) / len(b), 3)})
     return out
 
+def has_qb_adj(detail: dict | None) -> bool:
+  d = detail or {}
+  return bool(d.get("qb_out_new")) or bool(d.get("qb_unverified"))
 
 def scorecard(rows: list[dict]) -> dict:
     dec = [r for r in rows if r["result"] in ("Win", "Loss")]
@@ -87,8 +90,12 @@ def scorecard(rows: list[dict]) -> dict:
                         "units": round(sum(r["units"] or 0 for r in tr), 2), "enough": len(tr) >= MIN_TIER}
     factors = {}
     for name, word in FACTOR_WORDS.items():
-        with_ = [r for r in dec if word in r["factors"]]
-        without = [r for r in dec if word not in r["factors"]]
+          if name == "qb":
+              with_ = [r for r in dec if (has_qb_adj(r.get("detail")) if r.get("detail") is not None else word in r["factors"])]
+              without = [r for r in dec if not (has_qb_adj(r.get("detail")) if r.get("detail") is not None else word in r["factors"])]
+            else:
+                with_ = [r for r in dec if word in r["factors"]]
+                without = [r for r in dec if word not in r["factors"]]
         if with_:
             factors[name] = {"n_with": len(with_), "win_rate_with": round(sum(r["result"] == "Win" for r in with_) / len(with_), 3),
                              "win_rate_without": round(sum(r["result"] == "Win" for r in without) / len(without), 3) if without else None,
