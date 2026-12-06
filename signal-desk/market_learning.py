@@ -93,7 +93,7 @@ def scorecard(rows: list[dict]) -> dict:
           if name == "qb":
               with_ = [r for r in dec if (has_qb_adj(r.get("detail")) if r.get("detail") is not None else word in r["factors"])]
               without = [r for r in dec if not (has_qb_adj(r.get("detail")) if r.get("detail") is not None else word in r["factors"])]
-            else:
+        else:
                 with_ = [r for r in dec if word in r["factors"]]
                 without = [r for r in dec if word not in r["factors"]]
         if with_:
