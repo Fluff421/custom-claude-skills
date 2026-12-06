@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-06T04:38:55.987826+00:00",
+  "checked_at": "2026-12-06T05:38:54.601623+00:00",
   "central_date": "2026-12-05",
-  "ready": true,
+  "ready": false,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -14,52 +14,54 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.011,
+      "age_hours": 0.008,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 54.166,
+      "age_hours": 55.165,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 54.201,
+      "age_hours": 55.2,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.011,
+      "age_hours": 0.008,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.032,
+      "age_hours": 0.031,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 1.098,
-      "age_hours": 1.098
+      "last_good_age_hours": 2.098,
+      "age_hours": 2.098
     },
     "espn-sync.yml": {
-      "age_hours": 1.198,
+      "age_hours": 0.13,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.094,
+      "age_hours": 2.093,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 8.235,
+      "age_hours": 9.235,
       "max_age_hours": 26
     }
   },
-  "errors": [],
+  "errors": [
+    "espn-sync.yml: latest producer run is not healthy, successful and LIVE"
+  ],
   "warnings": [
-    "splash_board: 54.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 54.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 55.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 55.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
