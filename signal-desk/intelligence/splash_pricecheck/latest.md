@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-06 00:38Z
+# Pick-time check at the newest Splash lines, 2026-12-06 01:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 50 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 51 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 19 games are unpriced; stored owner lines are not model recommendations.
 
@@ -28,7 +28,7 @@ Warning: the newest Splash snapshot is 50 hours old. Paste a fresh File 1 dump b
 | Texans (HOU) @ Steelers (PIT) | 2026-12-06 | repo-game:761e6ca03b16939c13dcf8ff | Repository schedule reference only; verified model inputs are unavailable. |
 | Cowboys (DAL) @ Seahawks (SEA) | 2026-12-07 | repo-game:9f862c6242d4696917be8b17 | Repository schedule reference only; verified model inputs are unavailable. |
 
-8 Lean-or-better plays at the current Splash lines (35 games checked).
+8 Lean-or-better plays at the current Splash lines (34 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
