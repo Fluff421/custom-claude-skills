@@ -7,7 +7,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | North Texas @ UTSA | spread | North Texas +4.5 (spread) | 51% | -5.2 pts | No Play | 0 |
-| North Texas @ UTSA | total | Over 58.5 | 51% | +0.9 pts | No Play | 0 |
+| North Texas @ UTSA | total | Over 57.5 | 52% | +1.2 pts | No Play | 0 |
 | North Texas @ UTSA | moneyline | North Texas ML +160 | 40% | +1.8% | No Play | 0 |
 | Indiana @ UCLA | spread | UCLA +14 (spread) | 50% | +0.9 pts | No Play | 0 |
 | Indiana @ UCLA | total | Over 40.5 | 52% | +1.4 pts | No Play | 0 |
@@ -41,7 +41,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1520 | 100% | +6.1% | Strong Play | 1 |
 | San Francisco 49ers @ New York Giants | spread | New York Giants +7.5 (spread) | 53% | +3.4 pts | No Play | 0 |
 | San Francisco 49ers @ New York Giants | total | Over 46.5 | 50% | +0.1 pts | No Play | 0 |
-| San Francisco 49ers @ New York Giants | moneyline | New York Giants ML +297 | 24% | -1.5% | No Play | 0 |
+| San Francisco 49ers @ New York Giants | moneyline | New York Giants ML +291 | 24% | -1.9% | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | spread | Tennessee Titans +3.5 (spread) | 51% | +1.6 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | total | Under 42.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Tennessee Titans | moneyline | Tennessee Titans ML +166 | 37% | -0.3% | No Play | 0 |
