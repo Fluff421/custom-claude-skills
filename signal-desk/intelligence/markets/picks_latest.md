@@ -26,7 +26,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6 (spread) | 53% | +4.5 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -297 | 79% | +3.8% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -298 | 79% | +3.7% | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +6 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 38.5 | 53% | +0.6 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -271 | 73% | +0.0% | No Play | 0 |
@@ -71,7 +71,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Denver Broncos ML -1520 + Under 53.5: model 61.1%, needs +107 to break even (reference payout +107), edge +12.8%, Max Play
 - Denver Broncos ML -1520 + Cincinnati Bengals ML -329 + Under 53.5: model 49.2%, needs +170 to break even (reference payout +170), edge +12.2%, Max Play
-- Tampa Bay Buccaneers ML -297 + Denver Broncos ML -1520 + Under 53.5: model 48.0%, needs +177 to break even (reference payout +177), edge +11.9%, Max Play
+- Tampa Bay Buccaneers ML -298 + Denver Broncos ML -1520 + Under 53.5: model 48.0%, needs +177 to break even (reference payout +177), edge +11.8%, Max Play
 - Denver Broncos ML -1520 + Under 53.5 + Under 43.5: model 35.7%, needs +295 to break even (reference payout +295), edge +10.4%, Max Play
 - Denver Broncos ML -1520 + Under 53.5 + Over 37.5: model 36.0%, needs +286 to break even (reference payout +286), edge +10.1%, Max Play
 

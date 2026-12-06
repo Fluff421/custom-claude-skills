@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T23:39:14.649807+00:00",
- "snapshot_age_hours": 49.2,
+ "generated_at": "2026-12-06T00:38:27.552018+00:00",
+ "snapshot_age_hours": 50.2,
  "games": [
   {
    "game": "Alabama A&M (AAMU) @ Prairie View A&M (PV)",
@@ -628,35 +628,35 @@
     "pick": "Pittsburgh Steelers +3",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5429,
-    "edge": 1.63,
+    "prob": 0.5437,
+    "edge": 1.65,
     "proj": 1.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +9 (teased)",
-     "prob": 0.7393
+     "prob": 0.74
     }
    },
    "total": {
     "pick": "Under 40.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.6007,
-    "edge": 2.21,
-    "proj": 38.29,
+    "prob": 0.5999,
+    "edge": 2.2,
+    "proj": 38.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 46.5 (teased)",
-     "prob": 0.7943
+     "prob": 0.7938
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML +124",
     "tier": "No Play",
-    "prob": 0.4952,
-    "edge": 0.0488,
+    "prob": 0.4962,
+    "edge": 0.0497,
     "model_ml_side": "home"
    }
   },
@@ -810,35 +810,35 @@
     "pick": "Denver Broncos -15.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5122,
-    "edge": 0.38,
+    "prob": 0.5114,
+    "edge": 0.35,
     "proj": 16.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos -9.5 (teased)",
-     "prob": 0.6661
+     "prob": 0.6653
     }
    },
    "total": {
     "pick": "Under 36.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5236,
-    "edge": 0.52,
-    "proj": 35.98,
+    "prob": 0.5241,
+    "edge": 0.53,
+    "proj": 35.97,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 42.5 (teased)",
-     "prob": 0.7427
+     "prob": 0.743
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +900",
     "tier": "No Play",
-    "prob": 0.0918,
-    "edge": -0.0082,
+    "prob": 0.0922,
+    "edge": -0.0078,
     "model_ml_side": "home"
    }
   },
@@ -969,8 +969,8 @@
    "moneyline": {
     "pick": "New York Giants ML +225",
     "tier": "No Play",
-    "prob": 0.3119,
-    "edge": 0.0042,
+    "prob": 0.3021,
+    "edge": -0.0056,
     "model_ml_side": "away"
    }
   },
@@ -1007,36 +1007,36 @@
    "spread": {
     "pick": "Tennessee Titans +5.5",
     "side": "home",
-    "tier": "Lean",
-    "prob": 0.528,
-    "edge": 1.06,
+    "tier": "No Play",
+    "prob": 0.5314,
+    "edge": 0.98,
     "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +11.5 (teased)",
-     "prob": 0.7408
+     "prob": 0.7387
     }
    },
    "total": {
     "pick": "Under 47.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5819,
-    "edge": 1.79,
-    "proj": 45.71,
+    "prob": 0.5794,
+    "edge": 1.74,
+    "proj": 45.76,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.7821
+     "prob": 0.7805
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +240",
     "tier": "No Play",
-    "prob": 0.4073,
-    "edge": 0.1132,
+    "prob": 0.4045,
+    "edge": 0.1104,
     "model_ml_side": "away"
    }
   },
@@ -1074,35 +1074,35 @@
     "pick": "Dallas Cowboys +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5209,
-    "edge": -0.65,
+    "prob": 0.5183,
+    "edge": -0.57,
     "proj": 3.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Dallas Cowboys +12.5 (teased)",
-     "prob": 0.7293
+     "prob": 0.7271
     }
    },
    "total": {
     "pick": "Under 51.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5487,
-    "edge": 1.06,
-    "proj": 50.44,
+    "prob": 0.5615,
+    "edge": 1.34,
+    "proj": 50.16,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
-     "prob": 0.76
+     "prob": 0.7687
     }
    },
    "moneyline": {
     "pick": "Dallas Cowboys ML +265",
     "tier": "No Play",
-    "prob": 0.3119,
-    "edge": 0.038,
+    "prob": 0.3094,
+    "edge": 0.0354,
     "model_ml_side": "home"
    }
   }
