@@ -140,15 +140,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -298 | 79% | Lean | 0.5 |
-| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1860 | 100% | Lean | 0.5 |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -290 | 79% | Lean | 0.5 |
+| Miami Dolphins @ Denver Broncos | moneyline | Denver Broncos ML -1940 | 100% | Lean | 0.5 |
 | Navy @ Army | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Detroit Lions @ Atlanta Falcons | total | Under 53.5 | 61% | Lean | 0.5 |
 | Philadelphia Eagles @ Arizona Cardinals | total | Over 37.5 | 59% | Lean | 0.5 |
 | Green Bay Packers @ New Orleans Saints | total | Under 43.5 | 58% | Lean | 0.5 |
-- NFL parlay: Denver Broncos ML -1860 + Under 53.5 | model 61.1%, needs +105 to break even, edge +12.2%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -298 + Denver Broncos ML -1860 + Under 53.5 | model 48.0%, needs +174 to break even, edge +11.4%, Max Play
-- NFL parlay: Denver Broncos ML -1860 + Under 53.5 + Under 43.5 | model 35.7%, needs +291 to break even, edge +10.1%, Max Play
+- NFL parlay: Denver Broncos ML -1940 + Under 53.5 | model 61.1%, needs +104 to break even, edge +12.1%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -290 + Denver Broncos ML -1940 + Under 53.5 | model 48.0%, needs +175 to break even, edge +11.6%, Max Play
+- NFL parlay: Denver Broncos ML -1940 + Under 53.5 + Under 43.5 | model 35.7%, needs +299 to break even, edge +10.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 43.5 -> 49.5 | model 49.4%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Over 37.5 -> 31.5 + Under 51.5 -> 57.5 | model 48.5%, needs +160 to break even, edge +10.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 51.5 -> 57.5 | model 48.2%, needs +160 to break even, edge +9.8%, Max Play
