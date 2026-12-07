@@ -174,7 +174,7 @@ class RepositorySchedule:
                  "home_away_certain": True}
             ledger = self._try(g, self.ledger)
             old_binding = r.get("ledger_record_id")
-             if ledger and old_binding not in (None, ledger["_id"]):
+           if ledger and old_binding not in (None, ledger["_id"]):
                  legacy_airtable_rebind = (
                      str(old_binding).startswith("rec")
                      and not str(ledger["_id"]).startswith("rec")
