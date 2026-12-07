@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T10:37:29.612836+00:00",
+  "checked_at": "2026-12-07T11:37:32.307608+00:00",
   "central_date": "2026-12-07",
   "ready": false,
   "policy": {
@@ -10,49 +10,49 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 28.977,
+      "age_hours": 29.977,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 28.984,
+      "age_hours": 29.985,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 84.142,
+      "age_hours": 85.142,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 28.971,
+      "age_hours": 29.972,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 84.171,
+      "age_hours": 85.172,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 28.984,
+      "age_hours": 29.985,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 29.008,
+      "age_hours": 30.008,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
-      "last_good_age_hours": 31.074,
-      "age_hours": 31.074
+      "last_good_age_hours": 32.075,
+      "age_hours": 32.075
     },
     "espn-sync.yml": {
-      "age_hours": 29.106,
+      "age_hours": 30.107,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 31.07,
+      "age_hours": 32.07,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 38.211,
+      "age_hours": 39.212,
       "max_age_hours": 26
     }
   },
@@ -60,20 +60,20 @@
     "intelligence/data/2026-12-07.json: [Errno 2] No such file or directory: '/home/runner/work/custom-claude-skills/custom-claude-skills/signal-desk/intelligence/data/2026-12-07.json'",
     "narrative: latest.json must equal today's dated JSON (Central date)",
     "narrative: Markdown heading is not for today (Central date)",
-    "narrative: age 28.98h outside [0, 4)h (5m clock tolerance)",
-    "snapshot: age 28.98h outside [0, 26)h (5m clock tolerance)",
-    "pricecheck: age 28.97h outside [0, 4)h (5m clock tolerance)",
-    "ops_export: age 28.98h outside [0, 4)h (5m clock tolerance)",
-    "close_grade: age 29.01h outside [0, 2)h (5m clock tolerance)",
-    "espn-sync.yml: age 29.11h outside [0, 4)h (5m clock tolerance)",
+    "narrative: age 29.98h outside [0, 4)h (5m clock tolerance)",
+    "snapshot: age 29.98h outside [0, 26)h (5m clock tolerance)",
+    "pricecheck: age 29.97h outside [0, 4)h (5m clock tolerance)",
+    "ops_export: age 29.99h outside [0, 4)h (5m clock tolerance)",
+    "close_grade: age 30.01h outside [0, 2)h (5m clock tolerance)",
+    "espn-sync.yml: age 30.11h outside [0, 4)h (5m clock tolerance)",
     "espn-sync.yml: latest producer run is not healthy, successful and LIVE",
-    "picks.yml: age 31.07h outside [0, 4)h (5m clock tolerance)",
-    "context-calibrate.yml: age 38.21h outside [0, 26)h (5m clock tolerance)"
+    "picks.yml: age 32.07h outside [0, 4)h (5m clock tolerance)",
+    "context-calibrate.yml: age 39.21h outside [0, 26)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 84.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 84.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "injury-pull.yml: latest run is 31.07h old (limit 26h); last good pull 31.07h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
+    "splash_board: 85.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 85.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "injury-pull.yml: latest run is 32.08h old (limit 26h); last good pull 32.08h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
     "injury_data"
