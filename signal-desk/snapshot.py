@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Signal Desk snapshot: regenerates LEDGER.md and data/snapshot.json from Airtable.
-
-Airtable is the source of truth. Reads graded Game rows from the Signal Desk Ledger and
-writes a plain-text record (ATS / ML / totals, by tier) so the repo files never disagree
-with the live system. Read-only against Airtable. Never edits MODEL.md.
-"""
+"""Signal Desk snapshot: regenerates LEDGER.md and data/snapshot.json from storage (Airtable or Supabase)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -15,6 +10,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import espn_sync as es
+import storage
 
 LEDGER = "tbl3tFHFhvyNMpksE"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,6 +26,14 @@ def blank() -> dict:
 
 
 def fetch_graded(base: str, token: str) -> list[dict]:
+    if storage.backend() == "supabase":
+        return storage.list_records(
+            LEDGER,
+            filter_fn=lambda r: (
+                r["fields"].get("Record Type") == "Game"
+                and r["fields"].get("Grade") in ("Win", "Loss", "Push")
+            ),
+        )
     formula = "AND({Record Type}='Game',OR({Grade}='Win',{Grade}='Loss',{Grade}='Push'))"
     out, offset = [], None
     while True:
@@ -89,7 +93,7 @@ def render_md(today: str, summary: dict, total: int) -> str:
     else:
         head = f"{total} graded picks as of {today}."
     lines = ["# Signal Desk Ledger", "",
-             f"Auto-generated from the Airtable Signal Desk Ledger by signal-desk/snapshot.py ({today}). Do not edit by hand.",
+             f"Auto-generated from the Signal Desk Ledger by signal-desk/snapshot.py ({today}). Do not edit by hand.",
              "", head, "",
              f"ATS: {record(led['ats'])} (n={size(led['ats'])})",
              f"ML: {record(led['ml'])} (n={size(led['ml'])})",
@@ -113,12 +117,12 @@ def render_md(today: str, summary: dict, total: int) -> str:
 def main() -> None:
     token = os.environ.get("AIRTABLE_TOKEN", "").strip()
     base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
-    if not (token and base):
+    if storage.backend() != "supabase" and not (token and base):
         raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
     try:
         rows = fetch_graded(base, token)
     except RuntimeError as exc:
-        raise SystemExit(f"ERROR reading ledger {LEDGER} in {base}: {exc}")
+        raise SystemExit(f"ERROR reading ledger {LEDGER} in {base or storage.backend()}: {exc}")
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     summary = summarize(rows)
     total = sum(size(c) for c in summary["ledger"].values())
@@ -135,7 +139,7 @@ def main() -> None:
                           "avg_clv": round(sum(v["clv"]) / len(v["clv"]), 2) if v["clv"] else None}
                       for k, v in summary["tiers"].items()},
             "graded_picks": total,
-            "notes": "Generated from Airtable by signal-desk/snapshot.py. Ensemble weight 0."}
+            "notes": f"Generated from {storage.backend()} by signal-desk/snapshot.py. Ensemble weight 0."}
     md = render_md(today, summary, total)
     os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
     with open(OUT_MD, "w", encoding="utf-8") as fh:

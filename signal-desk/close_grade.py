@@ -1,18 +1,5 @@
 """Phase 2 for the Signal Desk: closing-line capture, auto-grading, CLV, pool-leg
 grading and Calibration Log tallies.
-
-Runs hourly. For each ledger Game row:
-  1. Closing capture - within ~3h of kickoff (or once live), the current/last ESPN
-     line is written to Closing Spread (Home) / Over/Under Line if blank.
-  2. Grading - once ESPN reports the game final and scores are still blank, write
-     scores, margin, Spread/O-U results, pick grade (Win/Loss/Push) and pick CLV.
-  3. Pool legs - grade Pending legs from finals, backfill Final Score / Closing
-     Line / CLV where possible, then settle the parent Pool Bets ticket.
-  4. Calibration Log - upsert per sport/week/tier tallies (never overwrites
-     existing Est. Win Prob, Notes or Dates).
-
-Never touches Splash fields or already-graded rows. Dry run by default
-(CLOSE_GRADE_LIVE=1 to write).
 """
 from __future__ import annotations
 
@@ -24,14 +11,14 @@ import sys
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import espn_sync as es  # shared helpers: http_get, scrape, parse_json, norm, ...
+import espn_sync as es
+import storage
 
 LEDGER = "tbl3tFHFhvyNMpksE"
 LEGS = "tbl8xIdmwCpmLWwWV"
 BETS = "tblGzA7EbNsgVHflY"
 CALIB = "tblN7NyoPdOve792d"
 POOL_NAME = "Gus' Staredown Showdown '26"
-# season anchors: NCAAF week-1 Saturday and NFL week-1 Tuesday (2026 season)
 NCAAF_W1_SAT = dt.date(2026, 9, 5)
 NFL_W1_TUE = dt.date(2026, 9, 8)
 CLOSE_WINDOW = dt.timedelta(hours=3)
@@ -45,6 +32,20 @@ def week_of(date_str: str, league: str) -> int:
 
 
 def at_list_all(table: str, token: str, formula: str = "TRUE()") -> list[dict]:
+    if storage.backend() == "supabase":
+        if table in (LEGS, BETS):
+            return []
+        cutoff = (dt.date.today() - dt.timedelta(days=4)).isoformat()
+        def _match(r: dict) -> bool:
+            f = r["fields"]
+            if "DATEADD(TODAY(),-4" in formula:
+                return f.get("Record Type") == "Game" and str(f.get("Date") or "")[:10] > cutoff
+            if "{Sharp-Sheet Tier}" in formula:
+                return f.get("Record Type") == "Game" and bool(f.get("Sharp-Sheet Tier"))
+            if "{Record Type}='Game'" in formula:
+                return f.get("Record Type") == "Game"
+            return True
+        return storage.list_records(table, filter_fn=_match)
     out, offset = [], None
     while True:
         url = f"https://api.airtable.com/v0/{es.AIRTABLE_BASE}/{table}?pageSize=100&filterByFormula=" + \
@@ -60,6 +61,14 @@ def at_list_all(table: str, token: str, formula: str = "TRUE()") -> list[dict]:
 
 def at_write(token: str, patches: list[dict] | None = None, creates: list[dict] | None = None,
              table: str = LEDGER) -> None:
+    if storage.backend() == "supabase":
+        if table in (LEGS, BETS):
+            return
+        if patches:
+            storage.patch_records(table, patches)
+        if creates:
+            storage.create_records(table, creates)
+        return
     if patches:
         for i in range(0, len(patches), 10):
             es.http_get(f"https://api.airtable.com/v0/{es.AIRTABLE_BASE}/{table}", es.at_headers(token), "PATCH",
@@ -70,14 +79,12 @@ def at_write(token: str, patches: list[dict] | None = None, creates: list[dict] 
                         {"records": creates[i:i + 10], "typecast": True})
 
 
-# ---------- pick parsing ----------
 PICK_RE = re.compile(r"^(.+?)\s+([+-]?\d+(?:\.\d+)?)\s*\((spread|total)\)$")
 LEG_TOTAL_RE = re.compile(r"^(over|under)\s+(\d+(?:\.\d+)?)$", re.I)
 LEG_SPREAD_RE = re.compile(r"^(.+?)\s+([+-]\d+(?:\.\d+)?)$")
 
 
 def parse_pick(rec_side: str):
-    """'Clemson -2.5 (spread)' -> ('spread', 'Clemson', -2.5); 'Under 60.5 (total)' -> ('total','under',60.5)."""
     m = PICK_RE.match((rec_side or "").strip())
     if not m:
         return None
@@ -97,7 +104,6 @@ def side_is_home(team: str, home: str, away: str) -> bool | None:
 
 
 def grade_spread_pick(margin: float, line: float, is_home: bool) -> str:
-    """line is the pick-side line (negative = team favored). Push on exact."""
     adj = margin + line if is_home else -margin + line
     return "Won" if adj > 0 else ("Lost" if adj < 0 else "Push")
 
@@ -127,7 +133,6 @@ def append_note(existing: str | None, line: str) -> str:
 
 
 def merge_patches(patches: list[dict]) -> list[dict]:
-    """One PATCH entry per record id, preserving first-seen order; later fields win."""
     merged: dict[str, dict] = {}
     for p in patches:
         merged.setdefault(p["id"], {"id": p["id"], "fields": {}})["fields"].update(p["fields"])
@@ -144,9 +149,6 @@ def _central_date(iso: str | None) -> str | None:
 
 
 def resolve_event(row: dict, by_event: dict, events: list[dict]):
-    """Return (event, recovered). A row with a known ESPN Event ID uses only that event.
-    A row without one is matched by home/away team names on the same Central date, and only
-    when exactly one scoreboard event matches; anything else stays unresolved (an error)."""
     f = row["fields"]
     eid = str(f.get("ESPN Event ID") or "")
     if eid:
@@ -165,7 +167,6 @@ def resolve_event(row: dict, by_event: dict, events: list[dict]):
     return (found[0], True) if len(found) == 1 else (None, False)
 
 
-# ---------- main ----------
 def main() -> None:
     import producer_health as ph
     token = os.environ.get("AIRTABLE_TOKEN", "").strip()
@@ -173,7 +174,7 @@ def main() -> None:
     es.AIRTABLE_BASE = base
     key = os.environ.get("WEBSCRAPING_AI_API_KEY", "").strip()
     live = os.environ.get("CLOSE_GRADE_LIVE", "0").strip() == "1"
-    if not (token and base and key):
+    if storage.backend() != "supabase" and not (token and base and key):
         raise SystemExit("ERROR: AIRTABLE_TOKEN, AIRTABLE_BASE_ID and WEBSCRAPING_AI_API_KEY must be set.")
 
     now = dt.datetime.now(dt.timezone.utc)
@@ -182,7 +183,7 @@ def main() -> None:
     report: list[str] = []
     feed_errors: list[str] = []
     ledger_patches: list[dict] = []
-    graded_margins: dict[str, dict] = {}  # "awaynorm@homenorm" -> grading info for pool legs
+    graded_margins: dict[str, dict] = {}
 
     by_league: dict[str, list[dict]] = {}
     for r in rows:
@@ -208,7 +209,6 @@ def main() -> None:
                 feed_errors.append(f"{league}: missing event for {r['id']}")
                 continue
             if recovered:
-                # The row was seeded without an ESPN Event ID; record the unique team/date match.
                 ledger_patches.append({"id": r["id"], "fields": {"ESPN Event ID": str(ev["id"])}})
                 report.append(f"{f.get('Game')}: ESPN Event ID {ev['id']} recovered by unique team/date match")
             c = es.competitors(ev)
@@ -223,7 +223,6 @@ def main() -> None:
                 kickoff = None
             home_name, away_name = f.get("Home Team", ""), f.get("Away Team", "")
 
-            # --- closing capture (only into blank fields) ---
             if f.get("Closing Spread (Home)") is None and state in ("pre", "in"):
                 if kickoff and (state == "in" or kickoff - now <= CLOSE_WINDOW):
                     spread, total, note = es.home_spread(c["comp"], c["home"].get("abbreviation", ""),
@@ -246,7 +245,6 @@ def main() -> None:
                         report.append(f"{f.get('Game')}: closing line captured (home spread {spread:+g}"
                                       + (f", total {total:g}" if total else "") + ")")
 
-            # --- grading (only when scores blank and game final) ---
             if state == "post" and completed and f.get("Home Score") is None:
                 scores = {}
                 for side in c["comp"].get("competitors", []):
@@ -275,7 +273,6 @@ def main() -> None:
                     new["O/U Result"] = ou_result(hs + aw, float(close_total))
                 else:
                     new["O/U Result"] = "No Line"
-                # pick grade + CLV
                 pick = parse_pick(f.get("Recommended Side") or "")
                 if pick and f.get("Sharp-Sheet Tier"):
                     kind, team, line = pick
@@ -309,10 +306,9 @@ def main() -> None:
                     "home_name": home_name, "away_name": away_name,
                 }
 
-    # --- pool legs ---
     leg_patches, bet_patches = [], {}
-    if graded_margins or True:  # backfill works from ledger rows even for past weeks
-        legs = at_list_all(LEGS, token)
+    legs = at_list_all(LEGS, token)
+    if legs:
         ledger_all = at_list_all(LEDGER, token, "AND({Record Type}='Game')")
         idx = {}
         for r in ledger_all:
@@ -370,7 +366,6 @@ def main() -> None:
                     new["Closing Line"] = cpick
                     new["CLV Points"] = round(line - cpick, 2)
             elif market == "Moneyline" or (not mtotal and not mspread):
-                # selection is a team name; moneyline wins if that team wins outright
                 is_home = side_is_home(sel, info["home_name"], info["away_name"])
                 if is_home is None:
                     continue
@@ -381,7 +376,6 @@ def main() -> None:
             if new:
                 leg_patches.append({"id": r["id"], "fields": new})
                 report.append(f"Leg '{sel}' ({g}): " + ", ".join(new.keys()))
-            # settle parent bet
             if f.get("Bet"):
                 for bet_id in f["Bet"]:
                     bet_patches.setdefault(bet_id, []).append(result or f.get("Result"))
@@ -405,7 +399,6 @@ def main() -> None:
                 mult = (2 ** len(wins) - 1) if bet["fields"].get("Bet Type") == "Parlay" else 1
                 new["Status"], new["Net Units"] = "Won", round(units * mult, 2)
             elif wins:
-                # no losses, some pushes: pushed legs drop out (stake returned on those legs)
                 if len(wins) == 1:
                     new["Status"], new["Net Units"] = "Won", round(units, 2)
                 else:
@@ -417,7 +410,6 @@ def main() -> None:
             bet_settlements.append({"id": bet_id, "fields": new})
             report.append(f"Bet '{bet['fields'].get('Bet')}': settled {new['Status']} ({new['Net Units']:+g} u)")
 
-    # --- Calibration Log upserts ---
     calib_rows = at_list_all(CALIB, token)
     by_run = {c["fields"].get("Run"): c for c in calib_rows}
     ledger_all = at_list_all(LEDGER, token, "AND({Record Type}='Game',{Sharp-Sheet Tier})")
@@ -466,8 +458,8 @@ def main() -> None:
     mode = "LIVE" if live else "DRY RUN"
     ledger_patches = merge_patches(ledger_patches)
     if live:
-        at_write(token, ledger_patches)                    # ledger rows (closing + grading)
-        at_write(token, bet_settlements, table=BETS)       # bet settlements
+        at_write(token, ledger_patches)
+        at_write(token, bet_settlements, table=BETS)
         at_write(token, leg_patches, table=LEGS)
         at_write(token, calib_patches, calib_creates, table=CALIB)
     lines = [f"Mode: {mode}", f"Ledger patches: {len(ledger_patches)}", f"Leg patches: {len(leg_patches)}",

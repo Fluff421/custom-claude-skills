@@ -1,19 +1,4 @@
-"""Phase 3c: automated model calibration (continuous learning).
-
-Daily. Reads every graded pick row, computes per league:
-
-  - Brier score and log loss vs the pick's estimated win probability
-  - A calibration table (predicted vs actual win rate by probability bucket)
-  - Tier hit rates (Lean / Strong Play / Max Play) with shrinkage multipliers
-    (actual rate / expected rate, clamped to [0.7, 1.3]) once a tier has 20+
-    graded picks - the Calibration Log's existing 20-pick rule
-  - Sigma: learned residual SD of (actual margin - line) from history plus graded games, shrunk to the
-    approved prior (NCAAF 15, NFL 12.5), step-limited, with context multipliers (sigma_learning.py)
-
-Results are upserted into the Model Parameters table, which the pick engine
-(picks.py) reads - closing the learning loop. Never touches picks or results.
-Dry run by default (CALIBRATE_LIVE=1 to write).
-"""
+"""Phase 3c: automated model calibration (continuous learning)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -29,6 +14,7 @@ import factor_learning as fl
 import sigma_learning as sg
 import clv_learning as cl
 import line_source as lsrc
+import storage
 
 LEDGER = "tbl3tFHFhvyNMpksE"
 PARAMS = "tblTqY4CnU08ce1s9"
@@ -50,41 +36,47 @@ def main() -> None:
     base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
     es.AIRTABLE_BASE = base
     live = os.environ.get("CALIBRATE_LIVE", "0").strip() == "1"
-    # new Model Parameters fields (Factor Scorecard, Market Blend K, Factor Scale Injury/Situational) must exist first
     learn_live = live and os.environ.get("FACTORS_LEARN_LIVE", "0").strip() == "1"
-    if not (token and base):
+    if storage.backend() != "supabase" and not (token and base):
         raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
 
-    # graded pick rows across ALL weeks (no date filter)
-    import urllib.parse
-    out, offset = [], None
-    formula = "AND({Record Type}='Game',{Sharp-Sheet Tier})"
-    while True:
-        url = f"https://api.airtable.com/v0/{base}/{LEDGER}?pageSize=100&filterByFormula=" + urllib.parse.quote(formula)
-        if offset:
-            url += "&offset=" + urllib.parse.quote(offset, safe="")
-        page = json.loads(es.http_get(url, es.at_headers(token)))
-        out.extend(page.get("records", []))
-        offset = page.get("offset")
-        if not offset:
-            break
-    graded = [r for r in out if r["fields"].get("Grade") in ("Win", "Loss", "Push")]
+    if storage.backend() == "supabase":
+        out = storage.list_records(
+            LEDGER,
+            filter_fn=lambda r: (
+                r["fields"].get("Record Type") == "Game"
+                and bool(r["fields"].get("Sharp-Sheet Tier"))
+            ),
+        )
+        param_rows = storage.list_records(PARAMS)
+    else:
+        import urllib.parse
+        out, offset = [], None
+        formula = "AND({Record Type}='Game',{Sharp-Sheet Tier})"
+        while True:
+            url = f"https://api.airtable.com/v0/{base}/{LEDGER}?pageSize=100&filterByFormula=" + urllib.parse.quote(formula)
+            if offset:
+                url += "&offset=" + urllib.parse.quote(offset, safe="")
+            page = json.loads(es.http_get(url, es.at_headers(token)))
+            out.extend(page.get("records", []))
+            offset = page.get("offset")
+            if not offset:
+                break
+        param_rows = []
+        while True:
+            url = f"https://api.airtable.com/v0/{base}/{PARAMS}?pageSize=100"
+            ppage = json.loads(es.http_get(url, es.at_headers(token)))
+            param_rows.extend(ppage.get("records", []))
+            if not ppage.get("offset"):
+                break
 
+    graded = [r for r in out if r["fields"].get("Grade") in ("Win", "Loss", "Push")]
     by_league: dict[str, list[dict]] = {}
     for r in graded:
         by_league.setdefault(r["fields"].get("League", ""), []).append(r["fields"])
-
-    # current parameters (to preserve manual values and tune sigma)
-    param_rows, poffset = [], None
-    while True:
-        url = f"https://api.airtable.com/v0/{base}/{PARAMS}?pageSize=100"
-        ppage = json.loads(es.http_get(url, es.at_headers(token)))
-        param_rows.extend(ppage.get("records", []))
-        if not ppage.get("offset"):
-            break
     params_by_league = {r["fields"].get("League", ""): r for r in param_rows}
 
-    learn_src = lsrc.learn_mode()   # 'all' (default, unchanged) or 'splash'
+    learn_src = lsrc.learn_mode()
     cards_out: dict = {}
     patches, creates, report, events = [], [], [], []
     sigma_out: dict = {}
@@ -93,12 +85,10 @@ def main() -> None:
     for league, fs in sorted(by_league.items()):
         if not league:
             continue
-        # line-source report cards (read-only): ESPN-priced and Splash-priced picks scored separately
         cards = lsrc.report_cards(fs)
         cards_out[league] = {**cards, "learn_mode": learn_src, "updated": now}
         card_lines = lsrc.summary_lines(league, cards, learn_src)
-        all_fs, fs = fs, lsrc.for_learning(fs, learn_src)   # live learning sample; 'all' keeps every row
-        # metrics over rows that carry an estimated win probability
+        all_fs, fs = fs, lsrc.for_learning(fs, learn_src)
         ps, ys = [], []
         for f in fs:
             if f.get("Grade") == "Push" or f.get("Sharp-Sheet Est. Win Prob %") is None:
@@ -118,7 +108,6 @@ def main() -> None:
                                  f"{sum(y for _, y in b)/len(b):.1%}")
             fields["Calibration Table"] = "\n".join(table)
             lines.append(f"Brier {br:.4f}, log loss {ll:.4f}")
-        # tier rates and multipliers
         mult: dict[str, float] = {}
         for tier in TIERS:
             tf = [f for f in fs if f.get("Sharp-Sheet Tier") == tier and f.get("Grade") in ("Win", "Loss")]
@@ -135,21 +124,18 @@ def main() -> None:
                     lines.append(f"  multiplier -> {mult[tier]:.2f}")
         if mult:
             fields["Tier Multipliers"] = json.dumps(mult)
-        # sigma: learned residual SD (history closing lines + graded Ledger games), shrunk to the approved prior,
-        # step-limited, with context multipliers (injuries, QB, weather, big spread). See sigma_learning.py.
         cur = params_by_league.get(league, {}).get("fields", {}).get("Sigma")
-        sl = sg.learn(league, all_fs, cur, int(now[:4]))   # skips rows without a Splash line itself
+        sl = sg.learn(league, all_fs, cur, int(now[:4]))
         lines.append(f"sigma: {cur} -> {sl['sigma']} (raw residual SD {sl['raw']}, target {sl.get('target')}, "
                      f"n_eff {sl['n_eff']}, ledger games {sl.get('n_ledger', 0)}; {sl['reason']})")
         for name, seg in sl["segments"].items():
             lines.append(f"  sigma segment {name}: x{seg['mult']} (n={seg['n']}, {'applied' if seg['applied'] else 'below ' + str(sg.SEG_MIN) + ', stays 1.0'})")
         fields["Sigma"] = sl["sigma"]
         sigma_out[league] = {**sl, "updated": now}
-        # CLV: units are earned with realized closing-line value; predicted-CLV model and its forward check (shadow)
         gate = cl.unit_gate(fs)
         for tier, g in gate.items():
             lines.append(f"CLV gate {tier}: n={g['n']}, mean {g['mean']}, se {g['se']} -> {g['status']}")
-        cm = cl.fit(all_fs, league)   # training_rows needs a Splash line itself
+        cm = cl.fit(all_fs, league)
         lines.append(f"Predicted-CLV model: {cm['note']}; coef {json.dumps(cm['coef'])}; history prior {json.dumps(cm['history'])}")
         fwd = cl.forward_check({r["id"]: float(r["fields"]["Sharp-Sheet CLV Points"]) for r in graded
                                 if r["fields"].get("League") == league and r["fields"].get("Sharp-Sheet CLV Points") is not None})
@@ -161,8 +147,7 @@ def main() -> None:
                 events.append(le.event(league, "spread", f"CLV unit gate {tier}", (old_clv.get(tier) or {}).get("status", "unproven"),
                                        g["status"], f"mean CLV {g['mean']} se {g['se']}", g["n"], "calibrate.py", now[:10]))
         clv_out[league] = {"gate": gate, "model": cm, "forward": fwd, "updated": now}
-        # factor learning (shadow): market blend, factor scales, scorecard. Below the minimums nothing is applied.
-        grows = fl.game_rows(all_fs)   # game_rows needs a Splash line itself
+        grows = fl.game_rows(all_fs)
         mb, fsd, sc = fl.market_blend(grows), fl.factor_scales(grows), fl.scorecard(grows)
         card = fl.summary_text(league, mb, fsd, sc, now[:10])
         lines.extend(card.split("\n")[1:])
@@ -173,7 +158,7 @@ def main() -> None:
             if fsd.get("ok"):
                 fields["Factor Scale Injury"] = fsd["scale_inj"]
                 if "scale_situ" in fsd:
-                    fields["Factor Scale Situational"] = fsd["scale_situ"]  # look-ahead scale (legacy field name)
+                    fields["Factor Scale Situational"] = fsd["scale_situ"]
                 for k, fld in (("rest", "Factor Scale Rest"), ("travel", "Factor Scale Travel"),
                                ("revenge", "Factor Scale Revenge"), ("weather", "Factor Scale Weather")):
                     if f"scale_{k}" in fsd:
@@ -196,9 +181,6 @@ def main() -> None:
         except ValueError:
             oldm = {}
         for tier, val in mult.items():
-           # FIX(issue-10): Use tol=0.001 for 3-decimal tier multipliers so moves < 0.01 (e.g. 0.845 -> 0.853)
-            # are recorded in learning_log.csv.
-            # REVERT: if le.moved(oldm.get(tier), val):
             if le.moved(oldm.get(tier), val, tol=0.001):
                 events.append(le.event(league, "spread", f"Tier multiplier {tier}", oldm.get(tier), val,
                                        "actual win rate / predicted for this tier (needs 20+ picks)", sum(1 for f in fs if f.get("Sharp-Sheet Tier") == tier), "calibrate.py", now[:10]))
@@ -217,19 +199,25 @@ def main() -> None:
     if sigma_out:
         report.append("learning_params.json sigma -> " + json.dumps({k: {"sigma": v["sigma"], "segments": {n: x["mult"] for n, x in v["segments"].items()}} for k, v in sigma_out.items()}))
     if live:
-        le.append(events)   # change log (repo file; the workflow commits it)
+        le.append(events)
         if sigma_out:
-            sg.write_params({"sigma": sigma_out})  # repo file read by picks.py and markets.py; the workflow commits it
+            sg.write_params({"sigma": sigma_out})
         if clv_out:
             sg.write_params({"clv": clv_out})
         if cards_out:
-            sg.write_params({"report_cards": cards_out})  # read-only report cards, ESPN-line vs Splash-line      # CLV unit gate (live) and predicted-CLV model (shadow) for picks.py
-        if patches:
-            es.http_get(f"https://api.airtable.com/v0/{base}/{PARAMS}", es.at_headers(token), "PATCH",
-                        {"records": patches, "typecast": True})
-        if creates:
-            es.http_get(f"https://api.airtable.com/v0/{base}/{PARAMS}", es.at_headers(token), "POST",
-                        {"records": creates, "typecast": True})
+            sg.write_params({"report_cards": cards_out})
+        if storage.backend() == "supabase":
+            if patches:
+                storage.patch_records(PARAMS, patches)
+            if creates:
+                storage.create_records(PARAMS, creates)
+        else:
+            if patches:
+                es.http_get(f"https://api.airtable.com/v0/{base}/{PARAMS}", es.at_headers(token), "PATCH",
+                            {"records": patches, "typecast": True})
+            if creates:
+                es.http_get(f"https://api.airtable.com/v0/{base}/{PARAMS}", es.at_headers(token), "POST",
+                            {"records": creates, "typecast": True})
     print("\n".join([f"Mode: {mode}", f"Param upserts: {len(patches) + len(creates)}"] + report))
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if path:
