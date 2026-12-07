@@ -35,6 +35,9 @@ jobs:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     env:
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
       WEBSCRAPING_AI_API_KEY: ${{ secrets.WEBSCRAPING_AI_API_KEY }}
@@ -52,8 +55,13 @@ jobs:
       - name: Validate configuration
         shell: bash
         run: |
+          if [ "${STORAGE_BACKEND}" = "supabase" ]; then
+            req=(SUPABASE_URL SUPABASE_SERVICE_KEY WEBSCRAPING_AI_API_KEY)
+          else
+            req=(AIRTABLE_TOKEN AIRTABLE_BASE_ID WEBSCRAPING_AI_API_KEY)
+          fi
           missing=()
-          for key in AIRTABLE_TOKEN AIRTABLE_BASE_ID WEBSCRAPING_AI_API_KEY; do
+          for key in "${req[@]}"; do
             if [ -z "${!key}" ]; then
               missing+=("$key")
             fi
@@ -62,7 +70,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Mode: CLOSE_GRADE_LIVE=${CLOSE_GRADE_LIVE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND} Mode: CLOSE_GRADE_LIVE=${CLOSE_GRADE_LIVE}"
       - name: Capture closing lines and grade finished games
         run: python signal-desk/close_grade.py
       - name: Grade every market (spread, total, moneyline, teaser legs, teasers, parlay legs, parlays)

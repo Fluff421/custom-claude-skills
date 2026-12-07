@@ -34,6 +34,9 @@ jobs:
     env:
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       LEDGER_TABLE_ID: ${{ vars.LEDGER_TABLE_ID }}
       INJURY_SNAPSHOT_PATH: injury_snapshot.json
       # Dry run unless: manual dispatch with live=true, or a scheduled run with the repo variable INJURY_PULL_LIVE=true.
@@ -50,9 +53,15 @@ jobs:
       - name: Validate configuration
         shell: bash
         run: |
-          for key in AIRTABLE_TOKEN AIRTABLE_BASE_ID; do
+          if [ "${STORAGE_BACKEND}" = "supabase" ]; then
+            req=(SUPABASE_URL SUPABASE_SERVICE_KEY)
+          else
+            req=(AIRTABLE_TOKEN AIRTABLE_BASE_ID)
+          fi
+          for key in "${req[@]}"; do
             if [ -z "${!key}" ]; then echo "::error::Missing secret $key"; exit 1; fi
           done
+          echo "Backend: ${STORAGE_BACKEND}"
           echo "Mode: INJURY_PULL_LIVE=${INJURY_PULL_LIVE}"
       - name: Validate injury sources and write managed Injury Notes
         run: python signal-desk/injury_pull.py

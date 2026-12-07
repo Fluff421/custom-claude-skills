@@ -18,4 +18,6 @@ jobs:
           python-version: "3.11"
       - name: Run unit tests
         working-directory: signal-desk
+        env:
+          STORAGE_BACKEND: airtable
         run: python -m unittest discover -s tests -v

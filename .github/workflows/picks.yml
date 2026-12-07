@@ -50,6 +50,9 @@ jobs:
            (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch'))) }}
     runs-on: ubuntu-latest
     env:
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
       REPRICE_LIVE: ${{ ((github.event_name == 'workflow_dispatch' && inputs.reprice == true) || ((github.event_name == 'schedule' || github.event_name == 'workflow_run') && vars.REPRICE_LIVE == 'true')) && '1' || '0' }}
@@ -70,8 +73,13 @@ jobs:
       - name: Validate configuration
         shell: bash
         run: |
+          if [ "${STORAGE_BACKEND}" = "supabase" ]; then
+            req=(SUPABASE_URL SUPABASE_SERVICE_KEY)
+          else
+            req=(AIRTABLE_TOKEN AIRTABLE_BASE_ID)
+          fi
           missing=()
-          for key in AIRTABLE_TOKEN AIRTABLE_BASE_ID; do
+          for key in "${req[@]}"; do
             if [ -z "${!key}" ]; then
               missing+=("$key")
             fi
@@ -80,7 +88,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Mode: PICKS_LIVE=${PICKS_LIVE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND}, Mode: PICKS_LIVE=${PICKS_LIVE}"
       - name: Generate picks
         run: python signal-desk/picks.py
       - name: Price every market (totals, moneylines, teasers, parlays, alternate lines) and refresh lines
