@@ -16,6 +16,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import sys
 import urllib.parse
 
@@ -24,6 +25,7 @@ sys.path.insert(0, HERE)
 import close_grade as cg  # noqa: E402
 import espn_sync as es  # noqa: E402
 import factor_learning as fl  # noqa: E402
+import storage  # noqa: E402
 
 LEDGER, PARAMS = "tbl3tFHFhvyNMpksE", "tblTqY4CnU08ce1s9"
 OUT = os.path.join(HERE, "intelligence")
@@ -32,7 +34,16 @@ RECENT_DAYS = 7
 SAMPLE_TIER, SAMPLE_LEAGUE = 20, 30
 
 
-def fetch(base: str, token: str, table: str, formula: str) -> list[dict]:
+def fetch(base: str, token: str, table: str, formula: str | None = None) -> list[dict]:
+    if storage.backend() == "supabase":
+        filter_fn = None
+        if formula and formula.strip() != "TRUE()":
+            m = re.fullmatch(r"\{([^}]+)\}\s*=\s*'([^']*)'", formula.strip())
+            if not m:
+                raise ValueError(f"Unsupported formula in supabase mode: {formula!r}")
+            field_name, expected = m.group(1), m.group(2)
+            filter_fn = lambda r: (r.get("fields") or {}).get(field_name) == expected
+        return storage.list_records(table, filter_fn=filter_fn)
     out, offset = [], None
     while True:
         url = f"https://api.airtable.com/v0/{base}/{table}?pageSize=100&filterByFormula=" + urllib.parse.quote(formula)
@@ -334,10 +345,13 @@ def market_section() -> dict:
 
 
 def main() -> None:
-    token = os.environ.get("AIRTABLE_TOKEN", "").strip()
-    base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
-    if not (token and base):
-        raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
+    if storage.backend() == "supabase":
+        token, base = "", ""
+    else:
+        token = os.environ.get("AIRTABLE_TOKEN", "").strip()
+        base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
+        if not (token and base):
+            raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
     es.AIRTABLE_BASE = base
     today = central_today()
     games = [r["fields"] | {"_id": r["id"]} for r in fetch(base, token, LEDGER, "{Record Type}='Game'")]
