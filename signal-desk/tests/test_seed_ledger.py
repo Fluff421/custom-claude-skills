@@ -121,7 +121,7 @@ class MainTests(unittest.TestCase):
         evs = [event(str(i), team(str(100 + i), f"Home{i}"), team(str(200 + i), f"Away{i}")) for i in range(n_events)]
         fpi = {str(100 + i): 1.0 for i in range(n_events)} | {str(200 + i): 0.0 for i in range(n_events)}
         posted = []
-        with mock.patch.dict(os.environ, {"AIRTABLE_TOKEN": "t", "AIRTABLE_BASE_ID": "appX", **env}, clear=True), \
+        with mock.patch.dict(os.environ, {"STORAGE_BACKEND": "airtable", "AIRTABLE_TOKEN": "t", "AIRTABLE_BASE_ID": "appX", **env}, clear=True), \
                 mock.patch.object(sl, "at_rows", return_value=[]), \
                 mock.patch.object(sl.es, "load_fpi_index", side_effect=lambda lg, k: fpi if lg == "NCAAF" else {}), \
                 mock.patch.object(sl, "fetch_events", return_value=evs), \
@@ -144,7 +144,7 @@ class MainTests(unittest.TestCase):
             self.run_main({"SEED_LEDGER_LIVE": "1", "SEED_MAX_CREATE": "2"})
 
     def test_missing_secrets_fail(self):
-        with mock.patch.dict(os.environ, {}, clear=True), self.assertRaises(SystemExit):
+        with mock.patch.dict(os.environ, {"STORAGE_BACKEND": "airtable"}, clear=True), self.assertRaises(SystemExit):
             sl.main()
 
 
