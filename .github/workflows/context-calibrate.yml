@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       live:
-        description: "Write to Airtable (true) or dry run (false)"
+        description: "Write to Ledger (true) or dry run (false)"
         type: boolean
         default: false
   pull_request:
@@ -55,6 +55,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
       WEBSCRAPING_AI_API_KEY: ${{ secrets.WEBSCRAPING_AI_API_KEY }}
@@ -74,7 +77,12 @@ jobs:
         shell: bash
         run: |
           missing=()
-          for key in AIRTABLE_TOKEN AIRTABLE_BASE_ID WEBSCRAPING_AI_API_KEY; do
+          if [ "${STORAGE_BACKEND}" = "supabase" ]; then
+            req=(SUPABASE_URL SUPABASE_SERVICE_KEY WEBSCRAPING_AI_API_KEY)
+          else
+            req=(AIRTABLE_TOKEN AIRTABLE_BASE_ID WEBSCRAPING_AI_API_KEY)
+          fi
+          for key in "${req[@]}"; do
             if [ -z "${!key}" ]; then
               missing+=("$key")
             fi
@@ -83,7 +91,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Mode: CONTEXT_SYNC_LIVE=${CONTEXT_SYNC_LIVE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND:-airtable}, Mode: CONTEXT_SYNC_LIVE=${CONTEXT_SYNC_LIVE}"
       - name: Sync momentum and look-ahead context
         run: python signal-desk/context_sync.py
 
@@ -93,6 +101,9 @@ jobs:
     permissions:
       contents: write   # data-only commit of the change log and per-market settings
     env:
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       LEARN_LINE_SOURCE: ${{ vars.LEARN_LINE_SOURCE || 'all' }}
       MARKET_LEARN_LIVE: ${{ ((github.event_name == 'workflow_dispatch' && inputs.live == true) || (github.event_name == 'schedule' && vars.MARKET_LEARN_LIVE == 'true')) && '1' || '0' }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
@@ -112,7 +123,12 @@ jobs:
         shell: bash
         run: |
           missing=()
-          for key in AIRTABLE_TOKEN AIRTABLE_BASE_ID; do
+          if [ "${STORAGE_BACKEND}" = "supabase" ]; then
+            req=(SUPABASE_URL SUPABASE_SERVICE_KEY)
+          else
+            req=(AIRTABLE_TOKEN AIRTABLE_BASE_ID)
+          fi
+          for key in "${req[@]}"; do
             if [ -z "${!key}" ]; then
               missing+=("$key")
             fi
@@ -121,7 +137,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Mode: CALIBRATE_LIVE=${CALIBRATE_LIVE}, LEARN_LINE_SOURCE=${LEARN_LINE_SOURCE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND:-airtable}, Mode: CALIBRATE_LIVE=${CALIBRATE_LIVE}, LEARN_LINE_SOURCE=${LEARN_LINE_SOURCE}"
       - name: Recalibrate model parameters
         run: python signal-desk/calibrate.py
       - name: Learn per market (totals, moneylines, teaser legs); dry run unless MARKET_LEARN_LIVE

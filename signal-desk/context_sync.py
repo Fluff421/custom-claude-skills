@@ -17,6 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import espn_sync as es
 import situational as sit
+import storage
 import qb_nfl
 import weather as wxm
 
@@ -192,10 +193,12 @@ def main() -> None:
     es.AIRTABLE_BASE = base
     key = os.environ.get("WEBSCRAPING_AI_API_KEY", "").strip()
     live = os.environ.get("CONTEXT_SYNC_LIVE", "0").strip() == "1"
-    if not (token and base and key):
-        raise SystemExit("ERROR: AIRTABLE_TOKEN, AIRTABLE_BASE_ID and WEBSCRAPING_AI_API_KEY must be set.")
+    if not key:
+        raise SystemExit("ERROR: WEBSCRAPING_AI_API_KEY must be set.")
+    if storage.backend() != "supabase" and not (token and base):
+        raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set when STORAGE_BACKEND != supabase.")
 
-    rows = es.at_list(base, LEDGER, token)  # Date > yesterday, Record Type Game
+    rows = storage.list_records(LEDGER)  # Date > yesterday, Record Type Game
     now = dt.datetime.now(dt.timezone.utc)
     report, updates = [], []
     by_league: dict[str, list[dict]] = {}
@@ -330,7 +333,7 @@ def main() -> None:
 
     mode = "LIVE" if live else "DRY RUN"
     if live and updates:
-        es.at_patch(base, LEDGER, token, updates)
+        storage.patch_records(LEDGER, updates)
     lines = [f"Mode: {mode}", f"Rows updated: {len(updates)}"] + report[:60] + \
             [f"WARNING: {w}" for w in es.WARNINGS[:5]]
     print("\n".join(lines))
