@@ -6,24 +6,6 @@ Every 3 hours (after the ESPN sync). For each upcoming Game row with complete da
     model margin = Home FPI - Away FPI + HFA
     edge          = model margin - Splash implied home margin
     est win prob  = Normal CDF(|edge| / sigma)   (sigma per league, auto-tuned)
-
-Tier from |edge| thresholds (Lean / Strong Play / Max Play), suggested units per tier,
-and the Recommended Side in the ledger's existing text format. Only writes rows with
-no Sharp-Sheet Tier (manual picks are never overwritten). Parameters come from the
-Model Parameters table so the calibrator can tune them. Dry run by default
-(PICKS_LIVE=1 to write).
-
-Sample-size cap: until a league/tier has SAMPLE_MIN graded picks (default 20, the
-calibrator's own tier minimum), suggested units are capped at UNIT_CAP (default 1.0).
-The cap also lowers Suggested Units on existing pending auto picks that have no
-closing line yet; it never changes tier, side, probability or graded rows.
-
-Re-pricing: when the Splash line or FPI changes after a pick was written, the stored side/tier
-can go stale. Each run re-checks pending AUTO picks (Splash Sports (auto), Grade pending, no
-closing line, game date after today in Central time) and reports any whose side or tier changed.
-It updates them (or withdraws the pick if the edge fell below Lean) only when REPRICE_LIVE=1 and
-PICKS_LIVE=1. The change is recorded in Sharp-Sheet Data Completeness (was ...). Manual picks,
-graded rows and games dated today or earlier are never touched.
 """
 from __future__ import annotations
 
@@ -42,43 +24,42 @@ import factors as fx
 import sigma_learning as sg
 import clv_learning as cl
 import line_source as lsrc
+import storage
 
 LEDGER = "tbl3tFHFhvyNMpksE"
 AUTO_BOOK = "Splash Sports (auto)"
 SAMPLE_MIN = int(os.environ.get("UNIT_CAP_SAMPLE_MIN", "20"))
 UNIT_CAP = float(os.environ.get("UNIT_CAP", "1.0"))
 PARAMS = "tblTqY4CnU08ce1s9"
-# Injury/situational factors: "shadow" (default) records adjusted numbers but picks use the base model;
-# "live" makes picks use the adjusted edge. Never set live until MODEL.md criteria are met.
 FACTOR_MODE = os.environ.get("FACTOR_MODE", "shadow").strip().lower()
 DEFAULTS = {
-    "sigma": dict(sg.PRIOR),  # NCAAF 15.0, NFL 12.5 (owner-approved); Model Parameters Sigma overrides
+    "sigma": dict(sg.PRIOR),
     "lean": 1.0, "strong": 2.5, "max": 4.0,
     "units": {"Lean": 0.5, "Strong Play": 1.5, "Max Play": 3.0},
     "multipliers": {},
 }
 
-
-# Learned context multipliers for sigma (calibrate.py writes intelligence/learning_params.json)
 SIGMA_SEGMENTS = {lg: v.get("segments", {}) for lg, v in (sg.read_params().get("sigma") or {}).items()}
-# CLV learning (calibrate.py): unit gate per tier (live) and predicted-CLV model (shadow unless CLV_TIER_MODE=live)
 CLV_PARAMS = sg.read_params().get("clv") or {}
 CLV_TIER_MODE = os.environ.get("CLV_TIER_MODE", "shadow").strip().lower()
 LAST_CLV: dict = {}
-PROB_DRIFT = float(os.environ.get("PROB_DRIFT", "0.005"))  # re-price when win prob moves this much (0.5 pts)
+PROB_DRIFT = float(os.environ.get("PROB_DRIFT", "0.005"))
 QB_OUT_NEW_CAP = os.environ.get("QB_OUT_NEW_CAP", "lean").strip().lower() != "off"
 
 
 def load_params(token: str, base: str | None = None) -> dict[str, dict]:
     """Model Parameters rows keyed by league, with defaults for anything missing."""
     import json as _json
-    base = base or getattr(es, "AIRTABLE_BASE", None) or os.environ.get("AIRTABLE_BASE_ID", "").strip()
-    if not base:
-        raise ValueError("Airtable base is required to read model parameters")
-    url = f"https://api.airtable.com/v0/{base}/{PARAMS}"
-    page = _json.loads(es.http_get(url, es.at_headers(token)))
+    if storage.backend() == "supabase":
+        records = storage.list_records(PARAMS)
+    else:
+        base = base or getattr(es, "AIRTABLE_BASE", None) or os.environ.get("AIRTABLE_BASE_ID", "").strip()
+        if not base:
+            raise ValueError("Airtable base is required to read model parameters")
+        url = f"https://api.airtable.com/v0/{base}/{PARAMS}"
+        records = _json.loads(es.http_get(url, es.at_headers(token))).get("records", [])
     out = {}
-    for r in page.get("records", []):
+    for r in records:
         f = r["fields"]
         lg = f.get("League", "")
         if not lg:
@@ -115,9 +96,23 @@ def load_params(token: str, base: str | None = None) -> dict[str, dict]:
 
 def graded_counts(base: str, token: str) -> dict[tuple[str, str], int]:
     """Graded (Win/Loss/Push) pick counts by (league, tier) across all weeks."""
+    counts: dict[tuple[str, str], int] = {}
+    if storage.backend() == "supabase":
+        recs = storage.list_records(
+            LEDGER,
+            filter_fn=lambda r: (
+                r["fields"].get("Record Type") == "Game"
+                and bool(r["fields"].get("Sharp-Sheet Tier"))
+                and r["fields"].get("Grade") in ("Win", "Loss", "Push")
+            ),
+        )
+        for r in recs:
+            f = r["fields"]
+            key = (f.get("League", ""), f.get("Sharp-Sheet Tier", ""))
+            counts[key] = counts.get(key, 0) + 1
+        return counts
     formula = ("AND({Record Type}='Game',{Sharp-Sheet Tier},"
                "OR({Grade}='Win',{Grade}='Loss',{Grade}='Push')" + lsrc.airtable_filter() + ")")
-    counts: dict[tuple[str, str], int] = {}
     offset = None
     while True:
         url = (f"https://api.airtable.com/v0/{base}/{LEDGER}?pageSize=100&filterByFormula="
@@ -135,8 +130,6 @@ def graded_counts(base: str, token: str) -> dict[tuple[str, str], int]:
 
 
 def capped_units(base_units: float, league: str, tier: str, counts: dict) -> float:
-    """Units are earned with closing-line value: full units only when the tier's realized CLV is positive by more
-    than one standard error over 20+ graded picks; 0.5u if its mean CLV is zero or negative; otherwise the 1.0u cap."""
     gate = (CLV_PARAMS.get(league) or {}).get("gate")
     units, _status = cl.gated_units(base_units, tier, gate, min(base_units, UNIT_CAP))
     return units
@@ -147,18 +140,16 @@ def win_prob(edge: float, sigma: float) -> float:
 
 
 def pick_line_text(team: str, vegas_home_margin: float, home: bool) -> str:
-    """Pick-side line in the ledger's 'Team -2.5 (spread)' convention."""
     if home:
-        line = -vegas_home_margin  # margin +3 (home fav) -> home -3
+        line = -vegas_home_margin
     else:
-        line = vegas_home_margin   # margin +3 -> away +3
+        line = vegas_home_margin
     line = round(float(line), 1)
     sign = "-" if line < 0 or (line == 0 and vegas_home_margin > 0) else "+"
     return f"{team} {sign}{abs(line):g} (spread)"
 
 
 def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> tuple[dict | None, float, str, float, float]:
-    """Price one row. Returns (fields or None if below Lean, edge, tier, prob, units)."""
     hfa = f.get("HFA")
     if hfa is None:
         hfa = 2.5 if f.get("League") == "NCAAF" else 2.0
@@ -172,24 +163,17 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
         x = fx.compute(f, central_today(), now, p.get("scale_inj", 1.0), p.get("scale_situ", 1.0), p.get("scales"))
         if x is not None:
             edge = x["adj_edge"]
-            if p.get("market_k") is not None:  # shrink toward the line by the learned market blend
+            if p.get("market_k") is not None:
                 edge = edge * p["market_k"]
             factor_note = f" | adj (inj {x['inj_adj']:+.1f}, situ {x['situ_adj']:+.1f})"
     ae = abs(edge)
     league = f.get("League", "")
-    # Every game gets a pick so the learning loop sees all of them. Below Lean it is a paper
-    # tracking pick: tier "No Play", 0 units, never counted as a bet.
     tracking = ae < p["lean"]
     tier = "No Play" if tracking else ("Max Play" if ae >= p["max"] else ("Strong Play" if ae >= p["strong"] else "Lean"))
-    # a quarterback listed on the injury report without a starter check (depth chart or Grok) is low-confidence
-    # information either way: cap the pick at Lean until the check arrives; re-pricing then sets the full tier
     qb_unv = ((x or {}).get("detail") or {}).get("qb_unverified") or {}
     if qb_unv and tier in ("Strong Play", "Max Play"):
         factor_note += f" | QB unverified ({', '.join(f'{k} {v}' for k, v in sorted(qb_unv.items()))}): {tier} capped at Lean"
         tier = "Lean"
-    # a NEW quarterback absence (the team has not yet played without him) adds full QB points, but whether the
-    # line has already moved on the news is unknown and QB-adjusted picks have no closing-line record yet:
-    # cap at Lean (QB_OUT_NEW_CAP=off disables)
     qb_new = ((x or {}).get("detail") or {}).get("qb_out_new") or {}
     if qb_new and QB_OUT_NEW_CAP and tier in ("Strong Play", "Max Play"):
         factor_note += f" | new QB absence ({', '.join(sorted(qb_new))}): {tier} capped at Lean"
@@ -199,12 +183,8 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
     if seg_used:
         factor_note += f" | sigma {sigma:.1f} ({', '.join(seg_used)})"
     mult = float(p["multipliers"].get(tier, 1.0))
-    # FIX(issue-1): Scale excess probability above 50% instead of multiplying total prob by mult
-    # (which pushed Lean picks below 50% and clamped them to 50.0%).
-    # REVERT: prob = min(0.95, max(0.50, prob * mult))
     prob = min(0.95, max(0.50, 0.5 + mult * (prob - 0.5)))
     home_pick = edge >= 0 if tracking else edge > 0
-    # predicted CLV: how far the line should move toward our side before close (injuries, situations, FPI edge)
     cmodel = (CLV_PARAMS.get(league) or {}).get("model")
     pred = cl.predict(cmodel, raw_edge, (x or {}).get("detail"), 1 if home_pick else -1)
     ctier = cl.clv_tier(pred)
@@ -218,7 +198,6 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
     LAST_CLV.update({"league": league, "edge_tier": tier, "edge": round(edge, 2), "pred_clv": pred, "clv_tier": ctier,
                      "model_n": (cmodel or {}).get("n", 0)})
     units = 0.0 if tracking else capped_units(p["units"][tier], league, tier, counts)
-    # Persist in an existing text field: no new Airtable schema or live-mode change.
     feature_keys = ("League", "Date", "Home Team", "Away Team", "Home FPI", "Away FPI", "HFA",
                     "Vegas Implied Home Margin", "Injury Notes", "QB Starter Note", "Weather Note",
                     "Home Rest Days", "Away Rest Days", "Travel Note", "Revenge Note", "Look-Ahead Note")
@@ -241,7 +220,6 @@ def evaluate(f: dict, p: dict, counts: dict, now: str, line_note: str = "") -> t
 
 
 def reprice_reasons(f: dict, new_f: dict | None, tier_n) -> list[str]:
-    """Why a pending auto pick needs re-pricing. Empty list = keep the saved numbers."""
     if new_f is None:
         return ["below Lean"]
     out = []
@@ -263,8 +241,6 @@ def reprice_reasons(f: dict, new_f: dict | None, tier_n) -> list[str]:
 
 
 def kickoff_state(f: dict, events_for, now_utc: dt.datetime):
-    """(open, note) for a game dated today: open only while ESPN says 'pre' and kickoff is still ahead.
-    Unknown kickoff -> closed (old behaviour: leave the saved pick alone)."""
     league = f.get("League", "")
     try:
         events = events_for(league)
@@ -297,12 +273,12 @@ def main() -> None:
     base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
     es.AIRTABLE_BASE = base
     live = os.environ.get("PICKS_LIVE", "0").strip() == "1"
-    if not (token and base):
+    if storage.backend() != "supabase" and not (token and base):
         raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
 
     params = load_params(token)
     counts = graded_counts(base, token)
-    rows = es.at_list(base, LEDGER, token)  # Date > yesterday, Record Type Game
+    rows = es.at_list(base, LEDGER, token)
     updates, report, skipped = [], [], {"no line": 0, "no fpi": 0, "already picked": 0, "below threshold": 0}
     recapped, repriced, withdrawn, stale_today = [], [], [], []
     shadow_clv: list[dict] = []
@@ -313,7 +289,7 @@ def main() -> None:
     _ev_cache: dict[str, list[dict]] = {}
 
     def events_for(league: str) -> list[dict]:
-        if league not in _ev_cache:  # ESPN scoreboard JSON is fetched directly (no scraper call)
+        if league not in _ev_cache:
             days = [today, today + dt.timedelta(days=1)]
             _ev_cache[league] = es.espn_events(league, [d.strftime("%Y%m%d") for d in days],
                                                os.environ.get("WEBSCRAPING_AI_API_KEY", ""))
@@ -322,14 +298,10 @@ def main() -> None:
         f = r["fields"]
         if f.get("Sharp-Sheet Tier"):
             skipped["already picked"] += 1
-            # re-cap pending auto picks that were sized before the cap existed
             tier0, units0 = f.get("Sharp-Sheet Tier"), f.get("Sharp-Sheet Suggested Units")
             pending_auto = (f.get("Sharp-Sheet Sportsbook") == AUTO_BOOK and f.get("Grade") in (None, "Pending")
                             and f.get("Closing Spread (Home)") is None)
             lg0 = f.get("League", "")
-            # FIX(issue-3): Re-price pending auto picks priced off ESPN Spread (Home) when Vegas Implied Home Margin
-            # is None, preventing stale picks (e.g., Cardinals +3, Giants +4.5) from staying frozen.
-            # REVERT: Require `f.get("Vegas Implied Home Margin") is not None` and call `evaluate(f, params[lg0], counts, now)`.
             has_line = f.get("Vegas Implied Home Margin") is not None or f.get("ESPN Spread (Home)") is not None
             if (pending_auto and lg0 in params and f.get("Date") and f.get("Home FPI") is not None
                     and f.get("Away FPI") is not None and has_line):
@@ -394,7 +366,6 @@ def main() -> None:
             if f.get("ESPN Spread (Home)") is None:
                 skipped["no line"] += 1
                 continue
-            # no Splash line yet: price the paper tracking pick off the ESPN consensus line, labelled as such
             f = {**f, "Vegas Implied Home Margin": -float(f["ESPN Spread (Home)"])}
             line_note = " | priced off ESPN line (no Splash line)"
         new, edge, tier, prob, units = evaluate(f, params[league], counts, now, line_note)
@@ -407,7 +378,6 @@ def main() -> None:
         report.append(f"{f.get('Game')}: {tier} {new['Recommended Side']} "
                       f"(edge {edge:+.1f}, p {prob:.1%}, {units:g}u)")
 
-    # Shadow factors: record adjusted numbers for every unplayed, un-closed game (never changes a pick in shadow mode)
     shadow_live = live and os.environ.get("FACTORS_SHADOW_LIVE", "0").strip() == "1"
     shadow, shadow_unparsed = {}, 0
     for r in rows:
@@ -436,7 +406,7 @@ def main() -> None:
     if live and updates:
         es.at_patch(base, LEDGER, token, updates)
     if live and shadow_clv:
-        cl.append_shadow(shadow_clv)   # append-only; the picks workflow commits intelligence/markets
+        cl.append_shadow(shadow_clv)
     cap_note = "; ".join(f"{lg} {t}: {n}" for (lg, t), n in sorted(counts.items())) or "none"
     lines = [f"Mode: {mode}", f"New picks: {len(report)}", f"Units re-capped: {len(recapped)}",
              f"Re-price ({'LIVE' if reprice_live else 'report only'}): {len(repriced)} re-priced, "

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 1 ESPN sync for the Signal Desk Ledger (Airtable).
+"""Phase 1 ESPN sync for the Signal Desk Ledger (Airtable or Supabase via storage.py).
 
 Pulls, for upcoming ledger Game rows: ESPN FPI, ESPN consensus line, neutral-site flag and
 (NFL) injuries. Never touches Splash-sheet fields. Dry run by default (ESPN_SYNC_LIVE=1 to write).
@@ -18,6 +18,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import storage
+
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/football"
 SCOREBOARDS = {
     "NFL": [ESPN + "/nfl/scoreboard?limit=100&dates={rng}"],
@@ -30,8 +33,6 @@ POWER_INDEX = ("https://sports.core.api.espn.com/v2/sports/football/leagues/{lg}
                "/powerindex?limit=100&page={page}")
 FPI_LEAGUE_PATH = {"NCAAF": "college-football", "NFL": "nfl"}
 FPI_STALE_HOURS = 72
-# Decimals stored in Home/Away FPI. 1 matches the ESPN display value the ledger has
-# always used, so switching sources does not move games across tier lines.
 FPI_DECIMALS = int(os.environ.get("FPI_DECIMALS", "1"))
 FPI_PAGES = {"NCAAF": "https://www.espn.com/college-football/fpi", "NFL": "https://www.espn.com/nfl/fpi"}
 NFL_INJURIES = ESPN + "/nfl/injuries"
@@ -90,10 +91,7 @@ def http_get(url: str, headers: dict | None = None, method: str = "GET", payload
 
 DIRECT_HOSTS = ("site.api.espn.com", "sports.core.api.espn.com", "site.web.api.espn.com")
 DIRECT_STATS = {"direct": 0, "scraper": 0, "retries": 0}
-# Brief network faults (connection reset, TLS alert) and ESPN 429/5xx answers are
-# retried on a fresh connection before any paid scraper call. Other 4xx answers
-# (404 and the like) are permanent and go straight to the fallback.
-DIRECT_BACKOFF = (3, 8)  # seconds before the 2nd and 3rd direct attempts
+DIRECT_BACKOFF = (3, 8)
 
 
 def _transient(exc: Exception) -> bool:
@@ -104,7 +102,7 @@ def _transient(exc: Exception) -> bool:
 def scrape(url: str, key: str, js: bool = False) -> str:
     """ESPN JSON APIs are fetched directly (no scraper call spent); WebScraping.AI is
     only used for HTML pages or when every direct attempt fails."""
-    time.sleep(1.5)  # stay polite: ESPN 403s rapid sequential requests
+    time.sleep(1.5)
     if urllib.parse.urlparse(url).netloc in DIRECT_HOSTS:
         for attempt in range(len(DIRECT_BACKOFF) + 1):
             try:
@@ -136,12 +134,21 @@ def parse_json(text: str):
         raise
 
 
-# ---------- Airtable ----------
+# ---------- Storage (Airtable / Supabase) ----------
 def at_headers(token: str) -> dict:
     return {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
 
 
 def at_list(base: str, table: str, token: str) -> list[dict]:
+    if storage.backend() == "supabase":
+        cutoff = (dt.date.today() - dt.timedelta(days=1)).isoformat()
+        return storage.list_records(
+            table,
+            filter_fn=lambda r: (
+                r["fields"].get("Record Type") == "Game"
+                and str(r["fields"].get("Date") or "")[:10] > cutoff
+            ),
+        )
     formula = "AND({Record Type}='Game',IS_AFTER({Date},DATEADD(TODAY(),-1,'days')))"
     out, offset = [], None
     while True:
@@ -156,6 +163,9 @@ def at_list(base: str, table: str, token: str) -> list[dict]:
 
 
 def at_patch(base: str, table: str, token: str, updates: list[dict]) -> None:
+    if storage.backend() == "supabase":
+        storage.patch_records(table, updates)
+        return
     for i in range(0, len(updates), 10):
         http_get(f"https://api.airtable.com/v0/{base}/{table}", at_headers(token), "PATCH",
                  {"records": updates[i:i + 10], "typecast": True})
@@ -163,9 +173,6 @@ def at_patch(base: str, table: str, token: str, updates: list[dict]) -> None:
 
 # ---------- ESPN scoreboard / lines ----------
 def espn_events(league: str, dates: list[str], key: str) -> list[dict]:
-    """Query ESPN's scoreboard one date at a time: multi-day ranges return no events.
-    Each ledger date is queried together with the following day, so late kickoffs that
-    spill into the next UTC day are still found. Events are deduped by ESPN event id."""
     events, seen = [], set()
     for date in dates:
         for template in SCOREBOARDS[league]:
@@ -269,7 +276,6 @@ class Tables(html.parser.HTMLParser):
 
 
 def _join_cell(cell: list[str]) -> str:
-    """Join the letter-spaced data chunks ESPN's FPI page emits into one value."""
     return re.sub(r"\s+", " ", "".join(cell)).strip()
 
 
@@ -281,13 +287,10 @@ def parse_fpi(page: str) -> tuple[dict[str, float], str | None]:
     if m:
         updated = m.group(1)
     out: dict[str, float] = {}
-    # ESPN's FPI page renders team names and stats as two parallel tables (row i = team i).
-    # Rows are letter-spaced, so chunks are joined back together before use.
     for table in parser.tables:
         rows = [r for r in table if r]
         if len(rows) < 8:
             continue
-        # stats rows: second cell parses as a float (header rows fail and are skipped)
         if not all(len(r) >= 2 for r in rows):
             continue
         stats_rows = []
@@ -298,9 +301,6 @@ def parse_fpi(page: str) -> tuple[dict[str, float], str | None]:
                 continue
         if len(stats_rows) < 8:
             continue
-        # find the matching names table: same table length, rows carry text in the first cell.
-        # The tables are zipped by RAW row position (both start with header rows), so
-        # header filtering cannot shift one table relative to the other.
         for other in parser.tables:
             if other is table or len(other) != len(table):
                 continue
@@ -318,7 +318,6 @@ def parse_fpi(page: str) -> tuple[dict[str, float], str | None]:
                 out[norm(n)] = val
             if out:
                 return out, updated
-    # legacy fallback: single-table layouts
     names, stats = [], []
     for table in parser.tables:
         rows = [r for r in table if r]
@@ -368,17 +367,13 @@ def _team_id_from_ref(ref: str) -> str | None:
 
 
 def _get_json(url: str, key: str):
-    """Direct fetch first (core API needs no key); WebScraping.AI as fallback."""
     return parse_json(scrape(url, key))
 
 
 def load_fpi_index(league: str, key: str, season: int | None = None) -> dict[str, float]:
-    """ESPN Core power index JSON, keyed by ESPN team id (same id as scoreboard
-    competitors[].team.id). Freshness uses lastUpdated; runDateTimeKey is logged only,
-    because the NCAAF value is known to carry stale metadata."""
     if season is None:
         today = dt.date.today()
-        season = today.year if today.month >= 3 else today.year - 1  # Jan/Feb belong to last season
+        season = today.year if today.month >= 3 else today.year - 1
     out: dict[str, float] = {}
     updated: set[str] = set()
     run_keys: set[str] = set()
@@ -424,8 +419,6 @@ def fpi_for(name: str, team: dict | None, fpi: dict[str, float]):
     for k in keys:
         if k in fpi:
             return fpi[k]
-    # unique-prefix fallback: ledger short name vs FPI full name with mascot
-    # (e.g. "Ohio State" -> "Ohio State Buckeyes"); ambiguous prefixes are left unmatched
     n = norm(name)
     for cand in [n] + ALIASES.get(n, []):
         hits = {k: v for k, v in fpi.items() if k.startswith(cand)}
@@ -460,7 +453,7 @@ def close(a, b) -> bool:
     if a is None or b is None:
         return False
     if isinstance(a, str) or isinstance(b, str):
-        return a == b  # text fields compare by equality, never as numbers
+        return a == b
     return abs(float(a) - float(b)) < 1e-6
 
 
@@ -471,12 +464,12 @@ def main() -> None:
     table = os.environ.get("LEDGER_TABLE_ID", "").strip() or LEDGER_DEFAULT
     key = os.environ.get("WEBSCRAPING_AI_API_KEY", "").strip()
     live = os.environ.get("ESPN_SYNC_LIVE", "0").strip() == "1"
-    if not (token and base and key):
+    if storage.backend() != "supabase" and not (token and base and key):
         raise SystemExit("ERROR: AIRTABLE_TOKEN, AIRTABLE_BASE_ID and WEBSCRAPING_AI_API_KEY must be set.")
     try:
         rows = at_list(base, table, token)
     except RuntimeError as exc:
-        raise SystemExit(f"ERROR reading ledger {table} in {base}. The secrets may point at a different base: {exc}")
+        raise SystemExit(f"ERROR reading ledger {table} in {base or storage.backend()}: {exc}")
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     updates, report, unmatched, observations = [], [], [], []
     by_league: dict[str, list[dict]] = {}
@@ -486,13 +479,12 @@ def main() -> None:
         if league not in SCOREBOARDS:
             continue
         ledger_dates = sorted({r["fields"]["Date"][:10].replace("-", "") for r in lrows if r["fields"].get("Date")})
-        # add the day after each ledger date to catch late kickoffs that roll into the next UTC day
         query_dates = sorted({d for d in ledger_dates} | {
             (dt.datetime.strptime(d, "%Y%m%d") + dt.timedelta(days=1)).strftime("%Y%m%d") for d in ledger_dates
         })
         events = espn_events(league, query_dates, key)
         fpi_ids = load_fpi_index(league, key)
-        fpi = {} if fpi_ids else load_fpi(league, key)  # HTML name match only if JSON fails
+        fpi = {} if fpi_ids else load_fpi(league, key)
         if not fpi_ids and fpi:
             warn(f"{league}: power index JSON unavailable; fell back to FPI page name matching.")
         injuries = load_nfl_injuries(key) if league == "NFL" else {}
