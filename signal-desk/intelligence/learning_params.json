@@ -2,9 +2,9 @@
  "clv": {
   "NCAAF": {
    "forward": {
-    "corr": 0.118,
-    "lo90": -0.024,
-    "n": 136,
+    "corr": null,
+    "lo90": null,
+    "n": 0,
     "ready": false
    },
    "gate": {
@@ -29,12 +29,12 @@
    },
    "model": {
     "coef": {
-     "edge": 0.0059,
-     "inj": 0.1405,
-     "lookahead": 0.2793,
-     "rest": 0.1016,
-     "revenge": 0.0449,
-     "travel": 0.1197,
+     "edge": -0.0021,
+     "inj": 0.0,
+     "lookahead": 0.0,
+     "rest": 0.0,
+     "revenge": 0.0,
+     "travel": 0.0,
      "weather": 0.0
     },
     "history": {
@@ -46,14 +46,14 @@
     "noise_sd": 1.745,
     "nonzero": {
      "edge": 109,
-     "inj": 58,
-     "lookahead": 26,
-     "rest": 16,
-     "revenge": 33,
-     "travel": 17,
-     "weather": 3
+     "inj": 0,
+     "lookahead": 0,
+     "rest": 0,
+     "revenge": 0,
+     "travel": 0,
+     "weather": 0
     },
-    "note": "fitted on 109 graded picks; active features: edge, inj, lookahead, rest, travel, revenge",
+    "note": "fitted on 109 graded picks; active features: edge",
     "ok": true,
     "prior": {
      "edge": 0.0832,
@@ -65,13 +65,13 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-05T20:30:38.000Z"
+   "updated": "2026-12-07T07:35:18.000Z"
   },
   "NFL": {
    "forward": {
-    "corr": 0.183,
-    "lo90": -0.13,
-    "n": 30,
+    "corr": null,
+    "lo90": null,
+    "n": 0,
     "ready": false
    },
    "gate": {
@@ -113,12 +113,12 @@
     "noise_sd": null,
     "nonzero": {
      "edge": 29,
-     "inj": 20,
-     "lookahead": 4,
-     "rest": 5,
-     "revenge": 4,
-     "travel": 6,
-     "weather": 1
+     "inj": 0,
+     "lookahead": 0,
+     "rest": 0,
+     "revenge": 0,
+     "travel": 0,
+     "weather": 0
     },
     "note": "29 graded picks with CLV (< 30); using the history prior on edge only",
     "ok": false,
@@ -132,7 +132,7 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-05T20:30:38.000Z"
+   "updated": "2026-12-07T07:35:18.000Z"
   }
  },
  "report_cards": {
@@ -250,8 +250,8 @@
     },
     "wins": 55
    },
-   "unknown": 5,
-   "updated": "2026-12-05T20:30:38.000Z"
+   "unknown": 10,
+   "updated": "2026-12-07T07:35:18.000Z"
   },
   "NFL": {
    "espn": {
@@ -402,7 +402,7 @@
     "wins": 16
    },
    "unknown": 1,
-   "updated": "2026-12-05T20:30:38.000Z"
+   "updated": "2026-12-07T07:35:18.000Z"
   }
  },
  "sigma": {
@@ -410,7 +410,7 @@
    "n_eff": 2421.6,
    "n_ledger": 117,
    "raw": 15.01,
-   "reason": "moved toward learned 15.01 (max step 0.5)",
+   "reason": "current None outside 12.0-18.0; reset to learned value",
    "segments": {
     "big_spread": {
      "applied": true,
@@ -425,10 +425,10 @@
      "sd": null
     },
     "qb_uncertain": {
-     "applied": true,
-     "mult": 1.002,
-     "n": 31,
-     "sd": 15.1
+     "applied": false,
+     "mult": 1.0,
+     "n": 0,
+     "sd": null
     },
     "weather": {
      "applied": false,
@@ -439,13 +439,13 @@
    },
    "sigma": 15.01,
    "target": 15.01,
-   "updated": "2026-12-05T20:30:38.000Z"
+   "updated": "2026-12-07T07:35:18.000Z"
   },
   "NFL": {
    "n_eff": 689.8,
    "n_ledger": 29,
    "raw": 12.36,
-   "reason": "moved toward learned 12.38 (max step 0.5)",
+   "reason": "current None outside 10.0-15.0; reset to learned value",
    "segments": {
     "big_spread": {
      "applied": false,
@@ -456,13 +456,13 @@
     "injury_heavy": {
      "applied": false,
      "mult": 1.0,
-     "n": 7,
+     "n": 0,
      "sd": null
     },
     "qb_uncertain": {
      "applied": false,
      "mult": 1.0,
-     "n": 4,
+     "n": 0,
      "sd": null
     },
     "weather": {
@@ -474,7 +474,7 @@
    },
    "sigma": 12.38,
    "target": 12.38,
-   "updated": "2026-12-05T20:30:38.000Z"
+   "updated": "2026-12-07T07:35:18.000Z"
   }
  }
 }
