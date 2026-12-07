@@ -114,7 +114,12 @@ class RepositorySchedule:
             r = next(r for r in rows if r["reference_id"] == hit["_id"])
             old_binding = r.get("ledger_record_id")
             if ledger and old_binding and old_binding != ledger["_id"]:
-                raise ValueError("repository game has a conflicting Ledger binding")
+                legacy_airtable_rebind = (
+                    str(old_binding).startswith("rec")
+                    and not str(ledger["_id"]).startswith("rec")
+                )
+                if not legacy_airtable_rebind:
+                    raise ValueError("repository game has a conflicting Ledger binding")
             if ledger:
                 r["ledger_record_id"] = ledger["_id"]
             if not ledger and self.dump:
@@ -168,8 +173,14 @@ class RepositorySchedule:
                  "away_team": r["away_team"], "home_team": r["home_team"],
                  "home_away_certain": True}
             ledger = self._try(g, self.ledger)
-            if ledger and r.get("ledger_record_id") not in (None, ledger["_id"]):
-                raise ValueError("repository game has a conflicting Ledger binding")
+           old_binding = r.get("ledger_record_id")
+            if ledger and old_binding not in (None, ledger["_id"]):
+                legacy_airtable_rebind = (
+                    str(old_binding).startswith("rec")
+                    and not str(ledger["_id"]).startswith("rec")
+                )
+                if not legacy_airtable_rebind:
+                    raise ValueError("repository game has a conflicting Ledger binding")
             if ledger:
                 r["ledger_record_id"] = ledger["_id"]
             out[r["reference_id"]] = self._fields(r, ledger)
