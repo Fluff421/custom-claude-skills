@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -54,6 +55,8 @@ def _http(url: str, headers: dict, method: str = "GET", payload=None) -> str:
 def _sb_config() -> tuple[str, str]:
     url = (os.environ.get("SUPABASE_URL") or "").strip().rstrip("/")
     key = (os.environ.get("SUPABASE_SERVICE_KEY") or "").strip()
+    if url and not url.startswith(("http://", "https://")):
+        url = "https://" + url
     if not (url and key):
         raise RuntimeError("SUPABASE_URL and SUPABASE_SERVICE_KEY must be set when STORAGE_BACKEND=supabase")
     return url, key
@@ -62,9 +65,11 @@ def _sb_config() -> tuple[str, str]:
 def _sb_headers(key: str, extra: dict | None = None) -> dict:
     h = {
         "apikey": key,
-        "Authorization": f"Bearer {key}",
         "Content-Type": "application/json",
     }
+    # Legacy JWT service_role keys require Authorization: Bearer; modern sb_secret_ keys must use apikey only.
+    if key.count(".") == 2:
+        h["Authorization"] = f"Bearer {key}"
     if extra:
         h.update(extra)
     return h
@@ -78,7 +83,7 @@ def _to_sb_row(pg_table: str, rec: dict) -> dict:
     if pg_table == "signal_desk_ledger":
         row["league"] = fields.get("League") or None
         raw_date = str(fields.get("Date") or "").strip()
-        row["game_date"] = raw_date[:10] if len(raw_date) >= 10 else None
+        row["game_date"] = raw_date[:10] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw_date[:10]) else None
         row["record_type"] = fields.get("Record Type") or "Game"
         ev_id = fields.get("ESPN Event ID")
         row["espn_event_id"] = str(ev_id) if ev_id is not None else None
