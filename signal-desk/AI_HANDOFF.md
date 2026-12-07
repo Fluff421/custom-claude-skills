@@ -1,6 +1,6 @@
 # Signal Desk AI Handoff (read this first)
 
-Version 2026-11-13. Written for any AI assistant (Grok, Perplexity, ChatGPT, Claude, Gemini) that has read access to this repository and is asked to help. Read this whole file before acting. The owner's manual is [OWNER_GUIDE.md](OWNER_GUIDE.md); copy-ready prompts are in [AI_PROMPTS.md](AI_PROMPTS.md); Grok's standing task instructions are in [research/GROK_INSTRUCTIONS_V3.md](research/GROK_INSTRUCTIONS_V3.md).
+Version 2026-12-07. Written for any AI assistant (Grok, Perplexity, ChatGPT, Claude, Gemini) that has read access to this repository and is asked to help. Read this whole file before acting. The owner's manual is [OWNER_GUIDE.md](OWNER_GUIDE.md); copy-ready prompts are in [AI_PROMPTS.md](AI_PROMPTS.md); Grok's standing task instructions are in [research/GROK_INSTRUCTIONS_V3.md](research/GROK_INSTRUCTIONS_V3.md).
 
 ## 1. Mission
 
@@ -19,7 +19,7 @@ Everything is a paper pick. Picks can be promoted only when a tier has 20 or mor
 
 | Layer | Where | Notes |
 |---|---|---|
-| Ledger database | Airtable base `appSfcG682952AQAv`: Ledger `tbl3tFHFhvyNMpksE`, Model Parameters `tblTqY4CnU08ce1s9`, Calibration Log `tblN7NyoPdOve792d` | Only GitHub workflows write it. AI assistants read only. |
+| Ledger database | Supabase project `okuosbylekeahfugwthu` (`STORAGE_BACKEND=supabase` via `signal-desk/storage.py`): `public.signal_desk_ledger`, `public.model_parameters`, `public.calibration_log`. Airtable base `appSfcG682952AQAv` retained as read-only archive. | Only GitHub workflows write it. AI assistants read only. |
 | Code and reports | This repo, folder `signal-desk/`, branch `main` | Python scripts plus generated reports |
 | Producers | `.github/workflows/*.yml` | See OWNER_GUIDE.md section 7.3 for every workflow, schedule and write |
 | Owner data | Splash File 1 (lines) and File 2 (picks) JSON, submitted to `intelligence/splash_import/inbox/` with owner approval | Contract: [SPLASH_IMPORT.md](SPLASH_IMPORT.md) |
@@ -45,7 +45,7 @@ Files that do NOT exist (do not look for them): `data/upcoming_games.csv`, `inte
 
 ## 3. Hard rules for every AI
 
-1. Never write to `main`, scripts, workflows, repository variables, secrets, Airtable, Splash fields, picks, grades or generated CSVs. Only the owner merges pull requests and changes variables.
+1. Never write to `main`, scripts, workflows, repository variables, secrets, Supabase, Airtable, Splash fields, picks, grades or generated CSVs. Only the owner merges pull requests and changes variables.
 2. Research writes go only to branch `research/grok-feed` under `signal-desk/research/feed/`, in the folders defined in section 5. Small files, one topic per file.
 3. Every observation needs a source URL you opened in this run and the time you opened it (Central and UTC). Publication time is not retrieval time. Never re-stamp an old row as new.
 4. Unknown is better than a guess. Never invent a status, number, name, timestamp or line.
@@ -63,7 +63,7 @@ Files that do NOT exist (do not look for them): `data/upcoming_games.csv`, `inte
 | Grok to everyone | `research/grok-feed`: `signal-desk/research/feed/coordination/grok_status/YYYY-MM-DD.md` (one file per Central date, one section appended per task run) | Grok | Perplexity daily briefing, owner |
 | Perplexity to Grok | The daily briefing's "Requests for Grok" list (owner relays with prompt G2 in AI_PROMPTS.md) plus the standing requests in section 6 of this file | Perplexity (output only), owner | Grok |
 | Gemini / Perplexity / owner to Grok | `research/grok-feed`: `signal-desk/research/feed/coordination/requests/YYYY-MM-DD-<short-topic>.md` (see `coordination/requests/README.md`) | Gemini, Perplexity, owner | Grok |
- Answers to specific requests | `research/grok-feed`: `signal-desk/research/feed/coordination/responses/YYYY-MM-DD-<short-topic>.md` | Grok | Perplexity, owner |
+| Answers to specific requests | `research/grok-feed`: `signal-desk/research/feed/coordination/responses/YYYY-MM-DD-<short-topic>.md` | Grok | Perplexity, owner |
 | Research data | `research/grok-feed`: folders in section 5 | Grok (or another AI with owner approval) | Context & Calibrate (QB rows), Perplexity, owner |
 
 Status file format (`grok_status/YYYY-MM-DD.md`), one section per task run:
@@ -92,7 +92,7 @@ Roadblock protocol (any AI): if you cannot get a fact, try the retry ladder in G
 | Closing lines (multi-book) | `closing_lines/YYYY-MM-DD.csv` | `game,league,market,book,line,price,captured_at_utc,kickoff_utc,source_url` | Log only; captured before kickoff only |
 | Ops checks | `ops/YYYY-MM-DD.md` | free text with numbers and sources | Audit |
 | Weekly learning note | `ops/YYYY-MM-DD-learning.md` | free text with numbers and sources | Audit |
-| Coordination | `coordination/grok_status/`, `coordination/requests/`, `coordination/responses/` | section 4 and `coordination/requests/README.md` | Audit & AI handoff 
+| Coordination | `coordination/grok_status/`, `coordination/requests/`, `coordination/responses/` | section 4 and `coordination/requests/README.md` | Audit & AI handoff |
 | Research from other AIs (ChatGPT, Gemini, Claude), written by Perplexity after owner approval (prompt P4) | `external/YYYY-MM-DD/<ai>-<topic>.csv` | schema of the matching O prompt in AI_PROMPTS.md | Log only; the model reads only files named `qb_starters.csv` |
 
 New data types follow the ROADMAP rule: logged in shadow first, integrated only through an owner-reviewed pull request, promoted only after beating the base model on the scorecard.
@@ -119,9 +119,11 @@ Ranked by value for accuracy and cost. Each run, derive the specific games from 
 - Routine Splash submissions use regular Perplexity Search, not Computer.
 - No paid odds or injury feed is added without owner approval and a shadow-mode test.
 
-## 8. Current state (2026-11-13)
+## 8. Current state (2026-12-07)
 
-- Paper record: 152 graded primary picks, 76-76, Brier about 0.259. NFL 30, NCAAF 122.
+- **Database cutover complete:** Primary storage migrated from Airtable to Supabase project `okuosbylekeahfugwthu` (`STORAGE_BACKEND=supabase` via `signal-desk/storage.py`). Verified baseline: `public.signal_desk_ledger` (n=399), `public.model_parameters` (n=2), `public.calibration_log` (n=0). Airtable remains untouched as a read-only archive.
+- **Wired scripts on `main`:** `espn_sync.py`, `picks.py`, `close_grade.py`, `calibrate.py`, `snapshot.py`, `seed_ledger.py`, and `ops_export.py`.
+- **Remaining Airtable scripts:** `intelligence_report.py` (pending follow-up wiring PR) and `grade_board.py` (targets separate BIM Weekly Board table).
 - `FACTOR_MODE=live`; factor and market learning on.
 - Newest learning event: NCAAF teaser-leg probability shrink 0.70 to 0.55 (n=126).
 - Main operational fault: GitHub scheduled runs start about 4 to 10 hours late or are skipped, so morning readiness fails. Options in OWNER_GUIDE.md section 7.4 await the owner's decision.
