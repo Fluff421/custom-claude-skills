@@ -55,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND }}
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
@@ -91,7 +91,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Backend: ${STORAGE_BACKEND:-airtable}, Mode: CONTEXT_SYNC_LIVE=${CONTEXT_SYNC_LIVE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND:-supabase}, Mode: CONTEXT_SYNC_LIVE=${CONTEXT_SYNC_LIVE}"
       - name: Sync momentum and look-ahead context
         run: python signal-desk/context_sync.py
 
@@ -101,7 +101,7 @@ jobs:
     permissions:
       contents: write   # data-only commit of the change log and per-market settings
     env:
-      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND }}
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       LEARN_LINE_SOURCE: ${{ vars.LEARN_LINE_SOURCE || 'all' }}
@@ -137,7 +137,7 @@ jobs:
             echo "::error::Missing or empty GitHub Actions secret(s): ${missing[*]}"
             exit 1
           fi
-          echo "Configuration present. Backend: ${STORAGE_BACKEND:-airtable}, Mode: CALIBRATE_LIVE=${CALIBRATE_LIVE}, LEARN_LINE_SOURCE=${LEARN_LINE_SOURCE}"
+          echo "Configuration present. Backend: ${STORAGE_BACKEND:-supabase}, Mode: CALIBRATE_LIVE=${CALIBRATE_LIVE}, LEARN_LINE_SOURCE=${LEARN_LINE_SOURCE}"
       - name: Recalibrate model parameters
         run: python signal-desk/calibrate.py
       - name: Learn per market (totals, moneylines, teaser legs); dry run unless MARKET_LEARN_LIVE
