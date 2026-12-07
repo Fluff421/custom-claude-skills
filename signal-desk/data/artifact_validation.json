@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T07:11:30.010124+00:00",
+  "checked_at": "2026-12-07T07:11:43.925670+00:00",
   "central_date": "2026-12-07",
   "ready": false,
   "policy": {
@@ -10,49 +10,49 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 25.543,
+      "age_hours": 25.547,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 25.551,
+      "age_hours": 25.555,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 80.708,
+      "age_hours": 80.712,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 25.538,
+      "age_hours": 25.541,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 80.738,
+      "age_hours": 80.741,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 25.551,
+      "age_hours": 25.555,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 25.574,
+      "age_hours": 25.578,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
-      "last_good_age_hours": 27.641,
-      "age_hours": 27.641
+      "last_good_age_hours": 27.645,
+      "age_hours": 27.645
     },
     "espn-sync.yml": {
-      "age_hours": 25.673,
+      "age_hours": 25.677,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 27.636,
+      "age_hours": 27.64,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 34.778,
+      "age_hours": 34.782,
       "max_age_hours": 26
     }
   },
@@ -60,11 +60,11 @@
     "intelligence/data/2026-12-07.json: [Errno 2] No such file or directory: '/home/runner/work/custom-claude-skills/custom-claude-skills/signal-desk/intelligence/data/2026-12-07.json'",
     "narrative: latest.json must equal today's dated JSON (Central date)",
     "narrative: Markdown heading is not for today (Central date)",
-    "narrative: age 25.54h outside [0, 4)h (5m clock tolerance)",
+    "narrative: age 25.55h outside [0, 4)h (5m clock tolerance)",
     "pricecheck: age 25.54h outside [0, 4)h (5m clock tolerance)",
     "ops_export: age 25.55h outside [0, 4)h (5m clock tolerance)",
-    "close_grade: age 25.57h outside [0, 2)h (5m clock tolerance)",
-    "espn-sync.yml: age 25.67h outside [0, 4)h (5m clock tolerance)",
+    "close_grade: age 25.58h outside [0, 2)h (5m clock tolerance)",
+    "espn-sync.yml: age 25.68h outside [0, 4)h (5m clock tolerance)",
     "espn-sync.yml: latest producer run is not healthy, successful and LIVE",
     "picks.yml: age 27.64h outside [0, 4)h (5m clock tolerance)",
     "context-calibrate.yml: age 34.78h outside [0, 26)h (5m clock tolerance)"
