@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T08:37:29.776995+00:00",
+  "checked_at": "2026-12-07T09:37:26.313794+00:00",
   "central_date": "2026-12-07",
   "ready": false,
   "policy": {
@@ -10,49 +10,49 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 26.977,
+      "age_hours": 27.976,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 26.984,
+      "age_hours": 27.983,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 82.142,
+      "age_hours": 83.141,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 26.971,
+      "age_hours": 27.97,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 82.171,
+      "age_hours": 83.17,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 26.984,
+      "age_hours": 27.983,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 27.008,
+      "age_hours": 28.007,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
-      "last_good_age_hours": 29.074,
-      "age_hours": 29.074
+      "last_good_age_hours": 30.073,
+      "age_hours": 30.073
     },
     "espn-sync.yml": {
-      "age_hours": 27.106,
+      "age_hours": 28.105,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 29.07,
+      "age_hours": 30.069,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 36.211,
+      "age_hours": 37.21,
       "max_age_hours": 26
     }
   },
@@ -60,20 +60,20 @@
     "intelligence/data/2026-12-07.json: [Errno 2] No such file or directory: '/home/runner/work/custom-claude-skills/custom-claude-skills/signal-desk/intelligence/data/2026-12-07.json'",
     "narrative: latest.json must equal today's dated JSON (Central date)",
     "narrative: Markdown heading is not for today (Central date)",
-    "narrative: age 26.98h outside [0, 4)h (5m clock tolerance)",
-    "snapshot: age 26.98h outside [0, 26)h (5m clock tolerance)",
-    "pricecheck: age 26.97h outside [0, 4)h (5m clock tolerance)",
-    "ops_export: age 26.98h outside [0, 4)h (5m clock tolerance)",
-    "close_grade: age 27.01h outside [0, 2)h (5m clock tolerance)",
-    "espn-sync.yml: age 27.11h outside [0, 4)h (5m clock tolerance)",
+    "narrative: age 27.98h outside [0, 4)h (5m clock tolerance)",
+    "snapshot: age 27.98h outside [0, 26)h (5m clock tolerance)",
+    "pricecheck: age 27.97h outside [0, 4)h (5m clock tolerance)",
+    "ops_export: age 27.98h outside [0, 4)h (5m clock tolerance)",
+    "close_grade: age 28.01h outside [0, 2)h (5m clock tolerance)",
+    "espn-sync.yml: age 28.11h outside [0, 4)h (5m clock tolerance)",
     "espn-sync.yml: latest producer run is not healthy, successful and LIVE",
-    "picks.yml: age 29.07h outside [0, 4)h (5m clock tolerance)",
-    "context-calibrate.yml: age 36.21h outside [0, 26)h (5m clock tolerance)"
+    "picks.yml: age 30.07h outside [0, 4)h (5m clock tolerance)",
+    "context-calibrate.yml: age 37.21h outside [0, 26)h (5m clock tolerance)"
   ],
   "warnings": [
-    "splash_board: 82.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 82.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "injury-pull.yml: latest run is 29.07h old (limit 26h); last good pull 29.07h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
+    "splash_board: 83.14h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 83.17h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "injury-pull.yml: latest run is 30.07h old (limit 26h); last good pull 30.07h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
     "injury_data"
