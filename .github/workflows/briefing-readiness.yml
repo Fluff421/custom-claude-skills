@@ -42,6 +42,9 @@ jobs:
       - name: Refresh read-only operational evidence
         if: steps.gate.outputs.run == 'true' && github.event_name != 'pull_request'
         env:
+          STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'supabase' }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
           AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
           GITHUB_TOKEN: ${{ github.token }}
