@@ -452,6 +452,11 @@ def load_games() -> list[dict]:
     if path:   # offline / tests: a JSON list of {"id", "fields"} records
         with open(path, encoding="utf-8") as fh:
             return with_repository_schedule([r["fields"] | {"_id": r["id"]} for r in json.load(fh)])
+    import storage
+    if storage.backend() == "supabase":
+        rows = storage.list_records("tbl3tFHFhvyNMpksE")
+        filtered = [r for r in rows if (r.get("fields") or {}).get("Game ID")]
+        return with_repository_schedule([r["fields"] | {"_id": r["id"]} for r in filtered])
     import espn_sync as es
     import intelligence_report as ir
     token, base = os.environ.get("AIRTABLE_TOKEN", "").strip(), os.environ.get("AIRTABLE_BASE_ID", "").strip()
