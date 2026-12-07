@@ -19,6 +19,8 @@ jobs:
           python-version: "3.11"
       - name: Run deterministic producer, parser and readiness contracts
         working-directory: signal-desk
+        env:
+          STORAGE_BACKEND: airtable
         run: python -m unittest discover -s tests -v
       - name: Compile Python sources
         run: python -m compileall -q signal-desk
