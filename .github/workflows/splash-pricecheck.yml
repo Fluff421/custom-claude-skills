@@ -2,7 +2,7 @@ name: Splash pick-time check (Signal Desk)
 
 # Manual, and automatically after each live Snapshot run so the morning check is never older than the report. Reprices every upcoming game at the newest Splash line in intelligence/splash_lines_log.csv
 # (spread, total, moneyline and 6-point teaser legs) and shows what changed versus the early-week import.
-# Run it right before picking on Splash. Read-only against Airtable; paper picks only.
+# Run it right before picking on Splash. Read-only against the ledger; paper picks only.
 on:
   workflow_dispatch:
     inputs:
@@ -25,8 +25,6 @@ concurrency:
 
 jobs:
   check:
-    # After Snapshot, run only for main-repo scheduled/chained runs; this never changes the
-    # underlying Splash quote age, which readiness still checks against the 12-hour board limit.
     if: >-
       ${{ github.event_name == 'workflow_dispatch' ||
           (github.event.workflow_run.head_repository.full_name == github.repository &&
@@ -34,6 +32,9 @@ jobs:
            (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_run')) }}
     runs-on: ubuntu-latest
     env:
+      STORAGE_BACKEND: ${{ vars.STORAGE_BACKEND || 'airtable' }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       AIRTABLE_BASE_ID: ${{ secrets.SIGNAL_DESK_BASE_ID || secrets.AIRTABLE_BASE_ID }}
       FACTOR_MODE: ${{ vars.FACTOR_MODE || 'shadow' }}
@@ -41,8 +42,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # A queued run must start from the newest main, not the commit that triggered it,
-          # so overlapping producers do not rebase stale generated files over each other.
           ref: ${{ github.event_name != 'pull_request' && 'main' || '' }}
       - uses: actions/setup-python@v5
         with:

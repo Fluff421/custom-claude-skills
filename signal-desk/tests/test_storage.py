@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -43,17 +44,22 @@ class StorageTests(unittest.TestCase):
         self.assertEqual(pushed["fields"]["Game"], "A @ B")
         self.assertEqual(pushed["fields"]["ESPN Spread (Home)"], -3.5)
 
-    def test_extract_tables_from_snapshot(self):
-        snap = {
-            "ledger": [{"id": "recA", "fields": {"Game": "X @ Y", "League": "NCAAF"}}],
-            "model_parameters": {"NFL": {"sigma": 13.5}},
-            "calibration_log": [{"id": "cal1", "fields": {"Bucket": "0.6"}}],
-        }
-        tables = mig.extract_tables(snap)
-        self.assertEqual(len(tables["signal_desk_ledger"]), 1)
-        self.assertEqual(len(tables["model_parameters"]), 1)
-        self.assertEqual(tables["model_parameters"][0]["fields"]["League"], "NFL")
-        self.assertEqual(len(tables["calibration_log"]), 1)
+    def test_extract_graded_csv_and_learning_params(self):
+        with tempfile.TemporaryDirectory() as td:
+            csv_p = Path(td) / "graded_picks.csv"
+            csv_p.write_text("Date,League,Game,Grade,Edge\n2026-11-01,NFL,KC @ BUF,Win,2.5\n", encoding="utf-8")
+            rows = mig.extract_graded_csv(csv_p)
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["fields"]["League"], "NFL")
+            self.assertEqual(rows[0]["fields"]["Edge"], 2.5)
+            self.assertEqual(rows[0]["fields"]["Record Type"], "Game")
+
+            json_p = Path(td) / "learning_params.json"
+            json_p.write_text(json.dumps({"sigma": {"NFL": {"sigma": 12.38}, "NCAAF": {"sigma": 15.01}}}), encoding="utf-8")
+            params = mig.extract_learning_params(json_p)
+            self.assertEqual(len(params), 2)
+            self.assertEqual(params[0]["id"], "params_NCAAF")
+            self.assertEqual(params[1]["id"], "params_NFL")
 
 
 if __name__ == "__main__":
