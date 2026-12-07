@@ -1,22 +1,4 @@
-"""Seed upcoming Ledger Game rows from ESPN's schedule (NFL and FBS).
-
-Nothing else creates weekly Game rows, so without this job ESPN Sync and the Pick Engine find 0 upcoming games.
-This job only creates the row; ESPN Sync, Context and the Pick Engine fill everything else on their next runs.
-
-Rules
-  - Window: Central dates from today through SEED_DAYS (default 7) ahead; only games ESPN still lists as
-    not started (status state "pre").
-  - Scope: games where BOTH teams have an ESPN FPI value (NFL plus FBS). FCS opponents are skipped and listed,
-    never guessed. If a league's FPI index cannot be read, nothing is seeded for that league.
-  - Dedupe: a game is skipped if a Ledger Game row already has its ESPN Event ID, or has the same league,
-    a date within one day and both teams (either orientation; a reversed non-neutral match is reported).
-  - Fields written (and only these): Record Type, League, Date, Game, Home Team, Away Team.
-    No Splash line, FPI, ESPN line, tier, unit or note is ever written here.
-  - Names: NFL uses ESPN's full name ("Buffalo Bills"); NCAAF uses ESPN's school name ("Miami (OH)").
-  - Safety: dry run unless SEED_LEDGER_LIVE=1. A live run that would create more than SEED_MAX_CREATE
-    (default 120) rows writes nothing and exits with an error.
-  - Cost: ESPN JSON is fetched directly; no WebScraping.AI call is ever made by this job.
-"""
+"""Seed upcoming Ledger Game rows from ESPN's schedule (NFL and FBS)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -28,11 +10,12 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import espn_sync as es  # noqa: E402
+import storage  # noqa: E402
 
 CENTRAL = ZoneInfo("America/Chicago")
 SCOREBOARDS = {
     "NFL": es.ESPN + "/nfl/scoreboard?limit=100&dates={d}",
-    "NCAAF": es.ESPN + "/college-football/scoreboard?groups=80&limit=300&dates={d}",  # FBS
+    "NCAAF": es.ESPN + "/college-football/scoreboard?groups=80&limit=300&dates={d}",
 }
 FIELDS = ("Record Type", "League", "Date", "Game", "Home Team", "Away Team")
 
@@ -55,8 +38,7 @@ def central_date(iso: str) -> dt.date | None:
 
 
 def fetch_events(league: str, dates: list[dt.date], get=None) -> list[dict]:
-    """One scoreboard request per date (ESPN returns nothing for multi-day ranges), deduped by event id."""
-    get = get or (lambda url: es.parse_json(es.scrape(url, "")))  # key "" = direct only, never the scraper
+    get = get or (lambda url: es.parse_json(es.scrape(url, "")))
     events, seen = [], set()
     for d in dates:
         try:
@@ -77,7 +59,6 @@ def existing_index(rows: list[dict]) -> tuple[set[str], list[dict]]:
 
 
 def find_existing(league: str, day: dt.date, home: dict, away: dict, neutral: bool, rows: list[dict]):
-    """('straight'|'swapped', row) when a Ledger row already covers this game, else None."""
     hn, an = es.names_for(home), es.names_for(away)
     for r in rows:
         f = r["fields"]
@@ -98,8 +79,7 @@ def find_existing(league: str, day: dt.date, home: dict, away: dict, neutral: bo
 
 
 def plan(league: str, events: list[dict], fpi_ids: dict, rows: list[dict], start: dt.date, end: dt.date):
-    """Returns (creates, report) without touching the network."""
-    ids, rows = existing_index(list(rows))   # copy: planned rows are added locally for in-run dedupe
+    ids, rows = existing_index(list(rows))
     creates, report = [], {"existing": 0, "started": 0, "outside": 0, "no_fpi": [], "reversed": [], "bad": 0}
     for ev in events:
         c = es.competitors(ev)
@@ -138,6 +118,9 @@ def plan(league: str, events: list[dict], fpi_ids: dict, rows: list[dict], start
 
 
 def at_create(base: str, table: str, token: str, creates: list[dict]) -> int:
+    if storage.backend() == "supabase":
+        storage.create_records(table, creates)
+        return len(creates)
     n = 0
     for i in range(0, len(creates), 10):
         es.http_get(f"https://api.airtable.com/v0/{base}/{table}", es.at_headers(token), "POST",
@@ -147,7 +130,16 @@ def at_create(base: str, table: str, token: str, creates: list[dict]) -> int:
 
 
 def at_rows(base: str, table: str, token: str, since: dt.date) -> list[dict]:
-    formula = f"AND({{Record Type}}='Game',IS_AFTER({{Date}},'{(since - dt.timedelta(days=2)).isoformat()}'))"
+    cutoff = (since - dt.timedelta(days=2)).isoformat()
+    if storage.backend() == "supabase":
+        return storage.list_records(
+            table,
+            filter_fn=lambda r: (
+                r["fields"].get("Record Type") == "Game"
+                and str(r["fields"].get("Date") or "")[:10] > cutoff
+            ),
+        )
+    formula = f"AND({{Record Type}}='Game',IS_AFTER({{Date}},'{cutoff}'))"
     out, offset = [], None
     while True:
         url = f"https://api.airtable.com/v0/{base}/{table}?pageSize=100&filterByFormula=" + urllib.parse.quote(formula)
@@ -167,12 +159,12 @@ def main() -> None:
     live = os.environ.get("SEED_LEDGER_LIVE", "0").strip() == "1"
     days = int(os.environ.get("SEED_DAYS", "7") or 7)
     cap = int(os.environ.get("SEED_MAX_CREATE", "120") or 120)
-    if not (token and base):
+    if storage.backend() != "supabase" and not (token and base):
         raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
     today = dt.datetime.now(CENTRAL).date()
     end = today + dt.timedelta(days=days)
     rows = at_rows(base, table, token, today)
-    query = [today + dt.timedelta(days=i) for i in range(days + 2)]  # +1 day for late kickoffs past UTC midnight
+    query = [today + dt.timedelta(days=i) for i in range(days + 2)]
     all_creates, lines = [], []
     for league in ("NFL", "NCAAF"):
         fpi_ids = es.load_fpi_index(league, "")

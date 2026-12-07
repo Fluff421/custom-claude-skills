@@ -1,21 +1,5 @@
 #!/usr/bin/env python3
-"""Signal Desk ops export: machine-readable health + graded-pick data for the repo.
-
-Writes two files that Grok/Claude/humans can read on GitHub without Airtable access
-or unzipping Actions logs:
-
-  signal-desk/data/graded_picks.csv   one row per graded pick (inputs, pick, close, result)
-  signal-desk/data/ops_status.json    (a) row-level Ledger health from Airtable and
-                                      (b) per-workflow run health parsed from the
-                                          job logs of recent scheduled/manual runs
-
-A workflow run with conclusion "success" is NOT treated as healthy: the scripts print
-warnings (HTTP 402/403, unmatched games, missing FPI) and still exit 0, so this export
-reads the log text and reports what it finds. If a log cannot be read the run is marked
-"unknown", never "ok".
-
-Read-only against Airtable and GitHub. Never writes Splash fields. Never prints secrets.
-"""
+"""Signal Desk ops export: machine-readable health + graded-pick data for the repo."""
 from __future__ import annotations
 
 import csv
@@ -33,12 +17,13 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import espn_sync as es
+import storage
 
 LEDGER = "tbl3tFHFhvyNMpksE"
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 CENTRAL = ZoneInfo("America/Chicago")
-WORKFLOWS = {  # workflow file -> label
+WORKFLOWS = {
     "espn-sync.yml": "ESPN Sync",
     "picks.yml": "Pick Engine",
     "close-grade.yml": "Close & Grade",
@@ -47,24 +32,21 @@ WORKFLOWS = {  # workflow file -> label
     "snapshot.yml": "Snapshot",
     "grade-bim-board.yml": "BIM Grader",
 }
-# Scheduled-run expectations. GitHub drops or delays cron runs under load (seen Oct 30: ESPN Sync,
-# Snapshot and Calibrate scheduled runs never fired), so a success conclusion on old runs is not
-# proof the schedule is alive. max_gap_h is the longest quiet period tolerated before "missed".
 SCHEDULE_EXPECT = {
     "espn-sync.yml": ("ESPN Sync", 3, 4),
     "picks.yml": ("Pick Engine", 3, 4),
     "close-grade.yml": ("Close & Grade", 1, 2),
     "context-calibrate.yml": ("Context & Calibrate", 24, 26),
     "snapshot.yml": ("Snapshot", 24, 26),
-    "grade-bim-board.yml": ("BIM Grader", 2, 6),  # Sun, Mon, Thu, Fri, Sat only; see schedule_health()
-    "injury-pull.yml": ("NCAAF Injury Pull", 3, 4),  # Wed-Sat; Sun-Tue is daily, see schedule_health()
+    "grade-bim-board.yml": ("BIM Grader", 2, 6),
+    "injury-pull.yml": ("NCAAF Injury Pull", 3, 4),
 }
 LOOKBACK_HOURS = 36
 RUNS_PER_WORKFLOW = 4
-SPLASH_GAP_FLAG = 3.0  # market-comparison review signal, never automatic proof of bad data
+SPLASH_GAP_FLAG = 3.0
 STALE_HOURS = 4
 LEAN_THRESHOLD = 1.0
-CAP = 25  # max game names listed per category
+CAP = 25
 
 PICK_COLUMNS = [
     "Date", "League", "ESPN Event ID", "Game", "Home Team", "Away Team", "Neutral Site",
@@ -76,8 +58,17 @@ PICK_COLUMNS = [
 ]
 
 
-# ---------- Airtable ----------
 def fetch(base: str, token: str, formula: str) -> list[dict]:
+    if storage.backend() == "supabase":
+        cutoff = (dt.date.today() - dt.timedelta(days=8)).isoformat()
+        def _match(r: dict) -> bool:
+            f = r["fields"]
+            if "DATEADD(TODAY(),-8" in formula:
+                return f.get("Record Type") == "Game" and str(f.get("Date") or "")[:10] > cutoff
+            if "OR({Grade}='Win'" in formula:
+                return f.get("Record Type") == "Game" and f.get("Grade") in ("Win", "Loss", "Push")
+            return f.get("Record Type") == "Game"
+        return storage.list_records(LEDGER, filter_fn=_match)
     out, offset = [], None
     while True:
         url = (f"https://api.airtable.com/v0/{base}/{LEDGER}?pageSize=100&filterByFormula="
@@ -105,7 +96,6 @@ def write_graded_csv(rows: list[dict]) -> int:
 
 
 def row_health(rows: list[dict], today: dt.date, now: dt.datetime, heartbeats=None) -> dict:
-    """Ledger checks. Date is a date (no kickoff time), so 'past' means before today (Central)."""
     if heartbeats is None:
         try:
             with open(os.path.join(HERE, "data", "source_heartbeats.json"), encoding="utf-8") as fh:
@@ -136,7 +126,7 @@ def row_health(rows: list[dict], today: dt.date, now: dt.datetime, heartbeats=No
                 cats["upcoming_no_espn_line"].append(name)
             splash, espn = f.get("Vegas Implied Home Margin"), f.get("ESPN Spread (Home)")
             if splash is not None and espn is not None:
-                gap = float(splash) + float(espn)  # 0 when Splash and ESPN agree
+                gap = float(splash) + float(espn)
                 if abs(gap) >= SPLASH_GAP_FLAG:
                     cats["upcoming_splash_vs_espn_gap"].append(f"{name} (gap {gap:+.1f})")
             edge = f.get("Edge")
@@ -172,9 +162,8 @@ def row_health(rows: list[dict], today: dt.date, now: dt.datetime, heartbeats=No
                     "movement or differently timed observations, not proof of bad data. Imported-to-locked gaps are line movement."}
 
 
-# ---------- GitHub Actions ----------
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *a, **k):  # noqa: D401
+    def redirect_request(self, *a, **k):
         return None
 
 
@@ -187,7 +176,6 @@ def gh_json(path: str, token: str):
 
 
 def gh_logs_zip(repo: str, run_id: int, token: str) -> bytes:
-    """Download run logs. The API answers 302 to a signed URL; follow it WITHOUT the auth header."""
     req = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/logs", headers={
         "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
         "User-Agent": "signal-desk-ops"})
@@ -262,8 +250,6 @@ def judge(label: str, conclusion: str, info: dict | None) -> tuple[str, list[str
         re.search(r"fetch/parse failed|treated as failed|parsed only", w, re.I) for w in info["warnings"])
     if source_failure:
         why.append("required injury source unavailable or invalid")
-    # Every expected game must be accounted for: a published report, or the source's own
-    # labelled state (not yet due, overdue, independent program). Unexplained gaps stay severe.
     accounted = sum(info.get(k, 0) for k in ("injury_games_covered", "injury_games_not_yet_due",
                                                "injury_games_overdue", "injury_games_independent"))
     incomplete_injuries = (label == "NCAAF Injury Pull"
@@ -291,13 +277,6 @@ def judge(label: str, conclusion: str, info: dict | None) -> tuple[str, list[str
 
 
 def gate_skipped(repo: str, run: dict, token: str) -> bool:
-    """True when a scheduled run's time_gate job declined the slot and every producer job was skipped.
-
-    GitHub fires both daylight-saving cron slots and often starts them hours late, so the
-    off-slot tick can land after the real producer run. It does no work and is not evidence
-    about the producer either way. Any other outcome (failure, cancellation, a producer job
-    that ran, unreadable job list) is kept as a run so real problems stay visible.
-    """
     if run.get("event") != "schedule" or run.get("conclusion") != "success":
         return False
     try:
@@ -322,8 +301,6 @@ def workflow_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
             out.append(entry)
             continue
         accepted_events = ("schedule", "workflow_dispatch", "workflow_run") if fname == "picks.yml" else ("schedule", "workflow_dispatch")
-        # A guarded completion-triggered workflow may execute no producer at all.
-        # Retain that observation, but do not replace actual producer evidence.
         skipped_chains = [r for r in runs.get("workflow_runs", [])
                           if fname == "picks.yml" and r.get("event") == "workflow_run"
                           and r.get("conclusion") == "skipped" and r.get("head_branch") == "main"]
@@ -333,7 +310,6 @@ def workflow_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
                       if r["event"] in accepted_events and r.get("head_branch") == "main"
                       and r not in skipped_chains
                       and dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) >= since]
-        # Off-slot scheduled ticks declined by the workflow's own time gate are observed, not judged.
         picked, gated = [], []
         for r in candidates:
             if len(picked) >= RUNS_PER_WORKFLOW:
@@ -369,16 +345,15 @@ def workflow_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
 
 
 def schedule_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
-    """Flag workflows whose last SCHEDULED run is older than the tolerated gap (missed cron slots)."""
     out = []
     for fname, (label, every_h, max_gap_h) in SCHEDULE_EXPECT.items():
         entry: dict = {"workflow": label, "file": fname, "expected_every_h": every_h, "max_gap_h": max_gap_h}
         gap = max_gap_h
-        if fname == "injury-pull.yml" and now.weekday() not in (2, 3, 4, 5):  # Wed-Sat are weekday 2-5
+        if fname == "injury-pull.yml" and now.weekday() not in (2, 3, 4, 5):
             gap = 26
             entry["max_gap_h"] = gap
             entry["note"] = "Sun-Tue schedule is once a day"
-        if fname == "grade-bim-board.yml" and now.weekday() not in (6, 0, 3, 4, 5):  # Sun, Mon, Thu, Fri, Sat run
+        if fname == "grade-bim-board.yml" and now.weekday() not in (6, 0, 3, 4, 5):
             gap = 60
             entry["max_gap_h"] = gap
             entry["note"] = "Tue and Wed have no scheduled runs"
@@ -405,7 +380,7 @@ def main() -> None:
     base = os.environ.get("AIRTABLE_BASE_ID", "").strip()
     gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
-    if not (token and base):
+    if storage.backend() != "supabase" and not (token and base):
         raise SystemExit("ERROR: AIRTABLE_TOKEN and AIRTABLE_BASE_ID must be set.")
     now = dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(CENTRAL).date()
