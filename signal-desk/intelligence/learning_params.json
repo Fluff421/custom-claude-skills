@@ -65,7 +65,7 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   },
   "NFL": {
    "forward": {
@@ -132,7 +132,7 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   }
  },
  "report_cards": {
@@ -251,7 +251,7 @@
     "wins": 55
    },
    "unknown": 10,
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   },
   "NFL": {
    "espn": {
@@ -402,7 +402,7 @@
     "wins": 16
    },
    "unknown": 1,
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   }
  },
  "sigma": {
@@ -410,7 +410,7 @@
    "n_eff": 2421.6,
    "n_ledger": 117,
    "raw": 15.01,
-   "reason": "current None outside 12.0-18.0; reset to learned value",
+   "reason": "moved toward learned 15.01 (max step 0.5)",
    "segments": {
     "big_spread": {
      "applied": true,
@@ -439,13 +439,13 @@
    },
    "sigma": 15.01,
    "target": 15.01,
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   },
   "NFL": {
    "n_eff": 689.8,
    "n_ledger": 29,
    "raw": 12.36,
-   "reason": "current None outside 10.0-15.0; reset to learned value",
+   "reason": "moved toward learned 12.38 (max step 0.5)",
    "segments": {
     "big_spread": {
      "applied": false,
@@ -474,7 +474,7 @@
    },
    "sigma": 12.38,
    "target": 12.38,
-   "updated": "2026-12-07T07:35:18.000Z"
+   "updated": "2026-12-07T12:26:14.000Z"
   }
  }
 }
