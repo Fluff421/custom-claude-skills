@@ -32,7 +32,7 @@ TABLE_MAP = {
 
 
 def backend() -> str:
-    return (os.environ.get("STORAGE_BACKEND") or "airtable").strip().lower()
+    return (os.environ.get("STORAGE_BACKEND") or "supabase").strip().lower()
 
 
 def table_name(table: str) -> str:
