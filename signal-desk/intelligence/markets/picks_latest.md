@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -405 | 83% | +3.3% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 63% | +5.1 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 43.5 | 61% | +2.3 pts | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2500 | 100% | +3.8% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2200 | 100% | +4.2% | Lean | 0.5 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 60% | -3.2 pts | Strong Play | 1 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 56% | +1.4 pts | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +132 | 41% | -1.6% | No Play | 0 |
@@ -55,24 +55,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -257 | 72% | -0.0% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -7 (spread) | 55% | +1.8 pts | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -328 | 80% | +3.1% | Lean | 0.5 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -338 | 80% | +2.6% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 55% | -1.9 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 39.5 | 54% | +0.9 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -280 | 74% | +0.2% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -279 | 74% | +0.3% | No Play | 0 |
 | Denver Broncos @ New York Jets | spread | Denver Broncos -2.5 (spread) | 53% | -1.2 pts | Lean | 0.5 |
 | Denver Broncos @ New York Jets | total | Over 42.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -150 | 63% | +3.3% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | spread | Tampa Bay Buccaneers +2.5 (spread) | 66% | -5.2 pts | Max Play | 1 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +115 | 46% | -0.4% | No Play | 0 |
+| Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +116 | 46% | -0.2% | No Play | 0 |
 
 ### NFL Best parlays
 
-- Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread): model 43.5%, needs +267 to break even (reference payout +267), edge +16.2%, Max Play
-- Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread): model 66.2%, needs -102 to break even (reference payout -102), edge +15.6%, Max Play
+- Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread): model 43.5%, needs +269 to break even (reference payout +269), edge +16.4%, Max Play
+- Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread): model 66.2%, needs -101 to break even (reference payout -101), edge +15.9%, Max Play
 - Los Angeles Chargers +3.5 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 43.5%, needs +253 to break even (reference payout +253), edge +15.2%, Max Play
 - Miami Dolphins +16.5 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 41.9%, needs +275 to break even (reference payout +275), edge +15.2%, Max Play
-- Detroit Lions ML -405 + Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread): model 55.3%, needs +147 to break even (reference payout +147), edge +14.7%, Max Play
+- Detroit Lions ML -405 + Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread): model 55.3%, needs +148 to break even (reference payout +148), edge +14.9%, Max Play
 
 ### NFL Best 6-point teasers
 
