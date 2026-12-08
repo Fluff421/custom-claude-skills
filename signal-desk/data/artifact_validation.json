@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T23:38:16.267620+00:00",
+  "checked_at": "2026-12-08T00:02:36.939214+00:00",
   "central_date": "2026-12-07",
-  "ready": false,
+  "ready": true,
   "policy": {
     "narrative_hours": 4,
     "grade_hours": 2,
@@ -10,15 +10,15 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 41.99,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.011,
+      "age_hours": 0.007,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 97.155,
+      "age_hours": 97.56,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,45 +26,40 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 97.2,
+      "age_hours": 97.6,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.011,
+      "age_hours": 0.007,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.021,
+      "age_hours": 0.426,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 11.087
+      "age_hours": 11.493
     },
     "espn-sync.yml": {
-      "age_hours": 0.946,
+      "age_hours": 1.352,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.658,
+      "age_hours": 1.064,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 0.915,
+      "age_hours": 1.321,
       "max_age_hours": 26
     }
   },
-  "errors": [
-    "intelligence/data/2026-12-07.json: [Errno 2] No such file or directory: '/home/runner/work/custom-claude-skills/custom-claude-skills/signal-desk/intelligence/data/2026-12-07.json'",
-    "narrative: latest.json must equal today's dated JSON (Central date)",
-    "narrative: Markdown heading is not for today (Central date)",
-    "narrative: age 41.99h outside [0, 4)h (5m clock tolerance)"
-  ],
+  "errors": [],
   "warnings": [
-    "splash_board: 97.15h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 97.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 97.56h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 97.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
