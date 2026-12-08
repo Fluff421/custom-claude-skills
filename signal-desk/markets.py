@@ -537,8 +537,8 @@ def clv_points(market: str, side: str, pick_line: float, close_line: float | Non
         return None
     if market == "total" or side in ("over", "under"):
         return round((close_line - pick_line) if side == "over" else (pick_line - close_line), 2)
-if abs(pick_line) >= 5.0 and pick_line * close_line < 0 and abs(pick_line + close_line) <= 2.0:
-   close_line = -close_line
+    if abs(pick_line) >= 5.0 and pick_line * close_line < 0 and abs(pick_line + close_line) <= 2.0:
+     close_line = -close_line
  return round(pick_line - close_line, 2)
 
 
