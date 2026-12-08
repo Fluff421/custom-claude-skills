@@ -99,11 +99,24 @@ def drivers_upcoming(f: dict) -> list[str]:
         out.append("weather: " + f["Weather Note"])
     return out
 
+def _pick_adj_edge(f: dict):
+  e = f.get("Adj Edge")
+  if e is None:
+      return None
+    e = float(e)
+    pk = cg.parse_pick(f.get("Recommended Side") or "")
+    if pk and pk[0] == "spread":
+        ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
+      if ish is False:
+          return round(-e, 1)
+    return round(e, 1)
 
 def explain_result(f: dict) -> dict:
     """What the prediction data said versus what happened, and which factors moved the right way."""
     actual = f.get("Actual Home Margin")
-    m = model_margin(f)
+    if actual is None and f.get("Home Score") is not None and f.get("Away Score") is not None:
+        actual = float(f["Home Score"]) - float(f["Away Score"])
+      m = model_margin(f)
     out = {"game": f.get("Game"), "date": (f.get("Date") or "")[:10], "league": f.get("League"), "tier": f.get("Sharp-Sheet Tier"),
            "pick": f.get("Recommended Side"), "grade": f.get("Grade"), "units": f.get("Sharp-Sheet Suggested Units"),
            "prob": f.get("Sharp-Sheet Est. Win Prob %"), "clv": f.get("Sharp-Sheet CLV Points"), "actual_home_margin": actual,
@@ -370,7 +383,7 @@ def main() -> None:
         "date": today.isoformat(), "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "upcoming_best": [{"game": f.get("Game"), "date": f.get("Date", "")[:10], "league": f.get("League"), "tier": f["Sharp-Sheet Tier"],
                            "pick": f.get("Recommended Side"), "units": f.get("Sharp-Sheet Suggested Units"), "prob": f.get("Sharp-Sheet Est. Win Prob %"),
-                           "adj_edge": f.get("Adj Edge"), "why": drivers_upcoming(f)} for f in best],
+                           "adj_edge": _pick_adj_edge(f), "why": drivers_upcoming(f)} for f in best],
         "upcoming_tracking": [{"game": f.get("Game"), "pick": f.get("Recommended Side"), "prob": f.get("Sharp-Sheet Est. Win Prob %"),
                                "why": drivers_upcoming(f)} for f in tracking],
         "recent_closed": [explain_result(f) for f in recent],
@@ -454,7 +467,7 @@ def render_markets(m: dict) -> list[str]:
 
 def render(d: dict) -> str:
     L = [f"# Signal Desk intelligence report, {d['date']}", "",
-         "All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.", ""]
+         "All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.", ""]
     o = d["overall"]
     L += [f"Overall graded picks: {o['wins']}-{o['losses']} (Brier {o['brier']}).", "", "## Upcoming best bets (Lean and above)", ""]
     if d["upcoming_best"]:
