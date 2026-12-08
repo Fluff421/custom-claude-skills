@@ -27,9 +27,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3.5 (spread) | 67% | -5.5 pts | Max Play | 1 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +146 | 42% | +1.6% | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 52% | +0.6 pts | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 57% | +1.4 pts | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -147 | 60% | +0.1% | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | spread | Atlanta Falcons +4.5 (spread) | 56% | -2.3 pts | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | total | Over 36.5 | 53% | +0.7 pts | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | moneyline | Atlanta Falcons ML +185 | 34% | -0.8% | No Play | 0 |
@@ -39,6 +36,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 61% | +4.2 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 43.5 | 62% | +2.5 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1780 | 100% | +5.2% | Lean | 0.5 |
+| Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 52% | +0.6 pts | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 57% | +1.4 pts | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -147 | 60% | +0.1% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 56% | -2.1 pts | Lean | 0.5 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 55% | +1.1 pts | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML -157 | 60% | -1.2% | No Play | 0 |
