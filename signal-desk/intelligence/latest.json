@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T12:30:35+00:00",
+ "generated_at": "2026-12-08T12:38:42+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
@@ -180,8 +180,9 @@
   {
    "game": "Buffalo @ North Texas",
    "pick": "North Texas -11.5 (spread)",
-   "prob": 0.5012,
+   "prob": 0.5031,
    "why": [
+    "injuries: home loses 0.09 pts, away loses 0.56 pts",
     "travel +0.3 pts to home",
     "weather: indoor | sev=0.00"
    ]
@@ -753,8 +754,7 @@
   }
  ],
  "data_gaps": [
-  "18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kansas City Chiefs @ Cincinnati Bengals; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins; Indianapolis Colts @ Philadelphia Eagles; Houston Texans @ Washington Commanders",
-  "2 upcoming games have no injury notes",
+  "18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kennesaw State @ Tulsa; Kansas City Chiefs @ Cincinnati Bengals; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins; Indianapolis Colts @ Philadelphia Eagles",
   "NCAAF quarterback checks cover 0 of 3 games (comes from the Grok feed only)"
  ],
  "overall": {
@@ -6819,7 +6819,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-08T12:30:23+00:00",
+   "generated_at": "2026-12-08T12:38:31+00:00",
    "date": "2026-12-08",
    "games": [
     {
@@ -6889,7 +6889,7 @@
        "prob": 0.7024,
        "edge": -0.0061,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -6964,6 +6964,142 @@
      ]
     },
     {
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "league": "NCAAF",
+     "date": "2026-12-15",
+     "frozen": false,
+     "line": 7.0,
+     "total_line": 53.5,
+     "model_margin": 10.1,
+     "blend_margin": 7.4495,
+     "proj_total": 53.7592,
+     "factors": [
+      "weather: 57F, Cloudy | no severity"
+     ],
+     "total_factor_why": [],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Tulsa",
+       "line": -7.0,
+       "price": -110.0,
+       "proj": 10.1,
+       "prob": 0.5119,
+       "edge": 3.1,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Tulsa -7 (spread)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 53.5,
+       "price": -110.0,
+       "proj": 53.76,
+       "prob": 0.5032,
+       "edge": 0.26,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 53.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Kennesaw State",
+       "line": 0.0,
+       "price": 220.0,
+       "price_estimated": false,
+       "proj": 7.45,
+       "prob": 0.3098,
+       "edge": -0.0027,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Kennesaw State ML +220",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Tulsa",
+       "base_line": -7.0,
+       "line": -1.0,
+       "price": 0.0,
+       "prob": 0.6066,
+       "push": 0.0232,
+       "crosses": [
+        3
+       ],
+       "selection": "Tulsa -7 -> -1 (crosses 3)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 53.5,
+       "line": 47.5,
+       "price": 0.0,
+       "prob": 0.6294,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 53.5 -> 47.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Tulsa",
+       "line": -10.0,
+       "prob": 0.4055
+      },
+      {
+       "team": "Kennesaw State",
+       "line": 4.0,
+       "prob": 0.4044
+      },
+      {
+       "team": "Tulsa",
+       "line": -4.0,
+       "prob": 0.5709
+      },
+      {
+       "team": "Kennesaw State",
+       "line": 10.0,
+       "prob": 0.5657
+      }
+     ]
+    },
+    {
      "game_id": "rec_bb474a54550040",
      "game": "Kansas City Chiefs @ Cincinnati Bengals",
      "league": "NFL",
@@ -7031,7 +7167,7 @@
        "prob": 0.5863,
        "edge": -0.0072,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7174,7 +7310,7 @@
        "prob": 0.4166,
        "edge": 0.0166,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7316,7 +7452,7 @@
        "prob": 0.3405,
        "edge": -0.0067,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7457,7 +7593,7 @@
        "prob": 0.8571,
        "edge": 0.0275,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7602,7 +7738,7 @@
        "prob": 0.999,
        "edge": 0.0485,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -7742,7 +7878,7 @@
        "prob": 0.4149,
        "edge": -0.0106,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7883,7 +8019,7 @@
        "prob": 0.5917,
        "edge": 0.0049,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8026,7 +8162,7 @@
        "prob": 0.7344,
        "edge": 0.0259,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8101,142 +8237,6 @@
      ]
     },
     {
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "league": "NCAAF",
-     "date": "2026-12-15",
-     "frozen": false,
-     "line": 7.0,
-     "total_line": 53.5,
-     "model_margin": 10.1,
-     "blend_margin": 7.4495,
-     "proj_total": 53.7592,
-     "factors": [
-      "weather: 57F, Cloudy | no severity"
-     ],
-     "total_factor_why": [],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Tulsa",
-       "line": -7.0,
-       "price": -110.0,
-       "proj": 10.1,
-       "prob": 0.5119,
-       "edge": 3.1,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Tulsa -7 (spread)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 53.5,
-       "price": -110.0,
-       "proj": 53.76,
-       "prob": 0.5032,
-       "edge": 0.26,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 53.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Kennesaw State",
-       "line": 0.0,
-       "price": 220.0,
-       "price_estimated": false,
-       "proj": 7.45,
-       "prob": 0.3098,
-       "edge": -0.0027,
-       "edge_unit": "prob",
-       "price_source": "Draft Kings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Kennesaw State ML +220",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Tulsa",
-       "base_line": -7.0,
-       "line": -1.0,
-       "price": 0.0,
-       "prob": 0.6066,
-       "push": 0.0232,
-       "crosses": [
-        3
-       ],
-       "selection": "Tulsa -7 -> -1 (crosses 3)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 53.5,
-       "line": 47.5,
-       "price": 0.0,
-       "prob": 0.6294,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 53.5 -> 47.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Tulsa",
-       "line": -10.0,
-       "prob": 0.4055
-      },
-      {
-       "team": "Kennesaw State",
-       "line": 4.0,
-       "prob": 0.4044
-      },
-      {
-       "team": "Tulsa",
-       "line": -4.0,
-       "prob": 0.5709
-      },
-      {
-       "team": "Kennesaw State",
-       "line": 10.0,
-       "prob": 0.5657
-      }
-     ]
-    },
-    {
      "game_id": "rec_ec5e0d13107b4e",
      "game": "Buffalo @ North Texas",
      "league": "NCAAF",
@@ -8245,13 +8245,16 @@
      "line": 11.5,
      "total_line": 57.5,
      "model_margin": 11.5,
-     "blend_margin": 11.5435,
-     "proj_total": 57.415625,
+     "blend_margin": 11.616,
+     "proj_total": 57.285624999999996,
      "factors": [
       "travel +0.3 to home",
+      "injuries: home -0.09, away -0.56",
       "weather: indoor | sev=0.00"
      ],
-     "total_factor_why": [],
+     "total_factor_why": [
+      "injuries -0.1"
+     ],
      "picks": [
       {
        "market": "spread",
@@ -8260,8 +8263,8 @@
        "line": -11.5,
        "price": -112.0,
        "proj": 11.5,
-       "prob": 0.5012,
-       "edge": 0.3,
+       "prob": 0.5031,
+       "edge": 0.8,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8276,9 +8279,9 @@
        "side": "under",
        "line": 57.5,
        "price": -102.0,
-       "proj": 57.42,
-       "prob": 0.501,
-       "edge": 0.08,
+       "proj": 57.29,
+       "prob": 0.5026,
+       "edge": 0.21,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8295,11 +8298,11 @@
        "line": 0.0,
        "price": 340.0,
        "price_estimated": false,
-       "proj": 11.54,
-       "prob": 0.2209,
-       "edge": -0.0063,
+       "proj": 11.62,
+       "prob": 0.2195,
+       "edge": -0.0078,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8320,7 +8323,7 @@
        "base_line": 11.5,
        "line": 17.5,
        "price": 0.0,
-       "prob": 0.6175,
+       "prob": 0.6162,
        "push": 0,
        "crosses": [],
        "selection": "Buffalo +11.5 -> +17.5",
@@ -8337,7 +8340,7 @@
        "base_line": 57.5,
        "line": 63.5,
        "price": 0.0,
-       "prob": 0.6261,
+       "prob": 0.6286,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 57.5 -> 63.5",
@@ -8352,22 +8355,22 @@
       {
        "team": "North Texas",
        "line": -14.5,
-       "prob": 0.4066
+       "prob": 0.4085
       },
       {
        "team": "Buffalo",
        "line": 8.5,
-       "prob": 0.4335
+       "prob": 0.4316
       },
       {
        "team": "North Texas",
        "line": -8.5,
-       "prob": 0.5665
+       "prob": 0.5684
       },
       {
        "team": "Buffalo",
        "line": 14.5,
-       "prob": 0.5934
+       "prob": 0.5915
       }
      ]
     },
@@ -8437,7 +8440,7 @@
        "prob": 0.5966,
        "edge": 0.0015,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8580,7 +8583,7 @@
        "prob": 0.7196,
        "edge": 0.0021,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8721,7 +8724,7 @@
        "prob": 0.7869,
        "edge": 0.0121,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8859,7 +8862,7 @@
        "prob": 0.7392,
        "edge": 0.011,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9001,7 +9004,7 @@
        "prob": 0.5509,
        "edge": 0.0013,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9145,7 +9148,7 @@
        "prob": 0.633,
        "edge": -0.0047,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9286,7 +9289,7 @@
        "prob": 0.4607,
        "edge": -0.011,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11779,5 +11782,5 @@
    "NFL teaser_leg: n=129, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "8d797b95c12d004b4425ecd3dbbb28afb73401041f2c2b2977c98d4b4197a157"
+ "narrative_sha256": "448e4ece0cec01fe2b6ec5494faa71c2d3021e206c930e726c0ea837a08d4374"
 }
