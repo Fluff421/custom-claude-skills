@@ -6,3 +6,4 @@
 | SD-002 | Allow legacy Airtable `rec...` bindings in `repo_schedule.py` to cleanly rebind to Supabase IDs while preserving same-backend conflict errors (PR #85) | Gemini Computer | Stability | merged | `snapshot.yml` & `intelligence_report.py` green; 365/365 unit tests green |
 | SD-003 | Scaffold `signal-desk/agent-comms/` hub & refresh owner guides/instruction sets for Supabase + 3-AI cadence | Gemini Computer | Ops | in-pr | All owner docs current; 100% CI checks green |
 | SD-004 | Measure post-cutover NCAAF/NFL Brier score and CLV stability over 3+ consecutive clean Supabase health days | Perplexity | Accuracy | proposed | `ready: true` for 3+ days; Brier <= 0.2540; positive CLV |
+| SD-005 | Audit negative `adj_edge` display values on high-probability NFL spread picks in `latest.md` / `intelligence_report.py` and verify `Splash JSON inbox` failures | Gemini | Accuracy | proposed | All >55% win-prob picks show consistent edge sign; Splash JSON inbox green |
