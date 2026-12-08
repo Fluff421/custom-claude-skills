@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T00:38:50.703657+00:00",
+  "checked_at": "2026-12-08T01:38:24.056279+00:00",
   "central_date": "2026-12-07",
   "ready": false,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.012,
+      "age_hours": 0.009,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 98.164,
+      "age_hours": 99.157,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,33 +26,33 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 98.2,
+      "age_hours": 99.2,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.012,
+      "age_hours": 0.009,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.03,
+      "age_hours": 0.023,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "ok",
-      "last_good_age_hours": 0.333,
-      "age_hours": 0.333
+      "last_good_age_hours": 1.325,
+      "age_hours": 1.325
     },
     "espn-sync.yml": {
-      "age_hours": 0.197,
+      "age_hours": 1.189,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.172,
+      "age_hours": 1.165,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 1.925,
+      "age_hours": 2.917,
       "max_age_hours": 26
     }
   },
@@ -60,8 +60,8 @@
     "picks.yml: latest producer run is not healthy, successful and LIVE"
   ],
   "warnings": [
-    "splash_board: 98.16h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 98.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 99.16h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 99.20h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
