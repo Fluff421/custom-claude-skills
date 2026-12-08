@@ -6,9 +6,34 @@ Overall graded picks: 196-197 (Brier 0.2546).
 
 ## Upcoming best bets (Lean and above)
 
-No Lean-or-better picks right now.
+| Game | Date | Tier | Pick | Units | Win prob | Adj edge |
+|---|---|---|---|---|---|---|
+| Tennessee Titans @ Detroit Lions | 2026-12-13 | Max Play | Detroit Lions -8.5 (spread) | 1.0 | 63.9% | 4.4 |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 70.0% | -6.5 |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Max Play | Los Angeles Chargers +3.5 (spread) | 1.0 | 69.2% | -6.2 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Strong Play | Pittsburgh Steelers +6.5 (spread) | 1.0 | 59.9% | -3.1 |
+| Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | Strong Play | Cincinnati Bengals +2.5 (spread) | 1.0 | 62.4% | 3.9 |
+| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 55.3% | 2.0 |
+| New Orleans Saints @ Carolina Panthers | 2026-12-13 | Lean | Carolina Panthers -5.5 (spread) | 0.5 | 57.9% | 3.0 |
+| Los Angeles Rams @ San Francisco 49ers | 2026-12-13 | Lean | Los Angeles Rams +5.5 (spread) | 0.5 | 53.4% | -1.3 |
+| Denver Broncos @ New York Jets | 2026-12-13 | Lean | Denver Broncos -3 (spread) | 0.5 | 56.1% | -2.3 |
+| Minnesota Vikings @ New England Patriots | 2026-12-10 | Lean | New England Patriots +5.5 (spread) | 0.5 | 52.9% | 1.1 |
+| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | Lean | Atlanta Falcons +4.5 (spread) | 0.5 | 54.8% | -1.8 |
+| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 54.2% | -1.6 |
+- Tennessee Titans @ Detroit Lions: injuries: home loses 1.4 pts, away loses 2.28 pts
+- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 1.32 pts, away loses 0.36 pts
+- Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 2.26 pts, away loses 1.74 pts
+- Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 2.19 pts, away loses 0.68 pts
+- Kansas City Chiefs @ Cincinnati Bengals: injuries: home loses 0.72 pts, away loses 2.52 pts
+- Chicago Bears @ Miami Dolphins: injuries: home loses 2.53 pts, away loses 0.88 pts
+- New Orleans Saints @ Carolina Panthers: injuries: home loses 0.0 pts, away loses 1.66 pts
+- Los Angeles Rams @ San Francisco 49ers: injuries: home loses 1.8 pts, away loses 1.1 pts
+- Denver Broncos @ New York Jets: injuries: home loses 0.54 pts, away loses 0.0 pts
+- Minnesota Vikings @ New England Patriots: injuries: home loses 1.42 pts, away loses 1.59 pts
+- Atlanta Falcons @ Cleveland Browns: injuries: home loses 1.29 pts, away loses 1.62 pts
+- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.17 pts, away loses 2.04 pts
 
-Tracking picks (paper, 0u): 0. Examples: 
+Tracking picks (paper, 0u): 4. Examples: New York Giants @ Seattle Seahawks -> New York Giants +6.5 (spread); Houston Texans @ Washington Commanders -> Washington Commanders +2.5 (spread); Buffalo Bills @ Green Bay Packers -> Green Bay Packers +2.5 (spread); Navy @ Army -> Army +1.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -90,13 +115,27 @@ By size of base edge:
 
 ## Data gaps right now
 
-- no upcoming games in the ledger
+- 17 of 17 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kansas City Chiefs @ Cincinnati Bengals; Dallas Cowboys @ Seattle Seahawks; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins; Denver Broncos @ New York Jets
+- 1 upcoming games have no injury notes
+- 16 games inside the forecast window have no weather note
+- NCAAF quarterback checks cover 0 of 1 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
 Lean-or-better totals and moneylines (spreads are in the table above). Every game also has a tracking pick in every market in `intelligence/markets/picks_latest.md`.
 
-No Lean-or-better totals or moneylines right now.
+| Game | Market | Pick | Prob | Tier | Units |
+|---|---|---|---|---|---|
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +150 | 43% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -493 | 87% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2100 | 100% | Lean | 0.5 |
+| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -258 | 76% | Lean | 0.5 |
+- NFL parlay: Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 48.4%, needs +268 to break even, edge +21.2%, Max Play
+- NFL parlay: Los Angeles Chargers +3.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 48.4%, needs +251 to break even, edge +20.0%, Max Play
+- NFL parlay: Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 70.0%, needs -101 to break even, edge +19.7%, Max Play
+- NFL teaser: Tampa Bay Buccaneers +2.5 -> +8.5 (crosses 3 and 7) + Los Angeles Chargers +3.5 -> +9.5 (crosses 7) + Under 40.5 -> 46.5 | model 42.9%, needs +160 to break even, edge +4.4%, Lean
+- NFL teaser: Tampa Bay Buccaneers +2.5 -> +8.5 (crosses 3 and 7) + Los Angeles Chargers +3.5 -> +9.5 (crosses 7) + Under 54.5 -> 60.5 | model 42.7%, needs +160 to break even, edge +4.3%, Lean
+- NFL teaser: Tampa Bay Buccaneers +2.5 -> +8.5 (crosses 3 and 7) + Los Angeles Chargers +3.5 -> +9.5 (crosses 7) + Under 43.5 -> 49.5 | model 42.7%, needs +160 to break even, edge +4.2%, Lean
 
 ## Results and learning by market
 

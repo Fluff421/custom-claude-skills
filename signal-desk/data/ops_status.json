@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-08T00:02:10Z",
+ "generated_at_utc": "2026-12-08T00:38:08Z",
  "generated_for_central_date": "2026-12-07",
  "graded_picks_csv_rows": 399,
  "ledger_health": {
-  "games_today_or_later": 0,
+  "games_today_or_later": 17,
   "games_before_today": 11,
   "checks": {
    "upcoming_no_espn_event_id": {
@@ -11,16 +11,38 @@
     "games": []
    },
    "upcoming_no_fpi": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Dallas Cowboys @ Seattle Seahawks (NFL, 2026-12-07)"
+    ]
    },
    "upcoming_no_splash_line": {
-    "count": 0,
-    "games": []
+    "count": 17,
+    "games": [
+     "Minnesota Vikings @ New England Patriots (NFL, 2026-12-10)",
+     "Kansas City Chiefs @ Cincinnati Bengals (NFL, 2026-12-13)",
+     "Dallas Cowboys @ Seattle Seahawks (NFL, 2026-12-07)",
+     "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13)",
+     "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13)",
+     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
+     "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
+     "Denver Broncos @ New York Jets (NFL, 2026-12-13)",
+     "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
+     "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
+     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
+     "Tampa Bay Buccaneers @ Baltimore Ravens (NFL, 2026-12-13)",
+     "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
+     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)",
+     "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13)",
+     "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
+     "Navy @ Army (NCAAF, 2026-12-12)"
+    ]
    },
    "upcoming_no_espn_line": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Dallas Cowboys @ Seattle Seahawks (NFL, 2026-12-07)"
+    ]
    },
    "upcoming_splash_vs_espn_gap": {
     "count": 0,
@@ -31,8 +53,10 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Dallas Cowboys @ Seattle Seahawks (NFL, 2026-12-07) (missing/invalid checked-at)"
+    ]
    },
    "past_date_no_closing_line": {
     "count": 0,
@@ -54,6 +78,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 47953821485,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47953821485",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-08T00:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 16,
+      "rows_changed": 16,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47936726956,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47936726956",
@@ -98,21 +140,6 @@
       "rows_changed": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 47854204225,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47854204225",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-07T15:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "rows_scanned": 0,
-      "rows_changed": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -123,6 +150,78 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 47954040404,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47954040404",
+     "event": "workflow_run",
+     "created_at": "2026-12-08T00:28:31Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: Dallas Cowboys @ Seattle Seahawks: missing ESPN Event ID for market coverage"
+      ],
+      "mode": "LIVE",
+      "new_picks": 16,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: Dallas Cowboys @ Seattle Seahawks: missing ESPN Event ID for market coverage"
+     ]
+    },
+    {
+     "run_id": 47952651190,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47952651190",
+     "event": "workflow_run",
+     "created_at": "2026-12-08T00:19:19Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: Dallas Cowboys @ Seattle Seahawks: missing ESPN Event ID for market coverage",
+       "WARN: Minnesota Vikings @ New England Patriots: missing ESPN Event ID for market coverage",
+       "WARN: Kansas City Chiefs @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
+       "WARN: Atlanta Falcons @ Cleveland Browns: missing ESPN Event ID for market coverage",
+       "WARN: Tennessee Titans @ Detroit Lions: missing ESPN Event ID for market coverage",
+       "WARN: Chicago Bears @ Miami Dolphins: missing ESPN Event ID for market coverage",
+       "WARN: Denver Broncos @ New York Jets: missing ESPN Event ID for market coverage",
+       "WARN: Indianapolis Colts @ Philadelphia Eagles: missing ESPN Event ID for market coverage"
+      ],
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: Dallas Cowboys @ Seattle Seahawks: missing ESPN Event ID for market coverage",
+      "ERROR: Minnesota Vikings @ New England Patriots: missing ESPN Event ID for market coverage",
+      "ERROR: Kansas City Chiefs @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
+      "ERROR: Atlanta Falcons @ Cleveland Browns: missing ESPN Event ID for market coverage",
+      "ERROR: Tennessee Titans @ Detroit Lions: missing ESPN Event ID for market coverage"
+     ]
+    },
+    {
+     "run_id": 47950980311,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47950980311",
+     "event": "workflow_run",
+     "created_at": "2026-12-08T00:08:23Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47939700612,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47939700612",
@@ -137,63 +236,6 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 47939487852,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47939487852",
-     "event": "workflow_run",
-     "created_at": "2026-12-07T22:57:29Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 47865394073,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47865394073",
-     "event": "schedule",
-     "created_at": "2026-12-07T16:21:21Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "Traceback (most recent call last):",
-      "Traceback (most recent call last):"
-     ]
-    },
-    {
-     "run_id": 47820087140,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47820087140",
-     "event": "workflow_run",
-     "created_at": "2026-12-07T12:26:25Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "Traceback (most recent call last):",
-      "Traceback (most recent call last):"
-     ]
     }
    ],
    "skipped_chains": [
@@ -291,25 +333,31 @@
      "run_id": 47691283401,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47691283401",
      "created_at": "2026-12-06T19:24:46Z"
-    },
-    {
-     "run_id": 47686158676,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47686158676",
-     "created_at": "2026-12-06T18:35:02Z"
-    },
-    {
-     "run_id": 47649921727,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47649921727",
-     "created_at": "2026-12-06T12:33:18Z"
     }
    ],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "failed"
   },
   {
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 47955337637,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47955337637",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-08T00:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 1,
+      "leg_patches": 0,
+      "calibration_upserts": 32,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47946092468,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47946092468",
@@ -362,27 +410,6 @@
       "Traceback (most recent call last):",
       "Traceback (most recent call last):"
      ]
-    },
-    {
-     "run_id": 47924919740,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47924919740",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-07T21:37:02Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "Traceback (most recent call last):",
-      "Traceback (most recent call last):"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -393,6 +420,42 @@
    "workflow": "NCAAF Injury Pull",
    "file": "injury-pull.yml",
    "runs": [
+    {
+     "run_id": 47952588751,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47952588751",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-08T00:18:53Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "injury_games_expected": 0,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 0,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 47950936209,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47950936209",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-08T00:08:07Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "injury_games_expected": 0,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 0,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47821229186,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47821229186",
@@ -434,32 +497,11 @@
       "Traceback (most recent call last):",
       "Traceback (most recent call last):"
      ]
-    },
-    {
-     "run_id": 47649897300,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47649897300",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-06T12:33:02Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "Traceback (most recent call last):",
-      "Traceback (most recent call last):"
-     ]
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "failed"
+   "latest_health": "ok"
   },
   {
    "workflow": "Context & Calibrate",
@@ -534,13 +576,32 @@
     }
    ],
    "skipped_chains": [],
-   "gate_skipped": [],
+   "gate_skipped": [
+    {
+     "run_id": 47954016444,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47954016444",
+     "created_at": "2026-12-08T00:28:21Z"
+    }
+   ],
    "latest_health": "ok"
   },
   {
    "workflow": "Snapshot",
    "file": "snapshot.yml",
    "runs": [
+    {
+     "run_id": 47949969740,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47949969740",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-08T00:01:57Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 47939954967,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47939954967",
@@ -582,7 +643,7 @@
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "failed"
+   "latest_health": "ok"
   },
   {
    "workflow": "BIM Grader",
@@ -681,7 +742,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-07T13:56:49Z",
-   "age_h": 10.1,
+   "age_h": 10.7,
    "status": "missed"
   },
   {
@@ -690,7 +751,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-07T16:21:21Z",
-   "age_h": 7.7,
+   "age_h": 8.3,
    "status": "missed"
   },
   {
@@ -699,7 +760,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-07T14:11:06Z",
-   "age_h": 9.9,
+   "age_h": 10.5,
    "status": "missed"
   },
   {
@@ -707,9 +768,9 @@
    "file": "context-calibrate.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-06T20:26:08Z",
-   "age_h": 27.6,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-08T00:28:21Z",
+   "age_h": 0.2,
+   "status": "ok"
   },
   {
    "workflow": "Snapshot",
@@ -717,7 +778,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-06T21:30:13Z",
-   "age_h": 26.5,
+   "age_h": 27.1,
    "status": "missed"
   },
   {
@@ -727,7 +788,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-07T15:57:36Z",
-   "age_h": 8.1,
+   "age_h": 8.7,
    "status": "ok"
   },
   {
@@ -737,7 +798,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-06T20:49:47Z",
-   "age_h": 27.2,
+   "age_h": 27.8,
    "status": "missed"
   }
  ],
