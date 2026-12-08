@@ -52,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -252 (price estimated from the line) | 78% | +6.1% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 60% | -3.1 pts | Strong Play | 1 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 40.5 | 51% | +0.3 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -269 | 73% | -0.3% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -268 | 73% | -0.3% | No Play | 0 |
 | Denver Broncos @ New York Jets | spread | Denver Broncos -3 (spread) | 53% | -1.0 pts | Lean | 0.5 |
 | Denver Broncos @ New York Jets | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
 | Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -174 | 64% | +0.2% | No Play | 0 |
