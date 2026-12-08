@@ -23,7 +23,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -246 | 70% | -1.0% | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +3 (spread) | 64% | +4.4 pts | Max Play | 1 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 62% | +2.6 pts | Lean | 0.5 |
-| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML +124 | 43% | -1.7% | No Play | 0 |
+| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML +123 | 43% | -1.9% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3.5 (spread) | 67% | -5.5 pts | Max Play | 1 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +146 | 42% | +1.6% | No Play | 0 |
@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Chicago Bears ML -1780 + Tampa Bay Buccaneers +2.5 (spread): model 68.5%, needs +101 to break even (reference payout +101), edge +18.7%, Max Play
 - Detroit Lions ML -491 + Chicago Bears ML -1780 + Tampa Bay Buccaneers +2.5 (spread): model 59.4%, needs +142 to break even (reference payout +142), edge +18.1%, Max Play
 - Los Angeles Chargers +3.5 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 46.1%, needs +251 to break even (reference payout +251), edge +17.6%, Max Play
-- Cincinnati Bengals +3 (spread) + Chicago Bears ML -1780 + Tampa Bay Buccaneers +2.5 (spread): model 43.8%, needs +277 to break even (reference payout +277), edge +17.2%, Max Play
+- Cincinnati Bengals +3 (spread) + Chicago Bears ML -1780 + Tampa Bay Buccaneers +2.5 (spread): model 43.8%, needs +278 to break even (reference payout +278), edge +17.4%, Max Play
 
 ### NFL Best 6-point teasers
 
