@@ -100,16 +100,16 @@ def drivers_upcoming(f: dict) -> list[str]:
     return out
 
 def _pick_adj_edge(f: dict):
-  e = f.get("Adj Edge")
-  if e is None:
-      return None
-    e = float(e)
-    pk = cg.parse_pick(f.get("Recommended Side") or "")
-    if pk and pk[0] == "spread":
-        ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
-      if ish is False:
-          return round(-e, 1)
-    return round(e, 1)
+    e = f.get("Adj Edge")
+    if e is None:
+          return None
+      e = float(e)
+      pk = cg.parse_pick(f.get("Recommended Side") or "")
+      if pk and pk[0] == "spread":
+            ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
+          if ish is False:
+                return round(-e, 1)
+      return round(e, 1)
 
 def explain_result(f: dict) -> dict:
     """What the prediction data said versus what happened, and which factors moved the right way."""
