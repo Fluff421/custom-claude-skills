@@ -117,8 +117,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 17 of 17 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Dallas Cowboys @ Seattle Seahawks; Kansas City Chiefs @ Cincinnati Bengals; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
-- 1 upcoming games have no injury notes
+- 16 of 16 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kansas City Chiefs @ Cincinnati Bengals; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins; Indianapolis Colts @ Philadelphia Eagles
 - NCAAF quarterback checks cover 0 of 1 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -129,13 +128,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 62% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 60% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -493 | 87% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -495 | 87% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 43.5 | 62% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2100 | 100% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 46.0%, needs +268 to break even, edge +18.8%, Max Play
 - NFL parlay: Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 68.5%, needs -101 to break even, edge +18.3%, Max Play
-- NFL parlay: Detroit Lions ML -493 + Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 59.4%, needs +140 to break even, edge +17.7%, Max Play
+- NFL parlay: Detroit Lions ML -495 + Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 59.4%, needs +139 to break even, edge +17.7%, Max Play
 - NFL teaser: Under 47.5 -> 53.5 + Under 43.5 -> 49.5 + Under 54.5 -> 60.5 | model 51.3%, needs +160 to break even, edge +12.8%, Max Play
 - NFL teaser: Under 47.5 -> 53.5 + Under 43.5 -> 49.5 + Under 49.5 -> 55.5 | model 50.0%, needs +160 to break even, edge +11.5%, Max Play
 - NFL teaser: Under 47.5 -> 53.5 + Under 54.5 -> 60.5 + Under 49.5 -> 55.5 | model 49.3%, needs +160 to break even, edge +10.8%, Max Play
