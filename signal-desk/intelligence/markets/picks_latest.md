@@ -9,9 +9,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kennesaw State @ Tulsa | spread | Tulsa -7 (spread) | 51% | +3.1 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.3 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +220 | 31% | -0.3% | No Play | 0 |
-| Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| Buffalo @ North Texas | total | Under 57.5 | 50% | +0.1 pts | No Play | 0 |
-| Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.6% | No Play | 0 |
+| Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.8 pts | No Play | 0 |
+| Buffalo @ North Texas | total | Under 57.5 | 50% | +0.2 pts | No Play | 0 |
+| Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
 | Navy @ Army | spread | Army +2.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | Navy @ Army | total | Over 37.5 | 56% | +4.8 pts | Strong Play | 1 |
 | Navy @ Army | moneyline | Navy ML -122 | 55% | +0.1% | No Play | 0 |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:30:23+00:00",
+ "generated_at": "2026-12-08T12:33:34+00:00",
  "date": "2026-12-08",
  "games": [
   {
@@ -140,6 +140,142 @@
      "team": "Minnesota Vikings",
      "line": -2.5,
      "prob": 0.5787
+    }
+   ]
+  },
+  {
+   "game_id": "rec_b2f1411503a74d",
+   "game": "Kennesaw State @ Tulsa",
+   "league": "NCAAF",
+   "date": "2026-12-15",
+   "frozen": false,
+   "line": 7.0,
+   "total_line": 53.5,
+   "model_margin": 10.1,
+   "blend_margin": 7.4495,
+   "proj_total": 53.7592,
+   "factors": [
+    "weather: 57F, Cloudy | no severity"
+   ],
+   "total_factor_why": [],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "line": -7.0,
+     "price": -110.0,
+     "proj": 10.1,
+     "prob": 0.5119,
+     "edge": 3.1,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Tulsa -7 (spread)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 53.5,
+     "price": -110.0,
+     "proj": 53.76,
+     "prob": 0.5032,
+     "edge": 0.26,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 53.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Kennesaw State",
+     "line": 0.0,
+     "price": 220.0,
+     "price_estimated": false,
+     "proj": 7.45,
+     "prob": 0.3098,
+     "edge": -0.0027,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kennesaw State ML +220",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "base_line": -7.0,
+     "line": -1.0,
+     "price": 0.0,
+     "prob": 0.6066,
+     "push": 0.0232,
+     "crosses": [
+      3
+     ],
+     "selection": "Tulsa -7 -> -1 (crosses 3)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 53.5,
+     "line": 47.5,
+     "price": 0.0,
+     "prob": 0.6294,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 53.5 -> 47.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Tulsa",
+     "line": -10.0,
+     "prob": 0.4055
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 4.0,
+     "prob": 0.4044
+    },
+    {
+     "team": "Tulsa",
+     "line": -4.0,
+     "prob": 0.5709
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 10.0,
+     "prob": 0.5657
     }
    ]
   },
@@ -1281,142 +1417,6 @@
    ]
   },
   {
-   "game_id": "rec_b2f1411503a74d",
-   "game": "Kennesaw State @ Tulsa",
-   "league": "NCAAF",
-   "date": "2026-12-15",
-   "frozen": false,
-   "line": 7.0,
-   "total_line": 53.5,
-   "model_margin": 10.1,
-   "blend_margin": 7.4495,
-   "proj_total": 53.7592,
-   "factors": [
-    "weather: 57F, Cloudy | no severity"
-   ],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "line": -7.0,
-     "price": -110.0,
-     "proj": 10.1,
-     "prob": 0.5119,
-     "edge": 3.1,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Tulsa -7 (spread)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 53.5,
-     "price": -110.0,
-     "proj": 53.76,
-     "prob": 0.5032,
-     "edge": 0.26,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 53.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Kennesaw State",
-     "line": 0.0,
-     "price": 220.0,
-     "price_estimated": false,
-     "proj": 7.45,
-     "prob": 0.3098,
-     "edge": -0.0027,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Kennesaw State ML +220",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "base_line": -7.0,
-     "line": -1.0,
-     "price": 0.0,
-     "prob": 0.6066,
-     "push": 0.0232,
-     "crosses": [
-      3
-     ],
-     "selection": "Tulsa -7 -> -1 (crosses 3)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 53.5,
-     "line": 47.5,
-     "price": 0.0,
-     "prob": 0.6294,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 53.5 -> 47.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Tulsa",
-     "line": -10.0,
-     "prob": 0.4055
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 4.0,
-     "prob": 0.4044
-    },
-    {
-     "team": "Tulsa",
-     "line": -4.0,
-     "prob": 0.5709
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 10.0,
-     "prob": 0.5657
-    }
-   ]
-  },
-  {
    "game_id": "rec_ec5e0d13107b4e",
    "game": "Buffalo @ North Texas",
    "league": "NCAAF",
@@ -1425,13 +1425,16 @@
    "line": 11.5,
    "total_line": 57.5,
    "model_margin": 11.5,
-   "blend_margin": 11.5435,
-   "proj_total": 57.415625,
+   "blend_margin": 11.616,
+   "proj_total": 57.285624999999996,
    "factors": [
     "travel +0.3 to home",
+    "injuries: home -0.09, away -0.56",
     "weather: indoor | sev=0.00"
    ],
-   "total_factor_why": [],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -1440,8 +1443,8 @@
      "line": -11.5,
      "price": -112.0,
      "proj": 11.5,
-     "prob": 0.5012,
-     "edge": 0.3,
+     "prob": 0.5031,
+     "edge": 0.8,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1456,9 +1459,9 @@
      "side": "under",
      "line": 57.5,
      "price": -102.0,
-     "proj": 57.42,
-     "prob": 0.501,
-     "edge": 0.08,
+     "proj": 57.29,
+     "prob": 0.5026,
+     "edge": 0.21,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1475,9 +1478,9 @@
      "line": 0.0,
      "price": 340.0,
      "price_estimated": false,
-     "proj": 11.54,
-     "prob": 0.2209,
-     "edge": -0.0063,
+     "proj": 11.62,
+     "prob": 0.2195,
+     "edge": -0.0078,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1500,7 +1503,7 @@
      "base_line": 11.5,
      "line": 17.5,
      "price": 0.0,
-     "prob": 0.6175,
+     "prob": 0.6162,
      "push": 0,
      "crosses": [],
      "selection": "Buffalo +11.5 -> +17.5",
@@ -1517,7 +1520,7 @@
      "base_line": 57.5,
      "line": 63.5,
      "price": 0.0,
-     "prob": 0.6261,
+     "prob": 0.6286,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 57.5 -> 63.5",
@@ -1532,22 +1535,22 @@
     {
      "team": "North Texas",
      "line": -14.5,
-     "prob": 0.4066
+     "prob": 0.4085
     },
     {
      "team": "Buffalo",
      "line": 8.5,
-     "prob": 0.4335
+     "prob": 0.4316
     },
     {
      "team": "North Texas",
      "line": -8.5,
-     "prob": 0.5665
+     "prob": 0.5684
     },
     {
      "team": "Buffalo",
      "line": 14.5,
-     "prob": 0.5934
+     "prob": 0.5915
     }
    ]
   },
