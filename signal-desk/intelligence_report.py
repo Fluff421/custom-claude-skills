@@ -103,7 +103,7 @@ def _pick_adj_edge(f: dict):
     e = f.get("Adj Edge")
     if e is None:
           return None
-      e = float(e)
+    e = float(e)
       pk = cg.parse_pick(f.get("Recommended Side") or "")
       if pk and pk[0] == "spread":
             ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
