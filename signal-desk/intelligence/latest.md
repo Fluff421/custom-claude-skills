@@ -117,7 +117,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 17 of 17 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kansas City Chiefs @ Cincinnati Bengals; Buffalo Bills @ Green Bay Packers; Dallas Cowboys @ Seattle Seahawks; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
+- 17 of 17 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Dallas Cowboys @ Seattle Seahawks; Kansas City Chiefs @ Cincinnati Bengals; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
 - 1 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 1 games (comes from the Grok feed only)
 
