@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T19:38:57+00:00",
+ "generated_at": "2026-12-08T20:39:13+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
@@ -6819,7 +6819,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-08T19:38:44+00:00",
+   "generated_at": "2026-12-08T20:39:03+00:00",
    "date": "2026-12-08",
    "games": [
     {
@@ -7533,10 +7533,10 @@
      "date": "2026-12-13",
      "frozen": false,
      "line": 4.5,
-     "total_line": 36.5,
+     "total_line": 35.5,
      "model_margin": 3.3000000000000007,
      "blend_margin": 4.08,
-     "proj_total": 36.9614,
+     "proj_total": 36.261399999999995,
      "factors": [
       "weather -0.1 to home",
       "injuries: home -0.57, away -0.49",
@@ -7569,15 +7569,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 36.5,
-       "price": -101.0,
-       "proj": 36.96,
-       "prob": 0.5212,
-       "edge": 0.46,
+       "line": 35.5,
+       "price": -118.0,
+       "proj": 36.26,
+       "prob": 0.5349,
+       "edge": 0.76,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 36.5",
+       "selection": "Over 35.5",
        "game_id": "rec_e6a65ca650dc4f",
        "game": "Atlanta Falcons @ Cleveland Browns",
        "priority": "primary",
@@ -7588,18 +7588,18 @@
        "side": "away",
        "team": "Atlanta Falcons",
        "line": 0.0,
-       "price": 187.0,
+       "price": 188.0,
        "price_estimated": false,
        "proj": 4.08,
        "prob": 0.3321,
-       "edge": -0.0163,
+       "edge": -0.0151,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Atlanta Falcons ML +187",
+       "selection": "Atlanta Falcons ML +188",
        "game_id": "rec_e6a65ca650dc4f",
        "game": "Atlanta Falcons @ Cleveland Browns",
        "priority": "primary",
@@ -7631,13 +7631,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 36.5,
-       "line": 30.5,
+       "base_line": 35.5,
+       "line": 29.5,
        "price": 0.0,
-       "prob": 0.7409,
+       "prob": 0.7505,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 36.5 -> 30.5",
+       "selection": "Over 35.5 -> 29.5",
        "game_id": "rec_e6a65ca650dc4f",
        "game": "Atlanta Falcons @ Cleveland Browns",
        "priority": "secondary",
@@ -7674,10 +7674,10 @@
      "league": "NFL",
      "date": "2026-12-13",
      "frozen": false,
-     "line": 8.5,
+     "line": 7.5,
      "total_line": 54.5,
      "model_margin": 11.9,
-     "blend_margin": 9.34,
+     "blend_margin": 8.64,
      "proj_total": 52.6862,
      "factors": [
       "look-ahead -0.5 to home",
@@ -7694,7 +7694,7 @@
        "side": "home",
        "team": "Detroit Lions",
        "line": -8.5,
-       "price": -108.0,
+       "price": -115.0,
        "proj": 11.9,
        "prob": 0.5895,
        "edge": 2.8,
@@ -7729,18 +7729,18 @@
        "side": "home",
        "team": "Detroit Lions",
        "line": 0.0,
-       "price": -455.0,
+       "price": -405.0,
        "price_estimated": false,
-       "proj": 9.34,
-       "prob": 0.8571,
-       "edge": 0.0373,
+       "proj": 8.64,
+       "prob": 0.8346,
+       "edge": 0.0326,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Detroit Lions ML -455",
+       "selection": "Detroit Lions ML -405",
        "game_id": "rec_2f3239c1eaa34f",
        "game": "Tennessee Titans @ Detroit Lions",
        "priority": "primary",
@@ -7753,16 +7753,16 @@
        "kind": "spread",
        "side": "home",
        "team": "Detroit Lions",
-       "base_line": -8.5,
-       "line": -2.5,
+       "base_line": -7.5,
+       "line": -1.5,
        "price": 0.0,
-       "prob": 0.7046,
+       "prob": 0.7107,
        "push": 0,
        "crosses": [
         3,
         7
        ],
-       "selection": "Detroit Lions -8.5 -> -2.5 (crosses 3 and 7)",
+       "selection": "Detroit Lions -7.5 -> -1.5 (crosses 3 and 7)",
        "game_id": "rec_2f3239c1eaa34f",
        "game": "Tennessee Titans @ Detroit Lions",
        "priority": "secondary",
@@ -7790,23 +7790,23 @@
      "alt_spreads": [
       {
        "team": "Detroit Lions",
-       "line": -11.5,
-       "prob": 0.3977
+       "line": -10.5,
+       "prob": 0.405
       },
       {
        "team": "Tennessee Titans",
-       "line": 5.5,
-       "prob": 0.4007
+       "line": 4.5,
+       "prob": 0.3941
       },
       {
        "team": "Detroit Lions",
-       "line": -5.5,
-       "prob": 0.5993
+       "line": -4.5,
+       "prob": 0.6059
       },
       {
        "team": "Tennessee Titans",
-       "line": 11.5,
-       "prob": 0.6023
+       "line": 10.5,
+       "prob": 0.595
       }
      ]
     },
@@ -8149,25 +8149,25 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "Philadelphia Eagles",
+       "side": "away",
+       "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": -153.0,
+       "price": 132.0,
        "price_estimated": false,
        "proj": 2.04,
-       "prob": 0.5851,
-       "edge": -0.0197,
+       "prob": 0.4149,
+       "edge": -0.0161,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Philadelphia Eagles ML -153",
+       "selection": "Indianapolis Colts ML +132",
        "game_id": "rec_42ae591fa8eb49",
        "game": "Indianapolis Colts @ Philadelphia Eagles",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
@@ -8857,18 +8857,18 @@
        "side": "home",
        "team": "Jacksonville Jaguars",
        "line": 0.0,
-       "price": -256.0,
+       "price": -280.0,
        "price_estimated": false,
        "proj": 5.93,
        "prob": 0.7392,
-       "edge": 0.0201,
+       "edge": 0.0024,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML -256",
+       "selection": "Jacksonville Jaguars ML -280",
        "game_id": "rec_1b03aa4043244a",
        "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
        "priority": "primary",
@@ -8943,10 +8943,10 @@
      "league": "NCAAF",
      "date": "2026-12-12",
      "frozen": false,
-     "line": -1.5,
+     "line": -2.5,
      "total_line": 37.5,
      "model_margin": 1.1999999999999997,
-     "blend_margin": -1.065,
+     "blend_margin": -1.92,
      "proj_total": 42.2705,
      "factors": [
       "revenge +0.3 to home",
@@ -8964,7 +8964,7 @@
        "side": "home",
        "team": "Army",
        "line": 1.5,
-       "price": -105.0,
+       "price": -115.0,
        "proj": 1.1999999999999997,
        "prob": 0.5116,
        "edge": 3.0,
@@ -8999,18 +8999,18 @@
        "side": "away",
        "team": "Navy",
        "line": 0.0,
-       "price": -122.0,
+       "price": -125.0,
        "price_estimated": false,
-       "proj": -1.06,
-       "prob": 0.5283,
-       "edge": -0.0213,
+       "proj": -1.92,
+       "prob": 0.5509,
+       "edge": -0.0047,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Navy ML -122",
+       "selection": "Navy ML -125",
        "game_id": "rec_2e25f347cc824a",
        "game": "Navy @ Army",
        "priority": "primary",
@@ -9023,16 +9023,16 @@
        "kind": "spread",
        "side": "home",
        "team": "Army",
-       "base_line": 1.5,
-       "line": 7.5,
+       "base_line": 2.5,
+       "line": 8.5,
        "price": 0.0,
-       "prob": 0.6228,
+       "prob": 0.6249,
        "push": 0,
        "crosses": [
         3,
         7
        ],
-       "selection": "Army +1.5 -> +7.5 (crosses 3 and 7)",
+       "selection": "Army +2.5 -> +8.5 (crosses 3 and 7)",
        "game_id": "rec_2e25f347cc824a",
        "game": "Navy @ Army",
        "priority": "secondary",
@@ -9060,23 +9060,23 @@
      "alt_spreads": [
       {
        "team": "Army",
-       "line": -1.5,
-       "prob": 0.4346
+       "line": -0.5,
+       "prob": 0.4376
       },
       {
        "team": "Navy",
-       "line": -4.5,
-       "prob": 0.4058
+       "line": -5.5,
+       "prob": 0.4028
       },
       {
        "team": "Army",
-       "line": 4.5,
-       "prob": 0.5942
+       "line": 5.5,
+       "prob": 0.5972
       },
       {
        "team": "Navy",
-       "line": 1.5,
-       "prob": 0.5654
+       "line": 0.5,
+       "prob": 0.5624
       }
      ]
     },
@@ -9463,57 +9463,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_2f3239c1eaa34f",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.8571,
-         "price": -455.0,
-         "pro_favorite": true,
-         "selection": "Detroit Lions ML -455",
-         "game": "Tennessee Titans @ Detroit Lions",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_ba52a3f16c1a4e",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.999,
-         "price": -2500.0,
-         "pro_favorite": true,
-         "selection": "Chicago Bears ML -2500",
-         "game": "Chicago Bears @ Miami Dolphins",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_f3c2b86df9ec45",
-         "market_kind": "spread",
-         "side": "away",
-         "prob": 0.6628,
-         "price": -111.0,
-         "pro_favorite": false,
-         "selection": "Tampa Bay Buccaneers +2.5 (spread)",
-         "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
-         "line": 2.5,
-         "grade_market": "spread"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.5675,
-       "price": 141,
-       "break_even_prob": 0.4147,
-       "break_even_price": 141,
-       "edge": 0.1528,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_3d43c124431241",
          "market_kind": "spread",
          "side": "away",
@@ -9583,6 +9532,57 @@
        "break_even_prob": 0.2669,
        "break_even_price": 275,
        "edge": 0.1516,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_2f3239c1eaa34f",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.8346,
+         "price": -405.0,
+         "pro_favorite": true,
+         "selection": "Detroit Lions ML -405",
+         "game": "Tennessee Titans @ Detroit Lions",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_ba52a3f16c1a4e",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.999,
+         "price": -2500.0,
+         "pro_favorite": true,
+         "selection": "Chicago Bears ML -2500",
+         "game": "Chicago Bears @ Miami Dolphins",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_f3c2b86df9ec45",
+         "market_kind": "spread",
+         "side": "away",
+         "prob": 0.6628,
+         "price": -111.0,
+         "pro_favorite": false,
+         "selection": "Tampa Bay Buccaneers +2.5 (spread)",
+         "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+         "line": 2.5,
+         "grade_market": "spread"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.5526,
+       "price": 147,
+       "break_even_prob": 0.4057,
+       "break_even_price": 147,
+       "edge": 0.147,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11795,5 +11795,5 @@
    "NFL teaser_leg: n=129, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "1e4894151bf7965ceaf82c24763711e8a841b882613a5f19e7b112e96eaf75f6"
+ "narrative_sha256": "40f77f1a2426fba357f20c85c219b003bd184810f31ab335d37909daff3ab8f4"
 }
