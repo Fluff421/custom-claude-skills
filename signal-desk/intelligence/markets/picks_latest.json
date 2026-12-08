@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:38:40+00:00",
+ "generated_at": "2026-12-08T11:38:34+00:00",
  "date": "2026-12-08",
  "games": [
   {
@@ -63,18 +63,18 @@
      "side": "away",
      "team": "Minnesota Vikings",
      "line": 0.0,
-     "price": -246.0,
+     "price": -247.0,
      "price_estimated": false,
      "proj": -4.93,
      "prob": 0.7012,
-     "edge": -0.0098,
+     "edge": -0.0106,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Minnesota Vikings ML -246",
+     "selection": "Minnesota Vikings ML -247",
      "game_id": "rec_c772d5b6518740",
      "game": "Minnesota Vikings @ New England Patriots",
      "priority": "primary",
@@ -1678,7 +1678,7 @@
      "side": "away",
      "team": "Los Angeles Rams",
      "line": 5.5,
-     "price": -106.0,
+     "price": -103.0,
      "proj": 5.0,
      "prob": 0.5225,
      "edge": -0.7,
@@ -1713,18 +1713,18 @@
      "side": "home",
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "price": -247.0,
+     "price": -249.0,
      "price_estimated": false,
      "proj": 5.29,
      "prob": 0.715,
-     "edge": 0.0032,
+     "edge": 0.0016,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Francisco 49ers ML -247",
+     "selection": "San Francisco 49ers ML -249",
      "game_id": "rec_7c9c3f6903f749",
      "game": "Los Angeles Rams @ San Francisco 49ers",
      "priority": "primary",
@@ -1799,10 +1799,10 @@
    "league": "NFL",
    "date": "2026-12-13",
    "frozen": false,
-   "line": 6.5,
+   "line": 7.0,
    "total_line": 40.5,
    "model_margin": 8.7,
-   "blend_margin": 6.95,
+   "blend_margin": 7.3,
    "proj_total": 40.85337857142857,
    "factors": [
     "rest +0.5 to home",
@@ -1855,18 +1855,18 @@
      "side": "home",
      "team": "Seattle Seahawks",
      "line": 0.0,
-     "price": -297.0,
+     "price": -343.0,
      "price_estimated": false,
-     "proj": 6.95,
-     "prob": 0.7766,
-     "edge": 0.0284,
+     "proj": 7.3,
+     "prob": 0.789,
+     "edge": 0.0147,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Seattle Seahawks ML -297",
+     "selection": "Seattle Seahawks ML -343",
      "game_id": "rec_b98c5fdebb234c",
      "game": "New York Giants @ Seattle Seahawks",
      "priority": "primary",
@@ -1879,15 +1879,13 @@
      "kind": "spread",
      "side": "away",
      "team": "New York Giants",
-     "base_line": 6.5,
-     "line": 12.5,
+     "base_line": 7.0,
+     "line": 13.0,
      "price": 0.0,
-     "prob": 0.6997,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "New York Giants +6.5 -> +12.5 (crosses 7)",
+     "prob": 0.69,
+     "push": 0.026,
+     "crosses": [],
+     "selection": "New York Giants +7 -> +13",
      "game_id": "rec_b98c5fdebb234c",
      "game": "New York Giants @ Seattle Seahawks",
      "priority": "secondary",
@@ -1915,23 +1913,23 @@
    "alt_spreads": [
     {
      "team": "Seattle Seahawks",
-     "line": -9.5,
-     "prob": 0.3893
+     "line": -10.0,
+     "prob": 0.3646
     },
     {
      "team": "New York Giants",
-     "line": 3.5,
-     "prob": 0.4145
+     "line": 4.0,
+     "prob": 0.404
     },
     {
      "team": "Seattle Seahawks",
-     "line": -3.5,
-     "prob": 0.5855
+     "line": -4.0,
+     "prob": 0.5653
     },
     {
      "team": "New York Giants",
-     "line": 9.5,
-     "prob": 0.6107
+     "line": 10.0,
+     "prob": 0.6001
     }
    ]
   },
@@ -2081,10 +2079,10 @@
    "league": "NCAAF",
    "date": "2026-12-12",
    "frozen": false,
-   "line": -1.5,
+   "line": -2.5,
    "total_line": 37.5,
    "model_margin": 1.1999999999999997,
-   "blend_margin": -1.065,
+   "blend_margin": -1.92,
    "proj_total": 42.2705,
    "factors": [
     "revenge +0.3 to home",
@@ -2102,7 +2100,7 @@
      "side": "home",
      "team": "Army",
      "line": 1.5,
-     "price": -108.0,
+     "price": -115.0,
      "proj": 1.1999999999999997,
      "prob": 0.5116,
      "edge": 3.0,
@@ -2139,9 +2137,9 @@
      "line": 0.0,
      "price": -122.0,
      "price_estimated": false,
-     "proj": -1.06,
-     "prob": 0.5283,
-     "edge": -0.0213,
+     "proj": -1.92,
+     "prob": 0.5509,
+     "edge": 0.0013,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2161,16 +2159,16 @@
      "kind": "spread",
      "side": "home",
      "team": "Army",
-     "base_line": 1.5,
-     "line": 7.5,
+     "base_line": 2.5,
+     "line": 8.5,
      "price": 0.0,
-     "prob": 0.6228,
+     "prob": 0.6249,
      "push": 0,
      "crosses": [
       3,
       7
      ],
-     "selection": "Army +1.5 -> +7.5 (crosses 3 and 7)",
+     "selection": "Army +2.5 -> +8.5 (crosses 3 and 7)",
      "game_id": "rec_2e25f347cc824a",
      "game": "Navy @ Army",
      "priority": "secondary",
@@ -2198,23 +2196,23 @@
    "alt_spreads": [
     {
      "team": "Army",
-     "line": -1.5,
-     "prob": 0.4346
+     "line": -0.5,
+     "prob": 0.4376
     },
     {
      "team": "Navy",
-     "line": -4.5,
-     "prob": 0.4058
+     "line": -5.5,
+     "prob": 0.4028
     },
     {
      "team": "Army",
-     "line": 4.5,
-     "prob": 0.5942
+     "line": 5.5,
+     "prob": 0.5972
     },
     {
      "team": "Navy",
-     "line": 1.5,
-     "prob": 0.5654
+     "line": 0.5,
+     "prob": 0.5624
     }
    ]
   },
@@ -2224,10 +2222,10 @@
    "league": "NFL",
    "date": "2026-12-13",
    "frozen": false,
-   "line": -3.5,
+   "line": -3.0,
    "total_line": 42.5,
    "model_margin": -4.8,
-   "blend_margin": -3.65,
+   "blend_margin": -3.3,
    "proj_total": 42.998599999999996,
    "factors": [
     "rest +0.5 to home",
@@ -2246,7 +2244,7 @@
      "side": "away",
      "team": "Denver Broncos",
      "line": -3.0,
-     "price": -106.0,
+     "price": -120.0,
      "proj": -4.8,
      "prob": 0.5265,
      "edge": -1.0,
@@ -2281,18 +2279,18 @@
      "side": "away",
      "team": "Denver Broncos",
      "line": 0.0,
-     "price": -185.0,
+     "price": -177.0,
      "price_estimated": false,
-     "proj": -3.65,
-     "prob": 0.6507,
-     "edge": 0.0016,
+     "proj": -3.3,
+     "prob": 0.6366,
+     "edge": -0.0024,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Denver Broncos ML -185",
+     "selection": "Denver Broncos ML -177",
      "game_id": "rec_eb41e6791b3340",
      "game": "Denver Broncos @ New York Jets",
      "priority": "primary",
@@ -2305,15 +2303,15 @@
      "kind": "spread",
      "side": "home",
      "team": "New York Jets",
-     "base_line": 3.5,
-     "line": 9.5,
+     "base_line": 3.0,
+     "line": 9.0,
      "price": 0.0,
-     "prob": 0.7051,
-     "push": 0,
+     "prob": 0.6886,
+     "push": 0.0258,
      "crosses": [
       7
      ],
-     "selection": "New York Jets +3.5 -> +9.5 (crosses 7)",
+     "selection": "New York Jets +3 -> +9 (crosses 7)",
      "game_id": "rec_eb41e6791b3340",
      "game": "Denver Broncos @ New York Jets",
      "priority": "secondary",
@@ -2341,23 +2339,23 @@
    "alt_spreads": [
     {
      "team": "New York Jets",
-     "line": 0.5,
-     "prob": 0.4032
+     "line": 0.0,
+     "prob": 0.3861
     },
     {
      "team": "Denver Broncos",
-     "line": -6.5,
-     "prob": 0.3894
+     "line": -6.0,
+     "prob": 0.3791
     },
     {
      "team": "New York Jets",
-     "line": 6.5,
-     "prob": 0.6106
+     "line": 6.0,
+     "prob": 0.586
     },
     {
      "team": "Denver Broncos",
-     "line": -0.5,
-     "prob": 0.5968
+     "line": 0.0,
+     "prob": 0.5863
     }
    ]
   },
