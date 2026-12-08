@@ -122,12 +122,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -446 | 86% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 43.5 | 61% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2500 | 100% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread) | model 43.5%, needs +265 to break even, edge +16.1%, Max Play
 - NFL parlay: Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread) | model 66.2%, needs -102 to break even, edge +15.6%, Max Play
-- NFL parlay: Miami Dolphins +16.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 41.9%, needs +275 to break even, edge +15.2%, Max Play
+- NFL parlay: Detroit Lions ML -446 + Chicago Bears ML -2500 + Tampa Bay Buccaneers +2.5 (spread) | model 56.8%, needs +142 to break even, edge +15.4%, Max Play
 - NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Under 54.5 -> 60.5 | model 49.6%, needs +160 to break even, edge +11.2%, Max Play
 - NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Over 41.5 -> 35.5 | model 48.9%, needs +160 to break even, edge +10.4%, Max Play
 - NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Under 49.5 -> 55.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
