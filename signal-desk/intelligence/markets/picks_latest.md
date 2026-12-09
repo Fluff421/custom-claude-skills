@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +137 | 43% | +0.9% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 65% | +5.9 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 42.5 | 59% | +1.9 pts | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1920 | 100% | +4.7% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1900 | 100% | +4.8% | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | spread | Atlanta Falcons +3.5 (spread) | 51% | -0.2 pts | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | total | Under 36.5 | 50% | +0.1 pts | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | moneyline | Atlanta Falcons ML +170 | 36% | -1.3% | No Play | 0 |
@@ -72,9 +72,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Miami Dolphins +16.5 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 43.1%, needs +275 to break even (reference payout +275), edge +16.4%, Max Play
-- Chicago Bears ML -1920 + Tampa Bay Buccaneers +2.5 (spread): model 66.1%, needs -100 to break even (reference payout -100), edge +16.1%, Max Play
-- Los Angeles Chargers +3 (spread) + Chicago Bears ML -1920 + Tampa Bay Buccaneers +2.5 (spread): model 42.4%, needs +271 to break even (reference payout +271), edge +15.5%, Max Play
-- Chicago Bears ML -1920 + Seattle Seahawks ML -323 + Tampa Bay Buccaneers +2.5 (spread): model 52.7%, needs +162 to break even (reference payout +162), edge +14.5%, Max Play
+- Chicago Bears ML -1900 + Tampa Bay Buccaneers +2.5 (spread): model 66.1%, needs +100 to break even (reference payout +100), edge +16.2%, Max Play
+- Los Angeles Chargers +3 (spread) + Chicago Bears ML -1900 + Tampa Bay Buccaneers +2.5 (spread): model 42.4%, needs +271 to break even (reference payout +271), edge +15.5%, Max Play
+- Chicago Bears ML -1900 + Seattle Seahawks ML -323 + Tampa Bay Buccaneers +2.5 (spread): model 52.7%, needs +162 to break even (reference payout +162), edge +14.6%, Max Play
 - Los Angeles Chargers +3 (spread) + Miami Dolphins +16.5 (spread): model 41.8%, needs +266 to break even (reference payout +266), edge +14.4%, Max Play
 
 ### NFL Best 6-point teasers
