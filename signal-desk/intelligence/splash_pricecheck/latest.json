@@ -1,5 +1,806 @@
 {
- "generated_at": "2026-12-09T01:38:52.071909+00:00",
- "snapshot_age_hours": null,
- "games": []
+ "generated_at": "2026-12-09T01:40:45.683293+00:00",
+ "snapshot_age_hours": 9.78,
+ "games": [
+  {
+   "game": "Minnesota Vikings @ New England Patriots",
+   "record_id": "rec_c772d5b6518740",
+   "league": "NFL",
+   "date": "2026-12-10",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -5.5,
+   "splash_total": 39.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_c772d5b6518740",
+   "model_status": "",
+   "spread": {
+    "pick": "New England Patriots +5.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.537,
+    "edge": 1.4,
+    "proj": -4.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "New England Patriots +11.5 (teased)",
+     "prob": 0.7244
+    }
+   },
+   "total": {
+    "pick": "Over 39.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5228,
+    "edge": 0.5,
+    "proj": 40.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 33.5 (teased)",
+     "prob": 0.7421
+    }
+   },
+   "moneyline": {
+    "pick": "New England Patriots ML +190",
+    "tier": "No Play",
+    "prob": 0.363,
+    "edge": 0.0182,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Navy @ Army",
+   "record_id": "rec_2e25f347cc824a",
+   "league": "NCAAF",
+   "date": "2026-12-12",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 37.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_2e25f347cc824a",
+   "model_status": "",
+   "spread": {
+    "pick": "Army +2.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5154,
+    "edge": 0.58,
+    "proj": 1.1999999999999997,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Army +8.5 (teased)",
+     "prob": 0.6784
+    }
+   },
+   "total": {
+    "pick": "Over 37.5",
+    "side": "over",
+    "tier": "Strong Play",
+    "prob": 0.5573,
+    "edge": 4.77,
+    "proj": 42.27,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 31.5 (teased)",
+     "prob": 0.7963
+    }
+   },
+   "moneyline": {
+    "pick": "Navy ML -125",
+    "tier": "No Play",
+    "prob": 0.5345,
+    "edge": -0.021,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Atlanta Falcons @ Cleveland Browns",
+   "record_id": "rec_e6a65ca650dc4f",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 4.5,
+   "splash_total": 36.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_e6a65ca650dc4f",
+   "model_status": "",
+   "spread": {
+    "pick": "Atlanta Falcons +4.5",
+    "side": "away",
+    "tier": "Lean",
+    "prob": 0.5317,
+    "edge": -1.2,
+    "proj": 3.3000000000000007,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Atlanta Falcons +10.5 (teased)",
+     "prob": 0.7238
+    }
+   },
+   "total": {
+    "pick": "Over 36.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5228,
+    "edge": 0.5,
+    "proj": 37.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 30.5 (teased)",
+     "prob": 0.7421
+    }
+   },
+   "moneyline": {
+    "pick": "Atlanta Falcons ML +190",
+    "tier": "No Play",
+    "prob": 0.3702,
+    "edge": 0.0254,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "record_id": "rec_288357b454ca42",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 5.5,
+   "splash_total": 46.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_288357b454ca42",
+   "model_status": "",
+   "spread": {
+    "pick": "Carolina Panthers -5.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5265,
+    "edge": 1.0,
+    "proj": 6.699999999999999,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Carolina Panthers +0.5 (teased)",
+     "prob": 0.6852
+    }
+   },
+   "total": {
+    "pick": "Over 46.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5214,
+    "edge": 0.47,
+    "proj": 46.97,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 40.5 (teased)",
+     "prob": 0.7411
+    }
+   },
+   "moneyline": {
+    "pick": "New Orleans Saints ML +205",
+    "tier": "No Play",
+    "prob": 0.3213,
+    "edge": -0.0065,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Houston Texans @ Washington Commanders",
+   "record_id": "rec_2ad3f662ccc04e",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 45.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_2ad3f662ccc04e",
+   "model_status": "",
+   "spread": {
+    "pick": "Washington Commanders +2.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5097,
+    "edge": 0.3,
+    "proj": -2.3000000000000007,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Washington Commanders +8.5 (teased)",
+     "prob": 0.7126
+    }
+   },
+   "total": {
+    "pick": "Under 45.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5039,
+    "edge": 0.08,
+    "proj": 45.42,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 51.5 (teased)",
+     "prob": 0.7286
+    }
+   },
+   "moneyline": {
+    "pick": "Houston Texans ML -136",
+    "tier": "No Play",
+    "prob": 0.5764,
+    "edge": 0.0002,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "record_id": "rec_bb474a54550040",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 47.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_bb474a54550040",
+   "model_status": "",
+   "spread": {
+    "pick": "Cincinnati Bengals +2.5",
+    "side": "home",
+    "tier": "Strong Play",
+    "prob": 0.5832,
+    "edge": 2.6,
+    "proj": -0.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Cincinnati Bengals +8.5 (teased)",
+     "prob": 0.7306
+    }
+   },
+   "total": {
+    "pick": "Under 47.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.603,
+    "edge": 2.27,
+    "proj": 45.23,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 53.5 (teased)",
+     "prob": 0.7957
+    }
+   },
+   "moneyline": {
+    "pick": "Cincinnati Bengals ML +122",
+    "tier": "No Play",
+    "prob": 0.4453,
+    "edge": -0.0052,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Chicago Bears @ Miami Dolphins",
+   "record_id": "rec_ba52a3f16c1a4e",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -17.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_ba52a3f16c1a4e",
+   "model_status": "",
+   "spread": {
+    "pick": "Miami Dolphins +17.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.6737,
+    "edge": 6.9,
+    "proj": -12.9,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Miami Dolphins +23.5 (teased)",
+     "prob": 0.7551
+    }
+   },
+   "total": {
+    "pick": "Under 43.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.6046,
+    "edge": 2.3,
+    "proj": 41.2,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7968
+    }
+   },
+   "moneyline": {
+    "pick": "Miami Dolphins ML +1200",
+    "tier": "No Play",
+    "prob": 0.116,
+    "edge": 0.0391,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Indianapolis Colts @ Philadelphia Eagles",
+   "record_id": "rec_42ae591fa8eb49",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 3.0,
+   "splash_total": 41.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_42ae591fa8eb49",
+   "model_status": "",
+   "spread": {
+    "pick": "Indianapolis Colts +3",
+    "side": "away",
+    "tier": "Strong Play",
+    "prob": 0.602,
+    "edge": -3.2,
+    "proj": 0.6000000000000001,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Indianapolis Colts +9 (teased)",
+     "prob": 0.7223
+    }
+   },
+   "total": {
+    "pick": "Over 41.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.564,
+    "edge": 1.4,
+    "proj": 42.9,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 35.5 (teased)",
+     "prob": 0.7703
+    }
+   },
+   "moneyline": {
+    "pick": "Indianapolis Colts ML +142",
+    "tier": "No Play",
+    "prob": 0.4352,
+    "edge": 0.022,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Tennessee Titans @ Detroit Lions",
+   "record_id": "rec_2f3239c1eaa34f",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 8.5,
+   "splash_total": 55.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_2f3239c1eaa34f",
+   "model_status": "",
+   "spread": {
+    "pick": "Detroit Lions -8.5",
+    "side": "home",
+    "tier": "Strong Play",
+    "prob": 0.5895,
+    "edge": 2.8,
+    "proj": 11.9,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Detroit Lions -2.5 (teased)",
+     "prob": 0.7046
+    }
+   },
+   "total": {
+    "pick": "Under 55.5",
+    "side": "under",
+    "tier": "Lean",
+    "prob": 0.5963,
+    "edge": 2.11,
+    "proj": 53.39,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 61.5 (teased)",
+     "prob": 0.7914
+    }
+   },
+   "moneyline": {
+    "pick": "Tennessee Titans ML +380",
+    "tier": "No Play",
+    "prob": 0.2447,
+    "edge": 0.0364,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Denver Broncos @ New York Jets",
+   "record_id": "rec_eb41e6791b3340",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -3.0,
+   "splash_total": 42.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_eb41e6791b3340",
+   "model_status": "",
+   "spread": {
+    "pick": "Denver Broncos -3",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5225,
+    "edge": -0.7,
+    "proj": -4.8,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Denver Broncos +3 (teased)",
+     "prob": 0.6659
+    }
+   },
+   "total": {
+    "pick": "Over 42.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5253,
+    "edge": 0.55,
+    "proj": 43.05,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 36.5 (teased)",
+     "prob": 0.7438
+    }
+   },
+   "moneyline": {
+    "pick": "Denver Broncos ML -164",
+    "tier": "No Play",
+    "prob": 0.6013,
+    "edge": -0.0199,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+   "record_id": "rec_f3c2b86df9ec45",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 2.5,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_f3c2b86df9ec45",
+   "model_status": "",
+   "spread": {
+    "pick": "Tampa Bay Buccaneers +2.5",
+    "side": "away",
+    "tier": "Max Play",
+    "prob": 0.6628,
+    "edge": -5.2,
+    "proj": -3.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Tampa Bay Buccaneers +8.5 (teased)",
+     "prob": 0.7501
+    }
+   },
+   "total": {
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5301,
+    "edge": 0.66,
+    "proj": 44.16,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7472
+    }
+   },
+   "moneyline": {
+    "pick": "Tampa Bay Buccaneers ML +112",
+    "tier": "No Play",
+    "prob": 0.47,
+    "edge": -0.0017,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Los Angeles Chargers @ Las Vegas Raiders",
+   "record_id": "rec_3d43c124431241",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 3.5,
+   "splash_total": 44.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_3d43c124431241",
+   "model_status": "",
+   "spread": {
+    "pick": "Los Angeles Chargers +3.5",
+    "side": "away",
+    "tier": "Max Play",
+    "prob": 0.6568,
+    "edge": -5.0,
+    "proj": -2.0999999999999996,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Los Angeles Chargers +9.5 (teased)",
+     "prob": 0.7477
+    }
+   },
+   "total": {
+    "pick": "Over 44.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5265,
+    "edge": 0.58,
+    "proj": 45.08,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7447
+    }
+   },
+   "moneyline": {
+    "pick": "Los Angeles Chargers ML +148",
+    "tier": "No Play",
+    "prob": 0.4475,
+    "edge": 0.0443,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Los Angeles Rams @ San Francisco 49ers",
+   "record_id": "rec_7c9c3f6903f749",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 46.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_7c9c3f6903f749",
+   "model_status": "",
+   "spread": {
+    "pick": "Los Angeles Rams +6.5",
+    "side": "away",
+    "tier": "Lean",
+    "prob": 0.5265,
+    "edge": -1.0,
+    "proj": 5.0,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Los Angeles Rams +12.5 (teased)",
+     "prob": 0.7232
+    }
+   },
+   "total": {
+    "pick": "Under 46.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.539,
+    "edge": 0.85,
+    "proj": 45.65,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 52.5 (teased)",
+     "prob": 0.7534
+    }
+   },
+   "moneyline": {
+    "pick": "Los Angeles Rams ML +220",
+    "tier": "No Play",
+    "prob": 0.3335,
+    "edge": 0.021,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "New York Giants @ Seattle Seahawks",
+   "record_id": "rec_b98c5fdebb234c",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 7.0,
+   "splash_total": 40.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_b98c5fdebb234c",
+   "model_status": "",
+   "spread": {
+    "pick": "Seattle Seahawks -7",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5475,
+    "edge": 1.8,
+    "proj": 8.7,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Seattle Seahawks -1 (teased)",
+     "prob": 0.6809
+    }
+   },
+   "total": {
+    "pick": "Over 40.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5339,
+    "edge": 0.74,
+    "proj": 41.24,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.7498
+    }
+   },
+   "moneyline": {
+    "pick": "New York Giants ML +265",
+    "tier": "No Play",
+    "prob": 0.2732,
+    "edge": -0.0008,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "record_id": "rec_b158b9b7e1094e",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 49.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_b158b9b7e1094e",
+   "model_status": "",
+   "spread": {
+    "pick": "Green Bay Packers +2.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5193,
+    "edge": 0.6,
+    "proj": -1.9000000000000004,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Green Bay Packers +8.5 (teased)",
+     "prob": 0.715
+    }
+   },
+   "total": {
+    "pick": "Under 49.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5663,
+    "edge": 1.45,
+    "proj": 48.05,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 55.5 (teased)",
+     "prob": 0.7719
+    }
+   },
+   "moneyline": {
+    "pick": "Buffalo Bills ML -138",
+    "tier": "No Play",
+    "prob": 0.5736,
+    "edge": -0.0062,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "record_id": "rec_1b03aa4043244a",
+   "league": "NFL",
+   "date": "2026-12-14",
+   "snapshot_id": "SPL-L-20261208-0954",
+   "captured_at_central": "2026-12-08 09:54:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 40.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_1b03aa4043244a",
+   "model_status": "",
+   "spread": {
+    "pick": "Pittsburgh Steelers +6.5",
+    "side": "away",
+    "tier": "Lean",
+    "prob": 0.5501,
+    "edge": -1.9,
+    "proj": 5.1,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Pittsburgh Steelers +12.5 (teased)",
+     "prob": 0.7271
+    }
+   },
+   "total": {
+    "pick": "Over 40.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5263,
+    "edge": 0.57,
+    "proj": 41.07,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.7446
+    }
+   },
+   "moneyline": {
+    "pick": "Pittsburgh Steelers ML +235",
+    "tier": "No Play",
+    "prob": 0.3176,
+    "edge": 0.0191,
+    "model_ml_side": "home"
+   }
+  }
+ ]
 }
