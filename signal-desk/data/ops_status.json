@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-09T03:37:52Z",
+ "generated_at_utc": "2026-12-09T04:37:55Z",
  "generated_for_central_date": "2026-12-08",
  "graded_picks_csv_rows": 399,
  "ledger_health": {
@@ -290,6 +290,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 48229817768,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48229817768",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-09T04:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 32,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 48222235300,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48222235300",
      "event": "workflow_dispatch",
@@ -326,22 +342,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48210335971",
      "event": "schedule",
      "created_at": "2026-12-09T02:06:21Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 32,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 48206335949,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48206335949",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-09T01:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -574,26 +574,6 @@
      "error_lines": [
       "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
      ]
-    },
-    {
-     "run_id": 47860431944,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/47860431944",
-     "event": "schedule",
-     "created_at": "2026-12-07T15:57:36Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -608,7 +588,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-08T18:53:21Z",
-   "age_h": 8.7,
+   "age_h": 9.7,
    "status": "missed"
   },
   {
@@ -617,7 +597,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-08T19:06:33Z",
-   "age_h": 8.5,
+   "age_h": 9.5,
    "status": "missed"
   },
   {
@@ -626,8 +606,8 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-09T02:06:21Z",
-   "age_h": 1.5,
-   "status": "ok"
+   "age_h": 2.5,
+   "status": "missed"
   },
   {
    "workflow": "Context & Calibrate",
@@ -635,7 +615,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-08T23:30:06Z",
-   "age_h": 4.1,
+   "age_h": 5.1,
    "status": "ok"
   },
   {
@@ -644,7 +624,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-09T00:20:50Z",
-   "age_h": 3.3,
+   "age_h": 4.3,
    "status": "ok"
   },
   {
@@ -654,7 +634,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-08T05:18:22Z",
-   "age_h": 22.3,
+   "age_h": 23.3,
    "status": "ok"
   },
   {
@@ -663,8 +643,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-08T23:42:38Z",
-   "age_h": 3.9,
-   "status": "ok"
+   "age_h": 4.9,
+   "status": "missed"
   }
  ],
  "how_to_read": "workflow health: ok / warn / degraded / failed / unknown. 'success' conclusions are judged from log text, not trusted. Postponed games and schedule_health: ok / missed per workflow (last SCHEDULED run vs tolerated gap; manual runs do not count). same-day games can appear in the ledger_health lists; they are leads, not verdicts."

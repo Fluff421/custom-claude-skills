@@ -14,7 +14,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
 | Navy @ Army | spread | Army +2.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | Navy @ Army | total | Over 37.5 | 56% | +4.8 pts | Strong Play | 1 |
-| Navy @ Army | moneyline | Navy ML -125 | 55% | -0.5% | No Play | 0 |
+| Navy @ Army | moneyline | Army ML +114 | 45% | -1.8% | No Play | 0 |
 
 ## NFL
 
@@ -22,7 +22,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +4.5 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
-| Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -219 | 68% | -0.7% | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -218 | 68% | -0.6% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 52% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 57% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -143 | 60% | +0.8% | No Play | 0 |
@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -422 | 83% | +2.6% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 60% | -3.2 pts | Strong Play | 1 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 56% | +1.4 pts | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML -143 | 57% | -1.8% | No Play | 0 |
+| Indianapolis Colts @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML -144 | 57% | -2.0% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +2.5 (spread) | 51% | +0.3 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Over 44.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -147 | 60% | +0.5% | No Play | 0 |
@@ -61,10 +61,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -301 | 74% | -1.1% | No Play | 0 |
 | Denver Broncos @ New York Jets | spread | Denver Broncos -3 (spread) | 52% | -0.7 pts | No Play | 0 |
 | Denver Broncos @ New York Jets | total | Over 42.5 | 53% | +0.6 pts | No Play | 0 |
-| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -152 | 63% | +3.0% | No Play | 0 |
+| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -153 | 63% | +2.8% | No Play | 0 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | spread | Tampa Bay Buccaneers +2.5 (spread) | 66% | -5.2 pts | Max Play | 1 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +112 | 46% | -1.1% | No Play | 0 |
+| Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +115 | 46% | -0.4% | No Play | 0 |
 
 ### NFL Best parlays
 
