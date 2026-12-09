@@ -119,14 +119,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -332 | 81% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1380 | 98% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1360 | 98% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -542 | 88% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -541 | 88% | Lean | 0.5 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 59% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
-- NFL parlay: Chicago Bears ML -1380 + Tampa Bay Buccaneers +2.5 (spread) | model 65.3%, needs +104 to break even, edge +16.2%, Max Play
-- NFL parlay: Chicago Bears ML -1380 + Detroit Lions ML -542 + Tampa Bay Buccaneers +2.5 (spread) | model 57.3%, needs +141 to break even, edge +15.8%, Max Play
-- NFL parlay: Miami Dolphins +15.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 42.2%, needs +271 to break even, edge +15.2%, Max Play
+- NFL parlay: Chicago Bears ML -1360 + Tampa Bay Buccaneers +2.5 (spread) | model 65.3%, needs +104 to break even, edge +16.3%, Max Play
+- NFL parlay: Chicago Bears ML -1360 + Detroit Lions ML -541 + Tampa Bay Buccaneers +2.5 (spread) | model 57.3%, needs +142 to break even, edge +15.9%, Max Play
+- NFL parlay: Los Angeles Chargers +3 (spread) + Chicago Bears ML -1360 + Tampa Bay Buccaneers +2.5 (spread) | model 41.5%, needs +278 to break even, edge +15.1%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 41.5 -> 35.5 | model 47.6%, needs +160 to break even, edge +9.1%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Under 49.5 -> 55.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Under 40.5 -> 46.5 | model 47.3%, needs +160 to break even, edge +8.9%, Max Play
