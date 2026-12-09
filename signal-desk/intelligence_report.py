@@ -102,13 +102,17 @@ def drivers_upcoming(f: dict) -> list[str]:
 def _pick_adj_edge(f: dict):
     e = f.get("Adj Edge")
     if e is None:
-          return None
+        return None
     e = float(e)
-    pk = cg.parse_pick(f.get("Recommended Side") or "")
+    side = (f.get("Recommended Side") or "").strip()
+    pk = cg.parse_pick(side)
+    if pk is None:
+        lm = cg.LEG_SPREAD_RE.match(side)
+        pk = ("spread", lm.group(1).strip(), float(lm.group(2))) if lm else None
     if pk and pk[0] == "spread":
         ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
         if ish is False:
-              return round(-e, 1)
+            return round(-e, 1)
     return round(e, 1)
 
 def explain_result(f: dict) -> dict:
@@ -116,7 +120,7 @@ def explain_result(f: dict) -> dict:
     actual = f.get("Actual Home Margin")
     if actual is None and f.get("Home Score") is not None and f.get("Away Score") is not None:
         actual = float(f["Home Score"]) - float(f["Away Score"])
-      m = model_margin(f)
+    m = model_margin(f)
     out = {"game": f.get("Game"), "date": (f.get("Date") or "")[:10], "league": f.get("League"), "tier": f.get("Sharp-Sheet Tier"),
            "pick": f.get("Recommended Side"), "grade": f.get("Grade"), "units": f.get("Sharp-Sheet Suggested Units"),
            "prob": f.get("Sharp-Sheet Est. Win Prob %"), "clv": f.get("Sharp-Sheet CLV Points"), "actual_home_margin": actual,
@@ -153,7 +157,11 @@ def explain_result(f: dict) -> dict:
             out["notes"].append("factors that pointed the wrong way: " + ", ".join(hurt))
     else:
         out["notes"].append("no factor record (game predates shadow factors)")
-    pk = cg.parse_pick(f.get("Recommended Side") or "")
+    side = (f.get("Recommended Side") or "").strip()
+    pk = cg.parse_pick(side)
+    if pk is None:
+        lm = cg.LEG_SPREAD_RE.match(side)
+        pk = ("spread", lm.group(1).strip(), float(lm.group(2))) if lm else None
     if pk and pk[0] == "spread":
         ish = cg.side_is_home(pk[1], f.get("Home Team", ""), f.get("Away Team", ""))
         if ish is not None:
