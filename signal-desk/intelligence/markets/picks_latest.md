@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -143 | 57% | -1.7% | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | spread | Atlanta Falcons +4.5 (spread) | 53% | -1.2 pts | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | total | Over 36.5 | 52% | +0.5 pts | No Play | 0 |
-| Atlanta Falcons @ Cleveland Browns | moneyline | Atlanta Falcons ML +187 | 33% | -1.9% | No Play | 0 |
+| Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -222 | 67% | -1.9% | No Play | 0 |
 | Tennessee Titans @ Detroit Lions | spread | Detroit Lions -7.5 (spread) | 62% | +3.8 pts | Strong Play | 1 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -432 | 83% | +2.3% | No Play | 0 |
@@ -55,7 +55,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -269 | 72% | -1.1% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -7 (spread) | 55% | +1.8 pts | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -346 | 80% | +2.2% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -335 | 80% | +2.7% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 55% | -1.9 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 39.5 | 54% | +0.9 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -301 | 74% | -1.1% | No Play | 0 |
