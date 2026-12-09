@@ -266,7 +266,7 @@ def plan(d, games, previous, log, now, prior_sources=None, matcher=None):
     need(age <= max_age, f"dump exceeds {max_age} hours; request a fresh owner dump")
     need(not d.get("warnings"), "dump warnings require owner resolution before import")
     result = {"schema": d["schema"], "kind": kind, "date_code": code, "expected_rows": 0,
-              "tickets": [], "duplicates": [], "matches": [], "age_hours": round(age, 2),
+              "tickets": [], "duplicates": [], "matches": [], "unposted_games": [], "age_hours": round(age, 2),
               "freshness_warning": "Older than 4 hours; verify current Splash quotes" if age > 4 else None}
     if kind == "lines":
         gl = d.get("games")
@@ -283,6 +283,15 @@ def plan(d, games, previous, log, now, prior_sources=None, matcher=None):
             central(g.get("kickoff_central"))
             need(g.get("source", d["source"]) == d["source"]
                  and g.get("date_code", code) == code, "game source/date_code conflicts with its dump")
+            if sl.is_unposted_game(g):
+                result["unposted_games"].append({
+                    "league": g.get("league"),
+                    "away_team": g.get("away_team"),
+                    "home_team": g.get("home_team"),
+                    "kickoff_central": g.get("kickoff_central"),
+                    "reason": "no_posted_lines",
+                })
+                continue
             away, home = number(g.get("away_spread"), "away spread"), number(g.get("home_spread"), "home spread")
             need(away == -home, "away_spread must equal -home_spread")
             if g.get("total") is not None:
@@ -291,7 +300,8 @@ def plan(d, games, previous, log, now, prior_sources=None, matcher=None):
             need(f["_id"] not in ids, "duplicate game in dump")
             ids.add(f["_id"])
             result["matches"].append(f["_id"])
-        result["expected_rows"] = len(gl)
+        need(result["matches"], "no games with posted lines")
+        result["expected_rows"] = len(result["matches"])
         return result
 
     tickets = d.get("tickets")
@@ -500,6 +510,9 @@ def execute(path, check_only=False, now=None):
         files[pathlib.Path(sl.LOG)] = buff.getvalue()
         unpriced = [f for f in matched_games if f.get("_model_status") == "unpriced"]
         notes = [f"{len(unpriced)} repository-reference games are unpriced; no model forecast or independent schedule verification is implied."] if unpriced else []
+        if p.get("unposted_games"):
+            names = ", ".join(f"{u['away_team']} @ {u['home_team']}" for u in p["unposted_games"])
+            notes.append(f"{len(p['unposted_games'])} unposted game(s) skipped (no posted Splash markets): {names}.")
         report = sl.render(d, new_rows, [], [], notes, sl.movement_learning(lines + new_rows, {f["_id"]: f for f in games}))
         files[pathlib.Path(sl.DIR) / (code + ".md")] = report
         files[pathlib.Path(sl.DIR) / "latest.md"] = report

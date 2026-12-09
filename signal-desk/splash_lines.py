@@ -139,6 +139,21 @@ def match_game(g: dict, games: list[dict]) -> tuple[dict | None, str, list[dict]
 
 
 # ---------------------------------------------------------------- validation
+UNPOSTED_LINE_KEYS = (
+    "away_spread", "home_spread", "away_spread_price", "home_spread_price",
+    "total", "over_price", "under_price", "away_ml", "home_ml",
+)
+
+
+def is_unposted_game(g: dict) -> bool:
+    """True when a Splash line card explicitly has no posted markets (all line/price fields are null)."""
+    return (
+        isinstance(g, dict)
+        and all(g.get(k) is None for k in UNPOSTED_LINE_KEYS)
+        and not (g.get("other_markets") or [])
+    )
+
+
 def validate(d: dict, games: list[dict], prev_rows: list[dict], now: dt.datetime, allow_stale: bool = False) -> tuple[list[str], list[str]]:
     """Returns (errors, notes). Any error rejects the whole dump. Values are never patched."""
     errors, notes = [], []
@@ -159,6 +174,11 @@ def validate(d: dict, games: list[dict], prev_rows: list[dict], now: dt.datetime
         errors.append("no games in the dump")
     for g in gl:
         name = f"{g.get('away_team')} @ {g.get('home_team')}"
+        if not re.match(r"^\d{4}-\d\d-\d\d( \d\d:\d\d)?$", g.get("kickoff_central") or ""):
+            errors.append(f"{name}: kickoff_central {g.get('kickoff_central')!r} does not parse as Central time")
+        if is_unposted_game(g):
+            notes.append(f"{name}: no posted Splash markets (all line fields null); skipped")
+            continue
         try:
             if float(g["away_spread"]) != -float(g["home_spread"]):
                 errors.append(f"{name}: away_spread {g['away_spread']} is not -home_spread {g['home_spread']}")
@@ -169,8 +189,6 @@ def validate(d: dict, games: list[dict], prev_rows: list[dict], now: dt.datetime
                 float(g["total"])
             except (TypeError, ValueError):
                 errors.append(f"{name}: total is not a number")
-        if not re.match(r"^\d{4}-\d\d-\d\d( \d\d:\d\d)?$", g.get("kickoff_central") or ""):
-            errors.append(f"{name}: kickoff_central {g.get('kickoff_central')!r} does not parse as Central time")
     present = {}
     for g in gl:
         present[g.get("league")] = present.get(g.get("league"), 0) + 1
@@ -297,6 +315,8 @@ def build_rows(d: dict, games: list[dict], prev_rows: list[dict], market_rows: l
     for r in prev_rows:
         by_rec.setdefault(r.get("record_id"), []).append(r)
     for g in d.get("games", []):
+        if is_unposted_game(g):
+            continue
         f, orient, cands = match_game(g, games)
         name = f"{g.get('away_team')} @ {g.get('home_team')}"
         if not f:
