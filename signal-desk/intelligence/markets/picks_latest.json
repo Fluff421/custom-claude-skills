@@ -1,143 +1,7 @@
 {
- "generated_at": "2026-12-09T05:38:31+00:00",
- "date": "2026-12-08",
+ "generated_at": "2026-12-09T06:33:37+00:00",
+ "date": "2026-12-09",
  "games": [
-  {
-   "game_id": "rec_b2f1411503a74d",
-   "game": "Kennesaw State @ Tulsa",
-   "league": "NCAAF",
-   "date": "2026-12-15",
-   "frozen": false,
-   "line": 7.0,
-   "total_line": 53.5,
-   "model_margin": 10.1,
-   "blend_margin": 7.4495,
-   "proj_total": 53.7592,
-   "factors": [
-    "weather: 57F, Cloudy | no severity"
-   ],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "line": -7.0,
-     "price": -112.0,
-     "proj": 10.1,
-     "prob": 0.5119,
-     "edge": 3.1,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Tulsa -7 (spread)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 53.5,
-     "price": -110.0,
-     "proj": 53.76,
-     "prob": 0.5032,
-     "edge": 0.26,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 53.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Kennesaw State",
-     "line": 0.0,
-     "price": 235.0,
-     "price_estimated": false,
-     "proj": 7.45,
-     "prob": 0.3098,
-     "edge": 0.0113,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Kennesaw State ML +235",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "base_line": -7.0,
-     "line": -1.0,
-     "price": 0.0,
-     "prob": 0.6066,
-     "push": 0.0232,
-     "crosses": [
-      3
-     ],
-     "selection": "Tulsa -7 -> -1 (crosses 3)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 53.5,
-     "line": 47.5,
-     "price": 0.0,
-     "prob": 0.6294,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 53.5 -> 47.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Tulsa",
-     "line": -10.0,
-     "prob": 0.4055
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 4.0,
-     "prob": 0.4044
-    },
-    {
-     "team": "Tulsa",
-     "line": -4.0,
-     "prob": 0.5709
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 10.0,
-     "prob": 0.5657
-    }
-   ]
-  },
   {
    "game_id": "rec_c772d5b6518740",
    "game": "Minnesota Vikings @ New England Patriots",
@@ -276,6 +140,280 @@
      "team": "Minnesota Vikings",
      "line": -1.5,
      "prob": 0.5912
+    }
+   ]
+  },
+  {
+   "game_id": "rec_19f4691a189248",
+   "game": "South Alabama @ Fresno State",
+   "league": "NCAAF",
+   "date": "2026-12-16",
+   "frozen": false,
+   "line": 5.5,
+   "total_line": 55.5,
+   "model_margin": 7.7,
+   "blend_margin": 5.848,
+   "proj_total": 55.412,
+   "factors": [
+    "injuries: home -0.12, away -0.32"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Fresno State",
+     "line": -5.5,
+     "price": -110.0,
+     "proj": 7.7,
+     "prob": 0.5092,
+     "edge": 2.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Fresno State -5.5 (spread)",
+     "game_id": "rec_19f4691a189248",
+     "game": "South Alabama @ Fresno State",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 55.5,
+     "price": -108.0,
+     "proj": 55.41,
+     "prob": 0.5011,
+     "edge": 0.09,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 55.5",
+     "game_id": "rec_19f4691a189248",
+     "game": "South Alabama @ Fresno State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "South Alabama",
+     "line": 0.0,
+     "price": 180.0,
+     "price_estimated": false,
+     "proj": 5.85,
+     "prob": 0.3484,
+     "edge": -0.0087,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "South Alabama ML +180",
+     "game_id": "rec_19f4691a189248",
+     "game": "South Alabama @ Fresno State",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Fresno State",
+     "base_line": -5.5,
+     "line": 0.5,
+     "price": 0.0,
+     "prob": 0.6123,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Fresno State -5.5 -> +0.5 (crosses 3)",
+     "game_id": "rec_19f4691a189248",
+     "game": "South Alabama @ Fresno State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 55.5,
+     "line": 61.5,
+     "price": 0.0,
+     "prob": 0.6262,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 55.5 -> 61.5",
+     "game_id": "rec_19f4691a189248",
+     "game": "South Alabama @ Fresno State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Fresno State",
+     "line": -8.5,
+     "prob": 0.4182
+    },
+    {
+     "team": "South Alabama",
+     "line": 2.5,
+     "prob": 0.4118
+    },
+    {
+     "team": "Fresno State",
+     "line": -2.5,
+     "prob": 0.5882
+    },
+    {
+     "team": "South Alabama",
+     "line": 8.5,
+     "prob": 0.5818
+    }
+   ]
+  },
+  {
+   "game_id": "rec_b2f1411503a74d",
+   "game": "Kennesaw State @ Tulsa",
+   "league": "NCAAF",
+   "date": "2026-12-15",
+   "frozen": false,
+   "line": 7.0,
+   "total_line": 53.5,
+   "model_margin": 10.1,
+   "blend_margin": 7.4495,
+   "proj_total": 53.7592,
+   "factors": [
+    "weather: 57F, Cloudy | no severity"
+   ],
+   "total_factor_why": [],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "line": -7.0,
+     "price": -112.0,
+     "proj": 10.1,
+     "prob": 0.5119,
+     "edge": 3.1,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Tulsa -7 (spread)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 53.5,
+     "price": -110.0,
+     "proj": 53.76,
+     "prob": 0.5032,
+     "edge": 0.26,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 53.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Kennesaw State",
+     "line": 0.0,
+     "price": 235.0,
+     "price_estimated": false,
+     "proj": 7.45,
+     "prob": 0.3098,
+     "edge": 0.0113,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kennesaw State ML +235",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "base_line": -7.0,
+     "line": -1.0,
+     "price": 0.0,
+     "prob": 0.6066,
+     "push": 0.0232,
+     "crosses": [
+      3
+     ],
+     "selection": "Tulsa -7 -> -1 (crosses 3)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 53.5,
+     "line": 47.5,
+     "price": 0.0,
+     "prob": 0.6294,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 53.5 -> 47.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Tulsa",
+     "line": -10.0,
+     "prob": 0.4055
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 4.0,
+     "prob": 0.4044
+    },
+    {
+     "team": "Tulsa",
+     "line": -4.0,
+     "prob": 0.5709
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 10.0,
+     "prob": 0.5657
     }
    ]
   },
@@ -1333,18 +1471,18 @@
      "side": "away",
      "team": "Indianapolis Colts",
      "line": 0.0,
-     "price": 125.0,
+     "price": 123.0,
      "price_estimated": false,
      "proj": 1.69,
      "prob": 0.4294,
-     "edge": -0.015,
+     "edge": -0.019,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Indianapolis Colts ML +125",
+     "selection": "Indianapolis Colts ML +123",
      "game_id": "rec_42ae591fa8eb49",
      "game": "Indianapolis Colts @ Philadelphia Eagles",
      "priority": "primary",
@@ -1439,15 +1577,15 @@
      "market": "spread",
      "side": "home",
      "team": "Washington Commanders",
-     "line": 2.5,
+     "line": 3.0,
      "price": -120.0,
      "proj": -2.3000000000000007,
-     "prob": 0.5097,
-     "edge": 0.3,
+     "prob": 0.5258,
+     "edge": 0.8,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Washington Commanders +2.5 (spread)",
+     "selection": "Washington Commanders +3 (spread)",
      "game_id": "rec_2ad3f662ccc04e",
      "game": "Houston Texans @ Washington Commanders",
      "priority": "primary",
@@ -1759,18 +1897,18 @@
      "side": "home",
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "price": -270.0,
+     "price": -269.0,
      "price_estimated": false,
      "proj": 5.5,
      "prob": 0.723,
-     "edge": -0.0067,
+     "edge": -0.006,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Francisco 49ers ML -270",
+     "selection": "San Francisco 49ers ML -269",
      "game_id": "rec_7c9c3f6903f749",
      "game": "Los Angeles Rams @ San Francisco 49ers",
      "priority": "primary",
@@ -1900,18 +2038,18 @@
      "side": "home",
      "team": "Seattle Seahawks",
      "line": 0.0,
-     "price": -326.0,
+     "price": -327.0,
      "price_estimated": false,
      "proj": 7.54,
      "prob": 0.7974,
-     "edge": 0.0321,
+     "edge": 0.0316,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Seattle Seahawks ML -326",
+     "selection": "Seattle Seahawks ML -327",
      "game_id": "rec_b98c5fdebb234c",
      "game": "New York Giants @ Seattle Seahawks",
      "priority": "primary",
@@ -2548,10 +2686,6 @@
   }
  ],
  "combos": {
-  "NCAAF": {
-   "parlay": [],
-   "teaser": []
-  },
   "NFL": {
    "parlay": [
     {
@@ -2742,9 +2876,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.7974,
-       "price": -326.0,
+       "price": -327.0,
        "pro_favorite": true,
-       "selection": "Seattle Seahawks ML -326",
+       "selection": "Seattle Seahawks ML -327",
        "game": "New York Giants @ Seattle Seahawks",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -2765,9 +2899,9 @@
      "n_legs": 3,
      "prob": 0.5274,
      "price": 160,
-     "break_even_prob": 0.3843,
+     "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.1431,
+     "edge": 0.1428,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -3061,6 +3195,10 @@
      "same_game": false
     }
    ]
+  },
+  "NCAAF": {
+   "parlay": [],
+   "teaser": []
   }
  },
  "markets_not_yet_posted": []
