@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-08
+# Signal Desk intelligence report, 2026-12-09
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -27,7 +27,7 @@ Overall graded picks: 196-197 (Brier 0.2546).
 - New Orleans Saints @ Carolina Panthers: injuries: home loses 0.0 pts, away loses 0.61 pts; revenge -0.3 pts to home; look-ahead -0.5 pts to home; QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-08] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-08] [priced: Spencer Rattler led passing 2026-12-06]; weather: 54F, wind 7mph, precip 30% | sev=0.00 | open-meteo
 - Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 0.75 pts, away loses 0.22 pts; weather: 67F, Showers | no severity
 
-Tracking picks (paper, 0u): 9. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); Los Angeles Rams @ San Francisco 49ers -> San Francisco 49ers -5.5 (spread); Denver Broncos @ New York Jets -> Denver Broncos -3 (spread); Minnesota Vikings @ New England Patriots -> New England Patriots +4.5 (spread); Atlanta Falcons @ Cleveland Browns -> Atlanta Falcons +3.5 (spread)
+Tracking picks (paper, 0u): 10. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread); Los Angeles Rams @ San Francisco 49ers -> San Francisco 49ers -5.5 (spread); Denver Broncos @ New York Jets -> Denver Broncos -3 (spread); Minnesota Vikings @ New England Patriots -> New England Patriots +4.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -107,8 +107,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Kennesaw State @ Tulsa; Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Chicago Bears @ Miami Dolphins; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions
-- NCAAF quarterback checks cover 0 of 3 games (comes from the Grok feed only)
+- 19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; South Alabama @ Fresno State; Kennesaw State @ Tulsa; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Chicago Bears @ Miami Dolphins; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns
+- NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -120,7 +120,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2100 | 100% | Lean | 0.5 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -326 | 80% | Lean | 0.5 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -327 | 80% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Miami Dolphins +16.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 43.1%, needs +275 to break even, edge +16.4%, Max Play
 - NFL parlay: Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread) | model 66.1%, needs -101 to break even, edge +15.9%, Max Play
