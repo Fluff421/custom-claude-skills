@@ -52,10 +52,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -146 | 61% | +2.1% | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 53% | +1.0 pts | Lean | 0.5 |
 | New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 54% | +0.8 pts | No Play | 0 |
-| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -245 | 73% | +2.4% | No Play | 0 |
+| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +2.3% | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | spread | San Francisco 49ers -5.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | total | Under 46.5 | 54% | +0.8 pts | No Play | 0 |
-| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -269 | 72% | -0.6% | No Play | 0 |
+| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -268 | 72% | -0.5% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -7 (spread) | 55% | +1.8 pts | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -327 | 80% | +3.2% | Lean | 0.5 |
