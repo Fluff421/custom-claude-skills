@@ -44,21 +44,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Detroit Lions | spread | Detroit Lions -7.5 (spread) | 62% | +3.8 pts | Strong Play | 1 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -422 | 83% | +2.6% | No Play | 0 |
+| New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 53% | +1.0 pts | Lean | 0.5 |
+| New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 54% | +0.8 pts | No Play | 0 |
+| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -245 | 73% | +2.4% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +2.5 (spread) | 59% | -2.7 pts | Strong Play | 1 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 56% | +1.4 pts | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +123 | 43% | -1.9% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 53% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Over 44.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -146 | 61% | +2.1% | No Play | 0 |
-| New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 53% | +1.0 pts | Lean | 0.5 |
-| New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 54% | +0.8 pts | No Play | 0 |
-| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +2.3% | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | spread | San Francisco 49ers -5.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | total | Under 46.5 | 54% | +0.8 pts | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -269 | 72% | -0.6% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -7 (spread) | 55% | +1.8 pts | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | total | Over 40.5 | 53% | +0.7 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -327 | 80% | +3.2% | Lean | 0.5 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -326 | 80% | +3.2% | Lean | 0.5 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 55% | -1.9 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 39.5 | 54% | +0.9 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -301 | 74% | -1.1% | No Play | 0 |
@@ -75,7 +75,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread): model 66.1%, needs -101 to break even (reference payout -101), edge +15.9%, Max Play
 - Los Angeles Chargers +3 (spread) + Chicago Bears ML -2100 + Tampa Bay Buccaneers +2.5 (spread): model 42.4%, needs +269 to break even (reference payout +269), edge +15.4%, Max Play
 - Los Angeles Chargers +3 (spread) + Miami Dolphins +16.5 (spread): model 41.8%, needs +266 to break even (reference payout +266), edge +14.4%, Max Play
-- Chicago Bears ML -2100 + Seattle Seahawks ML -327 + Tampa Bay Buccaneers +2.5 (spread): model 52.7%, needs +160 to break even (reference payout +160), edge +14.3%, Max Play
+- Chicago Bears ML -2100 + Seattle Seahawks ML -326 + Tampa Bay Buccaneers +2.5 (spread): model 52.7%, needs +160 to break even (reference payout +160), edge +14.3%, Max Play
 
 ### NFL Best 6-point teasers
 
