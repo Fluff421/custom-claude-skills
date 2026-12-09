@@ -68,8 +68,11 @@ def check_game(f: dict, snap: dict, pricer, params_by_league: dict | None, facto
         side = now_s.get("side")
         team = home if side == "home" else away if side == "away" else ""
         line = (-hm if side == "home" else hm) if side else None
+        edge = now_s.get("edge")
+        if edge is not None and side == "away":
+            edge = round(-float(edge), 2)
         out["spread"] = {"pick": f"{team} {line:+g}" if side else "", "side": side, "tier": now_s.get("tier", ""), "prob": now_s.get("prob"),
-                         "edge": now_s.get("edge"), "proj": now_s.get("proj"), "import_side": (imp_s or {}).get("side", ""),
+                         "edge": edge, "proj": now_s.get("proj"), "import_side": (imp_s or {}).get("side", ""),
                          "import_tier": (imp_s or {}).get("tier", "")}
         if side:
             tp = sc.teaser_leg_prob(f, {"market": "spread"}, line, line + mk.TEASER_PTS, side, p, factor_live)
