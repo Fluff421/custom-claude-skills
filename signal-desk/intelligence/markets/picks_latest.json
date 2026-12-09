@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:38:23+00:00",
+ "generated_at": "2026-12-09T01:38:23+00:00",
  "date": "2026-12-08",
  "games": [
   {
@@ -484,18 +484,18 @@
      "side": "away",
      "team": "Los Angeles Chargers",
      "line": 0.0,
-     "price": 132.0,
+     "price": 136.0,
      "price_estimated": false,
      "proj": 1.65,
      "prob": 0.4311,
-     "edge": 0.0,
+     "edge": 0.0074,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Los Angeles Chargers ML +132",
+     "selection": "Los Angeles Chargers ML +136",
      "game_id": "rec_3d43c124431241",
      "game": "Los Angeles Chargers @ Las Vegas Raiders",
      "priority": "primary",
@@ -713,10 +713,10 @@
    "league": "NFL",
    "date": "2026-12-13",
    "frozen": false,
-   "line": 4.5,
+   "line": 3.5,
    "total_line": 36.5,
    "model_margin": 3.3000000000000007,
-   "blend_margin": 4.14,
+   "blend_margin": 3.44,
    "proj_total": 36.9974,
    "factors": [
     "weather -0.1 to home",
@@ -734,7 +734,7 @@
      "side": "away",
      "team": "Atlanta Falcons",
      "line": 4.5,
-     "price": -111.0,
+     "price": 104.0,
      "proj": 3.3000000000000007,
      "prob": 0.5317,
      "edge": -1.2,
@@ -766,25 +766,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "Cleveland Browns",
+     "side": "away",
+     "team": "Atlanta Falcons",
      "line": 0.0,
-     "price": -222.0,
+     "price": 174.0,
      "price_estimated": false,
-     "proj": 4.14,
-     "prob": 0.6703,
-     "edge": -0.0192,
+     "proj": 3.44,
+     "prob": 0.3577,
+     "edge": -0.0072,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Cleveland Browns ML -222",
+     "selection": "Atlanta Falcons ML +174",
      "game_id": "rec_e6a65ca650dc4f",
      "game": "Atlanta Falcons @ Cleveland Browns",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -793,15 +793,15 @@
      "kind": "spread",
      "side": "away",
      "team": "Atlanta Falcons",
-     "base_line": 4.5,
-     "line": 10.5,
+     "base_line": 3.5,
+     "line": 9.5,
      "price": 0.0,
-     "prob": 0.7238,
+     "prob": 0.7107,
      "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Atlanta Falcons +4.5 -> +10.5 (crosses 7)",
+     "selection": "Atlanta Falcons +3.5 -> +9.5 (crosses 7)",
      "game_id": "rec_e6a65ca650dc4f",
      "game": "Atlanta Falcons @ Cleveland Browns",
      "priority": "secondary",
@@ -829,23 +829,23 @@
    "alt_spreads": [
     {
      "team": "Cleveland Browns",
-     "line": -7.5,
-     "prob": 0.3621
+     "line": -6.5,
+     "prob": 0.3832
     },
     {
      "team": "Atlanta Falcons",
-     "line": 1.5,
-     "prob": 0.4178
+     "line": 0.5,
+     "prob": 0.4095
     },
     {
      "team": "Cleveland Browns",
-     "line": -1.5,
-     "prob": 0.5822
+     "line": -0.5,
+     "prob": 0.5905
     },
     {
      "team": "Atlanta Falcons",
-     "line": 7.5,
-     "prob": 0.6379
+     "line": 6.5,
+     "prob": 0.6168
     }
    ]
   },
@@ -892,7 +892,7 @@
      "market": "total",
      "side": "under",
      "line": 54.5,
-     "price": 100.0,
+     "price": -104.0,
      "proj": 52.69,
      "prob": 0.5828,
      "edge": 1.81,
@@ -910,18 +910,18 @@
      "side": "home",
      "team": "Detroit Lions",
      "line": 0.0,
-     "price": -432.0,
+     "price": -421.0,
      "price_estimated": false,
      "proj": 8.64,
      "prob": 0.8346,
-     "edge": 0.0226,
+     "edge": 0.0265,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Detroit Lions ML -432",
+     "selection": "Detroit Lions ML -421",
      "game_id": "rec_2f3239c1eaa34f",
      "game": "Tennessee Titans @ Detroit Lions",
      "priority": "primary",
@@ -1277,10 +1277,10 @@
    "league": "NFL",
    "date": "2026-12-13",
    "frozen": false,
-   "line": 3.0,
+   "line": 2.5,
    "total_line": 41.5,
    "model_margin": 0.6000000000000001,
-   "blend_margin": 2.04,
+   "blend_margin": 1.69,
    "proj_total": 42.8992,
    "factors": [
     "rest -0.5 to home",
@@ -1298,7 +1298,7 @@
      "side": "away",
      "team": "Indianapolis Colts",
      "line": 3.0,
-     "price": -117.0,
+     "price": -104.0,
      "proj": 0.6000000000000001,
      "prob": 0.602,
      "edge": -3.2,
@@ -1330,25 +1330,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "Philadelphia Eagles",
+     "side": "away",
+     "team": "Indianapolis Colts",
      "line": 0.0,
-     "price": -152.0,
+     "price": 123.0,
      "price_estimated": false,
-     "proj": 2.04,
-     "prob": 0.5851,
-     "edge": -0.0181,
+     "proj": 1.69,
+     "prob": 0.4294,
+     "edge": -0.019,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Philadelphia Eagles ML -152",
+     "selection": "Indianapolis Colts ML +123",
      "game_id": "rec_42ae591fa8eb49",
      "game": "Indianapolis Colts @ Philadelphia Eagles",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -1357,15 +1357,16 @@
      "kind": "spread",
      "side": "away",
      "team": "Indianapolis Colts",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 2.5,
+     "line": 8.5,
      "price": 0.0,
-     "prob": 0.7223,
-     "push": 0.0244,
+     "prob": 0.7313,
+     "push": 0,
      "crosses": [
+      3,
       7
      ],
-     "selection": "Indianapolis Colts +3 -> +9 (crosses 7)",
+     "selection": "Indianapolis Colts +2.5 -> +8.5 (crosses 3 and 7)",
      "game_id": "rec_42ae591fa8eb49",
      "game": "Indianapolis Colts @ Philadelphia Eagles",
      "priority": "secondary",
@@ -1393,23 +1394,23 @@
    "alt_spreads": [
     {
      "team": "Philadelphia Eagles",
-     "line": -6.0,
-     "prob": 0.3427
+     "line": -5.5,
+     "prob": 0.3665
     },
     {
      "team": "Indianapolis Colts",
-     "line": 0.0,
-     "prob": 0.4236
+     "line": -0.5,
+     "prob": 0.4342
     },
     {
      "team": "Philadelphia Eagles",
-     "line": 0.0,
-     "prob": 0.5482
+     "line": 0.5,
+     "prob": 0.5658
     },
     {
      "team": "Indianapolis Colts",
-     "line": 6.0,
-     "prob": 0.6233
+     "line": 5.5,
+     "prob": 0.6335
     }
    ]
   },
@@ -1617,18 +1618,18 @@
      "side": "home",
      "team": "Carolina Panthers",
      "line": 0.0,
-     "price": -255.0,
+     "price": -243.0,
      "price_estimated": false,
      "proj": 5.8,
      "prob": 0.7344,
-     "edge": 0.0161,
+     "edge": 0.0259,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Carolina Panthers ML -255",
+     "selection": "Carolina Panthers ML -243",
      "game_id": "rec_288357b454ca42",
      "game": "New Orleans Saints @ Carolina Panthers",
      "priority": "primary",
@@ -2465,18 +2466,18 @@
      "side": "away",
      "team": "Tampa Bay Buccaneers",
      "line": 0.0,
-     "price": 115.0,
+     "price": 113.0,
      "price_estimated": false,
      "proj": 0.94,
      "prob": 0.4607,
-     "edge": -0.0045,
+     "edge": -0.0088,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Tampa Bay Buccaneers ML +115",
+     "selection": "Tampa Bay Buccaneers ML +113",
      "game_id": "rec_f3c2b86df9ec45",
      "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
      "priority": "primary",
@@ -2687,6 +2688,57 @@
      "market": "parlay",
      "legs": [
       {
+       "game_id": "rec_ba52a3f16c1a4e",
+       "market_kind": "moneyline",
+       "side": "away",
+       "prob": 0.999,
+       "price": -2200.0,
+       "pro_favorite": true,
+       "selection": "Chicago Bears ML -2200",
+       "game": "Chicago Bears @ Miami Dolphins",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      },
+      {
+       "game_id": "rec_42ae591fa8eb49",
+       "market_kind": "spread",
+       "side": "away",
+       "prob": 0.602,
+       "price": -104.0,
+       "pro_favorite": false,
+       "selection": "Indianapolis Colts +3 (spread)",
+       "game": "Indianapolis Colts @ Philadelphia Eagles",
+       "line": 3.0,
+       "grade_market": "spread"
+      },
+      {
+       "game_id": "rec_f3c2b86df9ec45",
+       "market_kind": "spread",
+       "side": "away",
+       "prob": 0.6628,
+       "price": -111.0,
+       "pro_favorite": false,
+       "selection": "Tampa Bay Buccaneers +2.5 (spread)",
+       "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+       "line": 2.5,
+       "grade_market": "spread"
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3986,
+     "price": 290,
+     "break_even_prob": 0.2565,
+     "break_even_price": 290,
+     "edge": 0.1421,
+     "edge_unit": "prob",
+     "tier": "Max Play",
+     "units": 0.5,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
        "game_id": "rec_3d43c124431241",
        "market_kind": "spread",
        "side": "away",
@@ -2716,57 +2768,6 @@
      "price": 253,
      "break_even_prob": 0.2836,
      "break_even_price": 253,
-     "edge": 0.1418,
-     "edge_unit": "prob",
-     "tier": "Max Play",
-     "units": 0.5,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_2f3239c1eaa34f",
-       "market_kind": "spread",
-       "side": "home",
-       "prob": 0.6206,
-       "price": -115.0,
-       "pro_favorite": true,
-       "selection": "Detroit Lions -7.5 (spread)",
-       "game": "Tennessee Titans @ Detroit Lions",
-       "line": -7.5,
-       "grade_market": "spread"
-      },
-      {
-       "game_id": "rec_ba52a3f16c1a4e",
-       "market_kind": "moneyline",
-       "side": "away",
-       "prob": 0.999,
-       "price": -2200.0,
-       "pro_favorite": true,
-       "selection": "Chicago Bears ML -2200",
-       "game": "Chicago Bears @ Miami Dolphins",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      },
-      {
-       "game_id": "rec_f3c2b86df9ec45",
-       "market_kind": "spread",
-       "side": "away",
-       "prob": 0.6628,
-       "price": -111.0,
-       "pro_favorite": false,
-       "selection": "Tampa Bay Buccaneers +2.5 (spread)",
-       "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
-       "line": 2.5,
-       "grade_market": "spread"
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.4109,
-     "price": 272,
-     "break_even_prob": 0.2692,
-     "break_even_price": 272,
      "edge": 0.1418,
      "edge_unit": "prob",
      "tier": "Max Play",

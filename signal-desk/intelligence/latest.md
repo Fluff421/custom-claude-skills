@@ -1,6 +1,6 @@
 # Signal Desk intelligence report, 2026-12-08
 
-All picks are paper picks. Nothing here is a bet instruction. Generated from Airtable by `intelligence_report.py`.
+All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
 Overall graded picks: 196-197 (Brier 0.2546).
 
@@ -8,16 +8,16 @@ Overall graded picks: 196-197 (Brier 0.2546).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 66.3% | -5.2 |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Max Play | Los Angeles Chargers +3 (spread) | 1.0 | 64.2% | -4.5 |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 66.3% | 5.2 |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Max Play | Los Angeles Chargers +3 (spread) | 1.0 | 64.2% | 4.5 |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | Strong Play | Detroit Lions -7.5 (spread) | 1.0 | 62.1% | 3.8 |
-| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Strong Play | Indianapolis Colts +3 (spread) | 1.0 | 60.2% | -3.2 |
+| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Strong Play | Indianapolis Colts +3 (spread) | 1.0 | 60.2% | 3.2 |
 | Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | Strong Play | Cincinnati Bengals +2.5 (spread) | 1.0 | 58.3% | 2.6 |
 | Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 63.4% | 5.2 |
 | New York Giants @ Seattle Seahawks | 2026-12-13 | Lean | Seattle Seahawks -7 (spread) | 0.5 | 54.8% | 1.8 |
 | New Orleans Saints @ Carolina Panthers | 2026-12-13 | Lean | Carolina Panthers -5.5 (spread) | 0.5 | 52.6% | 1.0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Lean | Pittsburgh Steelers +6.5 (spread) | 0.5 | 55.0% | -1.9 |
-| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | Lean | Atlanta Falcons +4.5 (spread) | 0.5 | 53.2% | -1.2 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Lean | Pittsburgh Steelers +6.5 (spread) | 0.5 | 55.0% | 1.9 |
+| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | Lean | Atlanta Falcons +4.5 (spread) | 0.5 | 53.2% | 1.2 |
 - Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.33 pts, away loses 0.09 pts; rest +0.5 pts to home; weather: 54F, Intermittent clouds | no severity
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.69 pts, away loses 0.58 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Tennessee Titans @ Detroit Lions: injuries: home loses 0.76 pts, away loses 0.66 pts; look-ahead -0.5 pts to home; weather: indoor | sev=0.00
@@ -35,30 +35,30 @@ Tracking picks (paper, 0u): 8. Examples: Buffalo @ North Texas -> North Texas -1
 
 | Game | Tier | Pick | Result | Final home margin | Model | Line | CLV |
 |---|---|---|---|---|---|---|---|
-| Indiana @ UCLA | No Play | UCLA +14 (spread) | Win |  | -11.1 |  | 28 |
-| North Texas @ UTSA | No Play | North Texas +4.5 (spread) | Win |  | -0.4 |  | 0 |
-| Texas @ Georgia | No Play | Texas +7.5 (spread) | Loss |  | 4.9 |  | 0 |
-| Toledo @ Buffalo | No Play | Toledo -7.5 (spread) | Loss |  | -7.4 |  | 0 |
-| Wake Forest @ Miami | No Play | Miami -3 (spread) | Loss |  | 3.4 |  | 0 |
-| Texas Tech @ Utah | No Play | Utah -1.5 (spread) | Loss |  | 2.1 |  | 0 |
-| Louisiana Tech @ Georgia Southern | No Play | Louisiana Tech +3.5 (spread) | Loss |  | 5.1 |  | 0 |
-| Jacksonville State @ Liberty | No Play | Liberty -11.5 (spread) | Loss |  | 12.0 |  | 0 |
-| North Dakota State @ New Mexico | No Play | North Dakota State +9.5 (spread) | Win |  | 9.6 |  | 0 |
-| San Diego State @ Boise State | No Play | Boise State -17.5 (spread) | Loss |  | 18.5 |  | 0 |
-| Kansas City Chiefs @ Los Angeles Rams | Lean | Los Angeles Rams +1.5 (spread) | Loss |  | 1.9 |  | 0 |
+| Indiana @ UCLA | No Play | UCLA +14 (spread) | Win | 10.0 | -11.1 |  | 28 |
+| North Texas @ UTSA | No Play | North Texas +4.5 (spread) | Win | 1.0 | -0.4 |  | 0 |
+| Texas @ Georgia | No Play | Texas +7.5 (spread) | Loss | 17.0 | 4.9 |  | 0 |
+| Toledo @ Buffalo | No Play | Toledo -7.5 (spread) | Loss | -1.0 | -7.4 |  | 0 |
+| Wake Forest @ Miami | No Play | Miami -3 (spread) | Loss | -3.0 | 3.4 |  | 0 |
+| Texas Tech @ Utah | No Play | Utah -1.5 (spread) | Loss | 1.0 | 2.1 |  | 0 |
+| Louisiana Tech @ Georgia Southern | No Play | Louisiana Tech +3.5 (spread) | Loss | 24.0 | 5.1 |  | 0 |
+| Jacksonville State @ Liberty | No Play | Liberty -11.5 (spread) | Loss | -3.0 | 12.0 |  | 0 |
+| North Dakota State @ New Mexico | No Play | North Dakota State +9.5 (spread) | Win | 3.0 | 9.6 |  | 0 |
+| San Diego State @ Boise State | No Play | Boise State -17.5 (spread) | Loss | 11.0 | 18.5 |  | 0 |
+| Kansas City Chiefs @ Los Angeles Rams | Lean | Los Angeles Rams +1.5 (spread) | Loss | -7.0 | 1.9 |  | 0 |
 
 ### Why each result happened
-- Indiana @ UCLA (Win): no final margin or no model inputs
-- North Texas @ UTSA (Win): no final margin or no model inputs
-- Texas @ Georgia (Loss): no final margin or no model inputs
-- Toledo @ Buffalo (Loss): no final margin or no model inputs
-- Wake Forest @ Miami (Loss): no final margin or no model inputs
-- Texas Tech @ Utah (Loss): no final margin or no model inputs
-- Louisiana Tech @ Georgia Southern (Loss): no final margin or no model inputs
-- Jacksonville State @ Liberty (Loss): no final margin or no model inputs
-- North Dakota State @ New Mexico (Win): no final margin or no model inputs
-- San Diego State @ Boise State (Loss): no final margin or no model inputs
-- Kansas City Chiefs @ Los Angeles Rams (Loss): no final margin or no model inputs
+- Indiana @ UCLA (Win): no factor record (game predates shadow factors); pick covered by +24.0 points
+- North Texas @ UTSA (Win): no factor record (game predates shadow factors); pick covered by +3.5 points
+- Texas @ Georgia (Loss): no factor record (game predates shadow factors); pick covered by -9.5 points
+- Toledo @ Buffalo (Loss): no factor record (game predates shadow factors); pick covered by -6.5 points
+- Wake Forest @ Miami (Loss): no factor record (game predates shadow factors); pick covered by -6.0 points
+- Texas Tech @ Utah (Loss): no factor record (game predates shadow factors); pick covered by -0.5 points
+- Louisiana Tech @ Georgia Southern (Loss): no factor record (game predates shadow factors); pick covered by -20.5 points
+- Jacksonville State @ Liberty (Loss): no factor record (game predates shadow factors); pick covered by -14.5 points
+- North Dakota State @ New Mexico (Win): no factor record (game predates shadow factors); pick covered by +6.5 points
+- San Diego State @ Boise State (Loss): no factor record (game predates shadow factors); pick covered by -6.5 points
+- Kansas City Chiefs @ Los Angeles Rams (Loss): no factor record (game predates shadow factors); pick covered by -5.5 points
 
 ## How accurate the system has been
 
