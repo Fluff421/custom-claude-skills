@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:38:37+00:00",
+ "generated_at": "2026-12-09T21:45:13+00:00",
  "date": "2026-12-09",
  "games": [
   {
@@ -1901,18 +1901,18 @@
      "side": "away",
      "team": "Houston Texans",
      "line": 0.0,
-     "price": -159.0,
+     "price": -157.0,
      "price_estimated": false,
      "proj": -2.67,
      "prob": 0.611,
-     "edge": -0.0029,
+     "edge": 0.0001,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Houston Texans ML -159",
+     "selection": "Houston Texans ML -157",
      "game_id": "rec_2ad3f662ccc04e",
      "game": "Houston Texans @ Washington Commanders",
      "priority": "primary",
