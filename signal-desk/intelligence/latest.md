@@ -109,7 +109,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Kennesaw State @ Tulsa; Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
+- 18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Kennesaw State @ Tulsa; Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Chicago Bears @ Miami Dolphins; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions
 - NCAAF quarterback checks cover 0 of 3 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -118,10 +118,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 43.5 | 60% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2200 | 100% | Lean | 0.5 |
+| Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -325 | 80% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread) | model 66.2%, needs -101 to break even, edge +15.9%, Max Play
 - NFL parlay: Los Angeles Chargers +3 (spread) + Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread) | model 42.5%, needs +269 to break even, edge +15.4%, Max Play
