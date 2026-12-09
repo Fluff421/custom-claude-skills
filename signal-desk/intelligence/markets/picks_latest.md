@@ -25,7 +25,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +4.5 (spread) | 51% | +0.2 pts | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 53% | +0.6 pts | No Play | 0 |
-| Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -217 | 68% | -0.2% | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | Minnesota Vikings ML -225 | 68% | -1.0% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 52% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 57% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -143 | 60% | +0.8% | No Play | 0 |
@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | moneyline | Atlanta Falcons ML +172 | 36% | -1.0% | No Play | 0 |
 | Tennessee Titans @ Detroit Lions | spread | Detroit Lions -7.5 (spread) | 62% | +3.8 pts | Strong Play | 1 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -424 | 83% | +2.5% | No Play | 0 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -425 | 83% | +2.5% | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 53% | +1.0 pts | Lean | 0.5 |
 | New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 54% | +0.8 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +2.3% | No Play | 0 |
