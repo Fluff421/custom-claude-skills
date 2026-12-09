@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T08:38:35+00:00",
+ "generated_at": "2026-12-09T09:38:47+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
@@ -785,7 +785,7 @@
   }
  ],
  "data_gaps": [
-  "19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; South Alabama @ Fresno State; Kennesaw State @ Tulsa; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Chicago Bears @ Miami Dolphins; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns",
+  "19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): South Alabama @ Fresno State; Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Chicago Bears @ Miami Dolphins; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns",
   "NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)"
  ],
  "overall": {
@@ -6850,150 +6850,9 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-09T08:38:25+00:00",
+   "generated_at": "2026-12-09T09:38:35+00:00",
    "date": "2026-12-09",
    "games": [
-    {
-     "game_id": "rec_c772d5b6518740",
-     "game": "Minnesota Vikings @ New England Patriots",
-     "league": "NFL",
-     "date": "2026-12-10",
-     "frozen": false,
-     "line": -4.5,
-     "total_line": 39.5,
-     "model_margin": -4.4,
-     "blend_margin": -4.4399999999999995,
-     "proj_total": 40.1126,
-     "factors": [
-      "travel +0.3 to home",
-      "injuries: home -0.67, away -0.51",
-      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-08] | AWAY QB PLAYING Kirk Cousins [auto espn 2026-12-08]",
-      "weather: 40F, wind 4mph, precip 9% | sev=0.00 | open-meteo"
-     ],
-     "total_factor_why": [
-      "injuries -0.2"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "New England Patriots",
-       "line": 4.5,
-       "price": -101.0,
-       "proj": -4.4,
-       "prob": 0.5064,
-       "edge": 0.2,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "New England Patriots +4.5 (spread)",
-       "game_id": "rec_c772d5b6518740",
-       "game": "Minnesota Vikings @ New England Patriots",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 39.5,
-       "price": -107.0,
-       "proj": 40.11,
-       "prob": 0.5281,
-       "edge": 0.61,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 39.5",
-       "game_id": "rec_c772d5b6518740",
-       "game": "Minnesota Vikings @ New England Patriots",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Minnesota Vikings",
-       "line": 0.0,
-       "price": -218.0,
-       "price_estimated": false,
-       "proj": -4.44,
-       "prob": 0.6821,
-       "edge": -0.0034,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Minnesota Vikings ML -218",
-       "game_id": "rec_c772d5b6518740",
-       "game": "Minnesota Vikings @ New England Patriots",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "New England Patriots",
-       "base_line": 4.5,
-       "line": 10.5,
-       "price": 0.0,
-       "prob": 0.7159,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "New England Patriots +4.5 -> +10.5 (crosses 7)",
-       "game_id": "rec_c772d5b6518740",
-       "game": "Minnesota Vikings @ New England Patriots",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 39.5,
-       "line": 33.5,
-       "price": 0.0,
-       "prob": 0.7458,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 39.5 -> 33.5",
-       "game_id": "rec_c772d5b6518740",
-       "game": "Minnesota Vikings @ New England Patriots",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "New England Patriots",
-       "line": 1.5,
-       "prob": 0.4088
-      },
-      {
-       "team": "Minnesota Vikings",
-       "line": -7.5,
-       "prob": 0.3709
-      },
-      {
-       "team": "New England Patriots",
-       "line": 7.5,
-       "prob": 0.6291
-      },
-      {
-       "team": "Minnesota Vikings",
-       "line": -1.5,
-       "prob": 0.5912
-      }
-     ]
-    },
     {
      "game_id": "rec_19f4691a189248",
      "game": "South Alabama @ Fresno State",
@@ -7058,7 +6917,7 @@
        "prob": 0.3484,
        "edge": -0.0087,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7133,77 +6992,82 @@
      ]
     },
     {
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "league": "NCAAF",
-     "date": "2026-12-15",
+     "game_id": "rec_c772d5b6518740",
+     "game": "Minnesota Vikings @ New England Patriots",
+     "league": "NFL",
+     "date": "2026-12-10",
      "frozen": false,
-     "line": 7.0,
-     "total_line": 53.5,
-     "model_margin": 10.1,
-     "blend_margin": 7.4495,
-     "proj_total": 53.7592,
+     "line": -4.5,
+     "total_line": 39.5,
+     "model_margin": -4.4,
+     "blend_margin": -4.4399999999999995,
+     "proj_total": 40.1126,
      "factors": [
-      "weather: 57F, Cloudy | no severity"
+      "travel +0.3 to home",
+      "injuries: home -0.67, away -0.51",
+      "QB: HOME QB PLAYING Tommy DeVito [auto espn 2026-12-08] | AWAY QB PLAYING Kirk Cousins [auto espn 2026-12-08]",
+      "weather: 40F, wind 4mph, precip 9% | sev=0.00 | open-meteo"
      ],
-     "total_factor_why": [],
+     "total_factor_why": [
+      "injuries -0.2"
+     ],
      "picks": [
       {
        "market": "spread",
        "side": "home",
-       "team": "Tulsa",
-       "line": -7.0,
-       "price": -112.0,
-       "proj": 10.1,
-       "prob": 0.5119,
-       "edge": 3.1,
+       "team": "New England Patriots",
+       "line": 4.5,
+       "price": -101.0,
+       "proj": -4.4,
+       "prob": 0.5064,
+       "edge": 0.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tulsa -7 (spread)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
+       "selection": "New England Patriots +4.5 (spread)",
+       "game_id": "rec_c772d5b6518740",
+       "game": "Minnesota Vikings @ New England Patriots",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       },
       {
        "market": "total",
        "side": "over",
-       "line": 53.5,
-       "price": -110.0,
-       "proj": 53.76,
-       "prob": 0.5032,
-       "edge": 0.26,
+       "line": 39.5,
+       "price": -107.0,
+       "proj": 40.11,
+       "prob": 0.5281,
+       "edge": 0.61,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 53.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
+       "selection": "Over 39.5",
+       "game_id": "rec_c772d5b6518740",
+       "game": "Minnesota Vikings @ New England Patriots",
        "priority": "primary",
        "pro_favorite": false
       },
       {
        "market": "moneyline",
        "side": "away",
-       "team": "Kennesaw State",
+       "team": "Minnesota Vikings",
        "line": 0.0,
-       "price": 235.0,
+       "price": -218.0,
        "price_estimated": false,
-       "proj": 7.45,
-       "prob": 0.3098,
-       "edge": 0.0113,
+       "proj": -4.44,
+       "prob": 0.6821,
+       "edge": -0.0034,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kennesaw State ML +235",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
+       "selection": "Minnesota Vikings ML -218",
+       "game_id": "rec_c772d5b6518740",
+       "game": "Minnesota Vikings @ New England Patriots",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -7211,18 +7075,18 @@
        "market": "teaser_leg",
        "kind": "spread",
        "side": "home",
-       "team": "Tulsa",
-       "base_line": -7.0,
-       "line": -1.0,
+       "team": "New England Patriots",
+       "base_line": 4.5,
+       "line": 10.5,
        "price": 0.0,
-       "prob": 0.6066,
-       "push": 0.0232,
+       "prob": 0.7159,
+       "push": 0,
        "crosses": [
-        3
+        7
        ],
-       "selection": "Tulsa -7 -> -1 (crosses 3)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
+       "selection": "New England Patriots +4.5 -> +10.5 (crosses 7)",
+       "game_id": "rec_c772d5b6518740",
+       "game": "Minnesota Vikings @ New England Patriots",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -7231,15 +7095,15 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 53.5,
-       "line": 47.5,
+       "base_line": 39.5,
+       "line": 33.5,
        "price": 0.0,
-       "prob": 0.6294,
+       "prob": 0.7458,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 53.5 -> 47.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
+       "selection": "Over 39.5 -> 33.5",
+       "game_id": "rec_c772d5b6518740",
+       "game": "Minnesota Vikings @ New England Patriots",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -7247,24 +7111,24 @@
      ],
      "alt_spreads": [
       {
-       "team": "Tulsa",
-       "line": -10.0,
-       "prob": 0.4055
+       "team": "New England Patriots",
+       "line": 1.5,
+       "prob": 0.4088
       },
       {
-       "team": "Kennesaw State",
-       "line": 4.0,
-       "prob": 0.4044
+       "team": "Minnesota Vikings",
+       "line": -7.5,
+       "prob": 0.3709
       },
       {
-       "team": "Tulsa",
-       "line": -4.0,
-       "prob": 0.5709
+       "team": "New England Patriots",
+       "line": 7.5,
+       "prob": 0.6291
       },
       {
-       "team": "Kennesaw State",
-       "line": 10.0,
-       "prob": 0.5657
+       "team": "Minnesota Vikings",
+       "line": -1.5,
+       "prob": 0.5912
       }
      ]
     },
@@ -7335,7 +7199,7 @@
        "prob": 0.5966,
        "edge": 0.0081,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7411,6 +7275,142 @@
      ]
     },
     {
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "league": "NCAAF",
+     "date": "2026-12-15",
+     "frozen": false,
+     "line": 7.0,
+     "total_line": 53.5,
+     "model_margin": 10.1,
+     "blend_margin": 7.4495,
+     "proj_total": 53.7592,
+     "factors": [
+      "weather: 57F, Cloudy | no severity"
+     ],
+     "total_factor_why": [],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Tulsa",
+       "line": -7.0,
+       "price": -112.0,
+       "proj": 10.1,
+       "prob": 0.5119,
+       "edge": 3.1,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Tulsa -7 (spread)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 53.5,
+       "price": -110.0,
+       "proj": 53.76,
+       "prob": 0.5032,
+       "edge": 0.26,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 53.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Kennesaw State",
+       "line": 0.0,
+       "price": 235.0,
+       "price_estimated": false,
+       "proj": 7.45,
+       "prob": 0.3098,
+       "edge": 0.0113,
+       "edge_unit": "prob",
+       "price_source": "Draft Kings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Kennesaw State ML +235",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Tulsa",
+       "base_line": -7.0,
+       "line": -1.0,
+       "price": 0.0,
+       "prob": 0.6066,
+       "push": 0.0232,
+       "crosses": [
+        3
+       ],
+       "selection": "Tulsa -7 -> -1 (crosses 3)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 53.5,
+       "line": 47.5,
+       "price": 0.0,
+       "prob": 0.6294,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 53.5 -> 47.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Tulsa",
+       "line": -10.0,
+       "prob": 0.4055
+      },
+      {
+       "team": "Kennesaw State",
+       "line": 4.0,
+       "prob": 0.4044
+      },
+      {
+       "team": "Tulsa",
+       "line": -4.0,
+       "prob": 0.5709
+      },
+      {
+       "team": "Kennesaw State",
+       "line": 10.0,
+       "prob": 0.5657
+      }
+     ]
+    },
+    {
      "game_id": "rec_3d43c124431241",
      "game": "Los Angeles Chargers @ Las Vegas Raiders",
      "league": "NFL",
@@ -7479,7 +7479,7 @@
        "prob": 0.4311,
        "edge": 0.0056,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7623,7 +7623,7 @@
        "prob": 0.9978,
        "edge": 0.0433,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -7763,7 +7763,7 @@
        "prob": 0.5718,
        "edge": -0.0167,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -7906,7 +7906,7 @@
        "prob": 0.3577,
        "edge": -0.0099,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8047,7 +8047,7 @@
        "prob": 0.8346,
        "edge": 0.0262,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8188,7 +8188,7 @@
        "prob": 0.2195,
        "edge": -0.0078,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8261,6 +8261,148 @@
      ]
     },
     {
+     "game_id": "rec_288357b454ca42",
+     "game": "New Orleans Saints @ Carolina Panthers",
+     "league": "NFL",
+     "date": "2026-12-13",
+     "frozen": false,
+     "line": 5.5,
+     "total_line": 45.5,
+     "model_margin": 6.699999999999999,
+     "blend_margin": 5.8,
+     "proj_total": 46.2677,
+     "factors": [
+      "revenge -0.3 to home",
+      "look-ahead -0.5 to home",
+      "injuries: home -0.0, away -0.61",
+      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-08] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-08] [priced: Spencer Rattler led passing 2026-12-06]",
+      "weather: 54F, wind 7mph, precip 30% | sev=0.00 | open-meteo"
+     ],
+     "total_factor_why": [
+      "injuries -0.1"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Carolina Panthers",
+       "line": -5.5,
+       "price": -111.0,
+       "proj": 6.699999999999999,
+       "prob": 0.5265,
+       "edge": 1.0,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Carolina Panthers -5.5 (spread)",
+       "game_id": "rec_288357b454ca42",
+       "game": "New Orleans Saints @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 45.5,
+       "price": -120.0,
+       "proj": 46.27,
+       "prob": 0.5352,
+       "edge": 0.77,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 45.5",
+       "game_id": "rec_288357b454ca42",
+       "game": "New Orleans Saints @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Carolina Panthers",
+       "line": 0.0,
+       "price": -246.0,
+       "price_estimated": false,
+       "proj": 5.8,
+       "prob": 0.7344,
+       "edge": 0.0234,
+       "edge_unit": "prob",
+       "price_source": "Draft Kings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Carolina Panthers ML -246",
+       "game_id": "rec_288357b454ca42",
+       "game": "New Orleans Saints @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "New Orleans Saints",
+       "base_line": 5.5,
+       "line": 11.5,
+       "price": 0.0,
+       "prob": 0.7051,
+       "push": 0,
+       "crosses": [
+        7
+       ],
+       "selection": "New Orleans Saints +5.5 -> +11.5 (crosses 7)",
+       "game_id": "rec_288357b454ca42",
+       "game": "New Orleans Saints @ Carolina Panthers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 45.5,
+       "line": 39.5,
+       "price": 0.0,
+       "prob": 0.7507,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 45.5 -> 39.5",
+       "game_id": "rec_288357b454ca42",
+       "game": "New Orleans Saints @ Carolina Panthers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Carolina Panthers",
+       "line": -8.5,
+       "prob": 0.3831
+      },
+      {
+       "team": "New Orleans Saints",
+       "line": 2.5,
+       "prob": 0.3961
+      },
+      {
+       "team": "Carolina Panthers",
+       "line": -2.5,
+       "prob": 0.6039
+      },
+      {
+       "team": "New Orleans Saints",
+       "line": 8.5,
+       "prob": 0.6169
+      }
+     ]
+    },
+    {
      "game_id": "rec_42ae591fa8eb49",
      "game": "Indianapolis Colts @ Philadelphia Eagles",
      "league": "NFL",
@@ -8328,7 +8470,7 @@
        "prob": 0.4294,
        "edge": -0.019,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8470,7 +8612,7 @@
        "prob": 0.6147,
        "edge": 0.0212,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8545,148 +8687,6 @@
      ]
     },
     {
-     "game_id": "rec_288357b454ca42",
-     "game": "New Orleans Saints @ Carolina Panthers",
-     "league": "NFL",
-     "date": "2026-12-13",
-     "frozen": false,
-     "line": 5.5,
-     "total_line": 45.5,
-     "model_margin": 6.699999999999999,
-     "blend_margin": 5.8,
-     "proj_total": 46.2677,
-     "factors": [
-      "revenge -0.3 to home",
-      "look-ahead -0.5 to home",
-      "injuries: home -0.0, away -0.61",
-      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-08] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-08] [priced: Spencer Rattler led passing 2026-12-06]",
-      "weather: 54F, wind 7mph, precip 30% | sev=0.00 | open-meteo"
-     ],
-     "total_factor_why": [
-      "injuries -0.1"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Carolina Panthers",
-       "line": -5.5,
-       "price": -111.0,
-       "proj": 6.699999999999999,
-       "prob": 0.5265,
-       "edge": 1.0,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Carolina Panthers -5.5 (spread)",
-       "game_id": "rec_288357b454ca42",
-       "game": "New Orleans Saints @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 45.5,
-       "price": -120.0,
-       "proj": 46.27,
-       "prob": 0.5352,
-       "edge": 0.77,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 45.5",
-       "game_id": "rec_288357b454ca42",
-       "game": "New Orleans Saints @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Carolina Panthers",
-       "line": 0.0,
-       "price": -246.0,
-       "price_estimated": false,
-       "proj": 5.8,
-       "prob": 0.7344,
-       "edge": 0.0234,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Carolina Panthers ML -246",
-       "game_id": "rec_288357b454ca42",
-       "game": "New Orleans Saints @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "New Orleans Saints",
-       "base_line": 5.5,
-       "line": 11.5,
-       "price": 0.0,
-       "prob": 0.7051,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "New Orleans Saints +5.5 -> +11.5 (crosses 7)",
-       "game_id": "rec_288357b454ca42",
-       "game": "New Orleans Saints @ Carolina Panthers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 45.5,
-       "line": 39.5,
-       "price": 0.0,
-       "prob": 0.7507,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 45.5 -> 39.5",
-       "game_id": "rec_288357b454ca42",
-       "game": "New Orleans Saints @ Carolina Panthers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Carolina Panthers",
-       "line": -8.5,
-       "prob": 0.3831
-      },
-      {
-       "team": "New Orleans Saints",
-       "line": 2.5,
-       "prob": 0.3961
-      },
-      {
-       "team": "Carolina Panthers",
-       "line": -2.5,
-       "prob": 0.6039
-      },
-      {
-       "team": "New Orleans Saints",
-       "line": 8.5,
-       "prob": 0.6169
-      }
-     ]
-    },
-    {
      "game_id": "rec_7c9c3f6903f749",
      "game": "Los Angeles Rams @ San Francisco 49ers",
      "league": "NFL",
@@ -8754,7 +8754,7 @@
        "prob": 0.723,
        "edge": -0.006,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8889,18 +8889,18 @@
        "side": "home",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -327.0,
+       "price": -326.0,
        "price_estimated": false,
        "proj": 7.54,
        "prob": 0.7974,
-       "edge": 0.0316,
+       "edge": 0.0321,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Seattle Seahawks ML -327",
+       "selection": "Seattle Seahawks ML -326",
        "game_id": "rec_b98c5fdebb234c",
        "game": "New York Giants @ Seattle Seahawks",
        "priority": "primary",
@@ -9033,7 +9033,7 @@
        "prob": 0.7392,
        "edge": -0.0114,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9175,7 +9175,7 @@
        "prob": 0.4491,
        "edge": -0.0182,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9319,7 +9319,7 @@
        "prob": 0.633,
        "edge": 0.0282,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9460,7 +9460,7 @@
        "prob": 0.4607,
        "edge": -0.0045,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9537,6 +9537,10 @@
     }
    ],
    "combos": {
+    "NCAAF": {
+     "parlay": [],
+     "teaser": []
+    },
     "NFL": {
      "parlay": [
       {
@@ -9727,9 +9731,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.7974,
-         "price": -327.0,
+         "price": -326.0,
          "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -327",
+         "selection": "Seattle Seahawks ML -326",
          "game": "New York Giants @ Seattle Seahawks",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -9750,9 +9754,9 @@
        "n_legs": 3,
        "prob": 0.5274,
        "price": 160,
-       "break_even_prob": 0.3846,
+       "break_even_prob": 0.3843,
        "break_even_price": 160,
-       "edge": 0.1428,
+       "edge": 0.1431,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10046,10 +10050,6 @@
        "same_game": false
       }
      ]
-    },
-    "NCAAF": {
-     "parlay": [],
-     "teaser": []
     }
    },
    "markets_not_yet_posted": []
@@ -11965,5 +11965,5 @@
    "NFL teaser_leg: n=129, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "47e6e4e6f4981f1253f36f36fd7bd213bd0453e8a8f3988d0e5c289a835033b3"
+ "narrative_sha256": "72a816068cfdbb1e9ab11f7bba8b5b7d67c11a7af8ea8f5c8d0e28296345cc3f"
 }
