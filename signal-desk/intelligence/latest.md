@@ -9,29 +9,27 @@ Overall graded picks: 196-197 (Brier 0.2546).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 66.3% | -5.2 |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Max Play | Los Angeles Chargers +3.5 (spread) | 1.0 | 65.7% | -5.0 |
-| Tennessee Titans @ Detroit Lions | 2026-12-13 | Strong Play | Detroit Lions -8.5 (spread) | 1.0 | 59.0% | 2.8 |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Max Play | Los Angeles Chargers +3 (spread) | 1.0 | 64.2% | -4.5 |
+| Tennessee Titans @ Detroit Lions | 2026-12-13 | Strong Play | Detroit Lions -7.5 (spread) | 1.0 | 62.1% | 3.8 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Strong Play | Indianapolis Colts +3 (spread) | 1.0 | 60.2% | -3.2 |
 | Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | Strong Play | Cincinnati Bengals +2.5 (spread) | 1.0 | 58.3% | 2.6 |
-| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 63.1% | 5.1 |
+| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 63.4% | 5.2 |
 | New York Giants @ Seattle Seahawks | 2026-12-13 | Lean | Seattle Seahawks -7 (spread) | 0.5 | 54.8% | 1.8 |
 | New Orleans Saints @ Carolina Panthers | 2026-12-13 | Lean | Carolina Panthers -5.5 (spread) | 0.5 | 52.6% | 1.0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Lean | Pittsburgh Steelers +6.5 (spread) | 0.5 | 55.0% | -1.9 |
-| Denver Broncos @ New York Jets | 2026-12-13 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.2% | -1.2 |
-| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | Lean | Atlanta Falcons +4.5 (spread) | 0.5 | 53.7% | -1.4 |
-- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.33 pts, away loses 0.09 pts; rest +0.5 pts to home; weather: 54F, wind 8mph, precip 4% | sev=0.00 | open-meteo
+| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | Lean | Atlanta Falcons +4.5 (spread) | 0.5 | 53.2% | -1.2 |
+- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.33 pts, away loses 0.09 pts; rest +0.5 pts to home; weather: 54F, Intermittent clouds | no severity
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.69 pts, away loses 0.58 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Tennessee Titans @ Detroit Lions: injuries: home loses 0.76 pts, away loses 0.66 pts; look-ahead -0.5 pts to home; weather: indoor | sev=0.00
-- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.4 pts, away loses 0.6 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 53F, wind 7mph, precip 2% | sev=0.00 | open-meteo
-- Kansas City Chiefs @ Cincinnati Bengals: injuries: home loses 0.18 pts, away loses 0.72 pts; weather +0.0 pts to home; weather: 46F, wind 5mph, precip 74% | sev=0.40 | open-meteo
-- Chicago Bears @ Miami Dolphins: injuries: home loses 1.27 pts, away loses 1.48 pts; look-ahead +0.5 pts to home; weather +0.8 pts to home; QB: HOME QB PLAYING Kyle McCord [auto espn 2026-12-08] | AWAY QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-12-08]; weather: 78F, wind 18mph, precip 35% | sev=0.60 | open-meteo
-- New York Giants @ Seattle Seahawks: injuries: home loses 1.02 pts, away loses 0.44 pts; travel +0.7 pts to home; weather: 44F, wind 4mph, precip 33% | sev=0.00 | open-meteo
-- New Orleans Saints @ Carolina Panthers: injuries: home loses 0.0 pts, away loses 0.61 pts; revenge -0.3 pts to home; look-ahead -0.5 pts to home; QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-08] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-08] [priced: Spencer Rattler led passing 2026-12-06]; weather: 55F, wind 6mph, precip 30% | sev=0.00 | open-meteo
-- Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 0.75 pts, away loses 0.22 pts; weather: 67F, Cloudy | no severity
-- Denver Broncos @ New York Jets: injuries: home loses 0.18 pts, away loses 0.0 pts; rest +0.5 pts to home; travel +0.5 pts to home; revenge +0.3 pts to home; weather: 50F, wind 7mph, precip 2% | sev=0.00 | open-meteo
-- Atlanta Falcons @ Cleveland Browns: injuries: home loses 0.57 pts, away loses 0.49 pts; weather -0.1 pts to home; QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-08] | AWAY QB OUT Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-08] [priced: Andy Dalton led passing 2026-12-06]; weather: 47F, wind 14mph, precip 62% | sev=0.40 | open-meteo
+- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.4 pts, away loses 0.6 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 52F, wind 9mph, precip 1% | sev=0.00 | open-meteo
+- Kansas City Chiefs @ Cincinnati Bengals: injuries: home loses 0.18 pts, away loses 0.72 pts; weather +0.0 pts to home; weather: 52F, wind 9mph, precip 78% | sev=0.40 | open-meteo
+- Chicago Bears @ Miami Dolphins: injuries: home loses 1.16 pts, away loses 1.48 pts; look-ahead +0.5 pts to home; weather +0.8 pts to home; QB: HOME QB PLAYING Kyle McCord [auto espn 2026-12-08] | AWAY QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-12-08]; weather: 78F, wind 18mph, precip 34% | sev=0.60 | open-meteo
+- New York Giants @ Seattle Seahawks: injuries: home loses 1.02 pts, away loses 0.44 pts; travel +0.7 pts to home; weather: 42F, wind 3mph, precip 32% | sev=0.00 | open-meteo
+- New Orleans Saints @ Carolina Panthers: injuries: home loses 0.0 pts, away loses 0.61 pts; revenge -0.3 pts to home; look-ahead -0.5 pts to home; QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-08] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-08] [priced: Spencer Rattler led passing 2026-12-06]; weather: 54F, wind 7mph, precip 30% | sev=0.00 | open-meteo
+- Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 0.75 pts, away loses 0.22 pts; weather: 67F, Showers | no severity
+- Atlanta Falcons @ Cleveland Browns: injuries: home loses 0.33 pts, away loses 0.49 pts; weather -0.1 pts to home; QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-08] | AWAY QB OUT Michael Penix Jr. -> Andy Dalton [auto espn 2026-12-08] [priced: Andy Dalton led passing 2026-12-06]; weather: 49F, wind 13mph, precip 71% | sev=0.40 | open-meteo
 
-Tracking picks (paper, 0u): 7. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); Los Angeles Rams @ San Francisco 49ers -> Los Angeles Rams +5.5 (spread); Minnesota Vikings @ New England Patriots -> New England Patriots +4.5 (spread); Houston Texans @ Washington Commanders -> Washington Commanders +2.5 (spread); Buffalo Bills @ Green Bay Packers -> Green Bay Packers +2.5 (spread)
+Tracking picks (paper, 0u): 8. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); Los Angeles Rams @ San Francisco 49ers -> Los Angeles Rams +5.5 (spread); Denver Broncos @ New York Jets -> Denver Broncos -3 (spread); Minnesota Vikings @ New England Patriots -> New England Patriots +4.5 (spread); Houston Texans @ Washington Commanders -> Washington Commanders +2.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -91,8 +89,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.145, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 326 (0 with factor records); last calibrated 2026-12-08T12:28:20.000Z
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 73 (0 with factor records); last calibrated 2026-12-08T12:28:20.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 326 (0 with factor records); last calibrated 2026-12-08T23:44:03.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 73 (0 with factor records); last calibrated 2026-12-08T23:44:03.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -111,7 +109,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Kennesaw State @ Tulsa; Buffalo Bills @ Green Bay Packers; Kansas City Chiefs @ Cincinnati Bengals; Los Angeles Chargers @ Las Vegas Raiders; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
+- 18 of 18 upcoming games have no Splash line (tracking picks use the ESPN line): Kennesaw State @ Tulsa; Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; Kansas City Chiefs @ Cincinnati Bengals; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Chicago Bears @ Miami Dolphins
 - NCAAF quarterback checks cover 0 of 3 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -122,17 +120,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -405 | 83% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | total | Under 43.5 | 61% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | total | Under 43.5 | 60% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2200 | 100% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
-| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -150 | 63% | Lean | 0.5 |
-- NFL parlay: Los Angeles Chargers +3.5 (spread) + Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread) | model 43.5%, needs +269 to break even, edge +16.4%, Max Play
 - NFL parlay: Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread) | model 66.2%, needs -101 to break even, edge +15.9%, Max Play
-- NFL parlay: Los Angeles Chargers +3.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 43.5%, needs +253 to break even, edge +15.2%, Max Play
+- NFL parlay: Los Angeles Chargers +3 (spread) + Chicago Bears ML -2200 + Tampa Bay Buccaneers +2.5 (spread) | model 42.5%, needs +269 to break even, edge +15.4%, Max Play
+- NFL parlay: Miami Dolphins +16.5 (spread) + Tampa Bay Buccaneers +2.5 (spread) | model 42.0%, needs +275 to break even, edge +15.3%, Max Play
 - NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Under 54.5 -> 60.5 | model 49.6%, needs +160 to break even, edge +11.2%, Max Play
-- NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Over 41.5 -> 35.5 | model 48.9%, needs +160 to break even, edge +10.4%, Max Play
-- NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Under 49.5 -> 55.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Under 49.5 -> 55.5 | model 48.9%, needs +160 to break even, edge +10.5%, Max Play
+- NFL teaser: Under 43.5 -> 49.5 + Under 47.5 -> 53.5 + Over 41.5 -> 35.5 | model 48.8%, needs +160 to break even, edge +10.4%, Max Play
 
 ## Results and learning by market
 

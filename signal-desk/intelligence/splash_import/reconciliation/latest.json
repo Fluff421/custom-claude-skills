@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-06T05:38:35.279797+00:00",
+  "generated_at_utc": "2026-12-09T00:38:09.194354+00:00",
   "note": "Ledger-derived outcomes at recorded Splash lines. Not a new owner result dump.",
   "sample_size_legs": 150,
   "leg_results": {
-    "Loss": 60,
-    "Win": 89,
-    "pending": 1
+    "pending": 111,
+    "Loss": 19,
+    "Win": 20
   },
-  "stale_capture_status_count": 37,
+  "stale_capture_status_count": 3,
   "legs": [
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -45,8 +45,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -84,8 +84,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -123,8 +123,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -162,8 +162,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -201,8 +201,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -240,8 +240,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -279,8 +279,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -318,8 +318,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -357,8 +357,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -396,8 +396,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -435,8 +435,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -474,8 +474,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -513,8 +513,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -552,8 +552,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -591,8 +591,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -630,8 +630,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -669,8 +669,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -708,8 +708,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -747,8 +747,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -786,8 +786,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -825,8 +825,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -864,8 +864,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-02 01:50Z",
@@ -903,8 +903,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-05 02:53Z",
@@ -942,8 +942,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-05 02:53Z",
@@ -981,8 +981,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-05 02:53Z",
@@ -1020,8 +1020,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-05 02:53Z",
@@ -1059,8 +1059,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1098,8 +1098,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1137,8 +1137,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1176,8 +1176,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1215,8 +1215,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1254,8 +1254,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1293,8 +1293,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1332,8 +1332,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1371,8 +1371,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1410,8 +1410,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1449,8 +1449,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1488,8 +1488,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1527,8 +1527,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-08 17:36Z",
@@ -1566,8 +1566,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1605,8 +1605,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1644,8 +1644,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1683,8 +1683,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1722,8 +1722,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1761,8 +1761,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1800,8 +1800,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1839,8 +1839,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:07Z",
@@ -1878,8 +1878,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -1917,8 +1917,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -1956,8 +1956,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -1995,8 +1995,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2034,8 +2034,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2073,8 +2073,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2112,8 +2112,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2151,8 +2151,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2190,8 +2190,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2229,8 +2229,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2268,8 +2268,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2307,8 +2307,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2346,8 +2346,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2385,8 +2385,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2424,8 +2424,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2463,8 +2463,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2502,8 +2502,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2541,8 +2541,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2580,8 +2580,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 00:24Z",
@@ -2619,8 +2619,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 01:23Z",
@@ -2658,8 +2658,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-09 01:23Z",
@@ -2697,8 +2697,8 @@
       "reference_origin": "",
       "ledger_record_id": "",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-10 19:59Z",
@@ -2736,8 +2736,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recJKj5lfFFyrx6fY",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-11-13 23:00Z",
@@ -2892,8 +2892,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rectT8K8SSMh3vu1v",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -2931,8 +2931,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rectT8K8SSMh3vu1v",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -2970,8 +2970,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recStkT1qVm5ppDHL",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3009,8 +3009,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec5qq2WSH0UY0Dpz",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3048,8 +3048,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recMfKRGMpQxLeiya",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3087,8 +3087,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec5qq2WSH0UY0Dpz",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3126,8 +3126,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recMfKRGMpQxLeiya",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3165,8 +3165,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recStkT1qVm5ppDHL",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3204,8 +3204,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recp6o8WFsUDhjzQh",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3243,8 +3243,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recULGfBuf1xWHK45",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3282,8 +3282,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "reco8reR66QV5gqyN",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3321,8 +3321,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recp6o8WFsUDhjzQh",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3360,8 +3360,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recmjf2RKfSznZlz2",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3399,8 +3399,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recULGfBuf1xWHK45",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3438,8 +3438,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "reco8reR66QV5gqyN",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3477,8 +3477,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recrQkOwpkcIisvRE",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3516,8 +3516,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recpPhCO8j33Igo8i",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3555,8 +3555,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recqqRBEzTClzJJ0j",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3594,8 +3594,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec2Ehhk0sbqzBS5y",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3633,8 +3633,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recq71YyIpQj8rmRL",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3672,8 +3672,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "reca5h45buJ974Zo1",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3711,8 +3711,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recalgE71BaMqZNZd",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3750,8 +3750,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recPk9HpYptgE0RFK",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3789,8 +3789,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recZzjRmCpmKCW2S7",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3828,8 +3828,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec1F4pnTIu2Ah4f2",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -3867,7 +3867,7 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recUymUj6eyGfv3Z1",
       "model_status": "",
-      "leg_result": "Loss",
+      "leg_result": "pending",
       "ticket_result": "pending"
     },
     {
@@ -3945,7 +3945,7 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rechLMCe4jGhl6Wcj",
       "model_status": "",
-      "leg_result": "Win",
+      "leg_result": "pending",
       "ticket_result": "pending"
     },
     {
@@ -3984,7 +3984,7 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recVXvmEcV8pSLkor",
       "model_status": "",
-      "leg_result": "Loss",
+      "leg_result": "pending",
       "ticket_result": "pending"
     },
     {
@@ -4023,8 +4023,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recexe8wPVSC7sMHP",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4062,8 +4062,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recC0koxY06WEH8N9",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4101,8 +4101,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recYzFMFDlH5kpQqx",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4140,8 +4140,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recgm21tjeN43lLlf",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4179,8 +4179,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recLCUiMixwswbAbA",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4218,8 +4218,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recARpp2Fn9mM1OKK",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4257,8 +4257,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recYI3vKDIRLV1sOY",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4296,8 +4296,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recYI3vKDIRLV1sOY",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4335,8 +4335,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recPHEnWimdWAwpAk",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4374,8 +4374,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recPHEnWimdWAwpAk",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Win"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4413,8 +4413,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recspGprBdchkMpgS",
       "model_status": "",
-      "leg_result": "Loss",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
@@ -4452,8 +4452,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "recspGprBdchkMpgS",
       "model_status": "",
-      "leg_result": "Win",
-      "ticket_result": "Loss"
+      "leg_result": "pending",
+      "ticket_result": "pending"
     },
     {
       "logged_at": "2026-12-01 19:41Z",
