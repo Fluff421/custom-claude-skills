@@ -165,7 +165,7 @@ def main() -> None:
     games = sl.load_games()
     by_id = {f["_id"]: f for f in games}
     params, pp, counts = {}, {}, {}
-      f storage.backend() == "supabase" or (token and base):
+     if storage.backend() == "supabase" or (token and base):
             params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")} if storage.backend() == "supabase" else (setattr(es, "AIRTABLE_BASE", base) or {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")})
         try:
               pp, counts = pk.load_params(token), pk.graded_counts(base, token)
