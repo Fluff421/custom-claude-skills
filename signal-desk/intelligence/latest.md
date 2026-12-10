@@ -10,7 +10,7 @@ Overall graded picks: 196-197 (Brier 0.2546).
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 66.0% | 5.1 |
 | Chicago Bears @ Miami Dolphins | 2026-12-13 | Strong Play | Miami Dolphins +15.5 (spread) | 1.0 | 62.4% | 3.9 |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Strong Play | Los Angeles Chargers +3 (spread) | 1.0 | 62.1% | 3.8 |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Strong Play | Los Angeles Chargers +2.5 (spread) | 1.0 | 60.5% | 3.3 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Strong Play | Indianapolis Colts +2.5 (spread) | 1.0 | 60.5% | 3.3 |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | Lean | Detroit Lions -9.5 (spread) | 0.5 | 54.2% | 1.6 |
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 58.6% | 3.3 |
@@ -111,7 +111,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 20 of 20 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Kansas City Chiefs @ Cincinnati Bengals; Los Angeles Chargers @ Las Vegas Raiders; San Francisco 49ers @ Los Angeles Chargers; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns
+- 20 of 20 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; New Orleans Saints @ Carolina Panthers; Indianapolis Colts @ Philadelphia Eagles
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)
 
@@ -121,14 +121,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | Lean | 0.5 |
-| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1060 | 95% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1320 | 99% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -542 | 88% | Lean | 0.5 |
-| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -153 | 64% | Lean | 0.5 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1060 | 95% | Lean | 0.5 |
+| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
-- NFL parlay: San Francisco 49ers ML -1060 + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 61.8%, needs +124 to break even, edge +17.1%, Max Play
+- NFL parlay: Chicago Bears ML -1320 + San Francisco 49ers ML -1060 + Tampa Bay Buccaneers +2.5 (spread) | model 61.8%, needs +124 to break even, edge +17.1%, Max Play
 - NFL parlay: Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 65.3%, needs +104 to break even, edge +16.4%, Max Play
 - NFL parlay: Chicago Bears ML -1320 + Detroit Lions ML -542 + Tampa Bay Buccaneers +2.5 (spread) | model 57.2%, needs +142 to break even, edge +16.0%, Max Play
 - NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 41.5 -> 35.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
