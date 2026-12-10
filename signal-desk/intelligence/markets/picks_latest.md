@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.2 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +235 | 31% | +1.1% | No Play | 0 |
 | Navy @ Army | spread | Army +3 (spread) | 52% | +4.5 pts | No Play | 0 |
-| Navy @ Army | total | Over 37.5 | 57% | +5.7 pts | Strong Play | 1 |
+| Navy @ Army | total | Over 36.5 | 57% | +6.0 pts | Strong Play | 1 |
 | Navy @ Army | moneyline | Army ML +114 | 45% | -1.8% | No Play | 0 |
 
 ## NFL

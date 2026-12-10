@@ -126,7 +126,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 57% | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1060 | 94% | Lean | 0.5 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | Lean | 0.5 |
-| Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
+| Navy @ Army | total | Over 36.5 | 57% | Strong Play | 1.0 |
 - NFL parlay: Chicago Bears ML -1786 + San Francisco 49ers ML -1060 + Tampa Bay Buccaneers +2.5 (spread) | model 61.3%, needs +120 to break even, edge +15.8%, Max Play
 - NFL parlay: Chicago Bears ML -1786 + Tampa Bay Buccaneers +2.5 (spread) | model 65.0%, needs +101 to break even, edge +15.2%, Max Play
 - NFL parlay: Chicago Bears ML -1786 + Under 46.5 + Tampa Bay Buccaneers +2.5 (spread) | model 39.7%, needs +298 to break even, edge +14.5%, Max Play
