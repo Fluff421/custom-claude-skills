@@ -358,12 +358,12 @@ def schedule_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
             entry["max_gap_h"] = gap
             entry["note"] = "Tue and Wed have no scheduled runs"
         try:
-            runs = gh_json(f"/repos/{repo}/actions/workflows/{fname}/runs?per_page=30&event=schedule", token)
+            runs = gh_json(f"/repos/{repo}/actions/workflows/{fname}/runs?" + ("per_page=30&status=completed&branch=main" if fname == "picks.yml" else "per_page=30&event=schedule"), token)
         except Exception as exc:  # noqa: BLE001
             entry.update(status="unknown", error=f"could not list runs: {exc}"[:160])
             out.append(entry)
             continue
-        sched = runs.get("workflow_runs", [])
+        sched = [r for r in runs.get("workflow_runs", []) if r.get("event") == "schedule" or (r.get("event") == "workflow_run" and r.get("conclusion") == "success")] if fname == "picks.yml" else runs.get("workflow_runs", [])
         if not sched:
             entry.update(status="no_scheduled_runs_found", last_scheduled_run_utc=None)
         else:
