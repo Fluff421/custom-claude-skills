@@ -158,19 +158,19 @@ def main() -> None:
     import intelligence_report as ir
     import picks as pk
     import storage
-  log_rows = sl.read_csv(sl.LOG)
+    log_rows = sl.read_csv(sl.LOG)
     if not log_rows:
         raise SystemExit("No Splash line snapshots yet. Paste a File 1 line dump first.")
     token, base = os.environ.get("AIRTABLE_TOKEN", "").strip(), os.environ.get("AIRTABLE_BASE_ID", "").strip()
     games = sl.load_games()
     by_id = {f["_id"]: f for f in games}
     params, pp, counts = {}, {}, {}
-    if storage.backend() == "supabase" or (token and base):
-        if storage.backend() == "supabase":
-            params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")}
-        else:
-          es.AIRTABLE_BASE = base
-            params = {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")}
+      if storage.backend() == "supabase" or (token and base):
+            if storage.backend() == "supabase":
+                  params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")}
+            else:
+                es.AIRTABLE_BASE = base
+                  params = {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")}
         try:
             pp, counts = pk.load_params(token), pk.graded_counts(base, token)
         except Exception as exc:  # noqa: BLE001
