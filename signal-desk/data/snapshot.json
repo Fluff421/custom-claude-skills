@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T02:37:58.312017+00:00",
+ "generated_at": "2026-12-10T03:11:02.148153+00:00",
  "nfl_week": 8,
  "ncaaf_week": 9,
  "ledger": {
@@ -27,6 +27,12 @@
    "pushes": 1,
    "avg_clv": 0.07
   },
+  "No Play": {
+   "hits": 146,
+   "misses": 134,
+   "pushes": 5,
+   "avg_clv": 0.41
+  },
   "Strong Play": {
    "hits": 9,
    "misses": 15,
@@ -38,12 +44,6 @@
    "misses": 8,
    "pushes": 0,
    "avg_clv": -0.11
-  },
-  "No Play": {
-   "hits": 146,
-   "misses": 134,
-   "pushes": 5,
-   "avg_clv": 0.41
   }
  },
  "graded_picks": 399,

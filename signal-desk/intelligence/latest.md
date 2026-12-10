@@ -9,25 +9,25 @@ Overall graded picks: 196-197 (Brier 0.2546).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Max Play | Tampa Bay Buccaneers +2.5 (spread) | 1.0 | 66.0% | 5.1 |
-| New York Giants @ Seattle Seahawks | 2026-12-13 | Strong Play | Seattle Seahawks -7 (spread) | 1.0 | 59.0% | 2.8 |
+| Chicago Bears @ Miami Dolphins | 2026-12-13 | Strong Play | Miami Dolphins +15.5 (spread) | 1.0 | 62.4% | 3.9 |
+| New York Giants @ Seattle Seahawks | 2026-12-13 | Strong Play | Seattle Seahawks -7 (spread) | 1.0 | 58.3% | 2.6 |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Strong Play | Los Angeles Chargers +3 (spread) | 1.0 | 62.4% | 3.9 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Strong Play | Indianapolis Colts +2.5 (spread) | 1.0 | 60.8% | 3.4 |
-| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 62.6% | 4.9 |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | Lean | Detroit Lions -9.5 (spread) | 0.5 | 54.2% | 1.6 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Lean | Pittsburgh Steelers +6.5 (spread) | 0.5 | 55.0% | 1.9 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-14 | Lean | Pittsburgh Steelers +6.5 (spread) | 0.5 | 55.5% | 2.1 |
 | Minnesota Vikings @ New England Patriots | 2026-12-10 | Lean | New England Patriots +4.5 (spread) | 0.5 | 54.0% | 1.5 |
-| Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | Lean | Cincinnati Bengals +2.5 (spread) | 0.5 | 55.8% | 2.2 |
-- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.51 pts, away loses 0.45 pts; rest +0.5 pts to home; weather: 52F, wind 10mph, precip 1% | sev=0.00 | open-meteo
-- New York Giants @ Seattle Seahawks: injuries: home loses 0.24 pts, away loses 0.67 pts; travel +0.7 pts to home; weather: 44F, wind 9mph, precip 25% | sev=0.00 | open-meteo
+| Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | Lean | Cincinnati Bengals +2.5 (spread) | 0.5 | 53.2% | 1.2 |
+- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.51 pts, away loses 0.45 pts; rest +0.5 pts to home; weather: 55F, wind 9mph, precip 1% | sev=0.00 | open-meteo
+- Chicago Bears @ Miami Dolphins: injuries: home loses 0.7 pts, away loses 0.73 pts; look-ahead +0.5 pts to home; weather +0.8 pts to home; weather: 81F, wind 20mph, precip 30% | sev=0.60 | open-meteo
+- New York Giants @ Seattle Seahawks: injuries: home loses 0.24 pts, away loses 0.67 pts; travel +0.7 pts to home; weather -0.2 pts to home; weather: 43F, wind 10mph, precip 36% | sev=0.25 | open-meteo
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.49 pts, away loses 0.96 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
-- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.75 pts, away loses 0.27 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 54F, Mostly sunny | no severity
-- Chicago Bears @ Miami Dolphins: injuries: home loses 0.7 pts, away loses 1.73 pts; look-ahead +0.5 pts to home; weather +0.8 pts to home; QB: HOME QB PLAYING Kyle McCord [auto espn 2026-12-09] | AWAY QB QUESTIONABLE Caleb Williams -> Tyson Bagent [auto espn 2026-12-09]; weather: 79F, wind 19mph, precip 36% | sev=0.60 | open-meteo
+- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.75 pts, away loses 0.27 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 54F, wind 10mph, precip 1% | sev=0.00 | open-meteo
 - Tennessee Titans @ Detroit Lions: injuries: home loses 0.89 pts, away loses 0.57 pts; look-ahead -0.5 pts to home; weather: indoor | sev=0.00
-- Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 0.75 pts, away loses 0.22 pts; weather: 64F, wind 8mph, precip 43% | sev=0.00 | open-meteo
-- Minnesota Vikings @ New England Patriots: injuries: home loses 0.0 pts, away loses 1.14 pts; travel +0.3 pts to home; weather: 36F, wind 5mph, precip 4% | sev=0.00 | open-meteo
-- Kansas City Chiefs @ Cincinnati Bengals: injuries: home loses 0.18 pts, away loses 0.36 pts; weather +0.0 pts to home; weather: 44F, wind 11mph, precip 73% | sev=0.40 | open-meteo
+- Pittsburgh Steelers @ Jacksonville Jaguars: injuries: home loses 0.75 pts, away loses 0.22 pts; weather -0.1 pts to home; weather: 67F, wind 12mph, precip 40% | sev=0.25 | open-meteo
+- Minnesota Vikings @ New England Patriots: injuries: home loses 0.0 pts, away loses 1.14 pts; travel +0.3 pts to home; weather: 38F, wind 5mph, precip 2% | sev=0.00 | open-meteo
+- Kansas City Chiefs @ Cincinnati Bengals: injuries: home loses 1.18 pts, away loses 0.36 pts; weather +0.0 pts to home; QB: HOME QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-10] | AWAY QB PLAYING Patrick Mahomes [auto espn 2026-12-10]; weather: 44F, wind 7mph, precip 83% | sev=0.40 | open-meteo
 
-Tracking picks (paper, 0u): 10. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread); New Orleans Saints @ Carolina Panthers -> Carolina Panthers -5.5 (spread); Los Angeles Rams @ San Francisco 49ers -> San Francisco 49ers -5.5 (spread); Denver Broncos @ New York Jets -> Denver Broncos -3 (spread)
+Tracking picks (paper, 0u): 10. Examples: Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread); New Orleans Saints @ Carolina Panthers -> Carolina Panthers -5.5 (spread); Los Angeles Rams @ San Francisco 49ers -> Los Angeles Rams +5.5 (spread); Denver Broncos @ New York Jets -> Denver Broncos -3 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -87,8 +87,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.145, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 326 (0 with factor records); last calibrated 2026-12-09T12:28:25.000Z
-- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 73 (0 with factor records); last calibrated 2026-12-09T12:28:25.000Z
+- NCAAF: sigma 15.01, market k 0.145, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 326 (0 with factor records); last calibrated 2026-12-10T03:09:52.000Z
+- NFL: sigma 12.38, market k None, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 73 (0 with factor records); last calibrated 2026-12-10T03:09:52.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -107,7 +107,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Kennesaw State @ Tulsa
+- 19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): Minnesota Vikings @ New England Patriots; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; New Orleans Saints @ Carolina Panthers
 - NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -117,18 +117,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -332 | 81% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1320 | 98% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1320 | 99% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 54.5 | 58% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -541 | 88% | Lean | 0.5 |
-| Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 59% | Lean | 0.5 |
+| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | Lean | 0.5 |
 | Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -153 | 64% | Lean | 0.5 |
-- NFL parlay: Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 64.8%, needs +104 to break even, edge +16.0%, Max Play
-- NFL parlay: Chicago Bears ML -1320 + Detroit Lions ML -541 + Tampa Bay Buccaneers +2.5 (spread) | model 56.9%, needs +142 to break even, edge +15.6%, Max Play
-- NFL parlay: Seattle Seahawks ML -332 + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 52.4%, needs +166 to break even, edge +14.8%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Under 49.5 -> 55.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 41.5 -> 35.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
-- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Under 40.5 -> 46.5 | model 47.3%, needs +160 to break even, edge +8.9%, Max Play
+| Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
+- NFL parlay: Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 65.3%, needs +104 to break even, edge +16.4%, Max Play
+- NFL parlay: Chicago Bears ML -1320 + Detroit Lions ML -541 + Tampa Bay Buccaneers +2.5 (spread) | model 57.2%, needs +142 to break even, edge +16.0%, Max Play
+- NFL parlay: Chicago Bears ML -1320 + Under 46.5 + Tampa Bay Buccaneers +2.5 (spread) | model 39.9%, needs +305 to break even, edge +15.2%, Max Play
+- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Under 49.5 -> 55.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
+- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 41.5 -> 35.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
+- NFL teaser: Under 46.5 -> 52.5 + Under 54.5 -> 60.5 + Over 35.5 -> 29.5 | model 47.7%, needs +160 to break even, edge +9.3%, Max Play
 
 ## Results and learning by market
 
