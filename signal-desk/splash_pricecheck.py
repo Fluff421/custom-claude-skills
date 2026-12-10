@@ -165,12 +165,12 @@ def main() -> None:
     games = sl.load_games()
     by_id = {f["_id"]: f for f in games}
     params, pp, counts = {}, {}, {}
-      if storage.backend() == "supabase" or (token and base):
-            if storage.backend() == "supabase":
-                  params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")}
-            else:
-                es.AIRTABLE_BASE = base
-                  params = {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")}
+  if storage.backend() == "supabase" or (token and base):
+        if storage.backend() == "supabase":
+              params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")}
+        else:
+            es.AIRTABLE_BASE = base
+              params = {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")}
         try:
             pp, counts = pk.load_params(token), pk.graded_counts(base, token)
         except Exception as exc:  # noqa: BLE001
