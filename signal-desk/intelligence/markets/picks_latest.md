@@ -25,7 +25,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +4.5 (spread) | 54% | +1.5 pts | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 53% | +0.6 pts | No Play | 0 |
-| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +191 | 33% | -1.0% | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +186 | 33% | -1.6% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | -0.1 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 56% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -143 | 61% | +1.7% | No Play | 0 |
@@ -49,7 +49,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +1.6% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +2.5 (spread) | 61% | -3.4 pts | Strong Play | 1 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 56% | +1.4 pts | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML -139 | 56% | -2.0% | No Play | 0 |
+| Indianapolis Colts @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML -138 | 56% | -1.8% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 53% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Under 44.5 | 53% | +0.6 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -157 | 61% | +0.4% | No Play | 0 |
