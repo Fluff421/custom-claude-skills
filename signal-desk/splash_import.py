@@ -94,7 +94,7 @@ def matching(g, games):
             expanded = sl.NFL_ABBREV.get(sl.norm(value))
             if expanded:
                 matched = [n for n in names if sl.norm(n) == sl.norm(expanded)]
-             if matched: return matched
+                 if matched: return matched
         # Reuse the feed's existing, explicit team aliases. Do not invent
         # abbreviations or use partial overlap to bind a different opponent.
         # The league/date window, unique both-team match and orientation
