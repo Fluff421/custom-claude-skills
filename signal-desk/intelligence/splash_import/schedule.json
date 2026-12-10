@@ -4952,6 +4952,35 @@
         }
       ],
       "ledger_record_id": null
+    },
+    {
+      "reference_id": "repo-game:8a0bff9bce1a0afe602486db",
+      "league": "NCAAF",
+      "date_central": "2026-12-12",
+      "away_team": "Prairie View A&M",
+      "home_team": "South Carolina State",
+      "kickoff_central": "2026-12-12 11:00",
+      "early_home_margin": 9.5,
+      "early_total": 55.5,
+      "first_source": {
+        "date_code": "SPL-L-20261210-1017",
+        "input_sha256": "247f5921b19fce143363632d165eb0b956434e2f8b44c6282f3a152e5b1d8167",
+        "extracted_at_utc": "2026-12-10T16:17:00Z",
+        "kickoff_central": "2026-12-12 11:00",
+        "away_team": "Prairie View A&M",
+        "home_team": "South Carolina State"
+      },
+      "captures": [
+        {
+          "date_code": "SPL-L-20261210-1017",
+          "input_sha256": "247f5921b19fce143363632d165eb0b956434e2f8b44c6282f3a152e5b1d8167",
+          "extracted_at_utc": "2026-12-10T16:17:00Z",
+          "kickoff_central": "2026-12-12 11:00",
+          "away_team": "Prairie View A&M",
+          "home_team": "South Carolina State"
+        }
+      ],
+      "ledger_record_id": null
     }
   ]
 }

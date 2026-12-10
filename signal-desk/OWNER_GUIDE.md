@@ -43,11 +43,9 @@ Signal Desk is a continuously learning paper-betting system for NFL and NCAAF (`
 ---
 
 ## 3. Your weekly rhythm & Splash inputs (all times Central)
-
-1. **Daily morning check:** Read `signal-desk/intelligence/latest.md` after `briefing-readiness.yml` reports `ready: true`.
-2. **File 1 — Splash lines (once a week, your choice of day):** Run [SPLASH_EXTRACTION_LINES.md](SPLASH_EXTRACTION_LINES.md) on your Splash lines and submit via regular Perplexity Search using [CHAT_PROMPTS.md](CHAT_PROMPTS.md).
-3. **File 2 — Your Splash picks (whenever you lock picks):** Run [SPLASH_EXTRACTION_PICKS.md](SPLASH_EXTRACTION_PICKS.md) and submit via regular Perplexity Search so `close-grade.yml` grades your actual locked Splash numbers alongside ESPN closing lines.
-4. **PR Review:** Review and merge any Pull Requests opened by Gemini Computer on `Fluff421/custom-claude-skills`.
+- **Automated Daily Briefing & Audit Delivery:** Daily briefing intelligence (`latest.md`) and audit reports are delivered automatically to you—no repo visit or manual pull required.
+- **Frictionless Splash Inputs (Chat Drop-In):** Simply drop raw Splash Lines/Picks data into chat. The AI automatically normalizes team abbreviations, leagues, seasons/years, and unposted games and loads them cleanly without forcing you to fix formatting or re-run pulls.
+- **Zero Owner PR / Repo Maintenance:** You never need to open, rebase, review, or merge PRs, or pass notes between AIs. The AIs handle branch creation, automated repo commits/PRs, CI verification, and merging to `main` autonomously once unit tests pass.
 
 ---
 
@@ -85,15 +83,14 @@ GitHub Actions cron schedules can occasionally fire late or be skipped under pla
 
 Signal Desk operates a staggered **3-AI daily cadence** coordinated in `signal-desk/agent-comms/` (`PROTOCOL.md`, `BACKLOG.md`, `daily/YYYY-MM-DD.md`):
 
-- **07:00 CST — Grok (Market, Injury & Line Scout):** Scans upcoming games, QB/injury availability, weather, and line movement; logs verified data gaps and market hypotheses in `agent-comms/daily/YYYY-MM-DD.md`.
-- **11:00 CST — Perplexity (Supabase/GitHub Quant Auditor & Primary-Source Verifier):** Audits `signal_desk_ledger`, `calibration_log`, and workflow health against primary sources; promotes validated findings into `agent-comms/BACKLOG.md`.
-- **15:00 CST — Gemini Computer (Repo Engineer, CI/Test Runner & PR Builder):** Implements prioritized `BACKLOG.md` items on a feature or docs branch, runs the full unit test suite (`365/365` passing), and opens a Pull Request.
+- **07:00 CST – Grok (Market, Injury & Line Scout):** Scans upcoming games, QB/injury availability, weather, and line movement; logs verified data gaps and market hypotheses in `agent-comms/daily/YYYY-MM-DD.md` via automated repo commits/PRs.
+- **11:00 CST – Perplexity (Supabase/GitHub Quant Auditor & Primary-Source Verifier):** Audits `signal_desk_ledger`, `calibration_log`, and workflow health against primary sources; promotes validated findings into `agent-comms/BACKLOG.md` via automated repo commits/PRs.
+- **15:00 CST – Gemini Computer (Repo Engineer, CI/Test Runner & PR Builder):** Implements prioritized `BACKLOG.md` items on a feature or docs branch, runs the full unit test suite (`365/365` passing), opens/rebases/closes PRs as needed, verifies CI, and autonomously merges green PRs to `main`—with zero owner PR review or repo maintenance required.
 
 **Hypothesis-to-Impact Flow:**
-`daily/YYYY-MM-DD.md` → `BACKLOG.md` → Branch + PR (with passing tests) → Owner review & merge → Measured calibration impact in `calibration_log` and `scorecards.json`.
+`daily/YYYY-MM-DD.md` → `BACKLOG.md` → Branch + PR (with passing tests & CI) → Autonomous AI merge to `main` → Measured calibration impact in `calibration_log` and `scorecards.json`.
 
-**Owner Review:** You never have to babysit the daily loop—simply review open PRs, check `briefing-readiness.yml` / `latest.md`, and approve merges to `main`.
-
+**Low-Cost Automated Ops:** All AI-to-AI handoffs happen via automated repo commits/PRs (never manual owner copy-paste), keeping compute/credit usage and owner costs low (free GitHub Actions, public data first, concise scheduled runs, no unapproved paid feeds). Daily briefing intelligence and audit reports are delivered automatically to the owner without requiring any repo visits.
 ---
 
 ## 6. Governance & Safety
@@ -105,7 +102,7 @@ Signal Desk operates a staggered **3-AI daily cadence** coordinated in `signal-d
   - `30` factor total records and `>= 10` non-zero games per factor
   - Positive CLV and reasonable calibration (Brier score / probability buckets)
   - `3+` consecutive clean data-health days
-- **PR-Only Merge Policy:** `main` is never pushed directly by any AI. All code, config, and doc updates go through branches and Pull Requests with passing unit tests (`python -m unittest discover -s signal-desk/tests`).
+- **PR-Only Merge Policy:** `main` is never pushed directly by any AI. All code, config, and doc updates go through branches and Pull Requests with passing unit tests (`python -m unittest discover -s signal-desk/tests`). AIs autonomously manage branches, PR opening, rebasing, closing stale PRs, CI verification, and merging to `main` once unit tests pass.
 - **Data Integrity:** Existing Supabase rows and manual owner `Splash_Line` entries are never deleted or overwritten; closing lines captured after kickoff are never marked as valid pregame closes; secrets (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `AIRTABLE_API_KEY`, `WEBSCRAPING_AI_API_KEY`, `GITHUB_TOKEN`) are never exposed.
 
 ---
