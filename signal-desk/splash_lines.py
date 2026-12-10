@@ -109,8 +109,7 @@ def team_match(splash: str, ledger: str, league: str) -> bool:
     if es.ledger_matches(splash, {es.norm(ledger)}) or es.ledger_matches(ledger, {es.norm(splash)}):
         return True
     if league == "NFL":   # Splash often shows NFL nicknames ("Bears", "49ers")
-        words = re.findall(r"[A-Za-z0-9]+", ledger or "")
-      return ((a in NFL_ABBREV and norm(NFL_ABBREV[a]) == b) or (b in NFL_ABBREV and norm(NFL_ABBREV[b]) == a) or (bool(words) and a == norm(words[-1])))
+        return ((a in NFL_ABBREV and norm(NFL_ABBREV[a]) == b) or (b in NFL_ABBREV and norm(NFL_ABBREV[b]) == a) or (lambda w: bool(w) and a == norm(w[-1]))(re.findall(r"[A-Za-z0-9]+", ledger or "")))
     return False
 
 
