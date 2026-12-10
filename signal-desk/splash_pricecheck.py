@@ -166,15 +166,11 @@ def main() -> None:
     by_id = {f["_id"]: f for f in games}
     params, pp, counts = {}, {}, {}
   if storage.backend() == "supabase" or (token and base):
-        if storage.backend() == "supabase":
-              params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")}
-        else:
-            es.AIRTABLE_BASE = base
-              params = {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")}
-        try:
-            pp, counts = pk.load_params(token), pk.graded_counts(base, token)
-        except Exception as exc:  # noqa: BLE001
-            es.warn(f"pick parameters unavailable, spreads repriced with defaults: {exc}")
+        params = {r["fields"].get("League"): r["fields"] for r in storage.list_records(ir.PARAMS) if r.get("fields")} if storage.backend() == "supabase" else (setattr(es, "AIRTABLE_BASE", base) or {r["fields"].get("League"): r["fields"] for r in ir.fetch(base, token, ir.PARAMS, "TRUE()")})
+    try:
+          pp, counts = pk.load_params(token), pk.graded_counts(base, token)
+    except Exception as exc:  # noqa: BLE001
+          es.warn(f"pick parameters unavailable, spreads repriced with defaults: {exc}")
     factor_live = os.environ.get("FACTOR_MODE", "").lower() == "live"
     now_dt = dt.datetime.now(dt.timezone.utc)
     now = now_dt.strftime("%Y-%m-%d %H:%MZ")
