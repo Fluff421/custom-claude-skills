@@ -77,8 +77,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Chicago Bears ML -1786 + San Francisco 49ers ML -1060 + Tampa Bay Buccaneers +2.5 (spread): model 61.3%, needs +120 to break even (reference payout +120), edge +15.8%, Max Play
 - Chicago Bears ML -1786 + Tampa Bay Buccaneers +2.5 (spread): model 65.0%, needs +101 to break even (reference payout +101), edge +15.2%, Max Play
 - Chicago Bears ML -1786 + Under 46.5 + Tampa Bay Buccaneers +2.5 (spread): model 39.7%, needs +298 to break even (reference payout +298), edge +14.5%, Max Play
-- Los Angeles Chargers +2.5 (spread) + Chicago Bears ML -1786 + Tampa Bay Buccaneers +2.5 (spread): model 39.3%, needs +298 to break even (reference payout +298), edge +14.2%, Max Play
 - Chicago Bears ML -1786 + Los Angeles Chargers +13.5 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 40.1%, needs +283 to break even (reference payout +283), edge +14.0%, Max Play
+- Chicago Bears ML -1786 + Indianapolis Colts +3 (spread) + Tampa Bay Buccaneers +2.5 (spread): model 40.3%, needs +280 to break even (reference payout +280), edge +14.0%, Max Play
 
 ### NFL Best 6-point teasers
 
