@@ -1,0 +1,212 @@
+{
+  "schema": "signal-desk.splash-lines.v1",
+  "kind": "lines",
+  "date_code": "SPL-L-20261210-1017",
+  "expected_rows": 17,
+  "duplicates": [],
+  "matches": [
+    "rec_c772d5b6518740",
+    "repo-game:8a0bff9bce1a0afe602486db",
+    "rec_2e25f347cc824a",
+    "rec_e6a65ca650dc4f",
+    "rec_288357b454ca42",
+    "rec_2ad3f662ccc04e",
+    "rec_bb474a54550040",
+    "rec_ba52a3f16c1a4e",
+    "rec_42ae591fa8eb49",
+    "rec_2f3239c1eaa34f",
+    "rec_eb41e6791b3340",
+    "rec_f3c2b86df9ec45",
+    "rec_3d43c124431241",
+    "rec_7c9c3f6903f749",
+    "rec_b98c5fdebb234c",
+    "rec_b158b9b7e1094e",
+    "rec_1b03aa4043244a"
+  ],
+  "unposted_games": [],
+  "age_hours": 1.03,
+  "freshness_warning": null,
+  "reference_matches": [
+    {
+      "reference_id": "rec_c772d5b6518740",
+      "league": "NFL",
+      "date_central": "2026-12-10",
+      "away_team": "Minnesota Vikings",
+      "home_team": "New England Patriots",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_c772d5b6518740",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "repo-game:8a0bff9bce1a0afe602486db",
+      "league": "NCAAF",
+      "date_central": "2026-12-12",
+      "away_team": "Prairie View A&M",
+      "home_team": "South Carolina State",
+      "reference_origin": "repository",
+      "ledger_record_id": null,
+      "model_status": "unpriced"
+    },
+    {
+      "reference_id": "rec_2e25f347cc824a",
+      "league": "NCAAF",
+      "date_central": "2026-12-12",
+      "away_team": "Navy",
+      "home_team": "Army",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_2e25f347cc824a",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_e6a65ca650dc4f",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Atlanta Falcons",
+      "home_team": "Cleveland Browns",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_e6a65ca650dc4f",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_288357b454ca42",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "New Orleans Saints",
+      "home_team": "Carolina Panthers",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_288357b454ca42",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_2ad3f662ccc04e",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Houston Texans",
+      "home_team": "Washington Commanders",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_2ad3f662ccc04e",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_bb474a54550040",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Kansas City Chiefs",
+      "home_team": "Cincinnati Bengals",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_bb474a54550040",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_ba52a3f16c1a4e",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Chicago Bears",
+      "home_team": "Miami Dolphins",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_ba52a3f16c1a4e",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_42ae591fa8eb49",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Indianapolis Colts",
+      "home_team": "Philadelphia Eagles",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_42ae591fa8eb49",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_2f3239c1eaa34f",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Tennessee Titans",
+      "home_team": "Detroit Lions",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_2f3239c1eaa34f",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_eb41e6791b3340",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Denver Broncos",
+      "home_team": "New York Jets",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_eb41e6791b3340",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_f3c2b86df9ec45",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_team": "Baltimore Ravens",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_f3c2b86df9ec45",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_3d43c124431241",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Los Angeles Chargers",
+      "home_team": "Las Vegas Raiders",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_3d43c124431241",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_7c9c3f6903f749",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Los Angeles Rams",
+      "home_team": "San Francisco 49ers",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_7c9c3f6903f749",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_b98c5fdebb234c",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "New York Giants",
+      "home_team": "Seattle Seahawks",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_b98c5fdebb234c",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_b158b9b7e1094e",
+      "league": "NFL",
+      "date_central": "2026-12-13",
+      "away_team": "Buffalo Bills",
+      "home_team": "Green Bay Packers",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_b158b9b7e1094e",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_1b03aa4043244a",
+      "league": "NFL",
+      "date_central": "2026-12-14",
+      "away_team": "Pittsburgh Steelers",
+      "home_team": "Jacksonville Jaguars",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_1b03aa4043244a",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-10T17:18:34.458048+00:00",
+  "input_sha256": "247f5921b19fce143363632d165eb0b956434e2f8b44c6282f3a152e5b1d8167",
+  "owner_review": null,
+  "actual_new_rows": 17,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [],
+  "source_tickets": {},
+  "line_report": "signal-desk/intelligence/splash_lines/SPL-L-20261210-1017.md",
+  "pick_report": null
+}

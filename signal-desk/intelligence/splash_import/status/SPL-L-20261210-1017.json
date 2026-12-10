@@ -1,0 +1,15 @@
+{
+  "schema": "signal-desk.splash-submission-status.v1",
+  "date_code": "SPL-L-20261210-1017",
+  "processed_at_utc": "2026-12-10T17:18:34.458048+00:00",
+  "airtable_writes": 0,
+  "input_sha256": "247f5921b19fce143363632d165eb0b956434e2f8b44c6282f3a152e5b1d8167",
+  "status": "accepted",
+  "receipt_path": "signal-desk/intelligence/splash_import/receipts/SPL-L-20261210-1017.json",
+  "receipt_sha256": "948c9ae99d89e2266c6fd95ec94ce6822e2bf585f3888c53d073b25cbe14b7a0",
+  "expected_rows": 17,
+  "actual_new_rows": 17,
+  "duplicate_tickets": 0,
+  "artifacts_ready": true,
+  "requested_window_coverage_checked": false
+}
