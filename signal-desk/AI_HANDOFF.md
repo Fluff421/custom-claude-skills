@@ -60,6 +60,9 @@ Key files on `main` (paths relative to `signal-desk/`):
 6. Never call a pick a lock or guarantee. Every pick is paper until the owner manually locks it on Splash.
 7. Never leak secrets (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `AIRTABLE_API_KEY`, `WEBSCRAPING_AI_API_KEY`, `GITHUB_TOKEN`).
 8. Never merge a PR that fails unit tests (`python -m unittest discover -s signal-desk/tests`).
+9. Zero owner repo maintenance: AIs handle branch creation, PR opening, rebasing, closing stale PRs, CI verification, and squash-merging to `main` once CI/unit tests pass—never ask the owner to touch the repo.
+10. Automated AI-to-AI coordination and delivery: AI-to-AI note passing (`daily/YYYY-MM-DD.md`, `BACKLOG.md`, `coordination/`) happens via automated repo commits/PRs (never manual owner copy-paste), and daily briefings/audits are delivered automatically to the owner.
+11. Frictionless raw Splash chat intake: when the owner drops raw Splash Lines/Picks data into chat, the AI normalizes team abbreviations, leagues, seasons/years, and unposted games and loads it cleanly without forcing the owner to fix formatting or re-run pulls.
 
 ## 4. How the AIs coordinate
 
@@ -73,6 +76,11 @@ Signal Desk runs a **3-AI daily staggered cadence** coordinated through `signal-
 
 **Hypothesis-to-impact flow:**
 `agent-comms/daily/YYYY-MM-DD.md` (raw scouting & audit notes) → `agent-comms/BACKLOG.md` (scoped, prioritized item) → Feature/Docs Branch + PR (tested & reviewed by owner) → Measured calibration impact in `calibration_log` and `scorecards.json`.
+
+**Autonomous coordination & intake:**
+- **Automated AI-to-AI handoffs:** All AI-to-AI note passing (`daily/YYYY-MM-DD.md`, `BACKLOG.md`, `coordination/`) happens via automated repo commits and PRs—never manual owner copy-paste.
+- **Zero owner repo maintenance:** AIs open, rebase, close stale PRs, verify CI/unit tests, and squash-merge green PRs to `main` without requiring owner PR review or repo maintenance.
+- **Automated delivery & frictionless Splash intake:** Daily briefings and audit reports are delivered automatically to the owner; when the owner drops raw Splash Lines/Picks data into chat, the AI normalizes team abbreviations, leagues, seasons/years, and unposted games cleanly.
 
 ## 5. What the model uses today vs what is on the ROADMAP
 
@@ -101,6 +109,7 @@ Ranked by value for accuracy and cost. Each run, derive the specific games from 
 - AI work is spread across platforms the owner already pays for: Perplexity for reporting and approved repo changes, Grok for daily research, Gemini for Splash extraction and repo engineering.
 - Routine Splash submissions use regular Perplexity Search, not Computer.
 - No paid odds or injury feed is added without owner approval and a shadow-mode test.
+- Keep compute/credit usage and owner costs low across all scheduled and ad-hoc AI runs: prefer free GitHub Actions, public data first, and concise scheduled runs with no unapproved paid feeds.
 
 ## 8. Current state (2026-12-07)
 
