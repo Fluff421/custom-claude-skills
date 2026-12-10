@@ -1,4 +1,4 @@
-# Signal Desk: every bet, every game (2026-12-09)
+# Signal Desk: every bet, every game (2026-12-10)
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
@@ -25,16 +25,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +4.5 (spread) | 54% | +1.5 pts | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | total | Over 39.5 | 53% | +0.6 pts | No Play | 0 |
-| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +190 | 33% | -1.1% | No Play | 0 |
-| Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +2.5 (spread) | 53% | +1.2 pts | Lean | 0.5 |
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | +2.4 pts | Lean | 0.5 |
-| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -144 | 59% | -0.1% | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +189 | 33% | -1.3% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | -0.1 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 49.5 | 56% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -143 | 61% | +1.7% | No Play | 0 |
+| Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +2.5 (spread) | 53% | +1.2 pts | Lean | 0.5 |
+| Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 61% | +2.4 pts | Lean | 0.5 |
+| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -144 | 59% | -0.1% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 62% | -3.8 pts | Strong Play | 1 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.9 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +134 | 42% | -0.5% | No Play | 0 |
+| San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +13.5 (spread) | 59% | +3.3 pts | Lean | 0.5 |
+| San Francisco 49ers @ Los Angeles Chargers | total | Under 46.5 | 51% | +0.2 pts | No Play | 0 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1060 | 95% | +3.3% | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -7.5 (spread) | 54% | +1.7 pts | Lean | 0.5 |
 | New York Giants @ Seattle Seahawks | total | Over 40.5 | 50% | +0.0 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -363 | 81% | +2.9% | No Play | 0 |
@@ -71,11 +74,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
+- San Francisco 49ers ML -1060 + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread): model 61.8%, needs +124 to break even (reference payout +124), edge +17.1%, Max Play
 - Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread): model 65.3%, needs +104 to break even (reference payout +104), edge +16.4%, Max Play
 - Chicago Bears ML -1320 + Detroit Lions ML -542 + Tampa Bay Buccaneers +2.5 (spread): model 57.2%, needs +142 to break even (reference payout +142), edge +16.0%, Max Play
 - Under 46.5 + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread): model 39.9%, needs +305 to break even (reference payout +305), edge +15.2%, Max Play
-- Los Angeles Chargers +3 (spread) + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread): model 40.5%, needs +279 to break even (reference payout +279), edge +14.1%, Max Play
-- Under 46.5 + Tampa Bay Buccaneers +2.5 (spread): model 40.3%, needs +276 to break even (reference payout +276), edge +13.7%, Max Play
+- San Francisco 49ers ML -1060 + Tampa Bay Buccaneers +2.5 (spread): model 62.5%, needs +108 to break even (reference payout +108), edge +14.4%, Max Play
 
 ### NFL Best 6-point teasers
 
