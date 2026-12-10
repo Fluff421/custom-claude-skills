@@ -332,3 +332,15 @@ class OpsFixTests(unittest.TestCase):
         info = ops_export.parse_log("Mode: LIVE\nRows updated: 2\n")
         self.assertEqual(info["mode"], "LIVE")
         self.assertEqual(info["rows_updated"], 2)
+class SpreadPickFromLedgerTests(unittest.TestCase):
+    def test_away_and_home_pick_edge_sign(self):
+        away_f = game(**{"Home Team": "Atlanta Falcons", "Away Team": "Tampa Bay Buccaneers", "Sharp-Sheet Tier": "A", "Recommended Side": "Tampa Bay Buccaneers +2.5", "Adj Edge": -5.0})
+        away_pick = mk.spread_pick_from_ledger(away_f, {}, None, P)
+        self.assertIsNotNone(away_pick)
+        self.assertEqual(away_pick["side"], "away")
+        self.assertAlmostEqual(away_pick["edge"], 5.0)
+        home_f = game(**{"Home Team": "Atlanta Falcons", "Away Team": "Tampa Bay Buccaneers", "Sharp-Sheet Tier": "A", "Recommended Side": "Atlanta Falcons -2.5", "Adj Edge": 1.6})
+        home_pick = mk.spread_pick_from_ledger(home_f, {}, None, P)
+        self.assertIsNotNone(home_pick)
+        self.assertEqual(home_pick["side"], "home")
+        self.assertAlmostEqual(home_pick["edge"], 1.6)
