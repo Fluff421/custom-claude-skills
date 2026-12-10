@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +116 | 46% | -0.5% | No Play | 0 |
 | Minnesota Vikings @ New England Patriots | spread | New England Patriots +4.5 (spread) | 54% | +1.5 pts | Lean | 0.5 |
 | Minnesota Vikings @ New England Patriots | total | Over 40.5 | 51% | +0.3 pts | No Play | 0 |
-| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +202 | 33% | +0.2% | No Play | 0 |
+| Minnesota Vikings @ New England Patriots | moneyline | New England Patriots ML +203 | 33% | +0.3% | No Play | 0 |
 
 ### NFL Best parlays
 
