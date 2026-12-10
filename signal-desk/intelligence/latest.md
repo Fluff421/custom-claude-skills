@@ -122,7 +122,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -541 | 88% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 56% | Strong Play | 1.0 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 46.5 | 59% | Lean | 0.5 |
-| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -152 | 64% | Lean | 0.5 |
+| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -153 | 64% | Lean | 0.5 |
 - NFL parlay: Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 64.8%, needs +104 to break even, edge +16.0%, Max Play
 - NFL parlay: Chicago Bears ML -1320 + Detroit Lions ML -541 + Tampa Bay Buccaneers +2.5 (spread) | model 56.9%, needs +142 to break even, edge +15.6%, Max Play
 - NFL parlay: Seattle Seahawks ML -332 + Chicago Bears ML -1320 + Tampa Bay Buccaneers +2.5 (spread) | model 52.4%, needs +166 to break even, edge +14.8%, Max Play
