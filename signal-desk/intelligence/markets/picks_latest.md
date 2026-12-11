@@ -6,6 +6,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Cincinnati @ Alabama | spread | Alabama -13.5 (spread) | 53% | +7.5 pts | Lean | 0.5 |
+| Cincinnati @ Alabama | total | Under 54.5 | 50% | +0.1 pts | No Play | 0 |
+| Cincinnati @ Alabama | moneyline | Alabama ML -520 | 83% | -0.4% | No Play | 0 |
+| UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +4.8 pts | No Play | 0 |
+| UConn @ Florida Atlantic | total | Under 65.5 | 50% | +0.0 pts | No Play | 0 |
+| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +130 | 44% | +0.4% | No Play | 0 |
+| Indiana @ BYU | spread | Indiana +1.5 (spread) | 51% | +3.5 pts | No Play | 0 |
+| Indiana @ BYU | total | Under 43.5 | 50% | +0.0 pts | No Play | 0 |
+| Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.4% | No Play | 0 |
 | Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Buffalo @ North Texas | total | Under 57.5 | 50% | +0.2 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
@@ -19,16 +28,23 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | South Alabama @ Fresno State | total | Over 55.5 | 50% | +0.3 pts | No Play | 0 |
 | South Alabama @ Fresno State | moneyline | Fresno State ML -205 | 65% | -2.1% | No Play | 0 |
 
+### NCAAF Best parlays
+
+- Alabama -13.5 (spread) + Over 36.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
+
 ## NFL
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 61% | +1.4% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 53% | +3.8 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.9 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +145 | 42% | +1.7% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -8.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -417 | 83% | +2.8% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -419 | 83% | +2.7% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1260 | 98% | +5.8% | Lean | 0.5 |
@@ -55,10 +71,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -267 | 71% | -1.7% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 38.5 | 55% | +1.1 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -305 | 75% | -0.8% | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -144 | 61% | +1.5% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -306 | 75% | -0.9% | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +2.5 (spread) | 52% | +2.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | +2.1 pts | Lean | 0.5 |
 | Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -147 | 58% | -1.8% | No Play | 0 |
@@ -74,8 +87,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Chicago Bears ML -1260 + Under 47.5: model 58.9%, needs +107 to break even (reference payout +107), edge +10.5%, Max Play
 - Under 40.5 + Chicago Bears ML -1260: model 57.9%, needs +110 to break even (reference payout +110), edge +10.2%, Max Play
 - Under 40.5 + Chicago Bears ML -1260 + Under 47.5: model 34.3%, needs +302 to break even (reference payout +302), edge +9.4%, Max Play
-- Chicago Bears ML -1260 + Under 50.5: model 56.9%, needs +111 to break even (reference payout +111), edge +9.4%, Max Play
-- Chicago Bears ML -1260 + Under 50.5 + Under 47.5: model 34.0%, needs +304 to break even (reference payout +304), edge +9.2%, Max Play
+- Under 50.5 + Chicago Bears ML -1260: model 56.9%, needs +111 to break even (reference payout +111), edge +9.4%, Max Play
+- Under 50.5 + Chicago Bears ML -1260 + Under 47.5: model 34.0%, needs +304 to break even (reference payout +304), edge +9.2%, Max Play
 
 ### NFL Best 6-point teasers
 
