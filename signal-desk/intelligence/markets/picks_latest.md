@@ -15,9 +15,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kennesaw State @ Tulsa | spread | Tulsa -7 (spread) | 51% | +3.1 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.2 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +235 | 31% | +1.1% | No Play | 0 |
-| Navy @ Army | spread | Army +3 (spread) | 52% | +4.5 pts | No Play | 0 |
+| Navy @ Army | spread | Army +2.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | Navy @ Army | total | Over 37.5 | 57% | +5.7 pts | Strong Play | 1 |
-| Navy @ Army | moneyline | Army ML +124 | 44% | -0.9% | No Play | 0 |
+| Navy @ Army | moneyline | Army ML +124 | 45% | +0.3% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana +1.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 52% | +1.8 pts | No Play | 0 |
 | Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.6% | No Play | 0 |
@@ -38,7 +38,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -143 | 61% | +1.8% | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 61% | +1.5% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.9 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +145 | 42% | +1.4% | No Play | 0 |
@@ -60,7 +60,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -157 | 61% | -0.6% | No Play | 0 |
-| Tennessee Titans @ Detroit Lions | spread | Detroit Lions -9.5 (spread) | 52% | +1.6 pts | No Play | 0 |
+| Tennessee Titans @ Detroit Lions | spread | Detroit Lions -10 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 57% | +1.5 pts | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -597 | 89% | +3.1% | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +13.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
