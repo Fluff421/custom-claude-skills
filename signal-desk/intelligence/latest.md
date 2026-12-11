@@ -8,18 +8,20 @@ Overall graded picks: 197-197 (Brier 0.2545).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
+| Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -13.5 (spread) | 0.5 | 52.5% | 7.5 |
 | Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 53.8% | 4.4 |
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.2% | 3.7 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 54.1% | 4.8 |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.3% | 3.8 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 53.3% | 3.8 |
+- Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts
 - Chicago Bears @ Miami Dolphins: injuries: home loses 0.7 pts, away loses 0.73 pts; look-ahead +0.5 pts to home; weather +1.3 pts to home; weather: 80F, wind 21mph, precip 48% | sev=1.00 | open-meteo
 - San Francisco 49ers @ Los Angeles Chargers: injuries: home loses 0.96 pts, away loses 0.54 pts; look-ahead +0.5 pts to home; weather: 68F, Mostly clear | no severity
 - Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.3 pts, away loses 0.45 pts; rest +0.5 pts to home; weather: 54F, wind 9mph, precip 0% | sev=0.00 | open-meteo
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.38 pts, away loses 0.96 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.73 pts, away loses 0.34 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 54F, wind 10mph, precip 0% | sev=0.25 | open-meteo
 
-Tracking picks (paper, 0u): 14. Examples: Tennessee Titans @ Detroit Lions -> Detroit Lions -9.5 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); New York Giants @ Seattle Seahawks -> Seattle Seahawks -8.5 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread); New Orleans Saints @ Carolina Panthers -> New Orleans Saints +5.5 (spread)
+Tracking picks (paper, 0u): 16. Examples: Tennessee Titans @ Detroit Lions -> Detroit Lions -9.5 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); New York Giants @ Seattle Seahawks -> Seattle Seahawks -8.5 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread); New Orleans Saints @ Carolina Panthers -> New Orleans Saints +5.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -99,9 +101,9 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; New Orleans Saints @ Carolina Panthers; Indianapolis Colts @ Philadelphia Eagles; Houston Texans @ Washington Commanders
+- 22 of 22 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Buffalo Bills @ Green Bay Packers; UConn @ Florida Atlantic; Indiana @ BYU; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns
 - 1 games inside the forecast window have no weather note
-- NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)
+- NCAAF quarterback checks cover 0 of 7 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -109,12 +111,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
+| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 59% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1260 | 98% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 57% | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 60% | Lean | 0.5 |
 | Navy @ Army | total | Over 36.5 | 57% | Strong Play | 1.0 |
+- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 30.0%, needs +250 to break even, edge +1.4%, No Play
 - NFL parlay: Chicago Bears ML -1260 + Under 47.5 | model 58.9%, needs +107 to break even, edge +10.5%, Max Play
 - NFL parlay: Under 40.5 + Chicago Bears ML -1260 | model 57.9%, needs +110 to break even, edge +10.2%, Max Play
 - NFL parlay: Under 40.5 + Chicago Bears ML -1260 + Under 47.5 | model 34.3%, needs +302 to break even, edge +9.4%, Max Play
