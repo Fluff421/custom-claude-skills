@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T06:49:51+00:00",
+ "generated_at": "2026-12-11T07:38:44+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -6946,7 +6946,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-11T06:49:44+00:00",
+   "generated_at": "2026-12-11T07:38:34+00:00",
    "date": "2026-12-11",
    "games": [
     {
@@ -7147,18 +7147,18 @@
        "side": "away",
        "team": "Buffalo Bills",
        "line": 0.0,
-       "price": -145.0,
+       "price": -144.0,
        "price_estimated": false,
        "proj": -2.53,
        "prob": 0.6053,
-       "edge": 0.0135,
+       "edge": 0.0152,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Buffalo Bills ML -145",
+       "selection": "Buffalo Bills ML -144",
        "game_id": "rec_b158b9b7e1094e",
        "game": "Buffalo Bills @ Green Bay Packers",
        "priority": "primary",
