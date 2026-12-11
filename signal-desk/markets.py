@@ -351,7 +351,7 @@ def spread_pick_from_ledger(f: dict, proj: dict, odds: dict | None, p: dict) -> 
         price = odds.get("spread_odds_home" if ish else "spread_odds_away") or price
     return {"market": "spread", "side": "home" if ish else "away", "team": pk[1], "line": float(pk[2]), "price": float(price),
             "proj": proj.get("model_margin"), "prob": float(f.get("Sharp-Sheet Est. Win Prob %") or 0.5),
-            "edge": f.get("Adj Edge") if f.get("Adj Edge") is not None else f.get("Edge"), "edge_unit": "pts",
+            "edge": (lambda r: (float(r) if ish else -float(r)) if r is not None else None)(f.get("Adj Edge") if f.get("Adj Edge") is not None else f.get("Edge")), "edge_unit": "pts",
             "tier": f.get("Sharp-Sheet Tier"), "units": float(f.get("Sharp-Sheet Suggested Units") or 0.0),
             "selection": f.get("Recommended Side")}
 

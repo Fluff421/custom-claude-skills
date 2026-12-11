@@ -16,7 +16,7 @@ on:
       - .github/workflows/close-grade.yml
       - .github/workflows/signal-desk-ci.yml
   schedule:
-    - cron: "37 * * * *"
+    - cron: "41 * * * *"
 
 permissions:
   contents: write   # data-only commit of graded market picks

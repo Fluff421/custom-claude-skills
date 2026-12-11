@@ -95,6 +95,7 @@ def central_offset(day: dt.date) -> int:
 
 
 # ---------------------------------------------------------------- matching
+NFL_ABBREV = {"ari": "Arizona Cardinals", "atl": "Atlanta Falcons", "bal": "Baltimore Ravens", "buf": "Buffalo Bills", "car": "Carolina Panthers", "chi": "Chicago Bears", "cin": "Cincinnati Bengals", "cle": "Cleveland Browns", "dal": "Dallas Cowboys", "den": "Denver Broncos", "det": "Detroit Lions", "gb": "Green Bay Packers", "hou": "Houston Texans", "ind": "Indianapolis Colts", "jac": "Jacksonville Jaguars", "jax": "Jacksonville Jaguars", "kc": "Kansas City Chiefs", "lac": "Los Angeles Chargers", "lar": "Los Angeles Rams", "lv": "Las Vegas Raiders", "mia": "Miami Dolphins", "min": "Minnesota Vikings", "ne": "New England Patriots", "no": "New Orleans Saints", "nyg": "New York Giants", "nyj": "New York Jets", "phi": "Philadelphia Eagles", "pit": "Pittsburgh Steelers", "sea": "Seattle Seahawks", "sf": "San Francisco 49ers", "tb": "Tampa Bay Buccaneers", "ten": "Tennessee Titans", "was": "Washington Commanders", "wsh": "Washington Commanders"}
 def team_match(splash: str, ledger: str, league: str) -> bool:
     a, b = norm(splash), norm(ledger)
     if not a or not b:
@@ -108,8 +109,7 @@ def team_match(splash: str, ledger: str, league: str) -> bool:
     if es.ledger_matches(splash, {es.norm(ledger)}) or es.ledger_matches(ledger, {es.norm(splash)}):
         return True
     if league == "NFL":   # Splash often shows NFL nicknames ("Bears", "49ers")
-        words = re.findall(r"[A-Za-z0-9]+", ledger or "")
-        return bool(words) and a == norm(words[-1])
+        return ((a in NFL_ABBREV and norm(NFL_ABBREV[a]) == b) or (b in NFL_ABBREV and norm(NFL_ABBREV[b]) == a) or (lambda w: bool(w) and a == norm(w[-1]))(re.findall(r"[A-Za-z0-9]+", ledger or "")))
     return False
 
 
@@ -475,7 +475,7 @@ def load_games() -> list[dict]:
     import storage
     if storage.backend() == "supabase":
         rows = storage.list_records("tbl3tFHFhvyNMpksE")
-        filtered = [r for r in rows if (r.get("fields") or {}).get("Game ID")]
+        filtered = [r for r in rows if (r.get("fields") or {}).get("Record Type") == "Game"]
         return with_repository_schedule([r["fields"] | {"_id": r["id"]} for r in filtered])
     import espn_sync as es
     import intelligence_report as ir
