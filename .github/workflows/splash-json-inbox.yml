@@ -13,6 +13,12 @@ on:
     workflows: ["Close & Grade (Signal Desk)"]
     types: [completed]
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      inbox_file:
+        description: "Exact Splash inbox filename (e.g. SPL-P-20261210-1055.json)"
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -24,7 +30,7 @@ concurrency:
 jobs:
   import:
     if: >-
-      (github.event_name == 'push' && github.actor == github.repository_owner) ||
+      ((github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.actor == github.repository_owner) ||
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.head_repository.full_name == github.repository &&
@@ -40,7 +46,8 @@ jobs:
       FACTOR_MODE: ${{ vars.FACTOR_MODE || 'shadow' }}
       EVENT_KIND: ${{ github.event_name }}
       EVENT_BEFORE: ${{ github.event.before }}
-      EVENT_AFTER: ${{ github.event.after }}
+      EVENT_AFTER: ${{ github.event.after }
+      INBOX_FILE: ${{ inputs.inbox_file }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,6 +66,19 @@ jobs:
             python signal-desk/splash_import.py --reconcile
             exit 0
           fi
+          if [ "$EVENT_KIND" = workflow_dispatch ]; then
+            python - <<'PY'
+          import os, pathlib, re, subprocess, sys
+          inbox_file = os.environ.get("INBOX_FILE", "").strip()
+          if not re.fullmatch(r"^SPL-[LPC]-\d{8}-\d{4}\.json$", inbox_file):
+              raise SystemExit(f"Invalid inbox_file: {inbox_file!r}")
+          target = pathlib.Path("signal-desk/intelligence/splash_import/inbox") / inbox_file
+          if not target.is_file():
+              raise SystemExit(f"Inbox file not found: {target}")
+          subprocess.run([sys.executable, "signal-desk/splash_submission.py", str(target)], check=True)
+          PY
+            exit 0
+          fi
           python - <<'PY'
           import os, pathlib, subprocess, sys
           sys.path.insert(0, "signal-desk")
@@ -71,6 +91,8 @@ jobs:
               "--", "signal-desk/intelligence/splash_import/inbox/*.json",
               "signal-desk/intelligence/splash_import/reviews/*.json"])
           names = [n for n in raw.decode().split("\0") if n]
+          if not names:
+              sys.exit(0)
           chosen = admitted_paths(names)
           for name in names:
               path = pathlib.Path(name)
