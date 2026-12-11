@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T08:39:16.778833+00:00",
- "snapshot_age_hours": 16.4,
+ "generated_at": "2026-12-11T09:38:45.441860+00:00",
+ "snapshot_age_hours": 17.4,
  "games": [
   {
    "game": "Navy @ Army",
@@ -93,7 +93,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Atlanta Falcons +9.5 (teased)",
-     "prob": 0.7116
+     "prob": 0.7108
     }
    },
    "total": {
@@ -113,8 +113,8 @@
    "moneyline": {
     "pick": "Atlanta Falcons ML +160",
     "tier": "No Play",
-    "prob": 0.4033,
-    "edge": 0.0187,
+    "prob": 0.4024,
+    "edge": 0.0178,
     "model_ml_side": "home"
    }
   },
@@ -143,7 +143,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Buffalo Bills +3.5 (teased)",
-     "prob": 0.6959
+     "prob": 0.6968
     }
    },
    "total": {
@@ -163,8 +163,8 @@
    "moneyline": {
     "pick": "Buffalo Bills ML -144",
     "tier": "No Play",
-    "prob": 0.5802,
-    "edge": -0.01,
+    "prob": 0.5811,
+    "edge": -0.009,
     "model_ml_side": "away"
    }
   },
@@ -443,28 +443,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +8.5 (teased)",
-     "prob": 0.7371
+     "prob": 0.7356
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5398,
-    "edge": 0.87,
-    "proj": 44.37,
+    "prob": 0.5396,
+    "edge": 0.86,
+    "proj": 44.36,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7539
+     "prob": 0.7538
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +130",
     "tier": "No Play",
-    "prob": 0.4409,
-    "edge": 0.0061,
+    "prob": 0.439,
+    "edge": 0.0042,
     "model_ml_side": "away"
    }
   },
@@ -593,7 +593,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Seattle Seahawks -1.5 (teased)",
-     "prob": 0.6919
+     "prob": 0.691
     }
    },
    "total": {
@@ -613,8 +613,8 @@
    "moneyline": {
     "pick": "New York Giants ML +285",
     "tier": "No Play",
-    "prob": 0.2452,
-    "edge": -0.0145,
+    "prob": 0.246,
+    "edge": -0.0138,
     "model_ml_side": "home"
    }
   },
@@ -693,7 +693,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Detroit Lions -3.5 (teased)",
-     "prob": 0.6739
+     "prob": 0.6748
     }
    },
    "total": {
@@ -713,8 +713,8 @@
    "moneyline": {
     "pick": "Tennessee Titans ML +420",
     "tier": "No Play",
-    "prob": 0.213,
-    "edge": 0.0207,
+    "prob": 0.2123,
+    "edge": 0.02,
     "model_ml_side": "home"
    }
   },
