@@ -46,7 +46,7 @@ jobs:
       FACTOR_MODE: ${{ vars.FACTOR_MODE || 'shadow' }}
       EVENT_KIND: ${{ github.event_name }}
       EVENT_BEFORE: ${{ github.event.before }}
-      EVENT_AFTER: ${{ github.event.after }
+      EVENT_AFTER: ${{ github.event.after }}
       INBOX_FILE: ${{ inputs.inbox_file }}
     steps:
       - uses: actions/checkout@v4
