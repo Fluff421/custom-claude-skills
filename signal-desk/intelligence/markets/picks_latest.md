@@ -41,10 +41,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 61% | +1.5% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.9 pts | No Play | 0 |
-| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +145 | 42% | +1.4% | No Play | 0 |
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +144 | 42% | +1.2% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -8.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -427 | 83% | +2.3% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -431 | 83% | +2.1% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Over 40.5 | 54% | +1.0 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1280 | 99% | +6.6% | Strong Play | 1 |
@@ -59,10 +59,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +129 | 42% | -1.2% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -157 | 61% | -0.6% | No Play | 0 |
+| Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -158 | 61% | -0.7% | No Play | 0 |
 | Tennessee Titans @ Detroit Lions | spread | Detroit Lions -10 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 57% | +1.5 pts | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -597 | 89% | +3.1% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -596 | 89% | +3.1% | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +13.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 46.5 | 51% | +0.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1060 | 94% | +2.9% | No Play | 0 |
@@ -84,10 +84,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 50.5 + Chicago Bears ML -1280 + Detroit Lions ML -597: model 50.9%, needs +146 to break even (reference payout +146), edge +10.2%, Max Play
+- Under 50.5 + Chicago Bears ML -1280 + Detroit Lions ML -596: model 50.9%, needs +146 to break even (reference payout +146), edge +10.3%, Max Play
 - Under 50.5 + Chicago Bears ML -1280: model 57.4%, needs +110 to break even (reference payout +110), edge +9.9%, Max Play
-- Chicago Bears ML -1280 + Detroit Lions ML -597: model 88.2%, needs -387 to break even (reference payout -387), edge +8.8%, Max Play
-- Chicago Bears ML -1280 + Under 53.5 + Detroit Lions ML -597: model 50.3%, needs +140 to break even (reference payout +140), edge +8.6%, Max Play
+- Chicago Bears ML -1280 + Detroit Lions ML -596: model 88.2%, needs -386 to break even (reference payout -386), edge +8.8%, Max Play
+- Chicago Bears ML -1280 + Under 53.5 + Detroit Lions ML -596: model 50.3%, needs +140 to break even (reference payout +140), edge +8.6%, Max Play
 - Chicago Bears ML -1280 + Under 53.5: model 56.6%, needs +106 to break even (reference payout +106), edge +8.0%, Max Play
 
 ### NFL Best 6-point teasers
