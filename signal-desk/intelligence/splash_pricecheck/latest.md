@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-11 07:39Z
+# Pick-time check at the newest Splash lines, 2026-12-11 08:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 16 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -10,7 +10,7 @@ Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | Prairie View A&M @ South Carolina State | 2026-12-12 | repo-game:8a0bff9bce1a0afe602486db | Repository schedule reference only; verified model inputs are unavailable. |
 
-8 Lean-or-better plays at the current Splash lines (16 games checked).
+7 Lean-or-better plays at the current Splash lines (16 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -19,7 +19,6 @@ Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump b
 | Chicago Bears @ Miami Dolphins | 2026-12-13 | total | Under 40.5 | Lean | 59.3% | 2.04 |  |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Lean | 52.8% | 1.04 |  |
 | Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | total | Under 47.5 | Lean | 59.8% | 2.15 |  |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 52.8% | 1.04 |  |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 54.1% | 1.51 |  |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 58.3% | 1.83 |  |
 

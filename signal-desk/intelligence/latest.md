@@ -101,7 +101,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 22 of 22 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Buffalo Bills @ Green Bay Packers; UConn @ Florida Atlantic; Indiana @ BYU; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns
+- 22 of 22 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Buffalo Bills @ Green Bay Packers; Los Angeles Chargers @ Las Vegas Raiders; UConn @ Florida Atlantic; Indiana @ BYU; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 7 games (comes from the Grok feed only)
 
