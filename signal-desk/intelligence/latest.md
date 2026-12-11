@@ -19,7 +19,7 @@ Overall graded picks: 197-197 (Brier 0.2545).
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.41 pts, away loses 0.96 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 0.73 pts, away loses 0.34 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 55F, Mostly sunny | no severity
 
-Tracking picks (paper, 0u): 17. Examples: Chicago Bears @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -9.5 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); New York Giants @ Seattle Seahawks -> Seattle Seahawks -8.5 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread)
+Tracking picks (paper, 0u): 17. Examples: Chicago Bears @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -10 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -7 (spread); New York Giants @ Seattle Seahawks -> Seattle Seahawks -8.5 (spread); South Alabama @ Fresno State -> Fresno State -5.5 (spread)
 
 ## Recently closed (last 7 days)
 
