@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-11T03:38:37+00:00",
+ "generated_at": "2026-12-11T04:38:37+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
@@ -125,21 +125,6 @@
     "injuries: home loses 0.54 pts, away loses 0.34 pts",
     "revenge -0.3 pts to home",
     "weather: 57F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
-   ]
-  },
-  {
-   "game": "Minnesota Vikings @ New England Patriots",
-   "date": "2026-12-10",
-   "league": "NFL",
-   "tier": "Lean",
-   "pick": "New England Patriots +4.5 (spread)",
-   "units": 0.5,
-   "prob": 0.5396,
-   "adj_edge": 1.5,
-   "why": [
-    "injuries: home loses 0.0 pts, away loses 1.14 pts",
-    "travel +0.3 pts to home",
-    "weather: 36F, wind 5mph, precip 1% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -270,6 +255,34 @@
   }
  ],
  "recent_closed": [
+  {
+   "game": "Minnesota Vikings @ New England Patriots",
+   "date": "2026-12-10",
+   "league": "NFL",
+   "tier": "Lean",
+   "pick": "New England Patriots +4.5 (spread)",
+   "grade": "Win",
+   "units": 0.5,
+   "prob": 0.5396,
+   "clv": 0.0,
+   "actual_home_margin": -1.0,
+   "model_margin": -4.4,
+   "line_margin": null,
+   "closing_spread_home": 4.5,
+   "notes": [
+    "adjusted margin -3.0 (closer than base model)",
+    "factors that pointed the right way: injuries +1.1, travel +0.3",
+    "pick covered by +3.5 points"
+   ],
+   "model_error": 3.4,
+   "adjusted_margin": -3.0,
+   "factors_helped": [
+    "injuries +1.1",
+    "travel +0.3"
+   ],
+   "factors_hurt": [],
+   "cover_margin": 3.5
+  },
   {
    "game": "Indiana @ UCLA",
    "date": "2026-12-05",
@@ -572,13 +585,13 @@
   {
    "league": "NFL",
    "tier": "Lean",
-   "wins": 17,
+   "wins": 18,
    "losses": 20,
    "pushes": 1,
-   "hit": 0.459,
-   "brier": 0.2618,
+   "hit": 0.474,
+   "brier": 0.2605,
    "avg_clv": 0.17,
-   "n": 38
+   "n": 39
   },
   {
    "league": "NFL",
@@ -616,13 +629,13 @@
   {
    "league": "ALL",
    "tier": "Lean",
-   "wins": 35,
+   "wins": 36,
    "losses": 40,
    "pushes": 1,
-   "hit": 0.467,
-   "brier": 0.2554,
+   "hit": 0.474,
+   "brier": 0.2549,
    "avg_clv": 0.07,
-   "n": 76
+   "n": 77
   },
   {
    "league": "ALL",
@@ -639,9 +652,9 @@
  "edge_buckets": [
   {
    "edge": "0-1",
-   "wins": 17,
+   "wins": 18,
    "losses": 14,
-   "hit": 0.548
+   "hit": 0.562
   },
   {
    "edge": "1-2.5",
@@ -703,9 +716,9 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 73,
-   "graded_with_factor_record": 0,
-   "brier": 0.2574,
+   "graded": 74,
+   "graded_with_factor_record": 1,
+   "brier": 0.2567,
    "last_calibrated": "2026-12-10T12:28:33.000Z",
    "scorecard": "NFL factor scorecard 2026-12-10 (shadow; picks unchanged)\nmarket blend: need 30 graded games with scores, have 29\nfactor scales: need 30 games with usable factor records, have 0\nscorecard: no graded games with factor records yet"
   }
@@ -763,7 +776,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 12.38,
    "gate": ">= 30 graded",
-   "progress": "73/30",
+   "progress": "74/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -771,7 +784,7 @@
    "setting": "Tier win-probability multipliers",
    "now": "{\"Lean\": 0.822}",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 37/20, Strong Play 13/20, Max Play 3/20",
+   "progress": "Lean 38/20, Strong Play 13/20, Max Play 3/20",
    "rule": "actual hit rate divided by predicted, clipped 0.7 to 1.3"
   },
   {
@@ -779,7 +792,7 @@
    "setting": "Unit cap (1.0u) on Strong/Max",
    "now": "capped",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 37/20, Strong Play 13/20, Max Play 3/20",
+   "progress": "Lean 38/20, Strong Play 13/20, Max Play 3/20",
    "rule": "stays capped; Strong and Max remain paper picks regardless"
   },
   {
@@ -787,7 +800,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": null,
    "gate": ">= 30 graded with scores",
-   "progress": "29/30",
+   "progress": "30/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -802,20 +815,20 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "0/30",
+   "progress": "1/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   }
  ],
  "data_gaps": [
-  "20 of 20 upcoming games have no Splash line (tracking picks use the ESPN line): South Alabama @ Fresno State; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Buffalo @ North Texas; New Orleans Saints @ Carolina Panthers",
+  "19 of 19 upcoming games have no Splash line (tracking picks use the ESPN line): South Alabama @ Fresno State; Los Angeles Chargers @ Las Vegas Raiders; New York Giants @ Seattle Seahawks; Chicago Bears @ Miami Dolphins; Atlanta Falcons @ Cleveland Browns; Tennessee Titans @ Detroit Lions; Buffalo @ North Texas; New Orleans Saints @ Carolina Panthers",
   "1 games inside the forecast window have no weather note",
   "NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 399,
-  "wins": 196,
+  "graded": 400,
+  "wins": 197,
   "losses": 197,
-  "brier": 0.2546
+  "brier": 0.2545
  },
  "splash_vs_model": [
   {
@@ -6854,9 +6867,9 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_c772d5b6518740",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Win",
+   "ticket_result": "Win",
+   "model_result": "Win"
   },
   {
    "logged_at": "2026-12-11 01:00Z",
@@ -6894,29 +6907,29 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_c772d5b6518740",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Win",
+   "ticket_result": "Win",
+   "model_result": "Loss"
   }
  ],
  "splash_by_market": [
   {
    "market": "spread",
-   "n": 26,
-   "you_w": 11,
+   "n": 27,
+   "you_w": 12,
    "you_l": 15,
-   "model_w": 17,
+   "model_w": 18,
    "model_l": 9,
    "against": 12
   },
   {
    "market": "total",
-   "n": 7,
-   "you_w": 4,
+   "n": 8,
+   "you_w": 5,
    "you_l": 3,
    "model_w": 2,
-   "model_l": 5,
-   "against": 2
+   "model_l": 6,
+   "against": 3
   },
   {
    "market": "teaser_leg",
@@ -6953,7 +6966,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-11T03:38:27+00:00",
+   "generated_at": "2026-12-11T04:38:30+00:00",
    "date": "2026-12-10",
    "games": [
     {
@@ -7300,18 +7313,18 @@
        "side": "home",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -419.0,
+       "price": -417.0,
        "price_estimated": false,
        "proj": 8.62,
        "prob": 0.8339,
-       "edge": 0.0266,
+       "edge": 0.0274,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Seattle Seahawks ML -419",
+       "selection": "Seattle Seahawks ML -417",
        "game_id": "rec_b98c5fdebb234c",
        "game": "New York Giants @ Seattle Seahawks",
        "priority": "primary",
@@ -8528,7 +8541,7 @@
        "side": "away",
        "team": "Los Angeles Rams",
        "line": 5.5,
-       "price": -106.0,
+       "price": -103.0,
        "proj": 5.0,
        "prob": 0.5265,
        "edge": 1.0,
@@ -8830,7 +8843,7 @@
        "market": "total",
        "side": "under",
        "line": 47.5,
-       "price": -115.0,
+       "price": -109.0,
        "proj": 44.83,
        "prob": 0.6212,
        "edge": 2.67,
@@ -8848,18 +8861,18 @@
        "side": "away",
        "team": "Kansas City Chiefs",
        "line": 0.0,
-       "price": -143.0,
+       "price": -147.0,
        "price_estimated": false,
        "proj": -2.17,
        "prob": 0.5904,
-       "edge": 0.002,
+       "edge": -0.0047,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kansas City Chiefs ML -143",
+       "selection": "Kansas City Chiefs ML -147",
        "game_id": "rec_bb474a54550040",
        "game": "Kansas City Chiefs @ Cincinnati Bengals",
        "priority": "primary",
@@ -9379,7 +9392,7 @@
        "side": "home",
        "team": "New England Patriots",
        "line": 4.5,
-       "price": -104.0,
+       "price": -110.0,
        "proj": -4.4,
        "prob": 0.5396,
        "edge": 1.5,
@@ -9411,25 +9424,25 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "New England Patriots",
+       "side": "away",
+       "team": "Minnesota Vikings",
        "line": 0.0,
-       "price": 193.0,
-       "price_estimated": false,
+       "price": -191,
+       "price_estimated": true,
        "proj": -4.05,
-       "prob": 0.3333,
-       "edge": -0.008,
+       "prob": 0.6667,
+       "edge": 0.0103,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "New England Patriots ML +193",
+       "selection": "Minnesota Vikings ML -191 (price estimated from the line)",
        "game_id": "rec_c772d5b6518740",
        "game": "Minnesota Vikings @ New England Patriots",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -9880,6 +9893,57 @@
        "market": "parlay",
        "legs": [
         {
+         "game_id": "rec_ba52a3f16c1a4e",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.9894,
+         "price": -1260.0,
+         "pro_favorite": true,
+         "selection": "Chicago Bears ML -1260",
+         "game": "Chicago Bears @ Miami Dolphins",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_bb474a54550040",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6212,
+         "price": -109.0,
+         "pro_favorite": false,
+         "selection": "Under 47.5",
+         "game": "Kansas City Chiefs @ Cincinnati Bengals",
+         "line": 47.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_f3c2b86df9ec45",
+         "market_kind": "spread",
+         "side": "away",
+         "prob": 0.6509,
+         "price": -111.0,
+         "pro_favorite": false,
+         "selection": "Tampa Bay Buccaneers +2.5 (spread)",
+         "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+         "line": 2.5,
+         "grade_market": "spread"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4001,
+       "price": 293,
+       "break_even_prob": 0.2542,
+       "break_even_price": 293,
+       "edge": 0.1459,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
          "game_id": "rec_3d43c124431241",
          "market_kind": "spread",
          "side": "away",
@@ -9973,57 +10037,6 @@
        "break_even_prob": 0.2553,
        "break_even_price": 292,
        "edge": 0.1424,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_ba52a3f16c1a4e",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.9894,
-         "price": -1260.0,
-         "pro_favorite": true,
-         "selection": "Chicago Bears ML -1260",
-         "game": "Chicago Bears @ Miami Dolphins",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_bb474a54550040",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6212,
-         "price": -115.0,
-         "pro_favorite": false,
-         "selection": "Under 47.5",
-         "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 47.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_f3c2b86df9ec45",
-         "market_kind": "spread",
-         "side": "away",
-         "prob": 0.6509,
-         "price": -111.0,
-         "pro_favorite": false,
-         "selection": "Tampa Bay Buccaneers +2.5 (spread)",
-         "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
-         "line": 2.5,
-         "grade_market": "spread"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4001,
-       "price": 284,
-       "break_even_prob": 0.2607,
-       "break_even_price": 284,
-       "edge": 0.1394,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -12232,5 +12245,5 @@
    "NFL teaser_leg: n=129, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "5f79aa63589bc1ad4bdae4d649a8afe155240cc30af2dbb9eb4b5391b71aa4b5"
+ "narrative_sha256": "840ab57f0d078a7fd9fd85404266c777a87503869d8d8e516d7d4ac5cdfd43ab"
 }

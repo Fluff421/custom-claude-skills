@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-11 04:20Z
+# Pick-time check at the newest Splash lines, 2026-12-11 04:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -10,7 +10,7 @@ Warning: the newest Splash snapshot is 12 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | Prairie View A&M @ South Carolina State | 2026-12-12 | repo-game:8a0bff9bce1a0afe602486db | Repository schedule reference only; verified model inputs are unavailable. |
 
-15 Lean-or-better plays at the current Splash lines (17 games checked).
+14 Lean-or-better plays at the current Splash lines (16 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -19,7 +19,6 @@ Warning: the newest Splash snapshot is 12 hours old. Paste a fresh File 1 dump b
 | Chicago Bears @ Miami Dolphins | 2026-12-13 | spread | Miami Dolphins +15.5 | Strong Play | 62.4% | 3.9 |  |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Strong Play | 60.5% | 3.3 |  |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Strong Play | 60.5% | 3.3 |  |
-| Minnesota Vikings @ New England Patriots | 2026-12-10 | spread | New England Patriots +4.5 | Lean | 54.0% | 1.5 |  |
 | Denver Broncos @ New York Jets | 2026-12-13 | spread | Denver Broncos -2.5 | Lean | 53.7% | 1.4 |  |
 | Houston Texans @ Washington Commanders | 2026-12-13 | spread | Washington Commanders +3 | Lean | 53.7% | 1.4 |  |
 | Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13 | spread | Cincinnati Bengals +2.5 | Lean | 52.9% | 1.1 |  |
@@ -43,6 +42,6 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Chicago Bears @ Miami Dolphins | Under 46.5 (teased) | 75.3% |
 | Atlanta Falcons @ Cleveland Browns | Over 29.5 (teased) | 74.8% |
 | Tampa Bay Buccaneers @ Baltimore Ravens | Tampa Bay Buccaneers +8.5 (teased) | 74.7% |
-| Minnesota Vikings @ New England Patriots | Over 33.5 (teased) | 74.6% |
+| New Orleans Saints @ Carolina Panthers | Over 39.5 (teased) | 74.5% |
 
 All games and markets are in latest.json.
