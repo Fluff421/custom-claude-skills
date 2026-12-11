@@ -112,11 +112,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1260 | 99% | Strong Play | 1.0 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 57% | Lean | 0.5 |
-| Navy @ Army | total | Over 36.5 | 57% | Strong Play | 1.0 |
-- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 30.0%, needs +250 to break even, edge +1.4%, No Play
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -597 | 89% | Lean | 0.5 |
+| Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
+- NCAAF parlay: Alabama -13.5 (spread) + Over 37.5 | model 29.8%, needs +282 to break even, edge +3.6%, Lean
+- NFL parlay: Under 50.5 + Chicago Bears ML -1260 + Detroit Lions ML -597 | model 50.9%, needs +146 to break even, edge +10.3%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1260 | model 57.4%, needs +111 to break even, edge +9.9%, Max Play
-- NFL parlay: Chicago Bears ML -1260 + Under 53.5 | model 56.6%, needs +106 to break even, edge +8.1%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1260 + Under 53.5 | model 32.7%, needs +302 to break even, edge +7.8%, Strong Play
+- NFL parlay: Chicago Bears ML -1260 + Detroit Lions ML -597 | model 88.2%, needs -384 to break even, edge +8.9%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 38.5 -> 32.5 | model 46.0%, needs +160 to break even, edge +7.5%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 42.5 -> 36.5 | model 45.9%, needs +160 to break even, edge +7.4%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 40.5 -> 34.5 | model 45.6%, needs +160 to break even, edge +7.2%, Strong Play
