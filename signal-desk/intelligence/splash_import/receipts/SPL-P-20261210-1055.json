@@ -1,0 +1,104 @@
+{
+  "schema": "signal-desk.splash-picks.v1",
+  "kind": "picks",
+  "date_code": "SPL-P-20261210-1055",
+  "expected_rows": 2,
+  "duplicates": [],
+  "matches": [
+    "rec_c772d5b6518740",
+    "rec_c772d5b6518740"
+  ],
+  "unposted_games": [],
+  "age_hours": 8.09,
+  "freshness_warning": "Older than 4 hours; verify current Splash quotes",
+  "reference_matches": [
+    {
+      "reference_id": "rec_c772d5b6518740",
+      "league": "NFL",
+      "date_central": "2026-12-10",
+      "away_team": "Minnesota Vikings",
+      "home_team": "New England Patriots",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_c772d5b6518740",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_c772d5b6518740",
+      "league": "NFL",
+      "date_central": "2026-12-10",
+      "away_team": "Minnesota Vikings",
+      "home_team": "New England Patriots",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_c772d5b6518740",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-11T01:00:21.946470+00:00",
+  "input_sha256": "286419a80231d885b6f05da6a10910b63c8a875e6861184e0a459f7452c3ec22",
+  "owner_review": null,
+  "actual_new_rows": 2,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [
+    {
+      "ticket_id": "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+300|50u|locks_2015EST|Patriots+4.5|Under39.5",
+      "ticket_id_basis": "Derived from contest URL ID (contest_01M1C39WSS065P66ECQE7T30HT), ticket type (2-leg parlay), quoted odds (+300), stake (50 units), lock time (8:15 PM EST), and ordered selections.",
+      "ticket_type": "parlay",
+      "source": "Splash Sports Picks",
+      "date_code": "SPL-P-20261210-1055",
+      "placed_at_central": null,
+      "locked_at_central": null,
+      "stake": 50,
+      "potential_payout": null,
+      "payout": null,
+      "payout_multiplier": null,
+      "reported_result": null,
+      "legs": [
+        {
+          "league": "NFL",
+          "away_team": "Vikings",
+          "home_team": "Patriots",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-10",
+          "kickoff_central": "2026-12-10 19:15",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "THURSDAY, DEC 10 | Locks at 8:15 PM EST (Locks in 8:19:51)",
+          "market": "spread",
+          "selection": "Patriots",
+          "line": 4.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": null,
+          "final_score": null,
+          "selection_as_shown": "Patriots +4.5 (vs Vikings) +100"
+        },
+        {
+          "league": "NFL",
+          "away_team": "MIN",
+          "home_team": "NE",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-10",
+          "kickoff_central": "2026-12-10 19:15",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "THURSDAY, DEC 10 | Locks at 8:15 PM EST (Locks in 8:19:51)",
+          "market": "total",
+          "selection": "Under",
+          "line": 39.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": null,
+          "final_score": null,
+          "selection_as_shown": "Under 39.5 (MIN @ NE) +100"
+        }
+      ]
+    }
+  ],
+  "source_tickets": {
+    "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+300|50u|locks_2015EST|Patriots+4.5|Under39.5": "a26bc5d2215b56655f9da9ce31cd625f9ffae45588ff23d7844502efb8be14e2"
+  },
+  "line_report": null,
+  "pick_report": "signal-desk/intelligence/splash_picks/SPL-P-20261210-1055.md"
+}

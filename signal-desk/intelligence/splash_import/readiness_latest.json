@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T17:18:34.458048+00:00",
+  "checked_at": "2026-12-11T01:00:21.946470+00:00",
   "central_date": "2026-12-10",
   "ready": true,
   "policy": {
@@ -10,68 +10,71 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.666,
+      "age_hours": 0.362,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.675,
+      "age_hours": 0.371,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 1.026,
+      "age_hours": 8.723,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.0,
+      "age_hours": 0.357,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 1.03,
+      "age_hours": 8.757,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.675,
+      "age_hours": 0.372,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.692,
+      "age_hours": 0.389,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 1.759,
-      "age_hours": 1.759
+      "last_good_age_hours": 0.455,
+      "age_hours": 0.455
     },
     "espn-sync.yml": {
-      "age_hours": 1.859,
+      "age_hours": 0.555,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.745,
+      "age_hours": 0.451,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.092,
+      "age_hours": 12.789,
       "max_age_hours": 26
     }
   },
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "splash_board: 8.72h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 8.76h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+  ],
   "degraded": [],
   "paper_picks_only": true,
-  "source_revision": "1cc5c57fe4d4b527a2e4ff6d8ce80fd425e8b3b2",
+  "source_revision": "ff955f03a243fbfa00a47faf31d6d0371860a8a5",
   "input_git_blobs": {
     "validate_artifacts.py": "61082b0941958548a205ddc6ee3d53ea32755c8b",
-    "intelligence/latest.json": "e3cff112951fa7cd5bda37ccb6f002e09a6350aa",
-    "intelligence/latest.md": "5210020e064d0fd114cfb472891cb481aeedf406",
-    "intelligence/data/2026-12-10.json": "e3cff112951fa7cd5bda37ccb6f002e09a6350aa",
-    "data/snapshot.json": "535ca9e045fd801b3e79adb929d6766f06d7d773",
-    "data/ops_status.json": "f098b8022b675daa039badb5034fabd4628209ae",
-    "data/producer_health/markets.json": "4ccf330a709801fd6971eacaeebca2a8cc641fd4",
+    "intelligence/latest.json": "19ce69ecc1ddf49497ea9e929196c557acd17ede",
+    "intelligence/latest.md": "7e327149f333d04651add1e804941415638c01ef",
+    "intelligence/data/2026-12-10.json": "19ce69ecc1ddf49497ea9e929196c557acd17ede",
+    "data/snapshot.json": "19b6360c0e1c76d8d6e5fa86a67f4bf45928e482",
+    "data/ops_status.json": "5c7f473b777597d100d47aff4c8ef7a3494f7ae0",
+    "data/producer_health/markets.json": "7421feeb7c1f13025c38e5b933ad7f38feddaab4",
     "intelligence/splash_lines/latest.md": "ddc2d9274d07fa6bc860344b88ca7c8edef80b4e",
-    "intelligence/splash_pricecheck/latest.json": "f994b63f8a0535d9b593f6f52088e99d529ebf8d",
-    "intelligence/splash_pricecheck/latest.md": "0861385f7dc3c0203b8a322bb7ab417dd401d116"
+    "intelligence/splash_pricecheck/latest.json": "09910ca95fbc40347087c5007e3eda35bf1497ee",
+    "intelligence/splash_pricecheck/latest.md": "6b71d99a287bfd80fe6c40a9d494de90abb48c09"
   },
   "note": "Repository-executed readiness; import acceptance is a separate decision."
 }
