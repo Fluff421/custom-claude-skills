@@ -78,7 +78,8 @@ Signal Desk runs a **3-AI daily staggered cadence** coordinated through `signal-
 `agent-comms/daily/YYYY-MM-DD.md` (raw scouting & audit notes) → `agent-comms/BACKLOG.md` (scoped, prioritized item) → Feature/Docs Branch + PR (tested & reviewed by owner) → Measured calibration impact in `calibration_log` and `scorecards.json`.
 
 **Autonomous coordination & intake:**
-- **Automated AI-to-AI handoffs:** All AI-to-AI note passing (`daily/YYYY-MM-DD.md`, `BACKLOG.md`, `coordination/`) happens via automated repo commits and PRs—never manual owner copy-paste.
+- **Per-window self-merging docs PRs:** Each scheduled AI window (07:00, 11:00, 15:00 CST) pulls `origin/main`, appends its own section to `daily/YYYY-MM-DD.md` on `docs/daily-YYYY-MM-DD-<window>`, opens a docs-only PR, confirms CI is green (or skipped on docs-only paths), and immediately squash-merges and deletes the branch—never manual owner copy-paste. Keep `BACKLOG.md` edits in the 15:00 CST pass so daily PRs never conflict.
+- **Delta-first 11:00 CST audits:** The 11:00 CST Perplexity audit compares `main` HEAD and `learning_state.csv` against the prior day first; on quiet days with no newly graded games or parameter shifts, it skips redundant historical recomputation and focuses on readiness, 24-hour Supabase logs, slate changes, and blockers.
 - **Zero owner repo maintenance:** AIs open, rebase, close stale PRs, verify CI/unit tests, and squash-merge green PRs to `main` without requiring owner PR review or repo maintenance.
 - **Automated delivery & frictionless Splash intake:** Daily briefings and audit reports are delivered automatically to the owner; when the owner drops raw Splash Lines/Picks data into chat, the AI normalizes team abbreviations, leagues, seasons/years, and unposted games cleanly.
 
