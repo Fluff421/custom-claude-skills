@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -255 | 72% | +0.5% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 62% | +3.8 pts | Strong Play | 1 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 42.5 | 55% | +1.1 pts | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +134 | 42% | -0.5% | No Play | 0 |
+| Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +133 | 42% | -0.7% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 54% | +1.4 pts | Lean | 0.5 |
 | Houston Texans @ Washington Commanders | total | Over 44.5 | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -157 | 61% | -0.4% | No Play | 0 |
