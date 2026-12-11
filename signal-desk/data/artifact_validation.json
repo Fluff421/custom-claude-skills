@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T12:38:42.463263+00:00",
+  "checked_at": "2026-12-11T13:38:44.350378+00:00",
   "central_date": "2026-12-11",
   "ready": true,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.011,
+      "age_hours": 0.01,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 20.362,
+      "age_hours": 21.362,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,11 +26,11 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 20.4,
+      "age_hours": 21.4,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.011,
+      "age_hours": 0.01,
       "max_age_hours": 4
     },
     "close_grade": {
@@ -40,26 +40,26 @@
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "ok",
-      "last_good_age_hours": 0.095,
-      "age_hours": 0.095
+      "last_good_age_hours": 1.095,
+      "age_hours": 1.095
     },
     "espn-sync.yml": {
-      "age_hours": 0.195,
+      "age_hours": 1.195,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.09,
+      "age_hours": 1.091,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 0.428,
+      "age_hours": 1.428,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 20.36h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 20.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 21.36h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 21.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
   ],
   "degraded": [],
   "paper_picks_only": true
