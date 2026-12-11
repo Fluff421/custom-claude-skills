@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-11T05:37:54Z",
- "generated_for_central_date": "2026-12-10",
+ "generated_at_utc": "2026-12-11T06:05:09Z",
+ "generated_for_central_date": "2026-12-11",
  "graded_picks_csv_rows": 400,
  "ledger_health": {
-  "games_today_or_later": 20,
-  "games_before_today": 11,
+  "games_today_or_later": 19,
+  "games_before_today": 12,
   "checks": {
    "upcoming_no_espn_event_id": {
     "count": 0,
@@ -15,28 +15,27 @@
     "games": []
    },
    "upcoming_no_splash_line": {
-    "count": 20,
+    "count": 19,
     "games": [
-     "South Alabama @ Fresno State (NCAAF, 2026-12-16)",
      "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13)",
      "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)",
      "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
      "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13)",
      "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
-     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
      "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
      "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
      "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
+     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
      "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
      "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
+     "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13)",
+     "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
      "Kansas City Chiefs @ Cincinnati Bengals (NFL, 2026-12-13)",
      "Denver Broncos @ New York Jets (NFL, 2026-12-13)",
-     "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
-     "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13)",
-     "Minnesota Vikings @ New England Patriots (NFL, 2026-12-10)",
      "Tampa Bay Buccaneers @ Baltimore Ravens (NFL, 2026-12-13)",
-     "Navy @ Army (NCAAF, 2026-12-12)"
+     "Navy @ Army (NCAAF, 2026-12-12)",
+     "South Alabama @ Fresno State (NCAAF, 2026-12-16)"
     ]
    },
    "upcoming_no_espn_line": {
@@ -52,10 +51,8 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 1,
-    "games": [
-     "Minnesota Vikings @ New England Patriots (NFL, 2026-12-10) (8 h)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_no_closing_line": {
     "count": 0,
@@ -158,6 +155,21 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 48725433727,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48725433727",
+     "event": "workflow_run",
+     "created_at": "2026-12-11T06:04:26Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 48712439000,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48712439000",
@@ -334,11 +346,6 @@
      "run_id": 48659892055,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48659892055",
      "created_at": "2026-12-10T22:12:38Z"
-    },
-    {
-     "run_id": 48659663583,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48659663583",
-     "created_at": "2026-12-10T22:11:22Z"
     }
    ],
    "gate_skipped": [],
@@ -503,6 +510,20 @@
    "file": "context-calibrate.yml",
    "runs": [
     {
+     "run_id": 48723568931,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48723568931",
+     "event": "schedule",
+     "created_at": "2026-12-11T05:49:32Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 419,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 48543268258,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48543268258",
      "event": "workflow_dispatch",
@@ -549,24 +570,10 @@
   {
    "workflow": "Snapshot",
    "file": "snapshot.yml",
-   "runs": [
-    {
-     "run_id": 48473505554,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48473505554",
-     "event": "schedule",
-     "created_at": "2026-12-10T04:38:46Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "fpi_missing": 0
-     }
-    }
-   ],
+   "runs": [],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "no_runs_in_window"
   },
   {
    "workflow": "BIM Grader",
@@ -605,7 +612,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-10T14:41:06Z",
-   "age_h": 14.9,
+   "age_h": 15.4,
    "status": "missed"
   },
   {
@@ -613,8 +620,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-11T04:20:07Z",
-   "age_h": 1.3,
+   "last_scheduled_run_utc": "2026-12-11T06:04:26Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -623,7 +630,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-10T23:30:33Z",
-   "age_h": 6.1,
+   "age_h": 6.6,
    "status": "missed"
   },
   {
@@ -631,8 +638,8 @@
    "file": "context-calibrate.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-11T04:19:59Z",
-   "age_h": 1.3,
+   "last_scheduled_run_utc": "2026-12-11T05:49:32Z",
+   "age_h": 0.3,
    "status": "ok"
   },
   {
@@ -641,7 +648,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-10T04:38:46Z",
-   "age_h": 25.0,
+   "age_h": 25.4,
    "status": "ok"
   },
   {
@@ -650,7 +657,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-10T14:43:51Z",
-   "age_h": 14.9,
+   "age_h": 15.4,
    "status": "missed"
   },
   {
@@ -659,7 +666,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-10T18:50:12Z",
-   "age_h": 10.8,
+   "age_h": 11.2,
    "status": "missed"
   }
  ],
