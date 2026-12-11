@@ -44,7 +44,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +145 | 42% | +1.7% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | Seattle Seahawks -8.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -419 | 83% | +2.7% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -418 | 83% | +2.7% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 59% | +2.0 pts | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1260 | 98% | +5.8% | Lean | 0.5 |
