@@ -110,14 +110,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -470 | 86% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1240 | 99% | Strong Play | 1.0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -465 | 86% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1260 | 99% | Strong Play | 1.0 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -595 | 90% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -591 | 90% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
-- NFL parlay: Under 50.5 + Chicago Bears ML -1240 + Detroit Lions ML -595 | model 51.5%, needs +146 to break even, edge +10.9%, Max Play
-- NFL parlay: Seattle Seahawks ML -470 + Chicago Bears ML -1240 + Detroit Lions ML -595 | model 76.1%, needs -188 to break even, edge +10.8%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1240 | model 57.5%, needs +111 to break even, edge +10.1%, Max Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1260 + Detroit Lions ML -591 | model 51.5%, needs +146 to break even, edge +10.9%, Max Play
+- NFL parlay: Seattle Seahawks ML -465 + Chicago Bears ML -1260 + Detroit Lions ML -591 | model 76.1%, needs -187 to break even, edge +10.9%, Max Play
+- NFL parlay: Under 50.5 + Seattle Seahawks ML -465 + Chicago Bears ML -1260 | model 49.2%, needs +156 to break even, edge +10.2%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 38.5 -> 32.5 | model 46.2%, needs +160 to break even, edge +7.8%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Under 45.5 -> 51.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 42.5 -> 36.5 | model 45.9%, needs +160 to break even, edge +7.5%, Strong Play
