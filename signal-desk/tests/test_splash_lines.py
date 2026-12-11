@@ -197,29 +197,35 @@ class RegressionTests(unittest.TestCase):
 
     def test_pricecheck_main_supabase_without_airtable_env(self):
         import tempfile
-        import injury_refresh as ir
-        import params_kalshi as pk
+        import intelligence_report as ir
+        import picks as pk
         import storage
         from unittest.mock import patch
 
         env = {k: v for k, v in os.environ.items() if k not in ("AIRTABLE_TOKEN", "AIRTABLE_BASE_ID")}
         env["STORAGE_BACKEND"] = "supabase"
-        snaps = [{"snapshot_id": "s1", "captured_at_utc": "2026-11-08T12:00:00Z", "game_id": "r3", "home_margin": "2.5", "total": "42.5", "away_ml": "120", "home_ml": "-140"}]
+        future_game = dict(GAMES[2], Date="2099-11-08")
+        snaps = [{"snapshot_id": "s1", "captured_at_utc": "2026-11-08T12:00:00Z", "captured_at_central": "2026-11-08 06:00:00 CST",
+                  "record_id": "r3", "home_margin": "2.5", "total": "42.5", "away_ml": "120", "home_ml": "-140"}]
         pricer = lambda f, m, s, l, p: {"side": "home", "tier": "No Play", "prob": 0.5, "edge": 0.0, "proj": 0.0}
         with tempfile.TemporaryDirectory() as tmp, \
              patch.dict(os.environ, env, clear=True), \
              patch.object(storage, "backend", return_value="supabase"), \
              patch.object(storage, "list_records", return_value=[{"id": "prm1", "fields": {"League": "NFL"}}]) as m_list, \
              patch.object(sl, "read_csv", return_value=snaps), \
-             patch.object(sl, "load_games", return_value=[GAMES[2]]), \
+             patch.object(sl, "load_games", return_value=[future_game]), \
              patch.object(pk, "load_params", return_value={}) as m_lp, \
              patch.object(pk, "graded_counts", return_value={}) as m_gc, \
              patch.object(spc.sc, "make_pricer", return_value=pricer), \
              patch.object(spc, "DIR", tmp):
             spc.main()
+            with open(os.path.join(tmp, "latest.json"), encoding="utf-8") as fh:
+                doc = json.load(fh)
         m_list.assert_called_once_with(ir.PARAMS)
         m_lp.assert_called_once_with("")
         m_gc.assert_called_once_with("", "")
+        self.assertEqual(len(doc["games"]), 1)
+        self.assertEqual(doc["games"][0]["record_id"], "r3")
 
     def test_nfl_abbrev_matching_and_non_collision(self):
         import splash_import
@@ -243,11 +249,11 @@ class RegressionTests(unittest.TestCase):
         m2 = splash_import.matching({"league": "NFL", "game_date_central": "2026-10-11", "away_team": "LAR", "home_team": "NYG"}, games)
         m3 = splash_import.matching({"league": "NFL", "game_date_central": "2026-10-11", "away_team": "LAC", "home_team": "NYJ"}, games)
         self.assertIsNotNone(m1)
-        self.assertEqual(m1[0]["_id"], "g_min")
+        self.assertEqual(m1["_id"], "g_min")
         self.assertIsNotNone(m2)
-        self.assertEqual(m2[0]["_id"], "g_lar")
+        self.assertEqual(m2["_id"], "g_lar")
         self.assertIsNotNone(m3)
-        self.assertEqual(m3[0]["_id"], "g_lac")
+        self.assertEqual(m3["_id"], "g_lac")
 
 if __name__ == "__main__":
     unittest.main()
