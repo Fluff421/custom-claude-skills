@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-11T01:38:32+00:00",
+ "generated_at": "2026-12-11T02:38:42+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
@@ -6958,7 +6958,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-11T01:38:23+00:00",
+   "generated_at": "2026-12-11T02:38:33+00:00",
    "date": "2026-12-10",
    "games": [
     {
@@ -7248,10 +7248,10 @@
      "league": "NFL",
      "date": "2026-12-13",
      "frozen": false,
-     "line": 7.5,
+     "line": 8.5,
      "total_line": 39.5,
      "model_margin": 8.7,
-     "blend_margin": 7.92,
+     "blend_margin": 8.620000000000001,
      "proj_total": 39.3713,
      "factors": [
       "travel +0.7 to home",
@@ -7270,7 +7270,7 @@
        "side": "home",
        "team": "Seattle Seahawks",
        "line": -7.5,
-       "price": -111.0,
+       "price": -105.0,
        "proj": 8.7,
        "prob": 0.537,
        "edge": 1.4,
@@ -7305,18 +7305,18 @@
        "side": "home",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -391.0,
+       "price": -420.0,
        "price_estimated": false,
-       "proj": 7.92,
-       "prob": 0.8105,
-       "edge": 0.0141,
+       "proj": 8.62,
+       "prob": 0.8339,
+       "edge": 0.0262,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Seattle Seahawks ML -391",
+       "selection": "Seattle Seahawks ML -420",
        "game_id": "rec_b98c5fdebb234c",
        "game": "New York Giants @ Seattle Seahawks",
        "priority": "primary",
@@ -7329,13 +7329,13 @@
        "kind": "spread",
        "side": "away",
        "team": "New York Giants",
-       "base_line": 7.5,
-       "line": 13.5,
+       "base_line": 8.5,
+       "line": 14.5,
        "price": 0.0,
-       "prob": 0.6992,
+       "prob": 0.7113,
        "push": 0,
        "crosses": [],
-       "selection": "New York Giants +7.5 -> +13.5",
+       "selection": "New York Giants +8.5 -> +14.5",
        "game_id": "rec_b98c5fdebb234c",
        "game": "New York Giants @ Seattle Seahawks",
        "priority": "secondary",
@@ -7363,23 +7363,23 @@
      "alt_spreads": [
       {
        "team": "Seattle Seahawks",
-       "line": -10.5,
-       "prob": 0.3831
+       "line": -11.5,
+       "prob": 0.3758
       },
       {
        "team": "New York Giants",
-       "line": 4.5,
-       "prob": 0.4158
+       "line": 5.5,
+       "prob": 0.4226
       },
       {
        "team": "Seattle Seahawks",
-       "line": -4.5,
-       "prob": 0.5842
+       "line": -5.5,
+       "prob": 0.5774
       },
       {
        "team": "New York Giants",
-       "line": 10.5,
-       "prob": 0.6169
+       "line": 11.5,
+       "prob": 0.6242
       }
      ]
     },
@@ -8797,10 +8797,10 @@
      "date": "2026-12-13",
      "frozen": false,
      "line": -2.5,
-     "total_line": 47.5,
+     "total_line": 46.5,
      "model_margin": -0.5,
      "blend_margin": -2.17,
-     "proj_total": 44.827,
+     "proj_total": 44.126999999999995,
      "factors": [
       "weather +0.0 to home",
       "injuries: home -1.0, away -0.12",
@@ -8834,15 +8834,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 47.5,
-       "price": -121.0,
-       "proj": 44.83,
-       "prob": 0.6212,
-       "edge": 2.67,
+       "line": 46.5,
+       "price": -101.0,
+       "proj": 44.13,
+       "prob": 0.6079,
+       "edge": 2.37,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Under 47.5",
+       "selection": "Under 46.5",
        "game_id": "rec_bb474a54550040",
        "game": "Kansas City Chiefs @ Cincinnati Bengals",
        "priority": "primary",
@@ -8897,13 +8897,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 47.5,
-       "line": 53.5,
+       "base_line": 46.5,
+       "line": 52.5,
        "price": 0.0,
-       "prob": 0.8071,
+       "prob": 0.7988,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 47.5 -> 53.5",
+       "selection": "Under 46.5 -> 52.5",
        "game_id": "rec_bb474a54550040",
        "game": "Kansas City Chiefs @ Cincinnati Bengals",
        "priority": "secondary",
@@ -9562,18 +9562,18 @@
        "side": "away",
        "team": "Tampa Bay Buccaneers",
        "line": 0.0,
-       "price": 116.0,
+       "price": 117.0,
        "price_estimated": false,
        "proj": 1.06,
        "prob": 0.4556,
-       "edge": -0.0073,
+       "edge": -0.0052,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tampa Bay Buccaneers ML +116",
+       "selection": "Tampa Bay Buccaneers ML +117",
        "game_id": "rec_f3c2b86df9ec45",
        "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
        "priority": "primary",
@@ -9885,6 +9885,57 @@
        "market": "parlay",
        "legs": [
         {
+         "game_id": "rec_ba52a3f16c1a4e",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.9894,
+         "price": -1260.0,
+         "pro_favorite": true,
+         "selection": "Chicago Bears ML -1260",
+         "game": "Chicago Bears @ Miami Dolphins",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_bb474a54550040",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6079,
+         "price": -101.0,
+         "pro_favorite": false,
+         "selection": "Under 46.5",
+         "game": "Kansas City Chiefs @ Cincinnati Bengals",
+         "line": 46.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_f3c2b86df9ec45",
+         "market_kind": "spread",
+         "side": "away",
+         "prob": 0.6509,
+         "price": -111.0,
+         "pro_favorite": false,
+         "selection": "Tampa Bay Buccaneers +2.5 (spread)",
+         "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+         "line": 2.5,
+         "grade_market": "spread"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.3915,
+       "price": 308,
+       "break_even_prob": 0.2449,
+       "break_even_price": 308,
+       "edge": 0.1466,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
          "game_id": "rec_3d43c124431241",
          "market_kind": "spread",
          "side": "away",
@@ -9982,57 +10033,6 @@
        "tier": "Max Play",
        "units": 0.5,
        "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_3d43c124431241",
-         "market_kind": "spread",
-         "side": "away",
-         "prob": 0.6206,
-         "price": -109.0,
-         "pro_favorite": false,
-         "selection": "Los Angeles Chargers +3 (spread)",
-         "game": "Los Angeles Chargers @ Las Vegas Raiders",
-         "line": 3.0,
-         "grade_market": "spread"
-        },
-        {
-         "game_id": "rec_ba52a3f16c1a4e",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.9894,
-         "price": -1260.0,
-         "pro_favorite": true,
-         "selection": "Chicago Bears ML -1260",
-         "game": "Chicago Bears @ Miami Dolphins",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_90e94cf2c55543",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.944,
-         "price": -1060.0,
-         "pro_favorite": true,
-         "selection": "San Francisco 49ers ML -1060",
-         "game": "San Francisco 49ers @ Los Angeles Chargers",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.5796,
-       "price": 126,
-       "break_even_prob": 0.4415,
-       "break_even_price": 126,
-       "edge": 0.1381,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
       }
      ],
      "teaser": [
@@ -10043,15 +10043,15 @@
          "game_id": "rec_bb474a54550040",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.8071,
+         "prob": 0.7988,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
+         "selection": "Under 46.5 -> 52.5",
          "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 53.5,
+         "line": 52.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 47.5
+         "base_line": 46.5
         },
         {
          "game_id": "rec_2f3239c1eaa34f",
@@ -10083,11 +10083,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4785,
+       "prob": 0.4735,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.0938,
+       "edge": 0.0889,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10100,15 +10100,15 @@
          "game_id": "rec_bb474a54550040",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.8071,
+         "prob": 0.7988,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
+         "selection": "Under 46.5 -> 52.5",
          "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 53.5,
+         "line": 52.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 47.5
+         "base_line": 46.5
         },
         {
          "game_id": "rec_2f3239c1eaa34f",
@@ -10140,11 +10140,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4754,
+       "prob": 0.4705,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.0908,
+       "edge": 0.0859,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10157,15 +10157,15 @@
          "game_id": "rec_bb474a54550040",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.8071,
+         "prob": 0.7988,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
+         "selection": "Under 46.5 -> 52.5",
          "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 53.5,
+         "line": 52.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 47.5
+         "base_line": 46.5
         },
         {
          "game_id": "rec_2f3239c1eaa34f",
@@ -10197,11 +10197,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4711,
+       "prob": 0.4662,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.0865,
+       "edge": 0.0816,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10214,15 +10214,15 @@
          "game_id": "rec_bb474a54550040",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.8071,
+         "prob": 0.7988,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
+         "selection": "Under 46.5 -> 52.5",
          "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 53.5,
+         "line": 52.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 47.5
+         "base_line": 46.5
         },
         {
          "game_id": "rec_2f3239c1eaa34f",
@@ -10254,11 +10254,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4706,
+       "prob": 0.4658,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.086,
+       "edge": 0.0812,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -10271,15 +10271,15 @@
          "game_id": "rec_bb474a54550040",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.8071,
+         "prob": 0.7988,
          "price": null,
          "pro_favorite": false,
-         "selection": "Under 47.5 -> 53.5",
+         "selection": "Under 46.5 -> 52.5",
          "game": "Kansas City Chiefs @ Cincinnati Bengals",
-         "line": 53.5,
+         "line": 52.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 47.5
+         "base_line": 46.5
         },
         {
          "game_id": "rec_b158b9b7e1094e",
@@ -10311,11 +10311,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4702,
+       "prob": 0.4653,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.0856,
+       "edge": 0.0807,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -12237,5 +12237,5 @@
    "NFL teaser_leg: n=129, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0002)"
   ]
  },
- "narrative_sha256": "fe7a7770e081c7c05ccb681d58f1a79453fb1e4f64a42ea45a0642b4419edbe3"
+ "narrative_sha256": "fe3c5bbbd98765f23fad7f94bba22c14294720de53a934ce4911698a97ee6650"
 }
