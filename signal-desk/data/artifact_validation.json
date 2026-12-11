@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T21:38:50.348178+00:00",
+  "checked_at": "2026-12-11T22:38:32.824532+00:00",
   "central_date": "2026-12-11",
   "ready": true,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.011,
+      "age_hours": 0.008,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 29.364,
+      "age_hours": 30.359,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,41 +26,44 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 29.4,
+      "age_hours": 30.4,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.011,
+      "age_hours": 0.008,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.03,
+      "age_hours": 0.025,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
-      "status": "ok",
-      "last_good_age_hours": 3.097,
-      "age_hours": 3.097
+      "status": "degraded",
+      "last_good_age_hours": 4.092,
+      "age_hours": 4.092
     },
     "espn-sync.yml": {
-      "age_hours": 0.197,
+      "age_hours": 1.192,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.091,
+      "age_hours": 1.086,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 9.43,
+      "age_hours": 10.425,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 29.36h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 29.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices."
+    "splash_board: 30.36h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 30.40h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "injury-pull.yml: latest run is 4.09h old (limit 4h); last good pull 4.09h ago. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
-  "degraded": [],
+  "degraded": [
+    "injury_data"
+  ],
   "paper_picks_only": true
 }
