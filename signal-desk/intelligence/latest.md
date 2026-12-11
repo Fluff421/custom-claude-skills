@@ -110,15 +110,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -463 | 86% | Lean | 0.5 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -471 | 86% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1360 | 100% | Strong Play | 1.0 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -596 | 90% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -610 | 90% | Lean | 0.5 |
 | Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
 - NCAAF parlay: Alabama -13.5 (spread) + Over 37.5 | model 29.8%, needs +274 to break even, edge +3.1%, Lean
-- NFL parlay: Under 50.5 + Chicago Bears ML -1360 + Detroit Lions ML -596 | model 51.5%, needs +149 to break even, edge +11.4%, Max Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1360 + Detroit Lions ML -610 | model 51.5%, needs +149 to break even, edge +11.3%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1360 | model 57.5%, needs +114 to break even, edge +10.7%, Max Play
-- NFL parlay: Seattle Seahawks ML -463 + Chicago Bears ML -1360 + Detroit Lions ML -596 | model 76.3%, needs -191 to break even, edge +10.7%, Max Play
+- NFL parlay: Under 50.5 + Seattle Seahawks ML -471 + Chicago Bears ML -1360 | model 49.2%, needs +159 to break even, edge +10.6%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Under 45.5 -> 51.5 | model 46.2%, needs +160 to break even, edge +7.8%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 38.5 -> 32.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Under 47.5 -> 53.5 | model 45.9%, needs +160 to break even, edge +7.5%, Strong Play
