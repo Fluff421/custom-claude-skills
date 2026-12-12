@@ -37,8 +37,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +2.5 (spread) | 53% | +2.5 pts | No Play | 0 |
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 47.5 | 55% | +1.0 pts | No Play | 0 |
-| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -140 | 57% | -1.2% | No Play | 0 |
+| Kansas City Chiefs @ Cincinnati Bengals | total | Under 48.5 | 56% | +1.3 pts | No Play | 0 |
+| Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -145 | 57% | -2.0% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +144 | 43% | +2.0% | No Play | 0 |
@@ -56,10 +56,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -172 | 64% | +1.2% | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | total | Under 45.5 | 53% | +0.6 pts | No Play | 0 |
-| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -247 | 73% | +1.5% | No Play | 0 |
+| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -248 | 73% | +1.4% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 42.5 | 54% | +0.8 pts | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +127 | 43% | -1.1% | No Play | 0 |
+| Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +129 | 43% | -0.7% | No Play | 0 |
 | Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 51% | +1.4 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | total | Under 45.5 | 55% | +1.1 pts | No Play | 0 |
 | Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -160 | 61% | -0.9% | No Play | 0 |
@@ -92,9 +92,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best 6-point teasers
 
+- Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 48.5 -> 54.5: model 46.7%, needs +160 to break even (reference payout +160), edge +8.3%, Max Play
 - Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 45.5 -> 51.5: model 46.4%, needs +160 to break even (reference payout +160), edge +8.0%, Strong Play
 - Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Over 38.5 -> 32.5: model 46.4%, needs +160 to break even (reference payout +160), edge +8.0%, Strong Play
-- Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 47.5 -> 53.5: model 46.2%, needs +160 to break even (reference payout +160), edge +7.7%, Strong Play
 - Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Over 40.5 -> 34.5: model 46.1%, needs +160 to break even (reference payout +160), edge +7.7%, Strong Play
 - Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Over 42.5 -> 36.5: model 45.9%, needs +160 to break even (reference payout +160), edge +7.4%, Strong Play
 

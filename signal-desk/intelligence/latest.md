@@ -117,9 +117,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 50.5 + Chicago Bears ML -1360 | model 57.7%, needs +114 to break even, edge +10.9%, Max Play
 - NFL parlay: Chicago Bears ML -1360 + Under 53.5 | model 57.7%, needs +105 to break even, edge +8.9%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1360 + Under 53.5 | model 33.4%, needs +308 to break even, edge +8.9%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 48.5 -> 54.5 | model 46.7%, needs +160 to break even, edge +8.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 45.5 -> 51.5 | model 46.4%, needs +160 to break even, edge +8.0%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Over 38.5 -> 32.5 | model 46.4%, needs +160 to break even, edge +8.0%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 47.5 -> 53.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
 
 ## Results and learning by market
 
