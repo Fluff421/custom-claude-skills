@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-12 02:39Z
+# Pick-time check at the newest Splash lines, 2026-12-12 03:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 34 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 35 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -17,7 +17,7 @@ Warning: the newest Splash snapshot is 34 hours old. Paste a fresh File 1 dump b
 | Navy @ Army | 2026-12-12 | total | Over 37.5 | Strong Play | 56.7% | 5.65 |  |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Lean | 53.2% | 1.17 |  |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 53.2% | 1.17 |  |
-| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 53.9% | 1.42 |  |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 54.0% | 1.45 |  |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 59.3% | 2.03 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):

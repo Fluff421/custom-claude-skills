@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:38:33+00:00",
+ "generated_at": "2026-12-12T03:38:34+00:00",
  "date": "2026-12-11",
  "games": [
   {
@@ -136,147 +136,6 @@
      "team": "Cincinnati",
      "line": 16.5,
      "prob": 0.565
-    }
-   ]
-  },
-  {
-   "game_id": "rec_bb474a54550040",
-   "game": "Kansas City Chiefs @ Cincinnati Bengals",
-   "league": "NFL",
-   "date": "2026-12-13",
-   "frozen": false,
-   "line": -2.5,
-   "total_line": 48.5,
-   "model_margin": -0.5,
-   "blend_margin": -1.7125,
-   "proj_total": 47.19799999999999,
-   "factors": [
-    "injuries: home -0.0, away -0.48",
-    "QB: HOME QB PLAYING Joe Burrow [auto espn 2026-12-11] | AWAY QB PLAYING Patrick Mahomes [auto espn 2026-12-11]",
-    "weather: 48F, Rain | no severity"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Cincinnati Bengals",
-     "line": 2.5,
-     "price": -105.0,
-     "proj": -0.5,
-     "prob": 0.5254,
-     "edge": 2.5,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Cincinnati Bengals +2.5 (spread)",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 48.5,
-     "price": -113.0,
-     "proj": 47.2,
-     "prob": 0.5596,
-     "edge": 1.3,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 48.5",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Kansas City Chiefs",
-     "line": 0.0,
-     "price": -145.0,
-     "price_estimated": false,
-     "proj": -1.71,
-     "prob": 0.5715,
-     "edge": -0.0203,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Kansas City Chiefs ML -145",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Cincinnati Bengals",
-     "base_line": 2.5,
-     "line": 8.5,
-     "price": 0.0,
-     "prob": 0.7307,
-     "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "Cincinnati Bengals +2.5 -> +8.5 (crosses 3 and 7)",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 48.5,
-     "line": 54.5,
-     "price": 0.0,
-     "prob": 0.7674,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 48.5 -> 54.5",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Cincinnati Bengals",
-     "line": -0.5,
-     "prob": 0.4335
-    },
-    {
-     "team": "Kansas City Chiefs",
-     "line": -5.5,
-     "prob": 0.3672
-    },
-    {
-     "team": "Cincinnati Bengals",
-     "line": 5.5,
-     "prob": 0.6328
-    },
-    {
-     "team": "Kansas City Chiefs",
-     "line": 0.5,
-     "prob": 0.5665
     }
    ]
   },
@@ -567,6 +426,148 @@
    ]
   },
   {
+   "game_id": "rec_e6a65ca650dc4f",
+   "game": "Atlanta Falcons @ Cleveland Browns",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "frozen": false,
+   "line": 3.0,
+   "total_line": 35.5,
+   "model_margin": 3.4000000000000004,
+   "blend_margin": 3.504,
+   "proj_total": 36.097899999999996,
+   "factors": [
+    "weather -0.1 to home",
+    "injuries: home -0.42, away -1.73",
+    "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-11] | AWAY QB PLAYING Andy Dalton [auto espn 2026-12-11]",
+    "weather: 46F, wind 11mph, precip 67% | sev=0.40 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -1.2",
+    "injuries -0.3"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Cleveland Browns",
+     "line": -3.0,
+     "price": -119.0,
+     "proj": 3.4000000000000004,
+     "prob": 0.5162,
+     "edge": 1.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Cleveland Browns -3 (spread)",
+     "game_id": "rec_e6a65ca650dc4f",
+     "game": "Atlanta Falcons @ Cleveland Browns",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 35.5,
+     "price": -113.0,
+     "proj": 36.1,
+     "prob": 0.5274,
+     "edge": 0.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 35.5",
+     "game_id": "rec_e6a65ca650dc4f",
+     "game": "Atlanta Falcons @ Cleveland Browns",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Cleveland Browns",
+     "line": 0.0,
+     "price": -173.0,
+     "price_estimated": false,
+     "proj": 3.5,
+     "prob": 0.6449,
+     "edge": 0.0112,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Cleveland Browns ML -173",
+     "game_id": "rec_e6a65ca650dc4f",
+     "game": "Atlanta Falcons @ Cleveland Browns",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Atlanta Falcons",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.683,
+     "push": 0.026,
+     "crosses": [
+      7
+     ],
+     "selection": "Atlanta Falcons +3 -> +9 (crosses 7)",
+     "game_id": "rec_e6a65ca650dc4f",
+     "game": "Atlanta Falcons @ Cleveland Browns",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 35.5,
+     "line": 29.5,
+     "price": 0.0,
+     "prob": 0.7453,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 35.5 -> 29.5",
+     "game_id": "rec_e6a65ca650dc4f",
+     "game": "Atlanta Falcons @ Cleveland Browns",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Cleveland Browns",
+     "line": -6.0,
+     "prob": 0.3851
+    },
+    {
+     "team": "Atlanta Falcons",
+     "line": 0.0,
+     "prob": 0.3801
+    },
+    {
+     "team": "Cleveland Browns",
+     "line": 0.0,
+     "prob": 0.5924
+    },
+    {
+     "team": "Atlanta Falcons",
+     "line": 6.0,
+     "prob": 0.5798
+    }
+   ]
+  },
+  {
    "game_id": "rec_b98c5fdebb234c",
    "game": "New York Giants @ Seattle Seahawks",
    "league": "NFL",
@@ -847,148 +848,6 @@
    ]
   },
   {
-   "game_id": "rec_e6a65ca650dc4f",
-   "game": "Atlanta Falcons @ Cleveland Browns",
-   "league": "NFL",
-   "date": "2026-12-13",
-   "frozen": false,
-   "line": 3.0,
-   "total_line": 35.5,
-   "model_margin": 3.4000000000000004,
-   "blend_margin": 3.504,
-   "proj_total": 36.097899999999996,
-   "factors": [
-    "weather -0.1 to home",
-    "injuries: home -0.42, away -1.73",
-    "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-11] | AWAY QB PLAYING Andy Dalton [auto espn 2026-12-11]",
-    "weather: 46F, wind 11mph, precip 67% | sev=0.40 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -1.2",
-    "injuries -0.3"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Cleveland Browns",
-     "line": -3.0,
-     "price": -119.0,
-     "proj": 3.4000000000000004,
-     "prob": 0.5162,
-     "edge": 1.6,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Cleveland Browns -3 (spread)",
-     "game_id": "rec_e6a65ca650dc4f",
-     "game": "Atlanta Falcons @ Cleveland Browns",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 35.5,
-     "price": -113.0,
-     "proj": 36.1,
-     "prob": 0.5274,
-     "edge": 0.6,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 35.5",
-     "game_id": "rec_e6a65ca650dc4f",
-     "game": "Atlanta Falcons @ Cleveland Browns",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Cleveland Browns",
-     "line": 0.0,
-     "price": -173.0,
-     "price_estimated": false,
-     "proj": 3.5,
-     "prob": 0.6449,
-     "edge": 0.0112,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Cleveland Browns ML -173",
-     "game_id": "rec_e6a65ca650dc4f",
-     "game": "Atlanta Falcons @ Cleveland Browns",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Atlanta Falcons",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.683,
-     "push": 0.026,
-     "crosses": [
-      7
-     ],
-     "selection": "Atlanta Falcons +3 -> +9 (crosses 7)",
-     "game_id": "rec_e6a65ca650dc4f",
-     "game": "Atlanta Falcons @ Cleveland Browns",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 35.5,
-     "line": 29.5,
-     "price": 0.0,
-     "prob": 0.7453,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 35.5 -> 29.5",
-     "game_id": "rec_e6a65ca650dc4f",
-     "game": "Atlanta Falcons @ Cleveland Browns",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Cleveland Browns",
-     "line": -6.0,
-     "prob": 0.3851
-    },
-    {
-     "team": "Atlanta Falcons",
-     "line": 0.0,
-     "prob": 0.3801
-    },
-    {
-     "team": "Cleveland Browns",
-     "line": 0.0,
-     "prob": 0.5924
-    },
-    {
-     "team": "Atlanta Falcons",
-     "line": 6.0,
-     "prob": 0.5798
-    }
-   ]
-  },
-  {
    "game_id": "rec_288357b454ca42",
    "game": "New Orleans Saints @ Carolina Panthers",
    "league": "NFL",
@@ -1194,18 +1053,18 @@
      "side": "away",
      "team": "Indianapolis Colts",
      "line": 0.0,
-     "price": 129.0,
+     "price": 128.0,
      "price_estimated": false,
      "proj": 1.68,
      "prob": 0.43,
-     "edge": -0.0067,
+     "edge": -0.0086,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Indianapolis Colts ML +129",
+     "selection": "Indianapolis Colts ML +128",
      "game_id": "rec_42ae591fa8eb49",
      "game": "Indianapolis Colts @ Philadelphia Eagles",
      "priority": "primary",
@@ -1552,145 +1411,6 @@
      "team": "Buffalo",
      "line": 14.5,
      "prob": 0.5915
-    }
-   ]
-  },
-  {
-   "game_id": "rec_b2f1411503a74d",
-   "game": "Kennesaw State @ Tulsa",
-   "league": "NCAAF",
-   "date": "2026-12-15",
-   "frozen": false,
-   "line": 6.5,
-   "total_line": 53.5,
-   "model_margin": 10.1,
-   "blend_margin": 7.022,
-   "proj_total": 53.7412,
-   "factors": [
-    "injuries: home -0.05, away -0.04",
-    "weather: 45F, wind 8mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "line": -6.5,
-     "price": -118.0,
-     "proj": 10.1,
-     "prob": 0.5139,
-     "edge": 3.6,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Tulsa -6.5 (spread)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 53.5,
-     "price": -110.0,
-     "proj": 53.74,
-     "prob": 0.503,
-     "edge": 0.24,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 53.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Kennesaw State",
-     "line": 0.0,
-     "price": 210.0,
-     "price_estimated": false,
-     "proj": 7.02,
-     "prob": 0.32,
-     "edge": -0.0026,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Kennesaw State ML +210",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Tulsa",
-     "base_line": -6.5,
-     "line": -0.5,
-     "price": 0.0,
-     "prob": 0.6157,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Tulsa -6.5 -> -0.5 (crosses 3)",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 53.5,
-     "line": 47.5,
-     "price": 0.0,
-     "prob": 0.6291,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 53.5 -> 47.5",
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Tulsa",
-     "line": -9.5,
-     "prob": 0.4233
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 3.5,
-     "prob": 0.4153
-    },
-    {
-     "team": "Tulsa",
-     "line": -3.5,
-     "prob": 0.5847
-    },
-    {
-     "team": "Kennesaw State",
-     "line": 9.5,
-     "prob": 0.5767
     }
    ]
   },
@@ -2254,6 +1974,288 @@
    ]
   },
   {
+   "game_id": "rec_bb474a54550040",
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "frozen": false,
+   "line": -2.5,
+   "total_line": 48.5,
+   "model_margin": -0.5,
+   "blend_margin": -1.7125,
+   "proj_total": 47.19799999999999,
+   "factors": [
+    "injuries: home -0.0, away -0.48",
+    "QB: HOME QB PLAYING Joe Burrow [auto espn 2026-12-11] | AWAY QB PLAYING Patrick Mahomes [auto espn 2026-12-11]",
+    "weather: 48F, Rain | no severity"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Cincinnati Bengals",
+     "line": 2.5,
+     "price": -105.0,
+     "proj": -0.5,
+     "prob": 0.5254,
+     "edge": 2.5,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Cincinnati Bengals +2.5 (spread)",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 48.5,
+     "price": -113.0,
+     "proj": 47.2,
+     "prob": 0.5596,
+     "edge": 1.3,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 48.5",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Kansas City Chiefs",
+     "line": 0.0,
+     "price": -145.0,
+     "price_estimated": false,
+     "proj": -1.71,
+     "prob": 0.5715,
+     "edge": -0.0203,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kansas City Chiefs ML -145",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Cincinnati Bengals",
+     "base_line": 2.5,
+     "line": 8.5,
+     "price": 0.0,
+     "prob": 0.7307,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "Cincinnati Bengals +2.5 -> +8.5 (crosses 3 and 7)",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 48.5,
+     "line": 54.5,
+     "price": 0.0,
+     "prob": 0.7674,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 48.5 -> 54.5",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Cincinnati Bengals",
+     "line": -0.5,
+     "prob": 0.4335
+    },
+    {
+     "team": "Kansas City Chiefs",
+     "line": -5.5,
+     "prob": 0.3672
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "line": 5.5,
+     "prob": 0.6328
+    },
+    {
+     "team": "Kansas City Chiefs",
+     "line": 0.5,
+     "prob": 0.5665
+    }
+   ]
+  },
+  {
+   "game_id": "rec_78cb247f7d6248",
+   "game": "Indiana @ BYU",
+   "league": "NCAAF",
+   "date": "2026-12-18",
+   "frozen": false,
+   "line": 1.5,
+   "total_line": 43.5,
+   "model_margin": -1.8000000000000007,
+   "blend_margin": 1.065,
+   "proj_total": 45.344612500000004,
+   "factors": [
+    "travel +0.5 to home",
+    "injuries: home -0.2, away -0.02",
+    "weather: 38F, Intermittent clouds | no severity"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Indiana",
+     "line": 1.5,
+     "price": -105.0,
+     "proj": -1.8000000000000007,
+     "prob": 0.5116,
+     "edge": 3.0,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Indiana +1.5 (spread)",
+     "game_id": "rec_78cb247f7d6248",
+     "game": "Indiana @ BYU",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 43.5,
+     "price": -112.0,
+     "proj": 45.34,
+     "prob": 0.5226,
+     "edge": 1.84,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 43.5",
+     "game_id": "rec_78cb247f7d6248",
+     "game": "Indiana @ BYU",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Indiana",
+     "line": 0.0,
+     "price": 105.0,
+     "price_estimated": false,
+     "proj": 1.06,
+     "prob": 0.4717,
+     "edge": -0.0161,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Indiana ML +105",
+     "game_id": "rec_78cb247f7d6248",
+     "game": "Indiana @ BYU",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Indiana",
+     "base_line": 1.5,
+     "line": 7.5,
+     "price": 0.0,
+     "prob": 0.6228,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "Indiana +1.5 -> +7.5 (crosses 3 and 7)",
+     "game_id": "rec_78cb247f7d6248",
+     "game": "Indiana @ BYU",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 43.5,
+     "line": 37.5,
+     "price": 0.0,
+     "prob": 0.6588,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 43.5 -> 37.5",
+     "game_id": "rec_78cb247f7d6248",
+     "game": "Indiana @ BYU",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "BYU",
+     "line": -4.5,
+     "prob": 0.4058
+    },
+    {
+     "team": "Indiana",
+     "line": -1.5,
+     "prob": 0.4346
+    },
+    {
+     "team": "BYU",
+     "line": 1.5,
+     "prob": 0.5654
+    },
+    {
+     "team": "Indiana",
+     "line": 4.5,
+     "prob": 0.5942
+    }
+   ]
+  },
+  {
    "game_id": "rec_f3c2b86df9ec45",
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
    "league": "NFL",
@@ -2392,6 +2394,145 @@
      "team": "Tampa Bay Buccaneers",
      "line": 5.5,
      "prob": 0.6509
+    }
+   ]
+  },
+  {
+   "game_id": "rec_b2f1411503a74d",
+   "game": "Kennesaw State @ Tulsa",
+   "league": "NCAAF",
+   "date": "2026-12-15",
+   "frozen": false,
+   "line": 6.5,
+   "total_line": 53.5,
+   "model_margin": 10.1,
+   "blend_margin": 7.022,
+   "proj_total": 53.7412,
+   "factors": [
+    "injuries: home -0.05, away -0.04",
+    "weather: 45F, wind 8mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "line": -6.5,
+     "price": -118.0,
+     "proj": 10.1,
+     "prob": 0.5139,
+     "edge": 3.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Tulsa -6.5 (spread)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 53.5,
+     "price": -110.0,
+     "proj": 53.74,
+     "prob": 0.503,
+     "edge": 0.24,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 53.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Kennesaw State",
+     "line": 0.0,
+     "price": 210.0,
+     "price_estimated": false,
+     "proj": 7.02,
+     "prob": 0.32,
+     "edge": -0.0026,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kennesaw State ML +210",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Tulsa",
+     "base_line": -6.5,
+     "line": -0.5,
+     "price": 0.0,
+     "prob": 0.6157,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Tulsa -6.5 -> -0.5 (crosses 3)",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 53.5,
+     "line": 47.5,
+     "price": 0.0,
+     "prob": 0.6291,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 53.5 -> 47.5",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Tulsa",
+     "line": -9.5,
+     "prob": 0.4233
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 3.5,
+     "prob": 0.4153
+    },
+    {
+     "team": "Tulsa",
+     "line": -3.5,
+     "prob": 0.5847
+    },
+    {
+     "team": "Kennesaw State",
+     "line": 9.5,
+     "prob": 0.5767
     }
    ]
   },
@@ -2675,147 +2816,6 @@
      "team": "Navy",
      "line": 0.0,
      "prob": 0.5483
-    }
-   ]
-  },
-  {
-   "game_id": "rec_78cb247f7d6248",
-   "game": "Indiana @ BYU",
-   "league": "NCAAF",
-   "date": "2026-12-18",
-   "frozen": false,
-   "line": 1.5,
-   "total_line": 43.5,
-   "model_margin": -1.8000000000000007,
-   "blend_margin": 1.065,
-   "proj_total": 45.344612500000004,
-   "factors": [
-    "travel +0.5 to home",
-    "injuries: home -0.2, away -0.02",
-    "weather: 38F, Intermittent clouds | no severity"
-   ],
-   "total_factor_why": [
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Indiana",
-     "line": 1.5,
-     "price": -105.0,
-     "proj": -1.8000000000000007,
-     "prob": 0.5116,
-     "edge": 3.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Indiana +1.5 (spread)",
-     "game_id": "rec_78cb247f7d6248",
-     "game": "Indiana @ BYU",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 43.5,
-     "price": -112.0,
-     "proj": 45.34,
-     "prob": 0.5226,
-     "edge": 1.84,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 43.5",
-     "game_id": "rec_78cb247f7d6248",
-     "game": "Indiana @ BYU",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Indiana",
-     "line": 0.0,
-     "price": 105.0,
-     "price_estimated": false,
-     "proj": 1.06,
-     "prob": 0.4717,
-     "edge": -0.0161,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Indiana ML +105",
-     "game_id": "rec_78cb247f7d6248",
-     "game": "Indiana @ BYU",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Indiana",
-     "base_line": 1.5,
-     "line": 7.5,
-     "price": 0.0,
-     "prob": 0.6228,
-     "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "Indiana +1.5 -> +7.5 (crosses 3 and 7)",
-     "game_id": "rec_78cb247f7d6248",
-     "game": "Indiana @ BYU",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 43.5,
-     "line": 37.5,
-     "price": 0.0,
-     "prob": 0.6588,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 43.5 -> 37.5",
-     "game_id": "rec_78cb247f7d6248",
-     "game": "Indiana @ BYU",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "BYU",
-     "line": -4.5,
-     "prob": 0.4058
-    },
-    {
-     "team": "Indiana",
-     "line": -1.5,
-     "prob": 0.4346
-    },
-    {
-     "team": "BYU",
-     "line": 1.5,
-     "prob": 0.5654
-    },
-    {
-     "team": "Indiana",
-     "line": 4.5,
-     "prob": 0.5942
     }
    ]
   },
