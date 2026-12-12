@@ -30,18 +30,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ BYU | spread | Indiana +1.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 52% | +1.8 pts | No Play | 0 |
 | Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.6% | No Play | 0 |
-| Navy @ Army | spread | Army +2.5 (spread) | 52% | +4.0 pts | No Play | 0 |
-| Navy @ Army | total | Over 40.5 | 56% | +4.8 pts | Strong Play | 1 |
-| Navy @ Army | moneyline | Army ML +140 | 44% | +2.1% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +5.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 52% | +2.0 pts | No Play | 0 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +130 | 44% | +0.7% | No Play | 0 |
 
 ### NCAAF Best parlays
 
-- Alabama -13.5 (spread) + Over 40.5: model 29.2%, needs +265 to break even (reference payout +265), edge +1.8%, No Play
-- Over 36.5 + Over 40.5: model 29.6%, needs +258 to break even (reference payout +258), edge +1.6%, No Play
-- Alabama -13.5 (spread) + Over 36.5 + Over 40.5: model 15.5%, needs +569 to break even (reference payout +569), edge +0.5%, No Play
 - Alabama -13.5 (spread) + Over 36.5: model 27.8%, needs +243 to break even (reference payout +243), edge -1.4%, No Play
 
 ## NFL
@@ -56,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +146 | 43% | +2.4% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -144 | 60% | +1.4% | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 60% | +1.2% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1500 | 99% | +5.6% | Lean | 0.5 |
@@ -80,13 +74,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -250 | 72% | +0.2% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -299 | 74% | -0.7% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -301 | 74% | -0.8% | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | spread | Cleveland Browns -3 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -171 | 65% | +1.5% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -474 | 84% | +1.7% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -466 | 84% | +2.0% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -1.5 (spread) | 51% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | +1.5 pts | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -123 | 58% | +2.9% | No Play | 0 |

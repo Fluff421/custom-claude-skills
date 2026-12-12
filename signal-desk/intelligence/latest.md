@@ -106,10 +106,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -598 | 89% | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
-| Navy @ Army | total | Over 40.5 | 56% | Strong Play | 1.0 |
-- NCAAF parlay: Alabama -13.5 (spread) + Over 40.5 | model 29.2%, needs +265 to break even, edge +1.8%, No Play
-- NCAAF parlay: Over 36.5 + Over 40.5 | model 29.6%, needs +258 to break even, edge +1.6%, No Play
-- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 + Over 40.5 | model 15.5%, needs +569 to break even, edge +0.5%, No Play
+- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 27.8%, needs +243 to break even, edge -1.4%, No Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1500 + Detroit Lions ML -598 | model 51.1%, needs +145 to break even, edge +10.3%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1500 | model 57.5%, needs +110 to break even, edge +9.9%, Max Play
 - NFL parlay: Chicago Bears ML -1500 + Under 53.5 + Detroit Lions ML -598 | model 51.1%, needs +138 to break even, edge +9.0%, Max Play
