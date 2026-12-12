@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T06:38:16Z",
+ "generated_at_utc": "2026-12-12T06:47:35Z",
  "generated_for_central_date": "2026-12-12",
  "graded_picks_csv_rows": 400,
  "ledger_health": {
@@ -622,8 +622,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T02:40:30Z",
-   "age_h": 4.0,
-   "status": "ok"
+   "age_h": 4.1,
+   "status": "missed"
   },
   {
    "workflow": "Pick Engine",
@@ -631,7 +631,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T06:08:54Z",
-   "age_h": 0.5,
+   "age_h": 0.6,
    "status": "ok"
   },
   {
@@ -640,7 +640,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-11T15:45:01Z",
-   "age_h": 14.9,
+   "age_h": 15.0,
    "status": "missed"
   },
   {
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-12T05:49:24Z",
-   "age_h": 0.8,
+   "age_h": 1.0,
    "status": "ok"
   },
   {
@@ -657,8 +657,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-12T06:10:49Z",
-   "age_h": 0.5,
+   "last_scheduled_run_utc": "2026-12-12T06:47:18Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -667,7 +667,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-12T01:46:10Z",
-   "age_h": 4.9,
+   "age_h": 5.0,
    "status": "ok"
   },
   {
@@ -676,7 +676,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-11T15:06:46Z",
-   "age_h": 15.5,
+   "age_h": 15.7,
    "status": "missed"
   }
  ],
