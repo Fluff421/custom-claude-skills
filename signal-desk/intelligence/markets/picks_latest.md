@@ -31,17 +31,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ BYU | total | Over 43.5 | 52% | +1.8 pts | No Play | 0 |
 | Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.6% | No Play | 0 |
 | Navy @ Army | spread | Army +2.5 (spread) | 52% | +4.0 pts | No Play | 0 |
-| Navy @ Army | total | Over 36.5 | 57% | +6.0 pts | Strong Play | 1 |
-| Navy @ Army | moneyline | Army ML +124 | 45% | +0.3% | No Play | 0 |
+| Navy @ Army | total | Over 38.5 | 56% | +5.3 pts | Strong Play | 1 |
+| Navy @ Army | moneyline | Army ML +130 | 44% | +0.3% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +5.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 52% | +2.0 pts | No Play | 0 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +130 | 44% | +0.7% | No Play | 0 |
 
 ### NCAAF Best parlays
 
-- Alabama -13.5 (spread) + Over 36.5: model 29.9%, needs +245 to break even (reference payout +245), edge +0.9%, No Play
-- Over 36.5 + Over 36.5: model 30.3%, needs +239 to break even (reference payout +239), edge +0.8%, No Play
-- Alabama -13.5 (spread) + Over 36.5 + Over 36.5: model 15.8%, needs +533 to break even (reference payout +533), edge +0.1%, No Play
+- Alabama -13.5 (spread) + Over 38.5: model 29.5%, needs +270 to break even (reference payout +270), edge +2.5%, Lean
+- Over 36.5 + Over 38.5: model 29.9%, needs +263 to break even (reference payout +263), edge +2.4%, Lean
+- Alabama -13.5 (spread) + Over 36.5 + Over 38.5: model 15.7%, needs +579 to break even (reference payout +579), edge +0.9%, No Play
 - Alabama -13.5 (spread) + Over 36.5: model 27.8%, needs +243 to break even (reference payout +243), edge -1.4%, No Play
 
 ## NFL
@@ -64,8 +64,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -459 | 84% | +2.2% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
-| Chicago Bears @ Miami Dolphins | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1560 | 99% | +5.4% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | total | Under 41.5 | 55% | +1.2 pts | No Play | 0 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1520 | 99% | +5.5% | Lean | 0.5 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +1.8% | No Play | 0 |
@@ -102,11 +102,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 50.5 + Chicago Bears ML -1560 + Detroit Lions ML -598: model 51.1%, needs +147 to break even (reference payout +147), edge +10.6%, Max Play
-- Under 50.5 + Chicago Bears ML -1560: model 57.5%, needs +112 to break even (reference payout +112), edge +10.3%, Max Play
-- Chicago Bears ML -1560 + Under 53.5 + Detroit Lions ML -598: model 51.1%, needs +137 to break even (reference payout +137), edge +8.9%, Max Play
-- Over 35.5 + Chicago Bears ML -1560 + Detroit Lions ML -598: model 51.4%, needs +134 to break even (reference payout +134), edge +8.7%, Max Play
-- Under 50.5 + Chicago Bears ML -1560 + Under 53.5: model 33.3%, needs +304 to break even (reference payout +304), edge +8.6%, Max Play
+- Under 50.5 + Chicago Bears ML -1520 + Detroit Lions ML -598: model 51.1%, needs +148 to break even (reference payout +148), edge +10.7%, Max Play
+- Under 50.5 + Chicago Bears ML -1520: model 57.5%, needs +112 to break even (reference payout +112), edge +10.3%, Max Play
+- Chicago Bears ML -1520 + Under 53.5 + Detroit Lions ML -598: model 51.1%, needs +137 to break even (reference payout +137), edge +8.9%, Max Play
+- Over 35.5 + Chicago Bears ML -1520 + Detroit Lions ML -598: model 51.4%, needs +134 to break even (reference payout +134), edge +8.8%, Max Play
+- Under 50.5 + Chicago Bears ML -1520 + Under 53.5: model 33.3%, needs +305 to break even (reference payout +305), edge +8.6%, Max Play
 
 ### NFL Best 6-point teasers
 
