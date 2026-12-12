@@ -10,12 +10,12 @@ Overall graded picks: 197-197 (Brier 0.2545).
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -13.5 (spread) | 0.5 | 52.5% | 7.5 |
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.2% | 3.7 |
-| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 53.9% | 4.5 |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 54.0% | 4.6 |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.6% | 4.2 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 53.6% | 4.2 |
 - Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts; weather: 63F, Intermittent clouds | no severity
 - San Francisco 49ers @ Los Angeles Chargers: injuries: home loses 0.96 pts, away loses 0.54 pts; look-ahead +0.5 pts to home; weather: 68F, Mostly clear | no severity
-- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.6 pts, away loses 1.08 pts; rest +0.5 pts to home; weather: 54F, wind 10mph, precip 0% | sev=0.00 | open-meteo
+- Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.72 pts, away loses 1.08 pts; rest +0.5 pts to home; weather: 54F, wind 10mph, precip 0% | sev=0.00 | open-meteo
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.92 pts, away loses 0.9 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.71 pts, away loses 0.93 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 55F, Mostly sunny | no severity
 
@@ -110,13 +110,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1380 | 100% | Strong Play | 1.0 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1540 | 100% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Navy @ Army | total | Over 37.5 | 57% | Strong Play | 1.0 |
-- NCAAF parlay: Alabama -13.5 (spread) + Over 37.5 | model 29.8%, needs +274 to break even, edge +3.1%, Lean
-- NFL parlay: Under 50.5 + Chicago Bears ML -1380 | model 57.7%, needs +113 to break even, edge +10.8%, Max Play
-- NFL parlay: Chicago Bears ML -1380 + Under 53.5 | model 57.7%, needs +105 to break even, edge +8.9%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1380 + Under 53.5 | model 33.4%, needs +307 to break even, edge +8.9%, Max Play
+| Navy @ Army | total | Over 36.5 | 57% | Strong Play | 1.0 |
+- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 30.0%, needs +245 to break even, edge +1.0%, No Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1540 | model 57.8%, needs +112 to break even, edge +10.6%, Max Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1540 + Under 53.5 | model 33.5%, needs +305 to break even, edge +8.8%, Max Play
+- NFL parlay: Chicago Bears ML -1540 + Under 53.5 | model 57.9%, needs +103 to break even, edge +8.7%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 48.5 -> 54.5 | model 46.7%, needs +160 to break even, edge +8.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Under 45.5 -> 51.5 | model 46.4%, needs +160 to break even, edge +8.0%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 50.5 -> 56.5 + Over 38.5 -> 32.5 | model 46.4%, needs +160 to break even, edge +8.0%, Strong Play

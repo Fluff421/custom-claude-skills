@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.2 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +210 | 32% | -0.3% | No Play | 0 |
 | Navy @ Army | spread | Army +3 (spread) | 52% | +4.5 pts | No Play | 0 |
-| Navy @ Army | total | Over 37.5 | 57% | +5.7 pts | Strong Play | 1 |
+| Navy @ Army | total | Over 36.5 | 57% | +6.0 pts | Strong Play | 1 |
 | Navy @ Army | moneyline | Army ML +124 | 44% | -0.9% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +5.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 51% | +1.1 pts | No Play | 0 |
@@ -30,7 +30,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Alabama -13.5 (spread) + Over 37.5: model 29.8%, needs +274 to break even (reference payout +274), edge +3.1%, Lean
+- Alabama -13.5 (spread) + Over 36.5: model 30.0%, needs +245 to break even (reference payout +245), edge +1.0%, No Play
 
 ## NFL
 
