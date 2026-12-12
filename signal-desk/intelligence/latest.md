@@ -89,7 +89,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 27 of 27 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Iowa @ Tennessee; Seattle Seahawks @ Philadelphia Eagles; Atlanta Falcons @ Cleveland Browns; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; New York Giants @ Seattle Seahawks
+- 27 of 27 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Iowa @ Tennessee; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Chicago Bears @ Miami Dolphins; South Alabama @ Fresno State
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
 
@@ -100,19 +100,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Iowa @ Tennessee | total | Over 36.5 | 53% | Lean | 0.5 |
-| Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1520 | 99% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -598 | 89% | Lean | 0.5 |
-| Navy @ Army | total | Over 38.5 | 56% | Strong Play | 1.0 |
+| Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
-- NCAAF parlay: Alabama -13.5 (spread) + Over 38.5 | model 29.5%, needs +270 to break even, edge +2.5%, Lean
-- NCAAF parlay: Over 36.5 + Over 38.5 | model 29.9%, needs +263 to break even, edge +2.4%, Lean
-- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 + Over 38.5 | model 15.7%, needs +579 to break even, edge +0.9%, No Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1520 + Detroit Lions ML -598 | model 51.1%, needs +148 to break even, edge +10.7%, Max Play
+| Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -597 | 89% | Lean | 0.5 |
+| Navy @ Army | total | Over 38.5 | 56% | Strong Play | 1.0 |
+- NCAAF parlay: Alabama -13.5 (spread) + Over 38.5 | model 29.5%, needs +260 to break even, edge +1.7%, No Play
+- NCAAF parlay: Over 36.5 + Over 38.5 | model 29.9%, needs +253 to break even, edge +1.6%, No Play
+- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 + Over 38.5 | model 15.7%, needs +560 to break even, edge +0.5%, No Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1520 + Detroit Lions ML -597 | model 51.1%, needs +148 to break even, edge +10.7%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1520 | model 57.5%, needs +112 to break even, edge +10.3%, Max Play
-- NFL parlay: Chicago Bears ML -1520 + Under 53.5 + Detroit Lions ML -598 | model 51.1%, needs +137 to break even, edge +8.9%, Max Play
+- NFL parlay: Chicago Bears ML -1520 + Under 53.5 + Detroit Lions ML -597 | model 51.1%, needs +138 to break even, edge +9.0%, Max Play
 - NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 - NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Over 35.5 -> 29.5 + Under 50.5 -> 56.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
