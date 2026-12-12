@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-12T05:38:05Z",
- "generated_for_central_date": "2026-12-11",
+ "generated_at_utc": "2026-12-12T06:09:38Z",
+ "generated_for_central_date": "2026-12-12",
  "graded_picks_csv_rows": 400,
  "ledger_health": {
   "games_today_or_later": 22,
@@ -23,22 +23,22 @@
      "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13)",
      "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)",
      "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
+     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
      "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
      "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
      "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
-     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
      "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
      "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
      "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
      "Kansas City Chiefs @ Cincinnati Bengals (NFL, 2026-12-13)",
      "Indiana @ BYU (NCAAF, 2026-12-18)",
+     "Navy @ Army (NCAAF, 2026-12-12)",
      "Tampa Bay Buccaneers @ Baltimore Ravens (NFL, 2026-12-13)",
      "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
      "Denver Broncos @ New York Jets (NFL, 2026-12-13)",
-     "Navy @ Army (NCAAF, 2026-12-12)",
-     "UConn @ Florida Atlantic (NCAAF, 2026-12-18)",
-     "South Alabama @ Fresno State (NCAAF, 2026-12-16)"
+     "South Alabama @ Fresno State (NCAAF, 2026-12-16)",
+     "UConn @ Florida Atlantic (NCAAF, 2026-12-18)"
     ]
    },
    "upcoming_no_espn_line": {
@@ -159,6 +159,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 48939989491,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48939989491",
+     "event": "workflow_run",
+     "created_at": "2026-12-12T06:08:54Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 48928877852,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48928877852",
      "event": "workflow_run",
@@ -193,21 +208,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48880385633",
      "event": "workflow_run",
      "created_at": "2026-12-11T21:33:22Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 48848566129,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48848566129",
-     "event": "workflow_run",
-     "created_at": "2026-12-11T18:33:23Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -289,11 +289,6 @@
      "run_id": 48669231426,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48669231426",
      "created_at": "2026-12-10T23:07:10Z"
-    },
-    {
-     "run_id": 48668742911,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48668742911",
-     "created_at": "2026-12-10T23:04:13Z"
     }
    ],
    "gate_skipped": [],
@@ -466,6 +461,20 @@
    "file": "context-calibrate.yml",
    "runs": [
     {
+     "run_id": 48938258665,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48938258665",
+     "event": "schedule",
+     "created_at": "2026-12-12T05:49:24Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 422,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 48780267843,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48780267843",
      "event": "workflow_dispatch",
@@ -602,7 +611,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T02:40:30Z",
-   "age_h": 3.0,
+   "age_h": 3.5,
    "status": "ok"
   },
   {
@@ -610,8 +619,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-12T04:06:43Z",
-   "age_h": 1.5,
+   "last_scheduled_run_utc": "2026-12-12T06:08:54Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -620,7 +629,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-11T15:45:01Z",
-   "age_h": 13.9,
+   "age_h": 14.4,
    "status": "missed"
   },
   {
@@ -628,8 +637,8 @@
    "file": "context-calibrate.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-12T04:06:35Z",
-   "age_h": 1.5,
+   "last_scheduled_run_utc": "2026-12-12T05:49:24Z",
+   "age_h": 0.3,
    "status": "ok"
   },
   {
@@ -638,7 +647,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-11T06:49:15Z",
-   "age_h": 22.8,
+   "age_h": 23.3,
    "status": "ok"
   },
   {
@@ -647,7 +656,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-12T01:46:10Z",
-   "age_h": 3.9,
+   "age_h": 4.4,
    "status": "ok"
   },
   {
@@ -656,7 +665,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-11T15:06:46Z",
-   "age_h": 14.5,
+   "age_h": 15.0,
    "status": "missed"
   }
  ],
