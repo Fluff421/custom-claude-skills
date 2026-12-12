@@ -6,9 +6,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Iowa @ Tennessee | total | Over 36.5 | 50% | +0.0 pts | No Play | 0 |
+| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -13.5 (spread) | 52% | +6.9 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Under 54.5 | 50% | +0.1 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -550 | 83% | -1.3% | No Play | 0 |
+| Kennesaw State @ Tulsa | spread | Tulsa -6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
+| Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.2 pts | No Play | 0 |
+| Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +210 | 32% | -0.3% | No Play | 0 |
+| Boise State @ Texas | total | Over 51.5 | 50% | +0.0 pts | No Play | 0 |
+| Boise State @ Texas | moneyline | Boise State ML +850 | 9% | -1.6% | No Play | 0 |
+| Texas Tech @ Miami | total | Over 64.5 | 50% | +0.0 pts | No Play | 0 |
+| Texas Tech @ Miami | moneyline | Texas Tech ML +215 | 31% | -0.3% | No Play | 0 |
+| South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 52% | +3.9 pts | No Play | 0 |
+| South Alabama @ Fresno State | total | Over 55.5 | 50% | +0.3 pts | No Play | 0 |
+| South Alabama @ Fresno State | moneyline | South Alabama ML +150 | 38% | -1.9% | No Play | 0 |
 | Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Buffalo @ North Texas | total | Under 57.5 | 50% | +0.2 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
@@ -18,12 +30,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Navy @ Army | spread | Army +3 (spread) | 52% | +4.5 pts | No Play | 0 |
 | Navy @ Army | total | Over 36.5 | 57% | +6.0 pts | Strong Play | 1 |
 | Navy @ Army | moneyline | Army ML +124 | 44% | -0.9% | No Play | 0 |
-| Kennesaw State @ Tulsa | spread | Tulsa -6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
-| Kennesaw State @ Tulsa | total | Over 53.5 | 50% | +0.2 pts | No Play | 0 |
-| Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +210 | 32% | -0.3% | No Play | 0 |
-| South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 52% | +3.9 pts | No Play | 0 |
-| South Alabama @ Fresno State | total | Over 55.5 | 50% | +0.3 pts | No Play | 0 |
-| South Alabama @ Fresno State | moneyline | South Alabama ML +150 | 38% | -1.9% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +5.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 52% | +2.0 pts | No Play | 0 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +130 | 44% | +0.7% | No Play | 0 |
@@ -36,6 +42,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Seattle Seahawks @ Philadelphia Eagles | total | Over 40.5 | 50% | +0.0 pts | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +361 | 20% | -1.5% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | total | Over 52.5 | 50% | +0.0 pts | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -123 | 58% | +2.8% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.8 pts | No Play | 0 |
+| New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.2 pts | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -460 | 84% | +2.3% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +144 | 43% | +2.0% | No Play | 0 |
@@ -45,9 +58,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | spread | Cleveland Browns -3 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -172 | 65% | +1.4% | No Play | 0 |
-| New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.8 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.2 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -460 | 84% | +2.3% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1580 | 99% | +5.3% | Lean | 0.5 |
