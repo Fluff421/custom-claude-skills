@@ -59,7 +59,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -172 | 65% | +1.4% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1580 | 99% | +5.3% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1600 | 99% | +5.2% | Lean | 0.5 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | total | Under 45.5 | 53% | +0.6 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +1.6% | No Play | 0 |
@@ -99,11 +99,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 50.5 + Chicago Bears ML -1580: model 57.5%, needs +112 to break even (reference payout +112), edge +10.2%, Max Play
-- Under 50.5 + Chicago Bears ML -1580 + Under 53.5: model 33.3%, needs +304 to break even (reference payout +304), edge +8.6%, Max Play
-- Under 50.5 + Over 35.5 + Chicago Bears ML -1580: model 33.5%, needs +299 to break even (reference payout +299), edge +8.4%, Max Play
-- Chicago Bears ML -1580 + Under 53.5: model 57.5%, needs +103 to break even (reference payout +103), edge +8.3%, Max Play
-- Over 35.5 + Chicago Bears ML -1580: model 57.8%, needs +100 to break even (reference payout +100), edge +7.9%, Strong Play
+- Under 50.5 + Chicago Bears ML -1600: model 57.5%, needs +111 to break even (reference payout +111), edge +10.2%, Max Play
+- Under 50.5 + Chicago Bears ML -1600 + Under 53.5: model 33.3%, needs +304 to break even (reference payout +304), edge +8.5%, Max Play
+- Under 50.5 + Over 35.5 + Chicago Bears ML -1600: model 33.5%, needs +299 to break even (reference payout +299), edge +8.4%, Max Play
+- Chicago Bears ML -1600 + Under 53.5: model 57.5%, needs +103 to break even (reference payout +103), edge +8.2%, Max Play
+- Over 35.5 + Chicago Bears ML -1600: model 57.8%, needs +100 to break even (reference payout +100), edge +7.9%, Strong Play
 
 ### NFL Best 6-point teasers
 
