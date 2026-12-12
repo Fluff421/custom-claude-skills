@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T16:39:14.127333+00:00",
- "snapshot_age_hours": 48.4,
+ "generated_at": "2026-12-12T17:38:55.886182+00:00",
+ "snapshot_age_hours": 49.4,
  "games": [
   {
    "game": "Navy @ Army",
@@ -12,7 +12,7 @@
    "splash_home_margin": -2.5,
    "splash_total": 37.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 39.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_2e25f347cc824a",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5672,
     "edge": 5.65,
     "proj": 43.15,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "Strong Play",
     "teaser_leg": {
      "pick": "Over 31.5 (teased)",
      "prob": 0.8148
