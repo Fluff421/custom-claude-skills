@@ -45,7 +45,8 @@ jobs:
     # (never after a pull-request check or a failed run). It then behaves exactly like a scheduled run.
     if: >-
       ${{ github.event_name != 'pull_request' && (github.event_name != 'workflow_run' ||
-          (github.event.workflow_run.conclusion == 'success' &&
+          ((github.event.workflow_run.conclusion == 'success' ||
+            (github.event.workflow_run.name == 'NCAAF Injury Pull (Signal Desk)' && github.event.workflow_run.conclusion == 'failure')) &&
            github.event.workflow_run.head_branch == 'main' &&
            (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch'))) }}
     runs-on: ubuntu-latest
