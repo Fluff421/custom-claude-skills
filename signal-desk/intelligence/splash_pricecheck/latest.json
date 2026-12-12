@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T11:39:18.566968+00:00",
- "snapshot_age_hours": 43.4,
+ "generated_at": "2026-12-12T12:30:25.020293+00:00",
+ "snapshot_age_hours": 44.2,
  "games": [
   {
    "game": "Navy @ Army",
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "Army ML +114",
     "tier": "No Play",
-    "prob": 0.4562,
-    "edge": -0.0111,
+    "prob": 0.4655,
+    "edge": -0.0018,
     "model_ml_side": "home"
    }
   },
@@ -393,7 +393,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cincinnati Bengals +8.5 (teased)",
-     "prob": 0.7307
+     "prob": 0.7299
     }
    },
    "total": {
@@ -413,8 +413,8 @@
    "moneyline": {
     "pick": "Cincinnati Bengals ML +122",
     "tier": "No Play",
-    "prob": 0.4443,
-    "edge": -0.0061,
+    "prob": 0.4434,
+    "edge": -0.0071,
     "model_ml_side": "home"
    }
   },
@@ -536,35 +536,35 @@
     "pick": "Carolina Panthers -5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.503,
-    "edge": 0.09,
+    "prob": 0.5051,
+    "edge": 0.16,
     "proj": 6.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Carolina Panthers +0.5 (teased)",
-     "prob": 0.6796
+     "prob": 0.6813
     }
    },
    "total": {
-    "pick": "Under 45.5",
-    "side": "under",
+    "pick": "Over 45.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5284,
-    "edge": 0.62,
-    "proj": 44.88,
+    "prob": 0.5266,
+    "edge": 0.58,
+    "proj": 46.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 51.5 (teased)",
-     "prob": 0.746
+     "pick": "Over 39.5 (teased)",
+     "prob": 0.7447
     }
    },
    "moneyline": {
     "pick": "New Orleans Saints ML +205",
     "tier": "No Play",
-    "prob": 0.3274,
-    "edge": -0.0005,
+    "prob": 0.3256,
+    "edge": -0.0022,
     "model_ml_side": "home"
    }
   },
@@ -647,17 +647,17 @@
     }
    },
    "total": {
-    "pick": "Over 43.5",
-    "side": "over",
+    "pick": "Under 43.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5206,
-    "edge": 0.45,
-    "proj": 43.95,
+    "prob": 0.5138,
+    "edge": 0.3,
+    "proj": 43.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.7405
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7357
     }
    },
    "moneyline": {
