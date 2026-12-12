@@ -19,7 +19,7 @@ Overall graded picks: 197-197 (Brier 0.2545).
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.92 pts, away loses 0.9 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.71 pts, away loses 0.93 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 55F, Mostly sunny | no severity
 
-Tracking picks (paper, 0u): 17. Examples: Chicago Bears @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -10 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -6.5 (spread); New York Giants @ Seattle Seahawks -> New York Giants +9.5 (spread); South Alabama @ Fresno State -> Fresno State -4 (spread)
+Tracking picks (paper, 0u): 22. Examples: Boise State @ Texas -> Boise State +20.5 (spread); Chicago Bears @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -10 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -6.5 (spread); Texas Tech @ Miami -> Miami -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -89,7 +89,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 27 of 27 upcoming games have no Splash line (tracking picks use the ESPN line): Iowa @ Tennessee; Seattle Seahawks @ Philadelphia Eagles; Chicago Bears @ Buffalo Bills; Cincinnati @ Alabama; New York Giants @ Seattle Seahawks; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers
+- 27 of 27 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Iowa @ Tennessee; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; New York Giants @ Seattle Seahawks; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Atlanta Falcons @ Cleveland Browns
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
 

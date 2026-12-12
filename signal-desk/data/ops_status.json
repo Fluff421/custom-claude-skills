@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T08:27:29Z",
+ "generated_at_utc": "2026-12-12T08:38:18Z",
  "generated_for_central_date": "2026-12-12",
  "graded_picks_csv_rows": 400,
  "ledger_health": {
@@ -17,23 +17,23 @@
    "upcoming_no_splash_line": {
     "count": 27,
     "games": [
+     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
      "Iowa @ Tennessee (NCAAF, 2026-12-19)",
      "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19)",
-     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19)",
-     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
-     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)",
      "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
+     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)",
      "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13)",
      "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13)",
-     "Boise State @ Texas (NCAAF, 2026-12-19)",
-     "Texas Tech @ Miami (NCAAF, 2026-12-19)",
      "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13)",
      "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
-     "South Alabama @ Fresno State (NCAAF, 2026-12-16)",
+     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
+     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19)",
+     "Boise State @ Texas (NCAAF, 2026-12-19)",
+     "Texas Tech @ Miami (NCAAF, 2026-12-19)",
      "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
      "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
      "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
-     "Buffalo @ North Texas (NCAAF, 2026-12-15)",
+     "South Alabama @ Fresno State (NCAAF, 2026-12-16)",
      "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
      "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
@@ -162,6 +162,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 48952482116,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48952482116",
+     "event": "schedule",
+     "created_at": "2026-12-12T08:29:19Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 5,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 48939989491,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48939989491",
      "event": "workflow_run",
@@ -196,21 +211,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48906606945",
      "event": "workflow_run",
      "created_at": "2026-12-12T00:33:17Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 48880385633,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48880385633",
-     "event": "workflow_run",
-     "created_at": "2026-12-11T21:33:22Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -287,11 +287,6 @@
      "run_id": 48670556287,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48670556287",
      "created_at": "2026-12-10T23:15:18Z"
-    },
-    {
-     "run_id": 48670015683,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48670015683",
-     "created_at": "2026-12-10T23:12:01Z"
     }
    ],
    "gate_skipped": [],
@@ -301,6 +296,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 48953197170,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48953197170",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-12T08:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 33,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 48952228784,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48952228784",
@@ -338,22 +349,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48942505415",
      "event": "workflow_dispatch",
      "created_at": "2026-12-12T06:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 33,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 48937157281,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48937157281",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-12T05:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -630,7 +625,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T02:40:30Z",
-   "age_h": 5.8,
+   "age_h": 6.0,
    "status": "missed"
   },
   {
@@ -638,8 +633,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-12T06:08:54Z",
-   "age_h": 2.3,
+   "last_scheduled_run_utc": "2026-12-12T08:29:19Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -648,7 +643,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-12T08:26:23Z",
-   "age_h": 0.0,
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -657,7 +652,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-12T05:49:24Z",
-   "age_h": 2.6,
+   "age_h": 2.8,
    "status": "ok"
   },
   {
@@ -666,7 +661,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-12T06:47:18Z",
-   "age_h": 1.7,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -675,7 +670,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-12T01:46:10Z",
-   "age_h": 6.7,
+   "age_h": 6.9,
    "status": "missed"
   },
   {
@@ -684,7 +679,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T07:44:47Z",
-   "age_h": 0.7,
+   "age_h": 0.9,
    "status": "ok"
   }
  ],
