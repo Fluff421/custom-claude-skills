@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T20:55:30.564453+00:00",
- "snapshot_age_hours": 52.6,
+ "generated_at": "2026-12-12T21:38:32.558243+00:00",
+ "snapshot_age_hours": 53.4,
  "games": [
   {
    "game": "Navy @ Army",
@@ -213,8 +213,8 @@
    "moneyline": {
     "pick": "Miami Dolphins ML +980",
     "tier": "No Play",
-    "prob": 0.1219,
-    "edge": 0.0293,
+    "prob": 0.1109,
+    "edge": 0.0183,
     "model_ml_side": "away"
    }
   },
@@ -736,35 +736,35 @@
     "pick": "Pittsburgh Steelers +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5152,
-    "edge": 0.47,
+    "prob": 0.5132,
+    "edge": 0.41,
     "proj": 5.1,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +12.5 (teased)",
-     "prob": 0.7246
+     "prob": 0.7229
     }
    },
    "total": {
     "pick": "Under 39.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5165,
-    "edge": 0.36,
-    "proj": 39.14,
+    "prob": 0.5207,
+    "edge": 0.45,
+    "proj": 39.05,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 45.5 (teased)",
-     "prob": 0.7376
+     "prob": 0.7406
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML +250",
     "tier": "No Play",
-    "prob": 0.3142,
-    "edge": 0.0285,
+    "prob": 0.3125,
+    "edge": 0.0268,
     "model_ml_side": "home"
    }
   }
