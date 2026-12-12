@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:38:46+00:00",
+ "generated_at": "2026-12-12T09:38:40+00:00",
  "date": "2026-12-12",
  "games": [
   {
@@ -555,147 +555,6 @@
    ]
   },
   {
-   "game_id": "rec_b98c5fdebb234c",
-   "game": "New York Giants @ Seattle Seahawks",
-   "league": "NFL",
-   "date": "2026-12-13",
-   "frozen": false,
-   "line": 9.5,
-   "total_line": 39.5,
-   "model_margin": 8.600000000000001,
-   "blend_margin": 8.9015,
-   "proj_total": 39.3563,
-   "factors": [
-    "travel +0.7 to home",
-    "weather -0.3 to home",
-    "injuries: home -1.35, away -0.0",
-    "QB: HOME QB PLAYING Sam Darnold [auto espn 2026-12-12] | AWAY QB PLAYING J.J. McCarthy [auto espn 2026-12-12]",
-    "weather: 44F, wind 5mph, precip 77% | sev=0.40 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -1.2",
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "New York Giants",
-     "line": 9.5,
-     "price": -109.0,
-     "proj": 8.600000000000001,
-     "prob": 0.5193,
-     "edge": 1.9,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "New York Giants +9.5 (spread)",
-     "game_id": "rec_b98c5fdebb234c",
-     "game": "New York Giants @ Seattle Seahawks",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 39.5,
-     "price": -107.0,
-     "proj": 39.36,
-     "prob": 0.5066,
-     "edge": 0.14,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 39.5",
-     "game_id": "rec_b98c5fdebb234c",
-     "game": "New York Giants @ Seattle Seahawks",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Seattle Seahawks",
-     "line": 0.0,
-     "price": -460.0,
-     "price_estimated": false,
-     "proj": 8.9,
-     "prob": 0.8431,
-     "edge": 0.0217,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Seattle Seahawks ML -460",
-     "game_id": "rec_b98c5fdebb234c",
-     "game": "New York Giants @ Seattle Seahawks",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "New York Giants",
-     "base_line": 9.5,
-     "line": 15.5,
-     "price": 0.0,
-     "prob": 0.7293,
-     "push": 0,
-     "crosses": [],
-     "selection": "New York Giants +9.5 -> +15.5",
-     "game_id": "rec_b98c5fdebb234c",
-     "game": "New York Giants @ Seattle Seahawks",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 39.5,
-     "line": 45.5,
-     "price": 0.0,
-     "prob": 0.7305,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 39.5 -> 45.5",
-     "game_id": "rec_b98c5fdebb234c",
-     "game": "New York Giants @ Seattle Seahawks",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Seattle Seahawks",
-     "line": -12.5,
-     "prob": 0.3561
-    },
-    {
-     "team": "New York Giants",
-     "line": 6.5,
-     "prob": 0.4494
-    },
-    {
-     "team": "Seattle Seahawks",
-     "line": -6.5,
-     "prob": 0.5506
-    },
-    {
-     "team": "New York Giants",
-     "line": 12.5,
-     "prob": 0.6439
-    }
-   ]
-  },
-  {
    "game_id": "rec_3d43c124431241",
    "game": "Los Angeles Chargers @ Las Vegas Raiders",
    "league": "NFL",
@@ -758,18 +617,18 @@
      "side": "away",
      "team": "Los Angeles Chargers",
      "line": 0.0,
-     "price": 144.0,
+     "price": 146.0,
      "price_estimated": false,
      "proj": 1.68,
      "prob": 0.43,
-     "edge": 0.0201,
+     "edge": 0.0235,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Los Angeles Chargers ML +144",
+     "selection": "Los Angeles Chargers ML +146",
      "game_id": "rec_3d43c124431241",
      "game": "Los Angeles Chargers @ Las Vegas Raiders",
      "priority": "primary",
@@ -1263,418 +1122,6 @@
    ]
   },
   {
-   "game_id": "rec_ec5e0d13107b4e",
-   "game": "Buffalo @ North Texas",
-   "league": "NCAAF",
-   "date": "2026-12-15",
-   "frozen": false,
-   "line": 11.5,
-   "total_line": 57.5,
-   "model_margin": 11.5,
-   "blend_margin": 11.616,
-   "proj_total": 57.285624999999996,
-   "factors": [
-    "travel +0.3 to home",
-    "injuries: home -0.09, away -0.56",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "North Texas",
-     "line": -11.5,
-     "price": -115.0,
-     "proj": 11.5,
-     "prob": 0.5031,
-     "edge": 0.8,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "North Texas -11.5 (spread)",
-     "game_id": "rec_ec5e0d13107b4e",
-     "game": "Buffalo @ North Texas",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 57.5,
-     "price": -102.0,
-     "proj": 57.29,
-     "prob": 0.5026,
-     "edge": 0.21,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 57.5",
-     "game_id": "rec_ec5e0d13107b4e",
-     "game": "Buffalo @ North Texas",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Buffalo",
-     "line": 0.0,
-     "price": 340.0,
-     "price_estimated": false,
-     "proj": 11.62,
-     "prob": 0.2195,
-     "edge": -0.0078,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Buffalo ML +340",
-     "game_id": "rec_ec5e0d13107b4e",
-     "game": "Buffalo @ North Texas",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Buffalo",
-     "base_line": 11.5,
-     "line": 17.5,
-     "price": 0.0,
-     "prob": 0.6162,
-     "push": 0,
-     "crosses": [],
-     "selection": "Buffalo +11.5 -> +17.5",
-     "game_id": "rec_ec5e0d13107b4e",
-     "game": "Buffalo @ North Texas",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 57.5,
-     "line": 63.5,
-     "price": 0.0,
-     "prob": 0.6286,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 57.5 -> 63.5",
-     "game_id": "rec_ec5e0d13107b4e",
-     "game": "Buffalo @ North Texas",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "North Texas",
-     "line": -14.5,
-     "prob": 0.4085
-    },
-    {
-     "team": "Buffalo",
-     "line": 8.5,
-     "prob": 0.4316
-    },
-    {
-     "team": "North Texas",
-     "line": -8.5,
-     "prob": 0.5684
-    },
-    {
-     "team": "Buffalo",
-     "line": 14.5,
-     "prob": 0.5915
-    }
-   ]
-  },
-  {
-   "game_id": "rec_281c361a78f449",
-   "game": "Chicago Bears @ Buffalo Bills",
-   "league": "NFL",
-   "date": "2026-12-19",
-   "frozen": false,
-   "line": 1.5,
-   "total_line": 52.5,
-   "model_margin": 2.8000000000000007,
-   "blend_margin": 1.9409999999999998,
-   "proj_total": 52.407,
-   "factors": [
-    "injuries: home -0.24, away -0.38"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Buffalo Bills",
-     "line": -1.5,
-     "price": -110.0,
-     "proj": 2.8000000000000007,
-     "prob": 0.5142,
-     "edge": 1.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Buffalo Bills -1.5 (spread)",
-     "game_id": "rec_281c361a78f449",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 52.5,
-     "price": -115.0,
-     "proj": 52.41,
-     "prob": 0.5043,
-     "edge": 0.09,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 52.5",
-     "game_id": "rec_281c361a78f449",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Buffalo Bills",
-     "line": 0.0,
-     "price": -123.0,
-     "price_estimated": false,
-     "proj": 1.94,
-     "prob": 0.581,
-     "edge": 0.0294,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Buffalo Bills ML -123",
-     "game_id": "rec_281c361a78f449",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Buffalo Bills",
-     "base_line": -1.5,
-     "line": 4.5,
-     "price": 0.0,
-     "prob": 0.7079,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Buffalo Bills -1.5 -> +4.5 (crosses 3)",
-     "game_id": "rec_281c361a78f449",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 52.5,
-     "line": 58.5,
-     "price": 0.0,
-     "prob": 0.7288,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 52.5 -> 58.5",
-     "game_id": "rec_281c361a78f449",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Buffalo Bills",
-     "line": -4.5,
-     "prob": 0.4015
-    },
-    {
-     "team": "Chicago Bears",
-     "line": -1.5,
-     "prob": 0.3974
-    },
-    {
-     "team": "Buffalo Bills",
-     "line": 1.5,
-     "prob": 0.6026
-    },
-    {
-     "team": "Chicago Bears",
-     "line": 4.5,
-     "prob": 0.5985
-    }
-   ]
-  },
-  {
-   "game_id": "rec_1bf2f7e772744f",
-   "game": "Boise State @ Texas",
-   "league": "NCAAF",
-   "date": "2026-12-19",
-   "frozen": false,
-   "line": 20.5,
-   "total_line": 51.5,
-   "model_margin": 17.9,
-   "blend_margin": 20.094,
-   "proj_total": 51.44,
-   "factors": [
-    "injuries: home -0.25, away -0.05"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Boise State",
-     "line": 20.5,
-     "price": -110.0,
-     "proj": 17.9,
-     "prob": 0.5108,
-     "edge": 2.8,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Boise State +20.5 (spread)",
-     "game_id": "rec_1bf2f7e772744f",
-     "game": "Boise State @ Texas",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 51.5,
-     "price": -112.0,
-     "proj": 51.44,
-     "prob": 0.5007,
-     "edge": 0.06,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 51.5",
-     "game_id": "rec_1bf2f7e772744f",
-     "game": "Boise State @ Texas",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Boise State",
-     "line": 0.0,
-     "price": 850.0,
-     "price_estimated": false,
-     "proj": 20.09,
-     "prob": 0.0892,
-     "edge": -0.016,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Boise State ML +850",
-     "game_id": "rec_1bf2f7e772744f",
-     "game": "Boise State @ Texas",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Boise State",
-     "base_line": 20.5,
-     "line": 26.5,
-     "price": 0.0,
-     "prob": 0.6223,
-     "push": 0,
-     "crosses": [],
-     "selection": "Boise State +20.5 -> +26.5",
-     "game_id": "rec_1bf2f7e772744f",
-     "game": "Boise State @ Texas",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 51.5,
-     "line": 57.5,
-     "price": 0.0,
-     "prob": 0.6256,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 51.5 -> 57.5",
-     "game_id": "rec_1bf2f7e772744f",
-     "game": "Boise State @ Texas",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Texas",
-     "line": -23.5,
-     "prob": 0.3992
-    },
-    {
-     "team": "Boise State",
-     "line": 17.5,
-     "prob": 0.4456
-    },
-    {
-     "team": "Texas",
-     "line": -17.5,
-     "prob": 0.5544
-    },
-    {
-     "team": "Boise State",
-     "line": 23.5,
-     "prob": 0.6008
-    }
-   ]
-  },
-  {
    "game_id": "rec_1b5ad7f589d042",
    "game": "Texas Tech @ Miami",
    "league": "NCAAF",
@@ -2093,6 +1540,144 @@
      "team": "Indianapolis Colts",
      "line": 6.0,
      "prob": 0.6339
+    }
+   ]
+  },
+  {
+   "game_id": "rec_ec5e0d13107b4e",
+   "game": "Buffalo @ North Texas",
+   "league": "NCAAF",
+   "date": "2026-12-15",
+   "frozen": false,
+   "line": 11.5,
+   "total_line": 57.5,
+   "model_margin": 11.5,
+   "blend_margin": 11.616,
+   "proj_total": 57.285624999999996,
+   "factors": [
+    "travel +0.3 to home",
+    "injuries: home -0.09, away -0.56",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "North Texas",
+     "line": -11.5,
+     "price": -115.0,
+     "proj": 11.5,
+     "prob": 0.5031,
+     "edge": 0.8,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "North Texas -11.5 (spread)",
+     "game_id": "rec_ec5e0d13107b4e",
+     "game": "Buffalo @ North Texas",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 57.5,
+     "price": -102.0,
+     "proj": 57.29,
+     "prob": 0.5026,
+     "edge": 0.21,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 57.5",
+     "game_id": "rec_ec5e0d13107b4e",
+     "game": "Buffalo @ North Texas",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Buffalo",
+     "line": 0.0,
+     "price": 340.0,
+     "price_estimated": false,
+     "proj": 11.62,
+     "prob": 0.2195,
+     "edge": -0.0078,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Buffalo ML +340",
+     "game_id": "rec_ec5e0d13107b4e",
+     "game": "Buffalo @ North Texas",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Buffalo",
+     "base_line": 11.5,
+     "line": 17.5,
+     "price": 0.0,
+     "prob": 0.6162,
+     "push": 0,
+     "crosses": [],
+     "selection": "Buffalo +11.5 -> +17.5",
+     "game_id": "rec_ec5e0d13107b4e",
+     "game": "Buffalo @ North Texas",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 57.5,
+     "line": 63.5,
+     "price": 0.0,
+     "prob": 0.6286,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 57.5 -> 63.5",
+     "game_id": "rec_ec5e0d13107b4e",
+     "game": "Buffalo @ North Texas",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "North Texas",
+     "line": -14.5,
+     "prob": 0.4085
+    },
+    {
+     "team": "Buffalo",
+     "line": 8.5,
+     "prob": 0.4316
+    },
+    {
+     "team": "North Texas",
+     "line": -8.5,
+     "prob": 0.5684
+    },
+    {
+     "team": "Buffalo",
+     "line": 14.5,
+     "prob": 0.5915
     }
    ]
   },
@@ -2937,20 +2522,18 @@
    ]
   },
   {
-   "game_id": "rec_bb474a54550040",
-   "game": "Kansas City Chiefs @ Cincinnati Bengals",
-   "league": "NFL",
-   "date": "2026-12-13",
+   "game_id": "rec_1bf2f7e772744f",
+   "game": "Boise State @ Texas",
+   "league": "NCAAF",
+   "date": "2026-12-19",
    "frozen": false,
-   "line": -2.5,
-   "total_line": 48.5,
-   "model_margin": -0.5,
-   "blend_margin": -1.7125,
-   "proj_total": 47.19799999999999,
+   "line": 20.5,
+   "total_line": 51.5,
+   "model_margin": 17.9,
+   "blend_margin": 20.094,
+   "proj_total": 51.44,
    "factors": [
-    "injuries: home -0.0, away -0.48",
-    "QB: HOME QB PLAYING Joe Burrow [auto espn 2026-12-12] | AWAY QB PLAYING Patrick Mahomes [auto espn 2026-12-12]",
-    "weather: 48F, Rain | no severity"
+    "injuries: home -0.25, away -0.05"
    ],
    "total_factor_why": [
     "injuries -0.1"
@@ -2958,80 +2541,77 @@
    "picks": [
     {
      "market": "spread",
-     "side": "home",
-     "team": "Cincinnati Bengals",
-     "line": 2.5,
-     "price": -105.0,
-     "proj": -0.5,
-     "prob": 0.5254,
-     "edge": 2.5,
+     "side": "away",
+     "team": "Boise State",
+     "line": 20.5,
+     "price": -110.0,
+     "proj": 17.9,
+     "prob": 0.5108,
+     "edge": 2.8,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Cincinnati Bengals +2.5 (spread)",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "selection": "Boise State +20.5 (spread)",
+     "game_id": "rec_1bf2f7e772744f",
+     "game": "Boise State @ Texas",
      "priority": "primary",
      "pro_favorite": false
     },
     {
      "market": "total",
      "side": "under",
-     "line": 48.5,
-     "price": -113.0,
-     "proj": 47.2,
-     "prob": 0.5596,
-     "edge": 1.3,
+     "line": 51.5,
+     "price": -112.0,
+     "proj": 51.44,
+     "prob": 0.5007,
+     "edge": 0.06,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Under 48.5",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "selection": "Under 51.5",
+     "game_id": "rec_1bf2f7e772744f",
+     "game": "Boise State @ Texas",
      "priority": "primary",
      "pro_favorite": false
     },
     {
      "market": "moneyline",
      "side": "away",
-     "team": "Kansas City Chiefs",
+     "team": "Boise State",
      "line": 0.0,
-     "price": -145.0,
+     "price": 850.0,
      "price_estimated": false,
-     "proj": -1.71,
-     "prob": 0.5715,
-     "edge": -0.0203,
+     "proj": 20.09,
+     "prob": 0.0892,
+     "edge": -0.016,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Kansas City Chiefs ML -145",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "selection": "Boise State ML +850",
+     "game_id": "rec_1bf2f7e772744f",
+     "game": "Boise State @ Texas",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
     {
      "market": "teaser_leg",
      "kind": "spread",
-     "side": "home",
-     "team": "Cincinnati Bengals",
-     "base_line": 2.5,
-     "line": 8.5,
+     "side": "away",
+     "team": "Boise State",
+     "base_line": 20.5,
+     "line": 26.5,
      "price": 0.0,
-     "prob": 0.7307,
+     "prob": 0.6223,
      "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "Cincinnati Bengals +2.5 -> +8.5 (crosses 3 and 7)",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "crosses": [],
+     "selection": "Boise State +20.5 -> +26.5",
+     "game_id": "rec_1bf2f7e772744f",
+     "game": "Boise State @ Texas",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -3040,15 +2620,15 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "under",
-     "base_line": 48.5,
-     "line": 54.5,
+     "base_line": 51.5,
+     "line": 57.5,
      "price": 0.0,
-     "prob": 0.7674,
+     "prob": 0.6256,
      "push": 0.0,
      "crosses": [],
-     "selection": "Under 48.5 -> 54.5",
-     "game_id": "rec_bb474a54550040",
-     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "selection": "Under 51.5 -> 57.5",
+     "game_id": "rec_1bf2f7e772744f",
+     "game": "Boise State @ Texas",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -3056,24 +2636,165 @@
    ],
    "alt_spreads": [
     {
-     "team": "Cincinnati Bengals",
-     "line": -0.5,
-     "prob": 0.4335
+     "team": "Texas",
+     "line": -23.5,
+     "prob": 0.3992
     },
     {
-     "team": "Kansas City Chiefs",
-     "line": -5.5,
-     "prob": 0.3672
+     "team": "Boise State",
+     "line": 17.5,
+     "prob": 0.4456
     },
     {
-     "team": "Cincinnati Bengals",
-     "line": 5.5,
-     "prob": 0.6328
+     "team": "Texas",
+     "line": -17.5,
+     "prob": 0.5544
     },
     {
-     "team": "Kansas City Chiefs",
-     "line": 0.5,
-     "prob": 0.5665
+     "team": "Boise State",
+     "line": 23.5,
+     "prob": 0.6008
+    }
+   ]
+  },
+  {
+   "game_id": "rec_b98c5fdebb234c",
+   "game": "New York Giants @ Seattle Seahawks",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "frozen": false,
+   "line": 9.5,
+   "total_line": 39.5,
+   "model_margin": 8.600000000000001,
+   "blend_margin": 8.9015,
+   "proj_total": 39.3563,
+   "factors": [
+    "travel +0.7 to home",
+    "weather -0.3 to home",
+    "injuries: home -1.35, away -0.0",
+    "QB: HOME QB PLAYING Sam Darnold [auto espn 2026-12-12] | AWAY QB PLAYING J.J. McCarthy [auto espn 2026-12-12]",
+    "weather: 44F, wind 5mph, precip 77% | sev=0.40 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -1.2",
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "New York Giants",
+     "line": 9.5,
+     "price": -109.0,
+     "proj": 8.600000000000001,
+     "prob": 0.5193,
+     "edge": 1.9,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New York Giants +9.5 (spread)",
+     "game_id": "rec_b98c5fdebb234c",
+     "game": "New York Giants @ Seattle Seahawks",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 39.5,
+     "price": -107.0,
+     "proj": 39.36,
+     "prob": 0.5066,
+     "edge": 0.14,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 39.5",
+     "game_id": "rec_b98c5fdebb234c",
+     "game": "New York Giants @ Seattle Seahawks",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Seattle Seahawks",
+     "line": 0.0,
+     "price": -460.0,
+     "price_estimated": false,
+     "proj": 8.9,
+     "prob": 0.8431,
+     "edge": 0.0217,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Seattle Seahawks ML -460",
+     "game_id": "rec_b98c5fdebb234c",
+     "game": "New York Giants @ Seattle Seahawks",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "New York Giants",
+     "base_line": 9.5,
+     "line": 15.5,
+     "price": 0.0,
+     "prob": 0.7293,
+     "push": 0,
+     "crosses": [],
+     "selection": "New York Giants +9.5 -> +15.5",
+     "game_id": "rec_b98c5fdebb234c",
+     "game": "New York Giants @ Seattle Seahawks",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 39.5,
+     "line": 45.5,
+     "price": 0.0,
+     "prob": 0.7305,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 39.5 -> 45.5",
+     "game_id": "rec_b98c5fdebb234c",
+     "game": "New York Giants @ Seattle Seahawks",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Seattle Seahawks",
+     "line": -12.5,
+     "prob": 0.3561
+    },
+    {
+     "team": "New York Giants",
+     "line": 6.5,
+     "prob": 0.4494
+    },
+    {
+     "team": "Seattle Seahawks",
+     "line": -6.5,
+     "prob": 0.5506
+    },
+    {
+     "team": "New York Giants",
+     "line": 12.5,
+     "prob": 0.6439
     }
    ]
   },
@@ -3219,15 +2940,294 @@
    ]
   },
   {
+   "game_id": "rec_281c361a78f449",
+   "game": "Chicago Bears @ Buffalo Bills",
+   "league": "NFL",
+   "date": "2026-12-19",
+   "frozen": false,
+   "line": 1.5,
+   "total_line": 52.5,
+   "model_margin": 2.8000000000000007,
+   "blend_margin": 1.9409999999999998,
+   "proj_total": 52.407,
+   "factors": [
+    "injuries: home -0.24, away -0.38"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Buffalo Bills",
+     "line": -1.5,
+     "price": -110.0,
+     "proj": 2.8000000000000007,
+     "prob": 0.5142,
+     "edge": 1.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Buffalo Bills -1.5 (spread)",
+     "game_id": "rec_281c361a78f449",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 52.5,
+     "price": -115.0,
+     "proj": 52.41,
+     "prob": 0.5043,
+     "edge": 0.09,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 52.5",
+     "game_id": "rec_281c361a78f449",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Buffalo Bills",
+     "line": 0.0,
+     "price": -123.0,
+     "price_estimated": false,
+     "proj": 1.94,
+     "prob": 0.581,
+     "edge": 0.0294,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Buffalo Bills ML -123",
+     "game_id": "rec_281c361a78f449",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Buffalo Bills",
+     "base_line": -1.5,
+     "line": 4.5,
+     "price": 0.0,
+     "prob": 0.7079,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Buffalo Bills -1.5 -> +4.5 (crosses 3)",
+     "game_id": "rec_281c361a78f449",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 52.5,
+     "line": 58.5,
+     "price": 0.0,
+     "prob": 0.7288,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 52.5 -> 58.5",
+     "game_id": "rec_281c361a78f449",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Buffalo Bills",
+     "line": -4.5,
+     "prob": 0.4015
+    },
+    {
+     "team": "Chicago Bears",
+     "line": -1.5,
+     "prob": 0.3974
+    },
+    {
+     "team": "Buffalo Bills",
+     "line": 1.5,
+     "prob": 0.6026
+    },
+    {
+     "team": "Chicago Bears",
+     "line": 4.5,
+     "prob": 0.5985
+    }
+   ]
+  },
+  {
+   "game_id": "rec_bb474a54550040",
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "league": "NFL",
+   "date": "2026-12-13",
+   "frozen": false,
+   "line": -2.5,
+   "total_line": 48.5,
+   "model_margin": -0.5999999999999996,
+   "blend_margin": -1.7125,
+   "proj_total": 47.19799999999999,
+   "factors": [
+    "injuries: home -0.0, away -0.48",
+    "QB: HOME QB PLAYING Joe Burrow [auto espn 2026-12-12] | AWAY QB PLAYING Patrick Mahomes [auto espn 2026-12-12]",
+    "weather: 48F, Rain | no severity"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Cincinnati Bengals",
+     "line": 2.5,
+     "price": -105.0,
+     "proj": -0.5999999999999996,
+     "prob": 0.5254,
+     "edge": 2.5,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Cincinnati Bengals +2.5 (spread)",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 48.5,
+     "price": -113.0,
+     "proj": 47.2,
+     "prob": 0.5596,
+     "edge": 1.3,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 48.5",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Kansas City Chiefs",
+     "line": 0.0,
+     "price": -145.0,
+     "price_estimated": false,
+     "proj": -1.71,
+     "prob": 0.5715,
+     "edge": -0.0203,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kansas City Chiefs ML -145",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Cincinnati Bengals",
+     "base_line": 2.5,
+     "line": 8.5,
+     "price": 0.0,
+     "prob": 0.7307,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "Cincinnati Bengals +2.5 -> +8.5 (crosses 3 and 7)",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 48.5,
+     "line": 54.5,
+     "price": 0.0,
+     "prob": 0.7674,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 48.5 -> 54.5",
+     "game_id": "rec_bb474a54550040",
+     "game": "Kansas City Chiefs @ Cincinnati Bengals",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Cincinnati Bengals",
+     "line": -0.5,
+     "prob": 0.4335
+    },
+    {
+     "team": "Kansas City Chiefs",
+     "line": -5.5,
+     "prob": 0.3672
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "line": 5.5,
+     "prob": 0.6328
+    },
+    {
+     "team": "Kansas City Chiefs",
+     "line": 0.5,
+     "prob": 0.5665
+    }
+   ]
+  },
+  {
    "game_id": "rec_2e25f347cc824a",
    "game": "Navy @ Army",
    "league": "NCAAF",
    "date": "2026-12-12",
    "frozen": false,
-   "line": -3.0,
+   "line": -2.5,
    "total_line": 36.5,
    "model_margin": 1.1999999999999997,
-   "blend_margin": -2.3475,
+   "blend_margin": -1.92,
    "proj_total": 42.4455,
    "factors": [
     "revenge +0.3 to home",
@@ -3243,7 +3243,7 @@
      "side": "home",
      "team": "Army",
      "line": 3.0,
-     "price": -120.0,
+     "price": -102.0,
      "proj": 1.1999999999999997,
      "prob": 0.5173,
      "edge": 4.5,
@@ -3280,9 +3280,9 @@
      "line": 0.0,
      "price": 124.0,
      "price_estimated": false,
-     "proj": -2.35,
-     "prob": 0.4379,
-     "edge": -0.0086,
+     "proj": -1.92,
+     "prob": 0.4491,
+     "edge": 0.0027,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -3302,15 +3302,16 @@
      "kind": "spread",
      "side": "home",
      "team": "Army",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 2.5,
+     "line": 8.5,
      "price": 0.0,
-     "prob": 0.6179,
-     "push": 0.0229,
+     "prob": 0.6249,
+     "push": 0,
      "crosses": [
+      3,
       7
      ],
-     "selection": "Army +3 -> +9 (crosses 7)",
+     "selection": "Army +2.5 -> +8.5 (crosses 3 and 7)",
      "game_id": "rec_2e25f347cc824a",
      "game": "Navy @ Army",
      "priority": "secondary",
@@ -3338,23 +3339,23 @@
    "alt_spreads": [
     {
      "team": "Army",
-     "line": 0.0,
-     "prob": 0.4266
+     "line": -0.5,
+     "prob": 0.4376
     },
     {
      "team": "Navy",
-     "line": -6.0,
-     "prob": 0.3866
+     "line": -5.5,
+     "prob": 0.4028
     },
     {
      "team": "Army",
-     "line": 6.0,
-     "prob": 0.5864
+     "line": 5.5,
+     "prob": 0.5972
     },
     {
      "team": "Navy",
-     "line": 0.0,
-     "prob": 0.5483
+     "line": 0.5,
+     "prob": 0.5624
     }
    ]
   },
