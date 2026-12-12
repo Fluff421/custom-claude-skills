@@ -38,7 +38,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +143 | 43% | +1.8% | No Play | 0 |
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +144 | 43% | +2.0% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -144 | 60% | +1.4% | No Play | 0 |
@@ -47,13 +47,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -173 | 64% | +1.1% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.2 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -471 | 84% | +1.9% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -461 | 84% | +2.2% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 52% | +2.3 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Over 40.5 | 54% | +0.9 pts | No Play | 0 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1540 | 100% | +6.0% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1580 | 100% | +5.8% | Lean | 0.5 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | total | Under 45.5 | 53% | +0.6 pts | No Play | 0 |
-| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -247 | 73% | +1.5% | No Play | 0 |
+| New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -246 | 73% | +1.6% | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | Indianapolis Colts @ Philadelphia Eagles | total | Over 42.5 | 54% | +0.8 pts | No Play | 0 |
 | Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +128 | 43% | -0.9% | No Play | 0 |
@@ -84,11 +84,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 50.5 + Chicago Bears ML -1540: model 57.8%, needs +112 to break even (reference payout +112), edge +10.6%, Max Play
-- Under 50.5 + Chicago Bears ML -1540 + Under 53.5: model 33.5%, needs +305 to break even (reference payout +305), edge +8.8%, Max Play
-- Chicago Bears ML -1540 + Under 53.5: model 57.9%, needs +103 to break even (reference payout +103), edge +8.7%, Max Play
+- Under 50.5 + Chicago Bears ML -1580: model 57.8%, needs +112 to break even (reference payout +112), edge +10.5%, Max Play
+- Under 50.5 + Chicago Bears ML -1580 + Under 53.5: model 33.5%, needs +304 to break even (reference payout +304), edge +8.7%, Max Play
+- Chicago Bears ML -1580 + Under 53.5: model 57.9%, needs +103 to break even (reference payout +103), edge +8.6%, Max Play
 - Under 50.5 + Under 53.5: model 33.5%, needs +280 to break even (reference payout +280), edge +7.2%, Strong Play
-- Under 50.5 + Chicago Bears ML -1540 + Tampa Bay Buccaneers +2.5 (spread): model 31.2%, needs +310 to break even (reference payout +310), edge +6.8%, Strong Play
+- Under 50.5 + Chicago Bears ML -1580 + Tampa Bay Buccaneers +2.5 (spread): model 31.2%, needs +309 to break even (reference payout +309), edge +6.8%, Strong Play
 
 ### NFL Best 6-point teasers
 
