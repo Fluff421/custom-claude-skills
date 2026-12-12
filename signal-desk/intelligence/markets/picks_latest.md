@@ -50,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +146 | 43% | +2.4% | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | spread | Green Bay Packers +2.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -144 | 60% | +1.4% | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 60% | +1.2% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 53% | +3.1 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1500 | 99% | +5.6% | Lean | 0.5 |

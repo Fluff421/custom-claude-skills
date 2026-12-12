@@ -12,12 +12,12 @@ Overall graded picks: 197-197 (Brier 0.2545).
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.2% | 3.7 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 54.0% | 4.6 |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.6% | 4.2 |
-| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 53.6% | 4.2 |
+| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 53.6% | 4.0 |
 - Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts; weather -0.5 pts to home; weather: 66F, wind 11mph, precip 4% | sev=0.25 | open-meteo
 - San Francisco 49ers @ Los Angeles Chargers: injuries: home loses 0.96 pts, away loses 0.54 pts; look-ahead +0.5 pts to home; weather: 66F, wind 6mph, precip 4% | sev=0.00 | open-meteo
 - Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.72 pts, away loses 1.08 pts; rest +0.5 pts to home; weather +0.1 pts to home; weather: 55F, wind 10mph, precip 3% | sev=0.25 | open-meteo
 - Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.92 pts, away loses 0.9 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
-- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.71 pts, away loses 0.93 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 52F, wind 9mph, precip 2% | sev=0.00 | open-meteo
+- Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.71 pts, away loses 1.16 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 52F, wind 9mph, precip 2% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 22. Examples: Boise State @ Texas -> Boise State +20.5 (spread); Chicago Bears @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -10 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -6.5 (spread); Texas Tech @ Miami -> Miami -7 (spread)
 
@@ -107,11 +107,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
 - NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 27.8%, needs +243 to break even, edge -1.4%, No Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1500 + Detroit Lions ML -598 | model 51.1%, needs +145 to break even, edge +10.3%, Max Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -1500 + Detroit Lions ML -598 | model 51.0%, needs +145 to break even, edge +10.3%, Max Play
 - NFL parlay: Under 50.5 + Chicago Bears ML -1500 | model 57.5%, needs +110 to break even, edge +9.9%, Max Play
-- NFL parlay: Chicago Bears ML -1500 + Under 53.5 + Detroit Lions ML -598 | model 51.1%, needs +138 to break even, edge +9.0%, Max Play
+- NFL parlay: Chicago Bears ML -1500 + Under 53.5 + Detroit Lions ML -598 | model 51.0%, needs +138 to break even, edge +9.0%, Max Play
 - NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
-- NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Over 35.5 -> 29.5 + Under 50.5 -> 56.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
 
 ## Results and learning by market

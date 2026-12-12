@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T20:39:04.850691+00:00",
- "snapshot_age_hours": 52.4,
+ "generated_at": "2026-12-12T20:55:30.564453+00:00",
+ "snapshot_age_hours": 52.6,
  "games": [
   {
    "game": "Navy @ Army",
@@ -343,28 +343,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Indianapolis Colts +8.5 (teased)",
-     "prob": 0.7403
+     "prob": 0.7387
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5391,
-    "edge": 0.85,
-    "proj": 43.35,
+    "prob": 0.5375,
+    "edge": 0.82,
+    "proj": 43.32,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7534
+     "prob": 0.7523
     }
    },
    "moneyline": {
     "pick": "Indianapolis Colts ML +118",
     "tier": "No Play",
-    "prob": 0.4446,
-    "edge": -0.0141,
+    "prob": 0.4428,
+    "edge": -0.016,
     "model_ml_side": "away"
    }
   },
@@ -693,28 +693,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Detroit Lions -3.5 (teased)",
-     "prob": 0.6757
+     "prob": 0.6748
     }
    },
    "total": {
     "pick": "Under 54.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5927,
-    "edge": 2.03,
-    "proj": 52.47,
+    "prob": 0.5935,
+    "edge": 2.05,
+    "proj": 52.45,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 60.5 (teased)",
-     "prob": 0.7891
+     "prob": 0.7897
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +420",
     "tier": "No Play",
-    "prob": 0.2036,
-    "edge": 0.0113,
+    "prob": 0.2043,
+    "edge": 0.012,
     "model_ml_side": "home"
    }
   },
