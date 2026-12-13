@@ -1,12 +1,12 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T20:38:11.829164+00:00",
+ "generated_at": "2026-12-13T21:38:13.555733+00:00",
  "nfl_week": 8,
  "ncaaf_week": 9,
  "ledger": {
   "ats": {
-   "hits": 197,
-   "misses": 195,
+   "hits": 204,
+   "misses": 197,
    "pushes": 6
   },
   "ml": {
@@ -22,16 +22,16 @@
  },
  "tiers": {
   "No Play": {
-   "hits": 147,
-   "misses": 134,
+   "hits": 152,
+   "misses": 136,
    "pushes": 5,
-   "avg_clv": 0.41
+   "avg_clv": 0.4
   },
   "Lean": {
-   "hits": 36,
+   "hits": 38,
    "misses": 40,
    "pushes": 1,
-   "avg_clv": 0.07
+   "avg_clv": 0.06
   },
   "Strong Play": {
    "hits": 9,
@@ -46,6 +46,6 @@
    "avg_clv": -0.11
   }
  },
- "graded_picks": 401,
+ "graded_picks": 410,
  "notes": "Generated from supabase by signal-desk/snapshot.py. Ensemble weight 0."
 }
