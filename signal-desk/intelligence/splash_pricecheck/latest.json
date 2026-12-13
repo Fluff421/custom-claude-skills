@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T03:38:58.026928+00:00",
- "snapshot_age_hours": 59.4,
+ "generated_at": "2026-12-13T04:37:21.257230+00:00",
+ "snapshot_age_hours": 60.3,
  "games": [
   {
    "game": "Prairie View A&M @ South Carolina State",
@@ -36,35 +36,35 @@
     "pick": "Cleveland Browns -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5132,
-    "edge": 0.41,
+    "prob": 0.5122,
+    "edge": 0.38,
     "proj": 3.4000000000000004,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cleveland Browns +2.5 (teased)",
-     "prob": 0.6852
+     "prob": 0.6843
     }
    },
    "total": {
     "pick": "Over 35.5",
     "side": "over",
-    "tier": "Lean",
-    "prob": 0.5812,
-    "edge": 1.78,
-    "proj": 37.28,
+    "tier": "No Play",
+    "prob": 0.5472,
+    "edge": 1.03,
+    "proj": 36.53,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 29.5 (teased)",
-     "prob": 0.7817
+     "prob": 0.759
     }
    },
    "moneyline": {
     "pick": "Atlanta Falcons ML +160",
     "tier": "No Play",
-    "prob": 0.3885,
-    "edge": 0.0039,
+    "prob": 0.3894,
+    "edge": 0.0048,
     "model_ml_side": "home"
    }
   },
@@ -136,35 +136,35 @@
     "pick": "Miami Dolphins +15.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5314,
-    "edge": 0.98,
+    "prob": 0.5233,
+    "edge": 0.72,
     "proj": -12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +21.5 (teased)",
-     "prob": 0.7344
+     "prob": 0.7276
     }
    },
    "total": {
-    "pick": "Under 40.5",
-    "side": "under",
+    "pick": "Over 40.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5395,
-    "edge": 0.86,
-    "proj": 39.64,
+    "prob": 0.543,
+    "edge": 0.94,
+    "proj": 41.44,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 46.5 (teased)",
-     "prob": 0.7537
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.7561
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +980",
     "tier": "No Play",
-    "prob": 0.1109,
-    "edge": 0.0183,
+    "prob": 0.1073,
+    "edge": 0.0147,
     "model_ml_side": "away"
    }
   },
@@ -536,35 +536,35 @@
     "pick": "Seattle Seahawks -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.502,
-    "edge": 0.06,
+    "prob": 0.5051,
+    "edge": 0.16,
     "proj": 8.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Seattle Seahawks -1.5 (teased)",
-     "prob": 0.6815
+     "prob": 0.6841
     }
    },
    "total": {
-    "pick": "Under 40.5",
-    "side": "under",
+    "pick": "Over 40.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5208,
-    "edge": 0.45,
-    "proj": 40.05,
+    "prob": 0.5342,
+    "edge": 0.75,
+    "proj": 41.25,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 46.5 (teased)",
-     "prob": 0.7407
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.75
     }
    },
    "moneyline": {
     "pick": "Seattle Seahawks ML -355",
     "tier": "No Play",
-    "prob": 0.7633,
-    "edge": -0.017,
+    "prob": 0.7655,
+    "edge": -0.0148,
     "model_ml_side": "home"
    }
   },
@@ -597,17 +597,17 @@
     }
    },
    "total": {
-    "pick": "Under 43.5",
-    "side": "under",
+    "pick": "Over 43.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5138,
-    "edge": 0.3,
-    "proj": 43.2,
+    "prob": 0.5206,
+    "edge": 0.45,
+    "proj": 43.95,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 49.5 (teased)",
-     "prob": 0.7357
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7405
     }
    },
    "moneyline": {
