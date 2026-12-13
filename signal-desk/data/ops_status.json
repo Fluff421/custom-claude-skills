@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T05:23:40Z",
+ "generated_at_utc": "2026-12-13T05:38:12Z",
  "generated_for_central_date": "2026-12-12",
  "graded_picks_csv_rows": 401,
  "ledger_health": {
@@ -264,6 +264,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49072502972,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49072502972",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-13T05:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 34,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49067491899,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49067491899",
      "event": "workflow_dispatch",
@@ -300,22 +316,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49057269340",
      "event": "workflow_dispatch",
      "created_at": "2026-12-13T02:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 34,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49052031850,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49052031850",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T01:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -512,6 +512,19 @@
    "file": "snapshot.yml",
    "runs": [
     {
+     "run_id": 49071381283,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49071381283",
+     "event": "schedule",
+     "created_at": "2026-12-13T05:23:33Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49069020178,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49069020178",
      "event": "schedule",
@@ -537,24 +550,11 @@
       "mode": "LIVE",
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 48943429524,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48943429524",
-     "event": "schedule",
-     "created_at": "2026-12-12T06:47:18Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "warn"
+   "latest_health": "ok"
   },
   {
    "workflow": "BIM Grader",
@@ -613,7 +613,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T18:41:41Z",
-   "age_h": 10.7,
+   "age_h": 10.9,
    "status": "missed"
   },
   {
@@ -622,7 +622,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T04:35:56Z",
-   "age_h": 0.8,
+   "age_h": 1.0,
    "status": "ok"
   },
   {
@@ -631,7 +631,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-13T00:31:42Z",
-   "age_h": 4.9,
+   "age_h": 5.1,
    "status": "missed"
   },
   {
@@ -640,7 +640,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 1.1,
+   "age_h": 1.3,
    "status": "ok"
   },
   {
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
-   "age_h": 0.0,
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-12T17:10:19Z",
-   "age_h": 12.2,
+   "age_h": 12.5,
    "status": "missed"
   },
   {
@@ -668,7 +668,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 4.2,
+   "age_h": 4.4,
    "status": "ok"
   }
  ],

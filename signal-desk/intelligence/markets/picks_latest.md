@@ -91,7 +91,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Baltimore Ravens | total | Over 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +112 | 46% | -1.6% | No Play | 0 |
 | Denver Broncos @ New York Jets | spread | Denver Broncos -3 (spread) | 51% | +0.8 pts | No Play | 0 |
-| Denver Broncos @ New York Jets | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
+| Denver Broncos @ New York Jets | total | Under 43.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -158 | 63% | +2.2% | No Play | 0 |
 
 ### NFL Best parlays
