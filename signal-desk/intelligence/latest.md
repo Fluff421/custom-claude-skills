@@ -106,7 +106,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Pittsburgh Steelers -2.5 (spread) + Under 51.5 | model 32.8%, needs +263 to break even, edge +5.2%, Strong Play
 - NFL parlay: New York Giants -3 (spread) + Under 51.5 | model 31.3%, needs +276 to break even, edge +4.8%, Lean
-- NFL parlay: Los Angeles Chargers +3 (spread) + Under 51.5 | model 31.9%, needs +260 to break even, edge +4.1%, Lean
+- NFL parlay: Los Angeles Chargers +13.5 (spread) + Under 51.5 | model 31.6%, needs +263 to break even, edge +4.1%, Lean
 - NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Over 43.5 -> 37.5 | model 45.9%, needs +160 to break even, edge +7.5%, Strong Play
 - NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 45.5 -> 51.5 | model 45.9%, needs +160 to break even, edge +7.4%, Strong Play
 - NFL teaser: Under 51.5 -> 57.5 + Over 43.5 -> 37.5 + Under 45.5 -> 51.5 | model 45.6%, needs +160 to break even, edge +7.2%, Strong Play
