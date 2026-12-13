@@ -12,24 +12,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Buffalo @ North Texas | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
-| Kennesaw State @ Tulsa | spread | Tulsa -6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
-| Kennesaw State @ Tulsa | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
-| Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +205 | 32% | -0.8% | No Play | 0 |
 | Boise State @ Texas | spread | Boise State +20.5 (spread) | 51% | +2.8 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Boise State ML +850 | 9% | -1.6% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana +1.5 (spread) | 51% | +3.5 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.4% | No Play | 0 |
+| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
+| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
+| Kennesaw State @ Tulsa | spread | Tulsa -6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
+| Kennesaw State @ Tulsa | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
+| Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +205 | 32% | -0.8% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.7 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +215 | 31% | -0.3% | No Play | 0 |
 | South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 52% | +3.9 pts | No Play | 0 |
 | South Alabama @ Fresno State | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
 | South Alabama @ Fresno State | moneyline | South Alabama ML +150 | 38% | -2.0% | No Play | 0 |
-| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
-| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +3 (spread) | 52% | +5.0 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | +5.0 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +124 | 44% | -0.6% | No Play | 0 |
@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 43.5 + Under 65.5: model 30.5%, needs +250 to break even (reference payout +250), edge +1.9%, No Play
 - Under 64.5 + Under 65.5: model 29.8%, needs +258 to break even (reference payout +258), edge +1.9%, No Play
 - Over 43.5 + Over 36.5 + Under 65.5: model 17.3%, needs +541 to break even (reference payout +541), edge +1.7%, No Play
-- Under 64.5 + Over 36.5 + Under 65.5: model 16.9%, needs +557 to break even (reference payout +557), edge +1.7%, No Play
+- Over 36.5 + Under 64.5 + Under 65.5: model 16.9%, needs +557 to break even (reference payout +557), edge +1.7%, No Play
 
 ### NCAAF Best 6-point teasers
 
@@ -62,6 +62,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6 (spread) | 53% | +3.2 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 52% | +0.4 pts | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -255 | 78% | +6.0% | Strong Play | 1 |
+| Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 52% | +1.5 pts | No Play | 0 |
+| Houston Texans @ Washington Commanders | total | Under 45.5 | 51% | +0.3 pts | No Play | 0 |
+| Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -155 | 61% | -0.3% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -4.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 43.5 | 55% | +1.1 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -214 | 73% | +4.5% | Lean | 0.5 |
@@ -71,12 +74,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +144 | 43% | +2.1% | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 61% | +1.6% | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | total | Under 39.5 | 53% | +0.6 pts | No Play | 0 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1720 | 100% | +5.4% | Lean | 0.5 |
+| Buffalo Bills @ Green Bay Packers | spread | Buffalo Bills -2.5 (spread) | 50% | +0.3 pts | No Play | 0 |
+| Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | +1.8 pts | Lean | 0.5 |
+| Buffalo Bills @ Green Bay Packers | moneyline | Buffalo Bills ML -145 | 61% | +1.6% | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | spread | Carolina Panthers -5.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | New Orleans Saints @ Carolina Panthers | moneyline | Carolina Panthers ML -258 | 73% | +0.8% | No Play | 0 |
@@ -121,16 +124,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Cleveland Browns | moneyline | Cleveland Browns ML -167 | 65% | +2.1% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -465 | 84% | +2.1% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -467 | 84% | +2.1% | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | spread | Cincinnati Bengals +2.5 (spread) | 52% | +2.4 pts | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | total | Under 48.5 | 56% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Cincinnati Bengals | moneyline | Kansas City Chiefs ML -144 | 57% | -1.7% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -302 | 75% | -0.4% | No Play | 0 |
-| Houston Texans @ Washington Commanders | spread | Washington Commanders +3 (spread) | 52% | +1.5 pts | No Play | 0 |
-| Houston Texans @ Washington Commanders | total | Under 45.5 | 51% | +0.3 pts | No Play | 0 |
-| Houston Texans @ Washington Commanders | moneyline | Houston Texans ML -155 | 61% | -0.3% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -299 | 75% | -0.2% | No Play | 0 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | spread | Tampa Bay Buccaneers +2.5 (spread) | 55% | +6.3 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | total | Over 43.5 | 52% | +0.5 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | moneyline | Tampa Bay Buccaneers ML +113 | 48% | +0.9% | No Play | 0 |
