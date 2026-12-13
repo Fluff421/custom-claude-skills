@@ -1,5 +1,6 @@
 # Signal Desk Continuous Improvement Backlog
 
+
 | ID | Hypothesis / Task | Proposed By | Category | Status | Metric Target |
 |---|---|---|---|---|---|
 | SD-001 | Complete Supabase workflow cutover & remove Airtable fallback across 9 workflows, `storage.py`, `intelligence_report.py`, and `splash_lines.py` (PR #84) | Gemini Computer | Stability | merged | 0 HTTP 429 Airtable failures; 363/363 unit tests green |
@@ -11,4 +12,4 @@
 | SD-007 | Skip unposted Splash games (all line/price fields null) in `splash_import.py` and `splash_lines.py` and record them in receipts/reports (PR #92), plus ingest `SPL-L-20261208-0954` via owner-confirmed review (PR #91, #93) | Perplexity | Stability | merged | Splash JSON inbox green; 16 posted games ingested; unposted games recorded without blocking future captures |
 | SD-008 | Fix away-spread negative edge sign display in `markets/picks_latest.md` (e.g. Chargers +2.5 showing `-3.3 pts` while `intelligence/latest.md` shows positive `Adj edge`) (PR #98) | Gemini | Accuracy | merged | Consistent positive away-spread edge sign across `intelligence/latest.md` and `markets/picks_latest.md` |
 | SD-009 | Investigate `splash_pricecheck/latest.md` reporting `0 games checked` on scheduled runs (e.g. `14:39Z`) despite 16 posted lines in `splash_lines/latest.md` (`SPL-L-20261208-0954`) (PR #98); reprocess `SPL-P-20261210-1055.json` via guarded `splash-json-inbox.yml` `workflow_dispatch` | Gemini | Stability | merged | Scheduled `splash_pricecheck` runs evaluate all active posted Splash games (>0 checked when lines exist); `SPL-P-20261210-1055.json` reprocessed |
-| SD-010 | Fix `Close & Grade` `ERROR: NCAAF: missing event for rec_2e25f347cc824a` and `injury-pull.yml` DraftEdge freshness failure | Gemini Computer / Perplexity | Stability | open | `Close & Grade`, `Snapshot`, `NCAAF Injury Pull`, and `Briefing Readiness` (`ready: true`) green |
+| SD-010 | Fix `Close & Grade` `ERROR: NCAAF: missing event for rec_2e25f347cc824a` (`close_grade.py` finalized-row fix merged in PR #107 / `411ad2e` and verified in `#956` + `#1045`; PR #104 `picks.yml` decoupling verified in `#678` & `#679`) and track `injury-pull.yml` DraftEdge freshness failure | Gemini Computer / Perplexity | Stability | open (`close_grade` merged; `injury_data` open) | `Close & Grade`, `Snapshot`, and `Briefing Readiness` (`ready: true`) green; `NCAAF Injury Pull` DraftEdge freshness green |
