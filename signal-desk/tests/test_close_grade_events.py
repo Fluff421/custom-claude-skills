@@ -1,6 +1,8 @@
 from pathlib import Path
 import sys
 import unittest
+import os
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import close_grade as cg
@@ -54,6 +56,29 @@ class ResolveEvent(unittest.TestCase):
         self.assertEqual(merged, [{"id": "a", "fields": {"ESPN Event ID": "1", "Home Score": 34}},
                                   {"id": "b", "fields": {"x": 1}}])
 
-
+class FinalizedRowMissingEvent(unittest.TestCase):
+    def test_is_finalized_row(self):
+        self.assertTrue(cg.is_finalized_row({"Closing Spread (Home)": -2.5, "Home Score": 0, "Grade": "Win"}))
+        self.assertFalse(cg.is_finalized_row({"Home Score": 17, "Grade": "Win"}))
+        self.assertFalse(cg.is_finalized_row({"Closing Spread (Home)": -2.5, "Grade": "Win"}))
+        self.assertFalse(cg.is_finalized_row({"Closing Spread (Home)": -2.5, "Home Score": 17, "Grade": None}))
+    def _run_main(self, rows):
+        env = {k: v for k, v in os.environ.items() if k != "GITHUB_STEP_SUMMARY"}
+        with (
+            mock.patch.dict(os.environ, env, clear=True),
+            mock.patch.object(cg.storage, "backend", "supabase"),
+            mock.patch.object(cg, "at_list_all", return_value=rows),
+            mock.patch.object(cg.es, "espn_events", return_value=[]),
+            mock.patch.object(cg.producer_health, "finish") as mock_finish,
+        ):
+            cg.main()
+        return mock_finish
+        def test_main_skips_missing_event_for_finalized_row(self):
+            mock_finish = self._run_main([{"id": "recDone", "fields": {"League": "NCAAF", "Date": "2026-12-12", "Closing Spread (Home)": -2.5, "Home Score": 17, "Grade": "Win"}}])
+            mock_finish.assert_called_once_with("close_grade", [], no_games=False)
+        def test_main_fails_on_missing_event_for_ungraded_row(self):
+            mock_finish = self._run_main([{"id": "recPending", "fields": {"League": "NCAAF", "Date": "2026-12-12", "Grade": None}}])
+            mock_finish.assert_called_once_with("close_grade", ["NCAAF: missing event for recPending"], no_games=False)
+            
 if __name__ == "__main__":
     unittest.main()
