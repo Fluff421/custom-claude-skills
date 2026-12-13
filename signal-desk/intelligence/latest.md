@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-12
+# Signal Desk intelligence report, 2026-12-13
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -29,20 +29,10 @@ Tracking picks (paper, 0u): 20. Examples: Boise State @ Texas -> Boise State +20
 |---|---|---|---|---|---|---|---|
 | Navy @ Army | No Play | Army +2.5 (spread) | Win | 3.0 | 1.2 |  | -0.5 |
 | Minnesota Vikings @ New England Patriots | Lean | New England Patriots +4.5 (spread) | Win | -1.0 | -4.4 |  | 0.0 |
-| Indiana @ UCLA | No Play | UCLA +14 (spread) | Win | 10.0 | -11.1 |  | 28 |
-| Texas @ Georgia | No Play | Texas +7.5 (spread) | Loss | 17.0 | 4.9 |  | 0 |
-| Wake Forest @ Miami | No Play | Miami -3 (spread) | Loss | -3.0 | 3.4 |  | 0 |
-| North Texas @ UTSA | No Play | North Texas +4.5 (spread) | Win | 1.0 | -0.4 |  | 0 |
-| Toledo @ Buffalo | No Play | Toledo -7.5 (spread) | Loss | -1.0 | -7.4 |  | 0 |
 
 ### Why each result happened
 - Navy @ Army (Win): adjusted margin +1.5 (closer than base model); factors that pointed the right way: revenge +0.3; pick covered by +5.5 points
 - Minnesota Vikings @ New England Patriots (Win): adjusted margin -3.0 (closer than base model); factors that pointed the right way: injuries +1.1, travel +0.3; pick covered by +3.5 points
-- Indiana @ UCLA (Win): no factor record (game predates shadow factors); pick covered by +24.0 points
-- Texas @ Georgia (Loss): no factor record (game predates shadow factors); pick covered by -9.5 points
-- Wake Forest @ Miami (Loss): no factor record (game predates shadow factors); pick covered by -6.0 points
-- North Texas @ UTSA (Win): no factor record (game predates shadow factors); pick covered by +3.5 points
-- Toledo @ Buffalo (Loss): no factor record (game predates shadow factors); pick covered by -6.5 points
 
 ## How accurate the system has been
 
@@ -93,7 +83,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Chicago Bears @ Miami Dolphins; South Alabama @ Fresno State; Texas Tech @ Miami
+- 38 of 38 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Indianapolis Colts @ Tennessee Titans; Cleveland Browns @ New York Giants; Seattle Seahawks @ Philadelphia Eagles; Cincinnati @ Alabama; Baltimore Ravens @ Pittsburgh Steelers; New Orleans Saints @ Tampa Bay Buccaneers; Atlanta Falcons @ Washington Commanders
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 9 games (comes from the Grok feed only)
 
@@ -103,19 +93,26 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1300 | 99% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -148 | 67% | Strong Play | 1.0 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -143 | 67% | Strong Play | 1.0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -255 | 78% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -238 | 75% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -214 | 73% | Lean | 0.5 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -260 | 75% | Lean | 0.5 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1780 | 100% | Lean | 0.5 |
+| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1760 | 100% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -577 | 88% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 53% | Lean | 0.5 |
-- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 27.8%, needs +243 to break even, edge -1.4%, No Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1780 + Detroit Lions ML -577 | model 51.2%, needs +141 to break even, edge +9.7%, Max Play
-- NFL parlay: Chicago Bears ML -1780 + Under 53.5 + Detroit Lions ML -577 | model 50.6%, needs +142 to break even, edge +9.3%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -1780 | model 58.0%, needs +105 to break even, edge +9.2%, Max Play
+- NFL parlay: Green Bay Packers ML -1300 + Pittsburgh Steelers ML -143 + Chicago Bears ML -1760 | model 65.8%, needs -107 to break even, edge +14.0%, Max Play
+- NFL parlay: Green Bay Packers ML -1300 + Tampa Bay Buccaneers ML -255 + Chicago Bears ML -1760 | model 76.6%, needs -171 to break even, edge +13.5%, Max Play
+- NFL parlay: Green Bay Packers ML -1300 + New York Giants ML -148 + Chicago Bears ML -1760 | model 65.9%, needs -110 to break even, edge +13.4%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.0%, needs +160 to break even, edge +8.6%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Under 48.5 -> 54.5 | model 46.6%, needs +160 to break even, edge +8.2%, Max Play
 - NFL teaser: Under 50.5 -> 56.5 + Under 53.5 -> 59.5 + Over 39.5 -> 33.5 | model 46.5%, needs +160 to break even, edge +8.1%, Max Play
+- NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 27.8%, needs +243 to break even, edge -1.4%, No Play
 
 ## Results and learning by market
 
