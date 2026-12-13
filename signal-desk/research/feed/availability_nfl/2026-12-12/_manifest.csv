@@ -1,2 +1,2 @@
-path,status,rows,notes
-availability_nfl/2026-12-12/qb_starters.csv,written,28,Official NFL.com injuries opened; partial for future games
+file,rows,status,notes
+qb_starters.csv,28,partial,Official NFL.com/injuries/ opened this run for Week 14; verified rows where QB status explicitly read; unknowns for not extracted or future games
