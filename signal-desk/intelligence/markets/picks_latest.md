@@ -7,7 +7,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Buffalo @ North Texas | spread | North Texas -11.5 (spread) | 50% | +0.8 pts | No Play | 0 |
-| Buffalo @ North Texas | total | Under 58.5 | 51% | +0.9 pts | No Play | 0 |
+| Buffalo @ North Texas | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | Buffalo ML +340 | 22% | -0.8% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -13.5 (spread) | 53% | +7.0 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
@@ -64,7 +64,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -252 (price estimated from the line) | 77% | +5.3% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +141 | 43% | +1.6% | No Play | 0 |
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +139 | 43% | +1.3% | No Play | 0 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 53% | +5.2 pts | Lean | 0.5 |
 | Cleveland Browns @ New York Giants | total | Over 40.5 | 52% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -156 (price estimated from the line) | 69% | +8.1% | No Play | 0 |
@@ -76,7 +76,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -745 (price estimated from the line) | 94% | +6.0% | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | spread | Los Angeles Rams +5.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | total | Under 46.5 | 51% | +0.2 pts | No Play | 0 |
-| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -231 | 69% | -0.9% | No Play | 0 |
+| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -238 | 69% | -1.5% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars -1.5 (spread) | 50% | +1.5 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 55% | +1.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -128 (price estimated from the line) | 58% | +2.1% | No Play | 0 |
@@ -103,13 +103,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -219 (price estimated from the line) | 74% | +5.5% | No Play | 0 |
 | New York Giants @ Seattle Seahawks | spread | New York Giants +9.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | New York Giants @ Seattle Seahawks | total | Under 39.5 | 51% | +0.1 pts | No Play | 0 |
-| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -458 | 84% | +2.3% | No Play | 0 |
+| New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -469 | 84% | +2.0% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -284 | 75% | +0.8% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -1.5 (spread) | 51% | +2.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 51.5 | 56% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -128 (price estimated from the line) | 59% | +3.3% | No Play | 0 |
+| Denver Broncos @ New York Jets | spread | Denver Broncos -3 (spread) | 51% | +0.9 pts | No Play | 0 |
+| Denver Broncos @ New York Jets | total | Over 43.5 | 51% | +0.1 pts | No Play | 0 |
+| Denver Broncos @ New York Jets | moneyline | Denver Broncos ML -186 | 64% | -1.4% | No Play | 0 |
 
 ### NFL Best parlays
 
