@@ -9,19 +9,19 @@ Overall graded picks: 198-197 (Brier 0.2545).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -13.5 (spread) | 0.5 | 52.3% | 6.9 |
-| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 53.5% | 4.1 |
-| San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.2% | 3.7 |
+| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +17.5 (spread) | 0.5 | 54.4% | 5.1 |
+| San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.3% | 3.8 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 54.0% | 4.6 |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.6% | 4.2 |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.7% | 4.3 |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | Lean | Indianapolis Colts +3 (spread) | 0.5 | 53.4% | 4.0 |
 - Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts; weather -0.5 pts to home; weather: 66F, wind 11mph, precip 4% | sev=0.25 | open-meteo
 - Chicago Bears @ Miami Dolphins: injuries: home loses 1.16 pts, away loses 0.38 pts; look-ahead +0.5 pts to home; weather +0.8 pts to home; weather: 81F, wind 16mph, precip 18% | sev=0.60 | open-meteo
-- San Francisco 49ers @ Los Angeles Chargers: injuries: home loses 0.96 pts, away loses 0.54 pts; look-ahead +0.5 pts to home; weather: 66F, wind 6mph, precip 4% | sev=0.00 | open-meteo
+- San Francisco 49ers @ Los Angeles Chargers: injuries: home loses 0.78 pts, away loses 0.45 pts; look-ahead +0.5 pts to home; weather: 66F, wind 6mph, precip 4% | sev=0.00 | open-meteo
 - Tampa Bay Buccaneers @ Baltimore Ravens: injuries: home loses 0.72 pts, away loses 1.08 pts; rest +0.5 pts to home; weather +0.1 pts to home; weather: 55F, wind 10mph, precip 3% | sev=0.25 | open-meteo
-- Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.92 pts, away loses 0.9 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
+- Los Angeles Chargers @ Las Vegas Raiders: injuries: home loses 0.91 pts, away loses 0.78 pts; rest +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Indianapolis Colts @ Philadelphia Eagles: injuries: home loses 1.71 pts, away loses 1.16 pts; rest -0.5 pts to home; look-ahead -0.5 pts to home; weather: 52F, wind 9mph, precip 2% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 20. Examples: Boise State @ Texas -> Boise State +20.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -10 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -6.5 (spread); Texas Tech @ Miami -> Miami -7 (spread); New York Giants @ Seattle Seahawks -> New York Giants +9.5 (spread)
+Tracking picks (paper, 0u): 20. Examples: Boise State @ Texas -> Boise State +20.5 (spread); Tennessee Titans @ Detroit Lions -> Detroit Lions -9.5 (spread); Buffalo @ North Texas -> North Texas -11.5 (spread); Kennesaw State @ Tulsa -> Tulsa -6.5 (spread); Texas Tech @ Miami -> Miami -7 (spread); New York Giants @ Seattle Seahawks -> New York Giants +9.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -93,7 +93,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Cincinnati @ Alabama; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Chicago Bears @ Miami Dolphins; South Alabama @ Fresno State; New Orleans Saints @ Carolina Panthers
+- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Chicago Bears @ Miami Dolphins; South Alabama @ Fresno State; Texas Tech @ Miami
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 9 games (comes from the Grok feed only)
 
@@ -103,19 +103,21 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +150 | 43% | Lean | 0.5 |
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -2100 | 100% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -577 | 88% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
-| Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 53% | Lean | 0.5 |
-- NFL parlay: Chicago Bears ML -2100 + Under 53.5 | model 57.9%, needs +105 to break even, edge +9.0%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -2100 | model 57.8%, needs +104 to break even, edge +8.7%, Max Play
-- NFL parlay: Under 50.5 + Chicago Bears ML -2100 + Under 53.5 | model 33.5%, needs +297 to break even, edge +8.4%, Max Play
-- NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
-- NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
-- NFL teaser: Over 35.5 -> 29.5 + Under 50.5 -> 56.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
+| Atlanta Falcons @ Cleveland Browns | total | Over 35.5 | 58% | Lean | 0.5 |
 - NCAAF parlay: Alabama -13.5 (spread) + Over 36.5 | model 27.8%, needs +243 to break even, edge -1.4%, No Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -2100 + Detroit Lions ML -577 | model 51.2%, needs +139 to break even, edge +9.3%, Max Play
+- NFL parlay: Chicago Bears ML -2100 + Under 53.5 + Detroit Lions ML -577 | model 50.6%, needs +140 to break even, edge +9.0%, Max Play
+- NFL parlay: Under 50.5 + Chicago Bears ML -2100 | model 58.0%, needs +104 to break even, edge +8.8%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Under 50.5 -> 56.5 + Under 53.5 -> 59.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Under 50.5 -> 56.5 + Under 52.5 -> 58.5 | model 47.2%, needs +160 to break even, edge +8.8%, Max Play
+- NFL teaser: Over 35.5 -> 29.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 47.1%, needs +160 to break even, edge +8.6%, Max Play
 
 ## Results and learning by market
 
