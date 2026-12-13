@@ -212,7 +212,7 @@ def main() -> None:
             f = r["fields"]
             ev, recovered = resolve_event(r, by_event, events)
             if ev is None:
-               not is_finalized_row(f) and feed_errors.append(f"{league}: missing event for {r['id']}")
+                not is_finalized_row(f) and feed_errors.append(f"{league}: missing event for {r['id']}")
                 continue
             if recovered:
                 ledger_patches.append({"id": r["id"], "fields": {"ESPN Event ID": str(ev["id"])}})
