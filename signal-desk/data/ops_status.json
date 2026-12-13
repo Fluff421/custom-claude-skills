@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T13:38:09Z",
+ "generated_at_utc": "2026-12-13T13:52:32Z",
  "generated_for_central_date": "2026-12-13",
  "graded_picks_csv_rows": 401,
  "ledger_health": {
@@ -262,6 +262,27 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49117792215,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49117792215",
+     "event": "schedule",
+     "created_at": "2026-12-13T13:51:25Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 34,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: NCAAF: missing event for rec_2e25f347cc824a"
+     ]
+    },
+    {
      "run_id": 49116354813,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49116354813",
      "event": "workflow_dispatch",
@@ -308,27 +329,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49104737875",
      "event": "workflow_dispatch",
      "created_at": "2026-12-13T11:37:02Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 34,
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: NCAAF: missing event for rec_2e25f347cc824a"
-     ]
-    },
-    {
-     "run_id": 49099195922,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49099195922",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T10:37:02Z",
      "conclusion": "failure",
      "health": "failed",
      "reasons": [
@@ -626,26 +626,6 @@
      "error_lines": [
       "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
      ]
-    },
-    {
-     "run_id": 48914958761,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48914958761",
-     "event": "schedule",
-     "created_at": "2026-12-12T01:46:10Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -660,7 +640,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T09:12:44Z",
-   "age_h": 4.4,
+   "age_h": 4.7,
    "status": "missed"
   },
   {
@@ -669,7 +649,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T12:33:26Z",
-   "age_h": 1.1,
+   "age_h": 1.3,
    "status": "ok"
   },
   {
@@ -677,9 +657,9 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-13T00:31:42Z",
-   "age_h": 13.1,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-13T13:51:25Z",
+   "age_h": 0.0,
+   "status": "ok"
   },
   {
    "workflow": "Context & Calibrate",
@@ -687,7 +667,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 9.3,
+   "age_h": 9.5,
    "status": "ok"
   },
   {
@@ -696,7 +676,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
-   "age_h": 8.2,
+   "age_h": 8.5,
    "status": "ok"
   },
   {
@@ -705,8 +685,8 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-13T07:40:30Z",
-   "age_h": 6.0,
-   "status": "ok"
+   "age_h": 6.2,
+   "status": "missed"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -715,7 +695,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 12.4,
+   "age_h": 12.7,
    "status": "ok"
   }
  ],
