@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T11:39:12.254234+00:00",
- "snapshot_age_hours": 67.4,
+ "generated_at": "2026-12-13T12:23:42.629560+00:00",
+ "snapshot_age_hours": 68.1,
  "games": [
   {
    "game": "Atlanta Falcons @ Cleveland Browns",
@@ -117,38 +117,38 @@
    "ledger_record_id": "rec_ba52a3f16c1a4e",
    "model_status": "",
    "spread": {
-    "pick": "Chicago Bears -15.5",
-    "side": "away",
+    "pick": "Miami Dolphins +15.5",
+    "side": "home",
     "tier": "No Play",
-    "prob": 0.5071,
-    "edge": 0.22,
+    "prob": 0.503,
+    "edge": 0.09,
     "proj": -15.899999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Chicago Bears -9.5 (teased)",
-     "prob": 0.6332
+     "pick": "Miami Dolphins +21.5 (teased)",
+     "prob": 0.7102
     }
    },
    "total": {
-    "pick": "Over 40.5",
-    "side": "over",
+    "pick": "Under 40.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.543,
-    "edge": 0.94,
-    "proj": 41.44,
+    "prob": 0.5395,
+    "edge": 0.86,
+    "proj": 39.64,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 34.5 (teased)",
-     "prob": 0.7561
+     "pick": "Under 46.5 (teased)",
+     "prob": 0.7537
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +980",
     "tier": "No Play",
-    "prob": 0.1073,
-    "edge": 0.0147,
+    "prob": 0.0987,
+    "edge": 0.0061,
     "model_ml_side": "away"
    }
   },
@@ -170,35 +170,35 @@
     "pick": "Denver Broncos -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5132,
-    "edge": 0.41,
+    "prob": 0.5142,
+    "edge": 0.44,
     "proj": -4.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos +3.5 (teased)",
-     "prob": 0.706
+     "prob": 0.7068
     }
    },
    "total": {
-    "pick": "Under 42.5",
-    "side": "under",
+    "pick": "Over 42.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5136,
-    "edge": 0.3,
-    "proj": 42.2,
+    "prob": 0.5208,
+    "edge": 0.45,
+    "proj": 42.95,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 48.5 (teased)",
-     "prob": 0.7355
+     "pick": "Over 36.5 (teased)",
+     "prob": 0.7407
     }
    },
    "moneyline": {
     "pick": "Denver Broncos ML -152",
     "tier": "No Play",
-    "prob": 0.6023,
-    "edge": -0.0009,
+    "prob": 0.6032,
+    "edge": 0.0,
     "model_ml_side": "away"
    }
   },
@@ -227,7 +227,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Washington Commanders +9 (teased)",
-     "prob": 0.712
+     "prob": 0.7095
     }
    },
    "total": {
@@ -247,8 +247,8 @@
    "moneyline": {
     "pick": "Washington Commanders ML +138",
     "tier": "No Play",
-    "prob": 0.422,
-    "edge": 0.0018,
+    "prob": 0.4192,
+    "edge": -0.001,
     "model_ml_side": "away"
    }
   },
@@ -284,14 +284,14 @@
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5375,
-    "edge": 0.82,
-    "proj": 43.32,
+    "prob": 0.537,
+    "edge": 0.81,
+    "proj": 43.31,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7523
+     "prob": 0.752
     }
    },
    "moneyline": {
@@ -520,35 +520,35 @@
     "pick": "Seattle Seahawks -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5051,
-    "edge": 0.16,
+    "prob": 0.502,
+    "edge": 0.06,
     "proj": 8.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Seattle Seahawks -1.5 (teased)",
-     "prob": 0.6841
+     "prob": 0.6815
     }
    },
    "total": {
-    "pick": "Over 40.5",
-    "side": "over",
+    "pick": "Under 40.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5342,
-    "edge": 0.75,
-    "proj": 41.25,
+    "prob": 0.5208,
+    "edge": 0.45,
+    "proj": 40.05,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 34.5 (teased)",
-     "prob": 0.75
+     "pick": "Under 46.5 (teased)",
+     "prob": 0.7407
     }
    },
    "moneyline": {
     "pick": "Seattle Seahawks ML -355",
     "tier": "No Play",
-    "prob": 0.7655,
-    "edge": -0.0148,
+    "prob": 0.7633,
+    "edge": -0.017,
     "model_ml_side": "home"
    }
   },
@@ -577,7 +577,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers +8.5 (teased)",
-     "prob": 0.7474
+     "prob": 0.7604
     }
    },
    "total": {
@@ -597,8 +597,8 @@
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML +112",
     "tier": "No Play",
-    "prob": 0.4643,
-    "edge": -0.0074,
+    "prob": 0.4805,
+    "edge": 0.0088,
     "model_ml_side": "away"
    }
   },
