@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T07:38:48+00:00",
+ "generated_at": "2026-12-13T08:38:41+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -6808,7 +6808,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-13T07:38:34+00:00",
+   "generated_at": "2026-12-13T08:38:31+00:00",
    "date": "2026-12-13",
    "games": [
     {
@@ -9950,18 +9950,18 @@
        "side": "home",
        "team": "Detroit Lions",
        "line": 0.0,
-       "price": -576.0,
+       "price": -575.0,
        "price_estimated": false,
        "proj": 10.19,
        "prob": 0.8833,
-       "edge": 0.0312,
+       "edge": 0.0314,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Detroit Lions ML -576",
+       "selection": "Detroit Lions ML -575",
        "game_id": "rec_2f3239c1eaa34f",
        "game": "Tennessee Titans @ Detroit Lions",
        "priority": "primary",
@@ -11072,18 +11072,18 @@
        "side": "home",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -466.0,
+       "price": -468.0,
        "price_estimated": false,
        "proj": 9.03,
        "prob": 0.8472,
-       "edge": 0.0239,
+       "edge": 0.0232,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Seattle Seahawks ML -466",
+       "selection": "Seattle Seahawks ML -468",
        "game_id": "rec_b98c5fdebb234c",
        "game": "New York Giants @ Seattle Seahawks",
        "priority": "primary",
@@ -12051,9 +12051,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.8833,
-         "price": -576.0,
+         "price": -575.0,
          "pro_favorite": true,
-         "selection": "Detroit Lions ML -576",
+         "selection": "Detroit Lions ML -575",
          "game": "Tennessee Titans @ Detroit Lions",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -12062,9 +12062,9 @@
        "n_legs": 3,
        "prob": 0.8715,
        "price": -298,
-       "break_even_prob": 0.7487,
+       "break_even_prob": 0.7485,
        "break_even_price": -298,
-       "edge": 0.1228,
+       "edge": 0.123,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -14380,5 +14380,5 @@
    "NFL teaser_leg: n=131, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)"
   ]
  },
- "narrative_sha256": "30b28631e5ded259f634dbd490545cd968891904a0df842c2c611ff344977d12"
+ "narrative_sha256": "e49a5a50f3ffc80d6a1d13863b0629de022084d6d7905b151d09d7b3a3c6ee18"
 }

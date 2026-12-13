@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T07:38:06Z",
+ "generated_at_utc": "2026-12-13T08:38:09Z",
  "generated_for_central_date": "2026-12-13",
  "graded_picks_csv_rows": 401,
  "ledger_health": {
@@ -262,6 +262,27 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49088028411,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49088028411",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-13T08:37:02Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 34,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: NCAAF: missing event for rec_2e25f347cc824a"
+     ]
+    },
+    {
      "run_id": 49082719716,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49082719716",
      "event": "workflow_dispatch",
@@ -308,27 +329,11 @@
       "calibration_upserts": 34,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 49067491899,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49067491899",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T04:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 34,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "failed"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -559,6 +564,26 @@
    "file": "grade-bim-board.yml",
    "runs": [
     {
+     "run_id": 49083021113,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49083021113",
+     "event": "schedule",
+     "created_at": "2026-12-13T07:40:30Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "http_errors": {
+       "429 api.airtable.com": 1
+      },
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
+     ]
+    },
+    {
      "run_id": 49002051957,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49002051957",
      "event": "schedule",
@@ -611,7 +636,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T18:41:41Z",
-   "age_h": 12.9,
+   "age_h": 13.9,
    "status": "missed"
   },
   {
@@ -620,8 +645,8 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T04:35:56Z",
-   "age_h": 3.0,
-   "status": "ok"
+   "age_h": 4.0,
+   "status": "missed"
   },
   {
    "workflow": "Close & Grade",
@@ -629,7 +654,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-13T00:31:42Z",
-   "age_h": 7.1,
+   "age_h": 8.1,
    "status": "missed"
   },
   {
@@ -638,7 +663,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 3.3,
+   "age_h": 4.3,
    "status": "ok"
   },
   {
@@ -647,7 +672,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
-   "age_h": 2.2,
+   "age_h": 3.2,
    "status": "ok"
   },
   {
@@ -655,9 +680,9 @@
    "file": "grade-bim-board.yml",
    "expected_every_h": 2,
    "max_gap_h": 6,
-   "last_scheduled_run_utc": "2026-12-12T17:10:19Z",
-   "age_h": 14.5,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-13T07:40:30Z",
+   "age_h": 1.0,
+   "status": "ok"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -666,7 +691,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 6.4,
+   "age_h": 7.4,
    "status": "ok"
   }
  ],
