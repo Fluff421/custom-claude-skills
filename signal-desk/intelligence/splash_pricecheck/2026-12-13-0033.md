@@ -14,25 +14,25 @@ Warning: the newest Splash snapshot is 56 hours old. Paste a fresh File 1 dump b
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | total | Over 35.5 | Lean | 58.2% | 1.8 |  |
+| Atlanta Falcons @ Cleveland Browns | 2026-12-13 | total | Over 35.5 | Lean | 58.1% | 1.78 |  |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Lean | 53.0% | 1.1 |  |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 53.3% | 1.2 |  |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 54.0% | 1.45 |  |
-| Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 59.4% | 2.05 |  |
+| Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 58.9% | 1.96 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
 | Game | Teased leg | Model win prob |
 |---|---|---|
-| Tennessee Titans @ Detroit Lions | Under 60.5 (teased) | 79.0% |
+| Tennessee Titans @ Detroit Lions | Under 60.5 (teased) | 78.7% |
 | Atlanta Falcons @ Cleveland Browns | Over 29.5 (teased) | 78.2% |
-| Buffalo Bills @ Green Bay Packers | Under 55.5 (teased) | 77.1% |
+| Buffalo Bills @ Green Bay Packers | Under 55.5 (teased) | 77.2% |
 | Kansas City Chiefs @ Cincinnati Bengals | Under 53.5 (teased) | 75.8% |
 | Chicago Bears @ Miami Dolphins | Under 46.5 (teased) | 75.4% |
 | Indianapolis Colts @ Philadelphia Eagles | Over 36.5 (teased) | 75.2% |
 | Los Angeles Chargers @ Las Vegas Raiders | Over 37.5 (teased) | 75.2% |
 | Tampa Bay Buccaneers @ Baltimore Ravens | Tampa Bay Buccaneers +8.5 (teased) | 74.7% |
 | New Orleans Saints @ Carolina Panthers | Over 39.5 (teased) | 74.5% |
-| Pittsburgh Steelers @ Jacksonville Jaguars | Under 45.5 (teased) | 74.1% |
+| Los Angeles Chargers @ Las Vegas Raiders | Los Angeles Chargers +8.5 (teased) | 74.1% |
 
 All games and markets are in latest.json.
