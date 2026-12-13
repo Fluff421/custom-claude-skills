@@ -67,7 +67,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -252 (price estimated from the line) | 77% | +5.3% | No Play | 0 |
 | Los Angeles Chargers @ Las Vegas Raiders | spread | Los Angeles Chargers +3 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +139 | 43% | +1.3% | No Play | 0 |
+| Los Angeles Chargers @ Las Vegas Raiders | moneyline | Los Angeles Chargers ML +142 | 43% | +1.8% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -4.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 43.5 | 55% | +1.1 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -191 (price estimated from the line) | 73% | +7.1% | No Play | 0 |
@@ -76,7 +76,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -745 (price estimated from the line) | 94% | +6.0% | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | spread | Los Angeles Rams +5.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ San Francisco 49ers | total | Under 46.5 | 51% | +0.2 pts | No Play | 0 |
-| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -232 | 69% | -0.9% | No Play | 0 |
+| Los Angeles Rams @ San Francisco 49ers | moneyline | San Francisco 49ers ML -231 | 69% | -0.9% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars -1.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 54% | +0.9 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -128 (price estimated from the line) | 57% | +0.5% | No Play | 0 |
@@ -109,15 +109,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Seattle Seahawks | moneyline | Seattle Seahawks ML -458 | 84% | +2.3% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -285 | 75% | +0.7% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -284 | 75% | +0.8% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Pittsburgh Steelers -2.5 (spread) + Under 51.5: model 32.8%, needs +263 to break even (reference payout +263), edge +5.2%, Strong Play
 - New York Giants -3 (spread) + Under 51.5: model 31.3%, needs +276 to break even (reference payout +276), edge +4.8%, Lean
+- Los Angeles Chargers +3 (spread) + Under 51.5: model 31.9%, needs +261 to break even (reference payout +261), edge +4.2%, Lean
 - Los Angeles Chargers +13.5 (spread) + Under 51.5: model 31.6%, needs +263 to break even (reference payout +263), edge +4.1%, Lean
 - Denver Broncos -4.5 (spread) + Under 51.5: model 31.5%, needs +263 to break even (reference payout +263), edge +3.9%, Lean
-- Tampa Bay Buccaneers -6 (spread) + Under 51.5: model 31.3%, needs +263 to break even (reference payout +263), edge +3.8%, Lean
 
 ### NFL Best 6-point teasers
 
