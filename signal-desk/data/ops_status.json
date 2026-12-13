@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T14:38:11Z",
+ "generated_at_utc": "2026-12-13T15:38:19Z",
  "generated_for_central_date": "2026-12-13",
  "graded_picks_csv_rows": 401,
  "ledger_health": {
@@ -17,24 +17,24 @@
    "upcoming_no_splash_line": {
     "count": 38,
     "games": [
-     "Cleveland Browns @ New York Giants (NFL, 2026-12-20)",
      "Miami Dolphins @ Green Bay Packers (NFL, 2026-12-20)",
      "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19)",
-     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
      "New Orleans Saints @ Tampa Bay Buccaneers (NFL, 2026-12-20)",
      "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
-     "Denver Broncos @ Las Vegas Raiders (NFL, 2026-12-20)",
+     "Cleveland Browns @ New York Giants (NFL, 2026-12-20)",
      "Dallas Cowboys @ Los Angeles Rams (NFL, 2026-12-20)",
      "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13)",
      "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
+     "Denver Broncos @ Las Vegas Raiders (NFL, 2026-12-20)",
      "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13)",
-     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
+     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
      "Buffalo @ North Texas (NCAAF, 2026-12-15)",
+     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
      "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
      "Cincinnati Bengals @ Carolina Panthers (NFL, 2026-12-20)",
-     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
      "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
+     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
      "Jacksonville Jaguars @ Houston Texans (NFL, 2026-12-20)",
      "Detroit Lions @ Minnesota Vikings (NFL, 2026-12-20)",
      "Boise State @ Texas (NCAAF, 2026-12-19)",
@@ -81,6 +81,24 @@
    "file": "espn-sync.yml",
    "runs": [
     {
+     "run_id": 49127746243,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49127746243",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-13T15:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 38,
+      "rows_changed": 31,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49109412419,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49109412419",
      "event": "workflow_dispatch",
@@ -121,24 +139,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49091337661",
      "event": "schedule",
      "created_at": "2026-12-13T09:12:44Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 38,
-      "rows_changed": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49076689402,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49076689402",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T06:27:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -262,6 +262,27 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49128794932,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49128794932",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-13T15:37:02Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 9,
+      "leg_patches": 0,
+      "calibration_upserts": 34,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: NCAAF: missing event for rec_2e25f347cc824a"
+     ]
+    },
+    {
      "run_id": 49122520165,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49122520165",
      "event": "workflow_dispatch",
@@ -308,27 +329,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49116354813",
      "event": "workflow_dispatch",
      "created_at": "2026-12-13T13:37:02Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 34,
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: NCAAF: missing event for rec_2e25f347cc824a"
-     ]
-    },
-    {
-     "run_id": 49110384899,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49110384899",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T12:37:02Z",
      "conclusion": "failure",
      "health": "failed",
      "reasons": [
@@ -640,7 +640,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T09:12:44Z",
-   "age_h": 5.4,
+   "age_h": 6.4,
    "status": "missed"
   },
   {
@@ -649,7 +649,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T13:55:45Z",
-   "age_h": 0.7,
+   "age_h": 1.7,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-13T13:51:25Z",
-   "age_h": 0.8,
+   "age_h": 1.8,
    "status": "ok"
   },
   {
@@ -667,7 +667,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 10.3,
+   "age_h": 11.3,
    "status": "ok"
   },
   {
@@ -676,7 +676,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
-   "age_h": 9.2,
+   "age_h": 10.2,
    "status": "ok"
   },
   {
@@ -685,7 +685,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-13T07:40:30Z",
-   "age_h": 7.0,
+   "age_h": 8.0,
    "status": "missed"
   },
   {
@@ -695,7 +695,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 13.4,
+   "age_h": 14.5,
    "status": "ok"
   }
  ],
