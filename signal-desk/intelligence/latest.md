@@ -103,7 +103,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Buffalo Bills @ Green Bay Packers | total | Under 50.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1760 | 100% | Lean | 0.5 |
 | Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -577 | 88% | Lean | 0.5 |
+| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -576 | 88% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 52.5 | 57% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 53% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -1300 + Pittsburgh Steelers ML -143 + Chicago Bears ML -1760 | model 65.8%, needs -107 to break even, edge +14.0%, Max Play
