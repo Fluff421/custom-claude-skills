@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T04:38:09Z",
+ "generated_at_utc": "2026-12-13T05:23:40Z",
  "generated_for_central_date": "2026-12-12",
  "graded_picks_csv_rows": 401,
  "ledger_health": {
@@ -59,7 +59,7 @@
    "upcoming_espn_data_stale": {
     "count": 1,
     "games": [
-     "Navy @ Army (NCAAF, 2026-12-12) (7 h)"
+     "Navy @ Army (NCAAF, 2026-12-12) (8 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -512,6 +512,20 @@
    "file": "snapshot.yml",
    "runs": [
     {
+     "run_id": 49069020178,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49069020178",
+     "event": "schedule",
+     "created_at": "2026-12-13T04:55:24Z",
+     "conclusion": "success",
+     "health": "warn",
+     "reasons": [
+      "no summary lines found in log"
+     ],
+     "summary": {
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49025104734,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49025104734",
      "event": "workflow_dispatch",
@@ -536,25 +550,11 @@
       "mode": "LIVE",
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 48940158343,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/48940158343",
-     "event": "schedule",
-     "created_at": "2026-12-12T06:10:49Z",
-     "conclusion": "success",
-     "health": "warn",
-     "reasons": [
-      "no summary lines found in log"
-     ],
-     "summary": {
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "ok"
+   "latest_health": "warn"
   },
   {
    "workflow": "BIM Grader",
@@ -613,7 +613,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-12T18:41:41Z",
-   "age_h": 9.9,
+   "age_h": 10.7,
    "status": "missed"
   },
   {
@@ -622,7 +622,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T04:35:56Z",
-   "age_h": 0.0,
+   "age_h": 0.8,
    "status": "ok"
   },
   {
@@ -631,7 +631,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-13T00:31:42Z",
-   "age_h": 4.1,
+   "age_h": 4.9,
    "status": "missed"
   },
   {
@@ -640,7 +640,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 0.3,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -648,8 +648,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-12T06:47:18Z",
-   "age_h": 21.8,
+   "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-12T17:10:19Z",
-   "age_h": 11.5,
+   "age_h": 12.2,
    "status": "missed"
   },
   {
@@ -668,7 +668,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 3.4,
+   "age_h": 4.2,
    "status": "ok"
   }
  ],
