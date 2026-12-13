@@ -115,12 +115,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | Lean | 0.5 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Buffalo Bills @ Green Bay Packers | total | Under 51.5 | 59% | Lean | 0.5 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Pittsburgh Steelers -2.5 (spread) + Under 51.5 | model 32.8%, needs +263 to break even, edge +5.2%, Strong Play
-- NFL parlay: Los Angeles Chargers +3 (spread) + Under 51.5 | model 31.9%, needs +271 to break even, edge +4.9%, Lean
 - NFL parlay: New York Giants -3 (spread) + Under 51.5 | model 31.3%, needs +276 to break even, edge +4.8%, Lean
+- NFL parlay: Los Angeles Chargers +13.5 (spread) + Under 51.5 | model 31.6%, needs +263 to break even, edge +4.1%, Lean
 - NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 45.5 -> 51.5 | model 46.5%, needs +160 to break even, edge +8.1%, Max Play
 - NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 47.5 -> 53.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
 - NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Pittsburgh Steelers -2.5 -> +3.5 (crosses 3) | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T21:39:19.257997+00:00",
- "snapshot_age_hours": 77.4,
+ "generated_at": "2026-12-13T22:38:57.469564+00:00",
+ "snapshot_age_hours": 78.4,
  "games": [
   {
    "game": "Buffalo Bills @ Green Bay Packers",
@@ -12,7 +12,7 @@
    "splash_home_margin": -2.5,
    "splash_total": 49.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 51.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_b158b9b7e1094e",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5667,
     "edge": 1.46,
     "proj": 48.04,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
      "prob": 0.7722
