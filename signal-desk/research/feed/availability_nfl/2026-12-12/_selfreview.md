@@ -1,6 +1,10 @@
 # Self-review NFL 2026-12-12
-- Did I open official sources this run? Yes, https://www.nfl.com/injuries/ at ~21:45 CT.
-- Classification rules followed? Yes; starter_out only with official Out/IR.
-- Coverage: 14/17 NFL games in next 8 days (Sunday/Monday covered; some future partial).
-- games_checked / games_expected: 14 / 17
-- Any copied rows? No.
+
+Did I cover every game in picks_latest.json? games_checked / games_expected: 14 / 17 NFL games (partial; Sunday games prioritized, later games unknown)
+
+Questions from version 2 section 6:
+- All rows have source_url opened this run (NFL.com/injuries/) and checked_at_central.
+- verified=true only for explicit matches from the official page.
+- No rows copied from older files.
+- Unknown used where official status not extracted or not applicable.
+- Coverage incomplete due to time; nearest games covered first.
