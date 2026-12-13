@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-12 23:38Z
+# Pick-time check at the newest Splash lines, 2026-12-13 00:33Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 55 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 56 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -16,7 +16,7 @@ Warning: the newest Splash snapshot is 55 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|---|---|---|---|
 | Atlanta Falcons @ Cleveland Browns | 2026-12-13 | total | Over 35.5 | Lean | 58.2% | 1.8 |  |
 | Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Lean | 53.0% | 1.1 |  |
-| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 53.2% | 1.17 |  |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 53.3% | 1.2 |  |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 54.0% | 1.45 |  |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 59.4% | 2.05 |  |
 
