@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T08:38:57.603751+00:00",
- "snapshot_age_hours": 64.4,
+ "generated_at": "2026-12-13T09:38:52.562322+00:00",
+ "snapshot_age_hours": 65.4,
  "games": [
   {
    "game": "Atlanta Falcons @ Cleveland Browns",
@@ -117,17 +117,17 @@
    "ledger_record_id": "rec_ba52a3f16c1a4e",
    "model_status": "",
    "spread": {
-    "pick": "Miami Dolphins +15.5",
-    "side": "home",
+    "pick": "Chicago Bears -15.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5233,
-    "edge": 0.72,
-    "proj": -12.9,
+    "prob": 0.5071,
+    "edge": 0.22,
+    "proj": -15.899999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Miami Dolphins +21.5 (teased)",
-     "prob": 0.7276
+     "pick": "Chicago Bears -9.5 (teased)",
+     "prob": 0.6332
     }
    },
    "total": {
@@ -220,9 +220,9 @@
     "pick": "Washington Commanders +3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5183,
-    "edge": 0.57,
-    "proj": -2.3000000000000007,
+    "prob": 0.5152,
+    "edge": 0.47,
+    "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
@@ -297,8 +297,8 @@
    "moneyline": {
     "pick": "Indianapolis Colts ML +118",
     "tier": "No Play",
-    "prob": 0.4428,
-    "edge": -0.016,
+    "prob": 0.4538,
+    "edge": -0.0049,
     "model_ml_side": "away"
    }
   },
@@ -570,9 +570,9 @@
     "pick": "Tampa Bay Buccaneers +2.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5396,
-    "edge": 1.45,
-    "proj": -3.0,
+    "prob": 0.5541,
+    "edge": 1.98,
+    "proj": -4.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
