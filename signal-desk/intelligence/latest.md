@@ -9,7 +9,7 @@ Overall graded picks: 198-197 (Brier 0.2545).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -13.5 (spread) | 0.5 | 52.3% | 6.9 |
-| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +17.5 (spread) | 0.5 | 54.4% | 5.1 |
+| Chicago Bears @ Miami Dolphins | 2026-12-13 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 53.5% | 4.1 |
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 53.3% | 3.8 |
 | Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | Lean | Tampa Bay Buccaneers +2.5 (spread) | 0.5 | 54.0% | 4.6 |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | Lean | Los Angeles Chargers +3 (spread) | 0.5 | 53.7% | 4.3 |
@@ -93,7 +93,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; Chicago Bears @ Miami Dolphins; South Alabama @ Fresno State; Texas Tech @ Miami
+- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Cincinnati @ Alabama; Seattle Seahawks @ Philadelphia Eagles; Kennesaw State @ Tulsa; Los Angeles Chargers @ Las Vegas Raiders; Buffalo Bills @ Green Bay Packers; South Alabama @ Fresno State; Chicago Bears @ Miami Dolphins; New Orleans Saints @ Carolina Panthers
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 9 games (comes from the Grok feed only)
 
