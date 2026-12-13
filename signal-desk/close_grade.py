@@ -166,7 +166,13 @@ def resolve_event(row: dict, by_event: dict, events: list[dict]):
             found.append(ev)
     return (found[0], True) if len(found) == 1 else (None, False)
 
-
+def is_finalized_row(fields: dict) -> bool:
+    return (
+        fields.get("Closing Spread (Home)") is not None
+        and fields.get("Home Score") is not None
+        and bool(fields.get("Grade"))
+    )
+    
 def main() -> None:
     import producer_health as ph
     token = os.environ.get("AIRTABLE_TOKEN", "").strip()
@@ -206,7 +212,8 @@ def main() -> None:
             f = r["fields"]
             ev, recovered = resolve_event(r, by_event, events)
             if ev is None:
-                feed_errors.append(f"{league}: missing event for {r['id']}")
+               if not is_finalized_row(f):
+                   feed_errors.append(f"{league}: missing event for {r['id']}")
                 continue
             if recovered:
                 ledger_patches.append({"id": r["id"], "fields": {"ESPN Event ID": str(ev["id"])}})
