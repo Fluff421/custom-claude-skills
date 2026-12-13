@@ -71,9 +71,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -4.5 (spread) | 53% | +2.0 pts | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -191 (price estimated from the line) | 71% | +5.3% | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | spread | Indianapolis Colts +2.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
-| Indianapolis Colts @ Philadelphia Eagles | total | Over 41.5 | 55% | +1.1 pts | No Play | 0 |
-| Indianapolis Colts @ Philadelphia Eagles | moneyline | Indianapolis Colts ML +138 | 43% | +0.7% | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +13.5 (spread) | 53% | +3.8 pts | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 46.5 | 51% | +0.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -745 (price estimated from the line) | 94% | +6.0% | No Play | 0 |
@@ -125,8 +122,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best 6-point teasers
 
 - Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 45.5 -> 51.5: model 46.5%, needs +160 to break even (reference payout +160), edge +8.1%, Max Play
-- Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Over 41.5 -> 35.5: model 46.2%, needs +160 to break even (reference payout +160), edge +7.8%, Strong Play
 - Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 47.5 -> 53.5: model 46.2%, needs +160 to break even (reference payout +160), edge +7.7%, Strong Play
 - Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Pittsburgh Steelers -2.5 -> +3.5 (crosses 3): model 46.2%, needs +160 to break even (reference payout +160), edge +7.7%, Strong Play
 - Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5: model 46.1%, needs +160 to break even (reference payout +160), edge +7.6%, Strong Play
+- Under 51.5 -> 57.5 + Under 45.5 -> 51.5 + Under 47.5 -> 53.5: model 46.0%, needs +160 to break even (reference payout +160), edge +7.5%, Strong Play
 
