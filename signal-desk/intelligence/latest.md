@@ -99,31 +99,20 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1320 | 100% | Strong Play | 1.0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -253 | 78% | Strong Play | 1.0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 66% | Strong Play | 1.0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -260 | 77% | Lean | 0.5 |
-| Chicago Bears @ Miami Dolphins | moneyline | Chicago Bears ML -1580 | 100% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -216 | 73% | Lean | 0.5 |
 | Buffalo Bills @ Green Bay Packers | total | Under 51.5 | 59% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | total | Under 53.5 | 58% | Lean | 0.5 |
-| Tennessee Titans @ Detroit Lions | moneyline | Detroit Lions ML -535 | 88% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -143 | 68% | Max Play | 1.0 |
-| Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -236 | 75% | Lean | 0.5 |
-| Kansas City Chiefs @ Cincinnati Bengals | total | Under 49.5 | 57% | Lean | 0.5 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
+| Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | Lean | 0.5 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
-- NFL parlay: Green Bay Packers ML -1320 + Chicago Bears ML -1580 + Pittsburgh Steelers ML -143 | model 67.9%, needs -106 to break even, edge +16.4%, Max Play
-- NFL parlay: Green Bay Packers ML -1320 + Tampa Bay Buccaneers ML -253 + Chicago Bears ML -1580 | model 77.7%, needs -168 to break even, edge +15.0%, Max Play
-- NFL parlay: Green Bay Packers ML -1320 + Chicago Bears ML -1580 + Detroit Lions ML -535 | model 88.1%, needs -280 to break even, edge +14.5%, Max Play
-- NFL teaser: Under 51.5 -> 57.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 47.7%, needs +160 to break even, edge +9.3%, Max Play
-- NFL teaser: Under 51.5 -> 57.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
-- NFL teaser: Under 51.5 -> 57.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
+- NFL parlay: Pittsburgh Steelers -2.5 (spread) + Under 51.5 | model 32.8%, needs +263 to break even, edge +5.2%, Strong Play
+- NFL parlay: New York Giants -3 (spread) + Under 51.5 | model 31.3%, needs +276 to break even, edge +4.8%, Lean
+- NFL parlay: Los Angeles Chargers +3 (spread) + Under 51.5 | model 31.9%, needs +260 to break even, edge +4.1%, Lean
+- NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Over 43.5 -> 37.5 | model 45.9%, needs +160 to break even, edge +7.5%, Strong Play
+- NFL teaser: Under 51.5 -> 57.5 + Under 51.5 -> 57.5 + Under 45.5 -> 51.5 | model 45.9%, needs +160 to break even, edge +7.4%, Strong Play
+- NFL teaser: Under 51.5 -> 57.5 + Over 43.5 -> 37.5 + Under 45.5 -> 51.5 | model 45.6%, needs +160 to break even, edge +7.2%, Strong Play
+- NCAAF parlay: Over 44.5 + Under 65.5 | model 30.3%, needs +275 to break even, edge +3.6%, Lean
+- NCAAF parlay: Over 44.5 + Over 36.5 | model 30.8%, needs +263 to break even, edge +3.2%, Lean
 - NCAAF parlay: Over 36.5 + Under 65.5 | model 31.8%, needs +247 to break even, edge +3.0%, Lean
-- NCAAF parlay: Alabama -13.5 (spread) + Under 65.5 | model 29.5%, needs +265 to break even, edge +2.0%, Lean
-- NCAAF parlay: Over 43.5 + Under 65.5 | model 30.5%, needs +250 to break even, edge +1.9%, No Play
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 65.5 -> 71.5 | model 51.3%, needs -120 to break even, edge -3.2%, No Play
 
 ## Results and learning by market

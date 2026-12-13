@@ -1,16 +1,15 @@
-# Pick-time check at the newest Splash lines, 2026-12-13 17:39Z
+# Pick-time check at the newest Splash lines, 2026-12-13 18:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 73 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 74 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-4 Lean-or-better plays at the current Splash lines (14 games checked).
+3 Lean-or-better plays at the current Splash lines (14 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13 | spread | Indianapolis Colts +2.5 | Lean | 53.0% | 1.1 |  |
 | Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13 | spread | Los Angeles Chargers +2.5 | Lean | 53.3% | 1.2 |  |
-| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 55.4% | 1.98 |  |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13 | spread | Tampa Bay Buccaneers +2.5 | Lean | 56.6% | 2.43 |  |
 | Tennessee Titans @ Detroit Lions | 2026-12-13 | total | Under 54.5 | Lean | 58.9% | 1.96 |  |
 
 Tier or side changed since the early-week line:
