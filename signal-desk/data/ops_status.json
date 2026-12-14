@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-14T05:38:04Z",
- "generated_for_central_date": "2026-12-13",
+ "generated_at_utc": "2026-12-14T06:38:17Z",
+ "generated_for_central_date": "2026-12-14",
  "graded_picks_csv_rows": 414,
  "ledger_health": {
-  "games_today_or_later": 38,
-  "games_before_today": 3,
+  "games_today_or_later": 28,
+  "games_before_today": 16,
   "checks": {
    "upcoming_no_espn_event_id": {
     "count": 0,
@@ -15,33 +15,33 @@
     "games": []
    },
    "upcoming_no_splash_line": {
-    "count": 38,
+    "count": 28,
     "games": [
      "Miami Dolphins @ Green Bay Packers (NFL, 2026-12-20)",
      "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19)",
      "New Orleans Saints @ Tampa Bay Buccaneers (NFL, 2026-12-20)",
-     "Houston Texans @ Washington Commanders (NFL, 2026-12-13)",
-     "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13)",
      "Dallas Cowboys @ Los Angeles Rams (NFL, 2026-12-20)",
      "Cleveland Browns @ New York Giants (NFL, 2026-12-20)",
      "Denver Broncos @ Las Vegas Raiders (NFL, 2026-12-20)",
-     "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13)",
-     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
-     "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
-     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
-     "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
      "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Jacksonville Jaguars @ Houston Texans (NFL, 2026-12-20)",
      "Detroit Lions @ Minnesota Vikings (NFL, 2026-12-20)",
      "Indianapolis Colts @ Tennessee Titans (NFL, 2026-12-20)",
      "Baltimore Ravens @ Pittsburgh Steelers (NFL, 2026-12-20)",
-     "Cincinnati Bengals @ Carolina Panthers (NFL, 2026-12-20)",
      "New York Jets @ Arizona Cardinals (NFL, 2026-12-20)",
      "Atlanta Falcons @ Washington Commanders (NFL, 2026-12-20)",
-     "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13)",
+     "Cincinnati Bengals @ Carolina Panthers (NFL, 2026-12-20)",
      "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
      "Boise State @ Texas (NCAAF, 2026-12-19)",
-     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13)"
+     "Indiana @ BYU (NCAAF, 2026-12-18)",
+     "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
+     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19)",
+     "Iowa @ Tennessee (NCAAF, 2026-12-19)",
+     "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
+     "UConn @ Florida Atlantic (NCAAF, 2026-12-18)",
+     "Texas Tech @ Miami (NCAAF, 2026-12-19)",
+     "South Alabama @ Fresno State (NCAAF, 2026-12-16)",
+     "Buffalo @ North Texas (NCAAF, 2026-12-15)"
     ]
    },
    "upcoming_no_espn_line": {
@@ -57,22 +57,8 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 13,
-    "games": [
-     "Houston Texans @ Washington Commanders (NFL, 2026-12-13) (8 h)",
-     "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13) (8 h)",
-     "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13) (8 h)",
-     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13) (8 h)",
-     "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13) (8 h)",
-     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13) (8 h)",
-     "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13) (8 h)",
-     "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13) (8 h)",
-     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13) (8 h)",
-     "Kansas City Chiefs @ Cincinnati Bengals (NFL, 2026-12-13) (8 h)",
-     "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13) (8 h)",
-     "Tampa Bay Buccaneers @ Baltimore Ravens (NFL, 2026-12-13) (8 h)",
-     "Denver Broncos @ New York Jets (NFL, 2026-12-13) (8 h)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_no_closing_line": {
     "count": 0,
@@ -94,6 +80,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 49227079244,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49227079244",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T06:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 28,
+      "rows_changed": 21,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 49205411872,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49205411872",
@@ -145,24 +149,6 @@
       "mode": "LIVE",
       "rows_scanned": 25,
       "rows_changed": 16,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49166084621,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49166084621",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T21:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 38,
-      "rows_changed": 30,
       "fpi_missing": 0
      }
     }
@@ -276,6 +262,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49228429856,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49228429856",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T06:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 35,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49220753649,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49220753649",
      "event": "workflow_dispatch",
@@ -312,22 +314,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49213547272",
      "event": "workflow_dispatch",
      "created_at": "2026-12-14T04:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 35,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49206560956,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49206560956",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-14T03:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -625,7 +611,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-14T01:12:38Z",
-   "age_h": 4.4,
+   "age_h": 5.4,
    "status": "missed"
   },
   {
@@ -634,7 +620,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-14T05:21:09Z",
-   "age_h": 0.3,
+   "age_h": 1.3,
    "status": "ok"
   },
   {
@@ -643,7 +629,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-14T05:18:53Z",
-   "age_h": 0.3,
+   "age_h": 1.3,
    "status": "ok"
   },
   {
@@ -652,7 +638,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-14T03:44:52Z",
-   "age_h": 1.9,
+   "age_h": 2.9,
    "status": "ok"
   },
   {
@@ -661,7 +647,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-14T04:38:00Z",
-   "age_h": 1.0,
+   "age_h": 2.0,
    "status": "ok"
   },
   {
@@ -670,8 +656,8 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-13T23:59:40Z",
-   "age_h": 5.6,
-   "status": "ok"
+   "age_h": 6.6,
+   "status": "missed"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -680,7 +666,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-14T03:56:36Z",
-   "age_h": 1.7,
+   "age_h": 2.7,
    "status": "ok"
   }
  ],
