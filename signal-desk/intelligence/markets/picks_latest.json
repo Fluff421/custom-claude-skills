@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:28:28+00:00",
+ "generated_at": "2026-12-14T18:38:47+00:00",
  "date": "2026-12-14",
  "games": [
   {
@@ -1276,10 +1276,10 @@
    "league": "NFL",
    "date": "2026-12-17",
    "frozen": false,
-   "line": -11.5,
+   "line": -10.5,
    "total_line": 49.5,
    "model_margin": -9.8,
-   "blend_margin": -10.9384,
+   "blend_margin": -10.3704,
    "proj_total": 48.4905,
    "factors": [
     "look-ahead +0.5 to home",
@@ -1331,18 +1331,18 @@
      "side": "away",
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "price": -740.0,
+     "price": -680.0,
      "price_estimated": false,
-     "proj": -10.94,
-     "prob": 0.905,
-     "edge": 0.024,
+     "proj": -10.37,
+     "prob": 0.8886,
+     "edge": 0.0168,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Francisco 49ers ML -740",
+     "selection": "San Francisco 49ers ML -680",
      "game_id": "rec_90e94cf2c55543",
      "game": "San Francisco 49ers @ Los Angeles Chargers",
      "priority": "primary",
@@ -1355,13 +1355,13 @@
      "kind": "spread",
      "side": "home",
      "team": "Los Angeles Chargers",
-     "base_line": 11.5,
-     "line": 17.5,
+     "base_line": 10.5,
+     "line": 16.5,
      "price": 0.0,
-     "prob": 0.7284,
+     "prob": 0.7155,
      "push": 0,
      "crosses": [],
-     "selection": "Los Angeles Chargers +11.5 -> +17.5",
+     "selection": "Los Angeles Chargers +10.5 -> +16.5",
      "game_id": "rec_90e94cf2c55543",
      "game": "San Francisco 49ers @ Los Angeles Chargers",
      "priority": "secondary",
@@ -1389,23 +1389,23 @@
    "alt_spreads": [
     {
      "team": "Los Angeles Chargers",
-     "line": 8.5,
-     "prob": 0.4575
+     "line": 7.5,
+     "prob": 0.4466
     },
     {
      "team": "San Francisco 49ers",
-     "line": -14.5,
-     "prob": 0.3551
+     "line": -13.5,
+     "prob": 0.372
     },
     {
      "team": "Los Angeles Chargers",
-     "line": 14.5,
-     "prob": 0.6449
+     "line": 13.5,
+     "prob": 0.628
     },
     {
      "team": "San Francisco 49ers",
-     "line": -8.5,
-     "prob": 0.5425
+     "line": -7.5,
+     "prob": 0.5534
     }
    ]
   },

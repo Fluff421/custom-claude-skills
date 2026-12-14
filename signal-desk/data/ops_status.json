@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T17:38:37Z",
+ "generated_at_utc": "2026-12-14T18:38:23Z",
  "generated_for_central_date": "2026-12-14",
  "graded_picks_csv_rows": 414,
  "ledger_health": {
@@ -19,25 +19,25 @@
     "games": [
      "Miami Dolphins @ Green Bay Packers (NFL, 2026-12-20)",
      "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19)",
+     "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
      "New Orleans Saints @ Tampa Bay Buccaneers (NFL, 2026-12-20)",
-     "Dallas Cowboys @ Los Angeles Rams (NFL, 2026-12-20)",
      "Cleveland Browns @ New York Giants (NFL, 2026-12-20)",
+     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19)",
+     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
+     "App State @ Middle Tennessee (NCAAF, 2026-12-21)",
      "Denver Broncos @ Las Vegas Raiders (NFL, 2026-12-20)",
+     "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
+     "New York Jets @ Arizona Cardinals (NFL, 2026-12-20)",
+     "Cincinnati Bengals @ Carolina Panthers (NFL, 2026-12-20)",
+     "Dallas Cowboys @ Los Angeles Rams (NFL, 2026-12-20)",
      "Jacksonville Jaguars @ Houston Texans (NFL, 2026-12-20)",
      "Detroit Lions @ Minnesota Vikings (NFL, 2026-12-20)",
      "Indianapolis Colts @ Tennessee Titans (NFL, 2026-12-20)",
      "Baltimore Ravens @ Pittsburgh Steelers (NFL, 2026-12-20)",
      "Boise State @ Texas (NCAAF, 2026-12-19)",
-     "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
-     "New York Jets @ Arizona Cardinals (NFL, 2026-12-20)",
      "Atlanta Falcons @ Washington Commanders (NFL, 2026-12-20)",
-     "Cincinnati Bengals @ Carolina Panthers (NFL, 2026-12-20)",
      "Indiana @ BYU (NCAAF, 2026-12-18)",
      "Western Michigan @ Texas State (NCAAF, 2026-12-21)",
-     "Pittsburgh Steelers @ Jacksonville Jaguars (NFL, 2026-12-14)",
-     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19)",
-     "Cincinnati @ Alabama (NCAAF, 2026-12-18)",
-     "App State @ Middle Tennessee (NCAAF, 2026-12-21)",
      "Iowa @ Tennessee (NCAAF, 2026-12-19)",
      "Kennesaw State @ Tulsa (NCAAF, 2026-12-15)",
      "Texas Tech @ Miami (NCAAF, 2026-12-19)",
@@ -80,6 +80,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 49360302481,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49360302481",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T18:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 28,
+      "rows_changed": 28,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 49321769452,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49321769452",
@@ -142,29 +160,11 @@
       "rows_changed": 28,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 49227079244,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49227079244",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-14T06:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 28,
-      "rows_changed": 21,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "warn"
+   "latest_health": "ok"
   },
   {
    "workflow": "Pick Engine",
@@ -271,6 +271,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49362360786,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49362360786",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T18:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 35,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49337074345,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49337074345",
      "event": "workflow_dispatch",
@@ -307,22 +323,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49311063164",
      "event": "workflow_dispatch",
      "created_at": "2026-12-14T14:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 35,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49298976970,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49298976970",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-14T13:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -649,8 +649,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-14T15:27:02Z",
-   "age_h": 2.2,
+   "last_scheduled_run_utc": "2026-12-14T18:27:02Z",
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -659,7 +659,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-14T17:13:48Z",
-   "age_h": 0.4,
+   "age_h": 1.4,
    "status": "ok"
   },
   {
@@ -667,8 +667,8 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-14T16:37:03Z",
-   "age_h": 1.0,
+   "last_scheduled_run_utc": "2026-12-14T18:37:02Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -677,7 +677,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-14T12:13:02Z",
-   "age_h": 5.4,
+   "age_h": 6.4,
    "status": "ok"
   },
   {
@@ -686,7 +686,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-14T17:15:34Z",
-   "age_h": 0.4,
+   "age_h": 1.4,
    "status": "ok"
   },
   {
@@ -695,7 +695,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-14T14:42:15Z",
-   "age_h": 2.9,
+   "age_h": 3.9,
    "status": "ok"
   },
   {
@@ -705,7 +705,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-14T17:13:29Z",
-   "age_h": 0.4,
+   "age_h": 1.4,
    "status": "ok"
   }
  ],
