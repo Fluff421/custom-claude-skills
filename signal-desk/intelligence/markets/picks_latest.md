@@ -38,7 +38,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +160 | 39% | +0.5% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | +5.0 pts | Strong Play | 1 |
-| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +120 | 45% | -0.3% | No Play | 0 |
+| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +114 | 45% | -1.6% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -58,10 +58,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +14 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 53% | +0.7 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1000 | 96% | +4.8% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1060 | 96% | +4.3% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 52% | +0.4 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -538 | 88% | +3.4% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -541 | 88% | +3.4% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 54% | +2.8 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -307 | 80% | +4.9% | Lean | 0.5 |
@@ -91,7 +91,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -840 | 91% | +1.4% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Under 44.5 | 50% | +0.0 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +152 | 40% | +0.6% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +156 | 40% | +1.2% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -6 (spread) | 53% | +2.0 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 40.5 | 53% | +0.6 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -267 | 77% | +4.6% | Lean | 0.5 |
@@ -100,21 +100,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +172 | 38% | +1.0% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -285 | 74% | -0.5% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -286 | 74% | -0.5% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -2.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 53.5 | 61% | +2.4 pts | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -137 | 60% | +2.6% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 52% | +1.6 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | total | Over 38.5 | 51% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -620 | 87% | +1.1% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | total | Under 39.5 | 50% | +0.0 pts | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -610 | 87% | +1.2% | No Play | 0 |
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -1000 + Seattle Seahawks ML -538 + Pittsburgh Steelers ML -156: model 59.6%, needs +114 to break even (reference payout +114), edge +12.9%, Max Play
-- Green Bay Packers ML -1000 + Tampa Bay Buccaneers ML -307 + Pittsburgh Steelers ML -156: model 54.6%, needs +139 to break even (reference payout +139), edge +12.8%, Max Play
-- Green Bay Packers ML -1000 + Pittsburgh Steelers ML -156: model 67.9%, needs -124 to break even (reference payout -124), edge +12.5%, Max Play
-- Green Bay Packers ML -1000 + Pittsburgh Steelers ML -156 + Under 53.5: model 41.3%, needs +245 to break even (reference payout +245), edge +12.3%, Max Play
-- Green Bay Packers ML -1000 + Pittsburgh Steelers ML -156 + Washington Commanders ML -267: model 52.5%, needs +148 to break even (reference payout +148), edge +12.2%, Max Play
+- Green Bay Packers ML -1060 + Seattle Seahawks ML -541 + Pittsburgh Steelers ML -156: model 59.6%, needs +113 to break even (reference payout +113), edge +12.6%, Max Play
+- Green Bay Packers ML -1060 + Tampa Bay Buccaneers ML -307 + Pittsburgh Steelers ML -156: model 54.6%, needs +138 to break even (reference payout +138), edge +12.6%, Max Play
+- Green Bay Packers ML -1060 + Pittsburgh Steelers ML -156: model 67.9%, needs -126 to break even (reference payout -126), edge +12.2%, Max Play
+- Green Bay Packers ML -1060 + Pittsburgh Steelers ML -156 + Under 53.5: model 41.3%, needs +243 to break even (reference payout +243), edge +12.2%, Max Play
+- Green Bay Packers ML -1060 + Pittsburgh Steelers ML -156 + Washington Commanders ML -267: model 52.5%, needs +147 to break even (reference payout +147), edge +12.0%, Max Play
 
 ### NFL Best 6-point teasers
 
