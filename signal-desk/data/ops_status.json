@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T00:38:12Z",
+ "generated_at_utc": "2026-12-14T01:38:09Z",
  "generated_for_central_date": "2026-12-13",
  "graded_picks_csv_rows": 413,
  "ledger_health": {
@@ -29,8 +29,8 @@
      "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13)",
      "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13)",
      "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13)",
-     "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13)",
+     "San Francisco 49ers @ Los Angeles Chargers (NFL, 2026-12-17)",
      "Jacksonville Jaguars @ Houston Texans (NFL, 2026-12-20)",
      "Detroit Lions @ Minnesota Vikings (NFL, 2026-12-20)",
      "Indianapolis Colts @ Tennessee Titans (NFL, 2026-12-20)",
@@ -57,8 +57,22 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 0,
-    "games": []
+    "count": 13,
+    "games": [
+     "Houston Texans @ Washington Commanders (NFL, 2026-12-13) (4 h)",
+     "Los Angeles Chargers @ Las Vegas Raiders (NFL, 2026-12-13) (4 h)",
+     "Chicago Bears @ Miami Dolphins (NFL, 2026-12-13) (4 h)",
+     "New Orleans Saints @ Carolina Panthers (NFL, 2026-12-13) (4 h)",
+     "Indianapolis Colts @ Philadelphia Eagles (NFL, 2026-12-13) (4 h)",
+     "Tennessee Titans @ Detroit Lions (NFL, 2026-12-13) (4 h)",
+     "Los Angeles Rams @ San Francisco 49ers (NFL, 2026-12-13) (4 h)",
+     "Atlanta Falcons @ Cleveland Browns (NFL, 2026-12-13) (4 h)",
+     "New York Giants @ Seattle Seahawks (NFL, 2026-12-13) (4 h)",
+     "Kansas City Chiefs @ Cincinnati Bengals (NFL, 2026-12-13) (4 h)",
+     "Buffalo Bills @ Green Bay Packers (NFL, 2026-12-13) (4 h)",
+     "Tampa Bay Buccaneers @ Baltimore Ravens (NFL, 2026-12-13) (4 h)",
+     "Denver Broncos @ New York Jets (NFL, 2026-12-13) (4 h)"
+    ]
    },
    "past_date_no_closing_line": {
     "count": 0,
@@ -80,6 +94,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 49190152814,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49190152814",
+     "event": "schedule",
+     "created_at": "2026-12-14T01:12:38Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 25,
+      "rows_changed": 17,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 49185075706,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49185075706",
@@ -131,24 +163,6 @@
       "mode": "LIVE",
       "rows_scanned": 38,
       "rows_changed": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49127746243,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49127746243",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T15:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 38,
-      "rows_changed": 31,
       "fpi_missing": 0
      }
     }
@@ -262,6 +276,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 49192885685,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49192885685",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T01:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 35,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49186184445,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49186184445",
      "event": "workflow_dispatch",
@@ -306,22 +336,6 @@
       "ledger_patches": 1,
       "leg_patches": 0,
       "calibration_upserts": 35,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49167155623,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49167155623",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T21:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 9,
-      "leg_patches": 0,
-      "calibration_upserts": 34,
       "fpi_missing": 0
      }
     }
@@ -611,9 +625,9 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-13T09:12:44Z",
-   "age_h": 15.4,
-   "status": "missed"
+   "last_scheduled_run_utc": "2026-12-14T01:12:38Z",
+   "age_h": 0.4,
+   "status": "ok"
   },
   {
    "workflow": "Pick Engine",
@@ -621,7 +635,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-13T13:55:45Z",
-   "age_h": 10.7,
+   "age_h": 11.7,
    "status": "missed"
   },
   {
@@ -630,7 +644,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-13T13:51:25Z",
-   "age_h": 10.8,
+   "age_h": 11.8,
    "status": "missed"
   },
   {
@@ -639,7 +653,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T04:20:26Z",
-   "age_h": 20.3,
+   "age_h": 21.3,
    "status": "ok"
   },
   {
@@ -648,7 +662,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-13T05:23:33Z",
-   "age_h": 19.2,
+   "age_h": 20.2,
    "status": "ok"
   },
   {
@@ -657,7 +671,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-13T23:59:40Z",
-   "age_h": 0.6,
+   "age_h": 1.6,
    "status": "ok"
   },
   {
@@ -667,7 +681,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-13T01:11:17Z",
-   "age_h": 23.4,
+   "age_h": 24.4,
    "status": "ok"
   }
  ],
