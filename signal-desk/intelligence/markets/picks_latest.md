@@ -14,7 +14,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ BYU | moneyline | Indiana ML +105 | 47% | -1.4% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +12.5 (spread) | 52% | +4.6 pts | No Play | 0 |
 | Western Michigan @ Texas State | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Western Michigan ML +330 | 22% | -1.7% | No Play | 0 |
+| Western Michigan @ Texas State | moneyline | Western Michigan ML +340 | 22% | -1.2% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -14 (spread) | 52% | +7.0 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -550 | 84% | -0.4% | No Play | 0 |
@@ -58,7 +58,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 43.5 | 55% | +1.1 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -950 | 96% | +5.1% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -970 | 96% | +4.9% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 52% | +0.4 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -549 | 88% | +3.2% | Lean | 0.5 |
@@ -67,13 +67,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -321 | 80% | +4.1% | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 56% | +1.2 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -214 | 68% | +0.1% | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -211 | 66% | -1.8% | No Play | 0 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -2.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -142 | 62% | +3.5% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -5.5 (spread) | 54% | +3.3 pts | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 44.5 | 52% | +0.4 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -292 | 79% | +4.1% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -286 | 79% | +4.5% | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | spread | Houston Texans +3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 55% | +1.0 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -152 | 62% | +1.9% | No Play | 0 |
@@ -91,10 +91,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -750 | 91% | +2.5% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Under 44.5 | 50% | +0.0 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +159 | 40% | +1.7% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +156 | 40% | +1.2% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -6 (spread) | 53% | +2.0 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 40.5 | 53% | +0.6 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 76% | +5.4% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -239 | 76% | +5.8% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 60% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +181 | 38% | +2.2% | No Play | 0 |
@@ -110,11 +110,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -950 + Pittsburgh Steelers ML -156 + Under 54.5: model 42.2%, needs +254 to break even (reference payout +254), edge +14.0%, Max Play
-- Green Bay Packers ML -950 + Under 54.5: model 59.5%, needs +116 to break even (reference payout +116), edge +13.2%, Max Play
+- Green Bay Packers ML -970 + Pittsburgh Steelers ML -156 + Under 54.5: model 42.2%, needs +253 to break even (reference payout +253), edge +14.0%, Max Play
+- Green Bay Packers ML -970 + Under 54.5: model 59.5%, needs +115 to break even (reference payout +115), edge +13.1%, Max Play
 - Pittsburgh Steelers ML -156 + Under 54.5: model 44.2%, needs +220 to break even (reference payout +220), edge +13.0%, Max Play
-- Green Bay Packers ML -950 + Seattle Seahawks ML -549 + Under 54.5: model 52.2%, needs +155 to break even (reference payout +155), edge +13.0%, Max Play
-- Green Bay Packers ML -950 + Seattle Seahawks ML -549 + Pittsburgh Steelers ML -156: model 59.5%, needs +114 to break even (reference payout +114), edge +12.9%, Max Play
+- Green Bay Packers ML -970 + Seattle Seahawks ML -549 + Under 54.5: model 52.2%, needs +155 to break even (reference payout +155), edge +12.9%, Max Play
+- Green Bay Packers ML -970 + Pittsburgh Steelers ML -156 + Washington Commanders ML -239: model 51.8%, needs +157 to break even (reference payout +157), edge +12.8%, Max Play
 
 ### NFL Best 6-point teasers
 

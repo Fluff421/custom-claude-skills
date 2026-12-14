@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T17:15:43Z",
+ "generated_at_utc": "2026-12-14T17:38:37Z",
  "generated_for_central_date": "2026-12-14",
  "graded_picks_csv_rows": 414,
  "ledger_health": {
@@ -516,6 +516,19 @@
    "file": "snapshot.yml",
    "runs": [
     {
+     "run_id": 49345373276,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49345373276",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-14T17:15:34Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 49345078652,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49345078652",
      "event": "workflow_dispatch",
@@ -552,19 +565,6 @@
       "no summary lines found in log"
      ],
      "summary": {
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 49157035270,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/49157035270",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-13T20:02:47Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
       "fpi_missing": 0
      }
     }
@@ -650,7 +650,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-14T15:27:02Z",
-   "age_h": 1.8,
+   "age_h": 2.2,
    "status": "ok"
   },
   {
@@ -659,7 +659,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-14T17:13:48Z",
-   "age_h": 0.0,
+   "age_h": 0.4,
    "status": "ok"
   },
   {
@@ -668,7 +668,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-14T16:37:03Z",
-   "age_h": 0.6,
+   "age_h": 1.0,
    "status": "ok"
   },
   {
@@ -677,7 +677,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-14T12:13:02Z",
-   "age_h": 5.0,
+   "age_h": 5.4,
    "status": "ok"
   },
   {
@@ -685,8 +685,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-14T17:14:14Z",
-   "age_h": 0.0,
+   "last_scheduled_run_utc": "2026-12-14T17:15:34Z",
+   "age_h": 0.4,
    "status": "ok"
   },
   {
@@ -695,7 +695,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-14T14:42:15Z",
-   "age_h": 2.6,
+   "age_h": 2.9,
    "status": "ok"
   },
   {
@@ -705,7 +705,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-14T17:13:29Z",
-   "age_h": 0.0,
+   "age_h": 0.4,
    "status": "ok"
   }
  ],
