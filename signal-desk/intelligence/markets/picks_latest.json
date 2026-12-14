@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:14:12+00:00",
+ "generated_at": "2026-12-14T17:16:08+00:00",
  "date": "2026-12-14",
  "games": [
   {
@@ -1564,10 +1564,10 @@
    "league": "NFL",
    "date": "2026-12-17",
    "frozen": false,
-   "line": -11.5,
+   "line": -12.5,
    "total_line": 49.5,
    "model_margin": -9.8,
-   "blend_margin": -10.4632,
+   "blend_margin": -11.0312,
    "proj_total": 48.00899999999999,
    "factors": [
     "look-ahead +0.5 to home",
@@ -1584,7 +1584,7 @@
      "side": "home",
      "team": "Los Angeles Chargers",
      "line": 12.5,
-     "price": -110.0,
+     "price": -116.0,
      "proj": -9.8,
      "prob": 0.5434,
      "edge": 3.4,
@@ -1619,18 +1619,18 @@
      "side": "away",
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "price": -690.0,
+     "price": -750.0,
      "price_estimated": false,
-     "proj": -10.46,
-     "prob": 0.8913,
-     "edge": 0.0179,
+     "proj": -11.03,
+     "prob": 0.9076,
+     "edge": 0.0253,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Francisco 49ers ML -690",
+     "selection": "San Francisco 49ers ML -750",
      "game_id": "rec_90e94cf2c55543",
      "game": "San Francisco 49ers @ Los Angeles Chargers",
      "priority": "primary",
@@ -1643,13 +1643,13 @@
      "kind": "spread",
      "side": "home",
      "team": "Los Angeles Chargers",
-     "base_line": 11.5,
-     "line": 17.5,
+     "base_line": 12.5,
+     "line": 18.5,
      "price": 0.0,
-     "prob": 0.741,
+     "prob": 0.751,
      "push": 0,
      "crosses": [],
-     "selection": "Los Angeles Chargers +11.5 -> +17.5",
+     "selection": "Los Angeles Chargers +12.5 -> +18.5",
      "game_id": "rec_90e94cf2c55543",
      "game": "San Francisco 49ers @ Los Angeles Chargers",
      "priority": "secondary",
@@ -1677,23 +1677,23 @@
    "alt_spreads": [
     {
      "team": "Los Angeles Chargers",
-     "line": 8.5,
-     "prob": 0.4725
+     "line": 9.5,
+     "prob": 0.4836
     },
     {
      "team": "San Francisco 49ers",
-     "line": -14.5,
-     "prob": 0.341
+     "line": -15.5,
+     "prob": 0.33
     },
     {
      "team": "Los Angeles Chargers",
-     "line": 14.5,
-     "prob": 0.659
+     "line": 15.5,
+     "prob": 0.67
     },
     {
      "team": "San Francisco 49ers",
-     "line": -8.5,
-     "prob": 0.5275
+     "line": -9.5,
+     "prob": 0.5164
     }
    ]
   },
@@ -2602,18 +2602,18 @@
      "side": "home",
      "team": "Buffalo Bills",
      "line": 0.0,
-     "price": -143.0,
+     "price": -142.0,
      "price_estimated": false,
      "proj": 2.59,
      "prob": 0.6076,
-     "edge": 0.0191,
+     "edge": 0.0208,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Buffalo Bills ML -143",
+     "selection": "Buffalo Bills ML -142",
      "game_id": "rec_281c361a78f449",
      "game": "Chicago Bears @ Buffalo Bills",
      "priority": "primary",

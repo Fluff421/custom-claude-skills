@@ -88,7 +88,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -156 | 71% | +10.1% | Max Play | 1 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +12.5 (spread) | 54% | +3.4 pts | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 49.5 | 57% | +1.5 pts | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -690 | 89% | +1.8% | No Play | 0 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -750 | 91% | +2.5% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Under 44.5 | 50% | +0.0 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +159 | 40% | +1.7% | No Play | 0 |
@@ -103,7 +103,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -285 | 74% | -0.5% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -2.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 54.5 | 62% | +2.7 pts | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -143 | 61% | +1.9% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -142 | 61% | +2.1% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 38.5 | 51% | +0.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -610 | 88% | +1.7% | No Play | 0 |
