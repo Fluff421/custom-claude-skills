@@ -76,7 +76,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +169 | 35% | -2.0% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 54% | +2.8 pts | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 54% | +0.9 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -205 | 69% | +2.1% | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -211 | 69% | +1.4% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 54% | +1.0 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -144 | 61% | +1.6% | No Play | 0 |
@@ -91,7 +91,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Tennessee Titans | moneyline | Tennessee Titans ML -111 | 51% | -1.4% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -2.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 63% | +2.8 pts | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -143 | 63% | +4.5% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -144 | 63% | +4.4% | Lean | 0.5 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -269 | 72% | -0.4% | No Play | 0 |
