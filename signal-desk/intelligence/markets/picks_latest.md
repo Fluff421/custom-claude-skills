@@ -54,8 +54,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 53% | +0.7 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -745 (price estimated from the line) | 100% | +11.7% | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +9.5 (spread) | 54% | +3.2 pts | Lean | 0.5 |
-| Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 52% | +0.4 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -456 | 82% | -0.3% | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 53% | +0.7 pts | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -503 | 83% | -0.7% | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 44.5 | 63% | +2.9 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -314 | 80% | +3.9% | Lean | 0.5 |
@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -247 | 77% | +5.6% | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +12.5 (spread) | 54% | +3.3 pts | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 47.5 | 54% | +0.9 pts | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1020 | 91% | -0.2% | No Play | 0 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -950 | 91% | +0.4% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars -2.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 55% | +1.0 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -131 | 61% | +4.2% | Lean | 0.5 |
