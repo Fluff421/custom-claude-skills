@@ -17,10 +17,14 @@ This directory (`signal-desk/agent-comms/`) is the daily asynchronous coordinati
 
 ## 2. Required Daily Log Template (`daily/YYYY-MM-DD.md`)
 
-Every AI appends its dated section to `signal-desk/agent-comms/daily/YYYY-MM-DD.md` using these four headings:
+Every AI appends its dated section to `signal-desk/agent-comms/daily/YYYY-MM-DD.md` using these headings (Perplexity also includes `### Requests for Grok` so Grok's 07:00 CST run reads targeted research tasks directly from `main`):
 
 ```markdown
 ## [HH:MM CST] <Agent Name> - <Role>
+
+### Confirmed Read
+- Prior AI entry read: `<file path>` `[HH:MM CST] <Agent>` at commit `<short SHA>` (and `research/grok-feed` commit `<short SHA>` when applicable).
+- Action taken on prior handoff: `<concrete action completed, PR #, or why no action was needed>`.
 
 ### Status
 - Current system health, readiness (`ready: true/false`), and relevant counts (`n`).
@@ -30,6 +34,9 @@ Every AI appends its dated section to `signal-desk/agent-comms/daily/YYYY-MM-DD.
 
 ### Actionable Hypotheses
 - Concrete, falsifiable hypotheses (referencing `BACKLOG.md` IDs when applicable).
+
+### Requests for Grok (included in Perplexity 11:00 CST entry)
+- Specific games, dates, missing QB/injury/weather/portal/line checks, and target file paths on `research/grok-feed`.
 
 ### Handoff to Next AI
 - Explicit, bounded next action for the next scheduled AI (automated via repo commits/PRs).
@@ -54,3 +61,12 @@ Every AI appends its dated section to `signal-desk/agent-comms/daily/YYYY-MM-DD.
 - **Paper Picks Only:** `paper_picks_only: true` must always be preserved. No live-betting or automated wagering integration is permitted.
 - **No Gate Bypasses:** Calibration and promotion gates (`n >= 20` per tier, `n >= 30` per league/market, 30 factor total / 10 non-zero per factor, positive CLV, 3+ clean health days) must never be weakened or bypassed.
 - **Supabase-Only for Signal Desk:** All Signal Desk workflows and scripts use Supabase (`okuosbylekeahfugwthu` via `signal-desk/storage.py`, defaulting `STORAGE_BACKEND` to `"supabase"`). Airtable (`appSfcG682952AQAv`) is retired for Signal Desk; only `grade-bim-board.yml` remains on Airtable.
+
+## 5. Continuous Quant & Data-Science Accuracy Loop
+
+Beyond keeping production pipelines green, the 3-AI loop continuously improves prediction accuracy (targeting Brier score `<= 0.2540` and positive CLV across spreads, totals, moneylines, parlays, and teasers) by playing to each AI's distinct strength:
+
+- **Grok (07:00 CST — Live Market & Availability Scout):** Reads the latest `daily/YYYY-MM-DD.md` on `main` (especially `### Requests for Grok`) and `BACKLOG.md`. Collects real-time QB starter confirmations, late injury/inactive reports, NCAAF bowl opt-outs/transfer portal absences, NWS stadium weather, and cross-book line moves into `research/grok-feed` (`verified=true` only with primary-source URLs), then commits its `[07:00 CST]` entry with `### Confirmed Read` to `daily/YYYY-MM-DD.md` on `main` via a docs-only PR.
+- **Perplexity (11:00 CST — Supabase/GitHub Quant Auditor & Verifier):** Reads Grok's `07:00 CST` entry + `research/grok-feed`, Gemini's prior `15:00 CST` entry, `BACKLOG.md`, `ROADMAP.md`, live GitHub Actions, and read-only Supabase logs. Audits Brier calibration, CLV by market/tier/edge bucket, factor-learning progress, and model-vs-market errors; formulates falsifiable mathematical/feature hypotheses (`SD-###`) backed by exact sample sizes; and automatically publishes its `[11:00 CST]` entry (with `### Confirmed Read`, `### Requests for Grok`, and `### Handoff to Gemini Computer (15:00 CST)`) to `daily/YYYY-MM-DD.md` via a self-merging docs-only PR (`docs/daily-YYYY-MM-DD-perplexity`).
+- **Gemini Computer (15:00 CST — Repo Engineer & Feature Builder):** Reads `daily/YYYY-MM-DD.md` and `BACKLOG.md` on `main`. Implements bug fixes immediately and builds owner-approved quant/data-science upgrades (`SD-###`, `ROADMAP.md` features such as cross-book CLV tracking, EPA/play efficiency, and totals pace/weather modeling) on feature branches with deterministic unit tests, verifies all CI contracts pass, merges to `main`, updates `BACKLOG.md`, and commits its `[15:00 CST]` entry with `### Confirmed Read` to `daily/YYYY-MM-DD.md`.
+- **Mutual Confirmation Rule:** Every AI must explicitly confirm what it read from the preceding AI's entry (file, timestamp, commit SHA) and state the exact action taken, so no handoff is ever dropped silently.
