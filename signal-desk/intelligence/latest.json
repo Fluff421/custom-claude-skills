@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T12:26:11+00:00",
+ "generated_at": "2026-12-14T12:38:48+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -21,10 +21,10 @@
    "date": "2026-12-17",
    "league": "NFL",
    "tier": "Lean",
-   "pick": "Los Angeles Chargers +12.5 (spread)",
+   "pick": "Los Angeles Chargers +13.5 (spread)",
    "units": 0.5,
-   "prob": 0.5434,
-   "adj_edge": 3.4,
+   "prob": 0.5561,
+   "adj_edge": 4.4,
    "why": [
     "injuries: home loses 2.04 pts, away loses 2.28 pts",
     "look-ahead +0.5 pts to home",
@@ -53,10 +53,10 @@
    "date": "2026-12-20",
    "league": "NFL",
    "tier": "Lean",
-   "pick": "Denver Broncos -5.5 (spread)",
+   "pick": "Denver Broncos -6 (spread)",
    "units": 0.5,
-   "prob": 0.5422,
-   "adj_edge": 3.3,
+   "prob": 0.5358,
+   "adj_edge": 2.8,
    "why": [
     "injuries: home loses 2.7 pts, away loses 1.68 pts",
     "revenge +0.3 pts to home",
@@ -202,8 +202,9 @@
   {
    "game": "Western Michigan @ Texas State",
    "pick": "Western Michigan +12.5 (spread)",
-   "prob": 0.5179,
+   "prob": 0.5183,
    "why": [
+    "injuries: home loses 0.14 pts, away loses 0.0 pts",
     "weather: 38F, Showers | no severity"
    ]
   },
@@ -247,8 +248,8 @@
   },
   {
    "game": "Cleveland Browns @ New York Giants",
-   "pick": "New York Giants -2.5 (spread)",
-   "prob": 0.5153,
+   "pick": "New York Giants -3 (spread)",
+   "prob": 0.5084,
    "why": [
     "injuries: home loses 2.22 pts, away loses 2.46 pts",
     "look-ahead -0.5 pts to home",
@@ -268,8 +269,9 @@
   {
    "game": "App State @ Middle Tennessee",
    "pick": "Middle Tennessee +4.5 (spread)",
-   "prob": 0.5068,
+   "prob": 0.5076,
    "why": [
+    "injuries: home loses 0.02 pts, away loses 0.2 pts",
     "weather: 47F, Sunny | no severity"
    ]
   },
@@ -1074,7 +1076,6 @@
  ],
  "data_gaps": [
   "28 of 28 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Dallas Cowboys @ Los Angeles Rams; Cleveland Browns @ New York Giants; Denver Broncos @ Las Vegas Raiders; Jacksonville Jaguars @ Houston Texans; Detroit Lions @ Minnesota Vikings",
-  "2 upcoming games have no injury notes",
   "1 games inside the forecast window have no weather note",
   "NCAAF quarterback checks cover 0 of 11 games (comes from the Grok feed only)"
  ],
@@ -7220,7 +7221,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-14T12:26:04+00:00",
+   "generated_at": "2026-12-14T12:38:42+00:00",
    "date": "2026-12-14",
    "games": [
     {
@@ -7815,15 +7816,15 @@
        "market": "spread",
        "side": "home",
        "team": "New York Giants",
-       "line": -2.5,
+       "line": -3.0,
        "price": -102.0,
        "proj": 3.9,
-       "prob": 0.5153,
-       "edge": 1.1,
+       "prob": 0.5084,
+       "edge": 0.6,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "New York Giants -2.5 (spread)",
+       "selection": "New York Giants -3 (spread)",
        "game_id": "rec_49973c7dd01d4a",
        "game": "Cleveland Browns @ New York Giants",
        "priority": "primary",
@@ -7957,15 +7958,15 @@
        "market": "spread",
        "side": "away",
        "team": "Denver Broncos",
-       "line": -5.5,
+       "line": -6.0,
        "price": -107.0,
        "proj": -8.6,
-       "prob": 0.5422,
-       "edge": 3.3,
+       "prob": 0.5358,
+       "edge": 2.8,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Denver Broncos -5.5 (spread)",
+       "selection": "Denver Broncos -6 (spread)",
        "game_id": "rec_a48ca2b741d64d",
        "game": "Denver Broncos @ Las Vegas Raiders",
        "priority": "primary",
@@ -8941,15 +8942,15 @@
        "market": "spread",
        "side": "home",
        "team": "Los Angeles Chargers",
-       "line": 12.5,
+       "line": 13.5,
        "price": -115.0,
        "proj": -9.8,
-       "prob": 0.5434,
-       "edge": 3.4,
+       "prob": 0.5561,
+       "edge": 4.4,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Los Angeles Chargers +12.5 (spread)",
+       "selection": "Los Angeles Chargers +13.5 (spread)",
        "game_id": "rec_90e94cf2c55543",
        "game": "San Francisco 49ers @ Los Angeles Chargers",
        "priority": "primary",
@@ -9620,6 +9621,143 @@
      ]
     },
     {
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "league": "NCAAF",
+     "date": "2026-12-21",
+     "frozen": false,
+     "line": 12.5,
+     "total_line": 56.5,
+     "model_margin": 8.0,
+     "blend_margin": 11.81,
+     "proj_total": 56.322,
+     "factors": [
+      "injuries: home -0.14, away -0.0",
+      "weather: 38F, Showers | no severity"
+     ],
+     "total_factor_why": [
+      "injuries -0.0"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "away",
+       "team": "Western Michigan",
+       "line": 12.5,
+       "price": -110.0,
+       "proj": 8.0,
+       "prob": 0.5183,
+       "edge": 4.6,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Western Michigan +12.5 (spread)",
+       "game_id": "rec_8e694a46878042",
+       "game": "Western Michigan @ Texas State",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 56.5,
+       "price": -115.0,
+       "proj": 56.32,
+       "prob": 0.5022,
+       "edge": 0.18,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Under 56.5",
+       "game_id": "rec_8e694a46878042",
+       "game": "Western Michigan @ Texas State",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Western Michigan",
+       "line": 0.0,
+       "price": 330.0,
+       "price_estimated": false,
+       "proj": 11.81,
+       "prob": 0.2157,
+       "edge": -0.0169,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Western Michigan ML +330",
+       "game_id": "rec_8e694a46878042",
+       "game": "Western Michigan @ Texas State",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "Western Michigan",
+       "base_line": 12.5,
+       "line": 18.5,
+       "price": 0.0,
+       "prob": 0.6294,
+       "push": 0,
+       "crosses": [],
+       "selection": "Western Michigan +12.5 -> +18.5",
+       "game_id": "rec_8e694a46878042",
+       "game": "Western Michigan @ Texas State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 56.5,
+       "line": 62.5,
+       "price": 0.0,
+       "prob": 0.6279,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 56.5 -> 62.5",
+       "game_id": "rec_8e694a46878042",
+       "game": "Western Michigan @ Texas State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Texas State",
+       "line": -15.5,
+       "prob": 0.3885
+      },
+      {
+       "team": "Western Michigan",
+       "line": 9.5,
+       "prob": 0.4517
+      },
+      {
+       "team": "Texas State",
+       "line": -9.5,
+       "prob": 0.5483
+      },
+      {
+       "team": "Western Michigan",
+       "line": 15.5,
+       "prob": 0.6115
+      }
+     ]
+    },
+    {
      "game_id": "rec_1b03aa4043244a",
      "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
      "league": "NFL",
@@ -9758,140 +9896,6 @@
        "team": "Pittsburgh Steelers",
        "line": 9.0,
        "prob": 0.6161
-      }
-     ]
-    },
-    {
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "league": "NCAAF",
-     "date": "2026-12-21",
-     "frozen": false,
-     "line": 12.5,
-     "total_line": 56.5,
-     "model_margin": 8.0,
-     "blend_margin": 11.825,
-     "proj_total": 56.35,
-     "factors": [
-      "weather: 38F, Showers | no severity"
-     ],
-     "total_factor_why": [],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "away",
-       "team": "Western Michigan",
-       "line": 12.5,
-       "price": -110.0,
-       "proj": 8.0,
-       "prob": 0.5179,
-       "edge": 4.5,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Western Michigan +12.5 (spread)",
-       "game_id": "rec_8e694a46878042",
-       "game": "Western Michigan @ Texas State",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 56.5,
-       "price": -115.0,
-       "proj": 56.35,
-       "prob": 0.5018,
-       "edge": 0.15,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Under 56.5",
-       "game_id": "rec_8e694a46878042",
-       "game": "Western Michigan @ Texas State",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Western Michigan",
-       "line": 0.0,
-       "price": 330.0,
-       "price_estimated": false,
-       "proj": 11.82,
-       "prob": 0.2154,
-       "edge": -0.0172,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Western Michigan ML +330",
-       "game_id": "rec_8e694a46878042",
-       "game": "Western Michigan @ Texas State",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "Western Michigan",
-       "base_line": 12.5,
-       "line": 18.5,
-       "price": 0.0,
-       "prob": 0.6291,
-       "push": 0,
-       "crosses": [],
-       "selection": "Western Michigan +12.5 -> +18.5",
-       "game_id": "rec_8e694a46878042",
-       "game": "Western Michigan @ Texas State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 56.5,
-       "line": 62.5,
-       "price": 0.0,
-       "prob": 0.6273,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 56.5 -> 62.5",
-       "game_id": "rec_8e694a46878042",
-       "game": "Western Michigan @ Texas State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Texas State",
-       "line": -15.5,
-       "prob": 0.3889
-      },
-      {
-       "team": "Western Michigan",
-       "line": 9.5,
-       "prob": 0.4513
-      },
-      {
-       "team": "Texas State",
-       "line": -9.5,
-       "prob": 0.5487
-      },
-      {
-       "team": "Western Michigan",
-       "line": 15.5,
-       "prob": 0.6111
       }
      ]
     },
@@ -10794,18 +10798,18 @@
        "side": "home",
        "team": "Kansas City Chiefs",
        "line": 0.0,
-       "price": -640.0,
+       "price": -650.0,
        "price_estimated": false,
        "proj": 9.81,
        "prob": 0.8717,
-       "edge": 0.0068,
+       "edge": 0.005,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kansas City Chiefs ML -640",
+       "selection": "Kansas City Chiefs ML -650",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "primary",
@@ -10881,12 +10885,15 @@
      "line": -4.5,
      "total_line": 52.5,
      "model_margin": -2.799999999999999,
-     "blend_margin": -4.245,
-     "proj_total": 53.55,
+     "blend_margin": -4.215,
+     "proj_total": 53.506,
      "factors": [
+      "injuries: home -0.02, away -0.2",
       "weather: 47F, Sunny | no severity"
      ],
-     "total_factor_why": [],
+     "total_factor_why": [
+      "injuries -0.0"
+     ],
      "picks": [
       {
        "market": "spread",
@@ -10895,8 +10902,8 @@
        "line": 4.5,
        "price": -108.0,
        "proj": -2.799999999999999,
-       "prob": 0.5068,
-       "edge": 1.7,
+       "prob": 0.5076,
+       "edge": 1.9,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10911,9 +10918,9 @@
        "side": "over",
        "line": 52.5,
        "price": -110.0,
-       "proj": 53.55,
-       "prob": 0.5129,
-       "edge": 1.05,
+       "proj": 53.51,
+       "prob": 0.5123,
+       "edge": 1.01,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10930,9 +10937,9 @@
        "line": 0.0,
        "price": 160.0,
        "price_estimated": false,
-       "proj": -4.25,
-       "prob": 0.3887,
-       "edge": 0.004,
+       "proj": -4.21,
+       "prob": 0.3894,
+       "edge": 0.0048,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -10955,7 +10962,7 @@
        "base_line": 4.5,
        "line": 10.5,
        "price": 0.0,
-       "prob": 0.6214,
+       "prob": 0.6219,
        "push": 0,
        "crosses": [
         7
@@ -10974,7 +10981,7 @@
        "base_line": 52.5,
        "line": 46.5,
        "price": 0.0,
-       "prob": 0.6443,
+       "prob": 0.6435,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 52.5 -> 46.5",
@@ -10989,22 +10996,22 @@
       {
        "team": "Middle Tennessee",
        "line": 1.5,
-       "prob": 0.4278
+       "prob": 0.4286
       },
       {
        "team": "App State",
        "line": -7.5,
-       "prob": 0.4023
+       "prob": 0.4015
       },
       {
        "team": "Middle Tennessee",
        "line": 7.5,
-       "prob": 0.5977
+       "prob": 0.5985
       },
       {
        "team": "App State",
        "line": -1.5,
-       "prob": 0.5722
+       "prob": 0.5714
       }
      ]
     },
@@ -13881,5 +13888,5 @@
    "NFL teaser_leg: n=157, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "ca4c2e9908501be011f4176446ed1345e3cbf548cbbdd1c36c8f9414a4e9f35a"
+ "narrative_sha256": "9385a30e9cf5164e5fdac30a6c45d898cd860d19e842361f667c0c60ca70beec"
 }

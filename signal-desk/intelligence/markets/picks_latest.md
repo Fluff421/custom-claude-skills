@@ -106,7 +106,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -143 | 60% | +1.6% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 38.5 | 51% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -640 | 87% | +0.7% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -650 | 87% | +0.5% | No Play | 0 |
 
 ### NFL Best parlays
 

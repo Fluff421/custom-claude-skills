@@ -9,9 +9,9 @@ Overall graded picks: 207-201 (Brier 0.254).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -14 (spread) | 0.5 | 52.5% | 7.0 |
-| San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +12.5 (spread) | 0.5 | 54.3% | 3.4 |
+| San Francisco 49ers @ Los Angeles Chargers | 2026-12-17 | Lean | Los Angeles Chargers +13.5 (spread) | 0.5 | 55.6% | 4.4 |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.6% | 2.8 |
-| Denver Broncos @ Las Vegas Raiders | 2026-12-20 | Lean | Denver Broncos -5.5 (spread) | 0.5 | 54.2% | 3.3 |
+| Denver Broncos @ Las Vegas Raiders | 2026-12-20 | Lean | Denver Broncos -6 (spread) | 0.5 | 53.6% | 2.8 |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -3 (spread) | 0.5 | 56.4% | 5.0 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +3.5 (spread) | 0.5 | 53.4% | 2.7 |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | Lean | Indianapolis Colts +1.5 (spread) | 0.5 | 53.8% | 3.0 |
@@ -112,7 +112,6 @@ By size of base edge:
 ## Data gaps right now
 
 - 28 of 28 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Dallas Cowboys @ Los Angeles Rams; Cleveland Browns @ New York Giants; Denver Broncos @ Las Vegas Raiders; Jacksonville Jaguars @ Houston Texans; Detroit Lions @ Minnesota Vikings
-- 2 upcoming games have no injury notes
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 11 games (comes from the Grok feed only)
 
