@@ -124,26 +124,28 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1140 | 100% | Strong Play | 1.0 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1220 | 100% | Strong Play | 1.0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 45.5 | 65% | Strong Play | 1.0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -274 | 80% | Strong Play | 1.0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 67% | Strong Play | 1.0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -247 | 77% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -307 | 80% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 68% | Strong Play | 1.0 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -274 | 78% | Lean | 0.5 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -810 | 92% | Lean | 0.5 |
 | Detroit Lions @ Minnesota Vikings | total | Under 46.5 | 57% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -150 | 75% | Max Play | 1.0 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -159 | 75% | Max Play | 1.0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -253 | 76% | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 53.5 | 61% | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 54.5 | 62% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 53.5 | 62% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Texas Tech @ Miami | total | Under 64.5 | 56% | Strong Play | 1.0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -640 | 90% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 54% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -1140 + Pittsburgh Steelers ML -150 | model 74.6%, needs -123 to break even, edge +19.4%, Max Play
-- NFL parlay: Green Bay Packers ML -1140 + Tampa Bay Buccaneers ML -274 + Pittsburgh Steelers ML -150 | model 59.5%, needs +147 to break even, edge +19.0%, Max Play
-- NFL parlay: Green Bay Packers ML -1140 + Under 45.5 + Pittsburgh Steelers ML -150 | model 48.2%, needs +238 to break even, edge +18.6%, Max Play
-- NFL teaser: Under 45.5 -> 51.5 + Under 53.5 -> 59.5 + Under 53.5 -> 59.5 | model 52.9%, needs +160 to break even, edge +14.4%, Max Play
+- NFL parlay: Green Bay Packers ML -1220 + San Francisco 49ers ML -810 + Pittsburgh Steelers ML -159 | model 69.0%, needs -102 to break even, edge +18.5%, Max Play
+- NFL parlay: Green Bay Packers ML -1220 + Pittsburgh Steelers ML -159 + Kansas City Chiefs ML -640 | model 67.1%, needs +104 to break even, edge +18.1%, Max Play
+- NFL parlay: Green Bay Packers ML -1220 + Pittsburgh Steelers ML -159 | model 74.6%, needs -131 to break even, edge +17.9%, Max Play
+- NFL teaser: Under 45.5 -> 51.5 + Under 53.5 -> 59.5 + Under 54.5 -> 60.5 | model 53.4%, needs +160 to break even, edge +15.0%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 53.5 -> 59.5 + Under 46.5 -> 52.5 | model 51.4%, needs +160 to break even, edge +12.9%, Max Play
-- NFL teaser: Under 45.5 -> 51.5 + Under 53.5 -> 59.5 + Under 46.5 -> 52.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
+- NFL teaser: Under 45.5 -> 51.5 + Under 54.5 -> 60.5 + Under 46.5 -> 52.5 | model 51.3%, needs +160 to break even, edge +12.9%, Max Play
 - NCAAF parlay: Over 44.5 + Under 64.5 | model 30.1%, needs +270 to break even, edge +3.1%, Lean
 - NCAAF parlay: Over 36.5 + Under 64.5 | model 31.7%, needs +247 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 44.5 + Over 36.5 | model 30.8%, needs +258 to break even, edge +2.8%, Lean
