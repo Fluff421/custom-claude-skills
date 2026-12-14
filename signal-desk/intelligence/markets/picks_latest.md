@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +167 | 38% | +0.7% | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | spread | Pittsburgh Steelers +6.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | total | Over 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -273 | 73% | +0.0% | No Play | 0 |
+| Pittsburgh Steelers @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -280 | 73% | -0.5% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -2.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 53.5 | 62% | +2.7 pts | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -141 | 60% | +1.9% | No Play | 0 |
