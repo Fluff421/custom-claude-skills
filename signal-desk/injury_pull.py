@@ -382,9 +382,10 @@ def main() -> None:
                        "covers": cov, "draftedge": raw_de, "draftedge_updated": raw_de_stamp,
                        "secondary": de, "secondary_provider": secondary_provider,
                        "secondary_updated": de_stamp, "replacement": replacement}, fh)
+    degraded_exit_zero = os.environ.get("INJURY_DEGRADED_EXIT_ZERO", "0").strip() == "1"
     ph.finish("injury_pull", [de_error if name == "DraftEdge" else f"{name} unavailable or invalid" for name, ok, needed in
                               (("Covers", cov_ok, expected_rows), ("DraftEdge", de_ok, due_rows)) if needed and not ok],
-              no_games=not expected_rows)
+              no_games=not expected_rows, exit_on_error=not degraded_exit_zero)
 
 
 if __name__ == "__main__":

@@ -14,14 +14,16 @@ def write(path, data):
     temp.replace(path)
 
 
-def finish(producer, errors, *, path=None, no_games=False):
+def finish(producer, errors, *, path=None, no_games=False, exit_on_error=True):
     data = {"producer": producer, "checked_at": dt.datetime.now(dt.timezone.utc).isoformat(),
             "status": "degraded" if errors else ("no_games" if no_games else "ok"), "errors": errors}
     write(path or DATA / "producer_health" / f"{producer}.json", data)
     if errors:
+        prefix = "ERROR" if exit_on_error else "WARN"
         for error in errors:
-            print(f"ERROR: {error}")
-        raise SystemExit(1)
+            print(f"{prefix}: {error}")
+        if exit_on_error:
+            raise SystemExit(1)
 
 
 def record_checks(observations, now, path=None):

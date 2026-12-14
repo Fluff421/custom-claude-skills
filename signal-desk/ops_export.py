@@ -358,12 +358,17 @@ def schedule_health(repo: str, token: str, now: dt.datetime) -> list[dict]:
             entry["max_gap_h"] = gap
             entry["note"] = "Tue and Wed have no scheduled runs"
         try:
-            runs = gh_json(f"/repos/{repo}/actions/workflows/{fname}/runs?" + ("per_page=30&status=completed&branch=main" if fname == "picks.yml" else "per_page=30&event=schedule"), token)
+            runs = gh_json(f"/repos/{repo}/actions/workflows/{fname}/runs?per_page=30&status=completed&branch=main", token)
         except Exception as exc:  # noqa: BLE001
             entry.update(status="unknown", error=f"could not list runs: {exc}"[:160])
             out.append(entry)
             continue
-        sched = [r for r in runs.get("workflow_runs", []) if r.get("event") == "schedule" or (r.get("event") == "workflow_run" and r.get("conclusion") == "success")] if fname == "picks.yml" else runs.get("workflow_runs", [])
+        sched = [
+            r for r in runs.get("workflow_runs", [])
+            if r.get("event") == "schedule"
+            or (r.get("event") == "workflow_dispatch" and r.get("conclusion") == "success")
+            or (fname == "picks.yml" and r.get("event") == "workflow_run" and r.get("conclusion") == "success")
+        ]
         if not sched:
             entry.update(status="no_scheduled_runs_found", last_scheduled_run_utc=None)
         else:
@@ -401,7 +406,7 @@ def main() -> None:
         status["workflow_health"] = "unknown: GITHUB_TOKEN/GITHUB_REPOSITORY not set"
     status["how_to_read"] = ("workflow health: ok / warn / degraded / failed / unknown. 'success' "
                              "conclusions are judged from log text, not trusted. Postponed games and "
-                             "schedule_health: ok / missed per workflow (last SCHEDULED run vs tolerated gap; manual runs do not count). "
+                             "schedule_health: ok / missed per workflow (last scheduled or successful dispatched run vs tolerated gap). "
                              "same-day games can appear in the ledger_health lists; they are leads, not verdicts.")
     with open(os.path.join(DATA, "ops_status.json"), "w", encoding="utf-8") as fh:
         fh.write(json.dumps(status, indent=1) + "\n")
