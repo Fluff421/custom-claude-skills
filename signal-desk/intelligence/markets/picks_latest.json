@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:26:45+00:00",
+ "generated_at": "2026-12-14T02:38:28+00:00",
  "date": "2026-12-13",
  "games": [
   {
@@ -1981,10 +1981,10 @@
    "league": "NFL",
    "date": "2026-12-20",
    "frozen": false,
-   "line": -1.5,
+   "line": -2.5,
    "total_line": 47.5,
    "model_margin": -0.6000000000000001,
-   "blend_margin": -1.752,
+   "blend_margin": -2.437,
    "proj_total": 46.523199999999996,
    "factors": [
     "travel +0.3 to home",
@@ -2002,7 +2002,7 @@
      "side": "away",
      "team": "Jacksonville Jaguars",
      "line": -1.5,
-     "price": -109.0,
+     "price": -105.0,
      "proj": -0.6000000000000001,
      "prob": 0.5081,
      "edge": 0.8,
@@ -2019,7 +2019,7 @@
      "market": "total",
      "side": "under",
      "line": 47.5,
-     "price": -110.0,
+     "price": -116.0,
      "proj": 46.52,
      "prob": 0.5447,
      "edge": 0.98,
@@ -2037,18 +2037,18 @@
      "side": "away",
      "team": "Jacksonville Jaguars",
      "line": 0.0,
-     "price": -123.0,
+     "price": -131.0,
      "price_estimated": false,
-     "proj": -1.75,
-     "prob": 0.5732,
-     "edge": 0.0216,
+     "proj": -2.44,
+     "prob": 0.6014,
+     "edge": 0.0343,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Jacksonville Jaguars ML -123",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Jacksonville Jaguars ML -131",
      "game_id": "rec_f4da93ffb87047",
      "game": "Jacksonville Jaguars @ Houston Texans",
      "priority": "primary",
@@ -2061,16 +2061,16 @@
      "kind": "spread",
      "side": "home",
      "team": "Houston Texans",
-     "base_line": 1.5,
-     "line": 7.5,
+     "base_line": 2.5,
+     "line": 8.5,
      "price": 0.0,
-     "prob": 0.7046,
+     "prob": 0.7119,
      "push": 0,
      "crosses": [
       3,
       7
      ],
-     "selection": "Houston Texans +1.5 -> +7.5 (crosses 3 and 7)",
+     "selection": "Houston Texans +2.5 -> +8.5 (crosses 3 and 7)",
      "game_id": "rec_f4da93ffb87047",
      "game": "Jacksonville Jaguars @ Houston Texans",
      "priority": "secondary",
@@ -2098,23 +2098,23 @@
    "alt_spreads": [
     {
      "team": "Houston Texans",
-     "line": -1.5,
-     "prob": 0.403
+     "line": -0.5,
+     "prob": 0.4117
     },
     {
      "team": "Jacksonville Jaguars",
-     "line": -4.5,
-     "prob": 0.3959
+     "line": -5.5,
+     "prob": 0.3883
     },
     {
      "team": "Houston Texans",
-     "line": 4.5,
-     "prob": 0.6041
+     "line": 5.5,
+     "prob": 0.6117
     },
     {
      "team": "Jacksonville Jaguars",
-     "line": 1.5,
-     "prob": 0.597
+     "line": 0.5,
+     "prob": 0.5883
     }
    ]
   },
@@ -2586,7 +2586,7 @@
      "market": "total",
      "side": "under",
      "line": 52.5,
-     "price": -115.0,
+     "price": -107.0,
      "proj": 50.86,
      "prob": 0.5748,
      "edge": 1.64,
@@ -2604,18 +2604,18 @@
      "side": "home",
      "team": "Carolina Panthers",
      "line": 0.0,
-     "price": 150.0,
+     "price": 154.0,
      "price_estimated": false,
      "proj": -2.72,
      "prob": 0.3871,
-     "edge": -0.0129,
+     "edge": -0.0066,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Carolina Panthers ML +150",
+     "selection": "Carolina Panthers ML +154",
      "game_id": "rec_08edb95298e640",
      "game": "Cincinnati Bengals @ Carolina Panthers",
      "priority": "primary",

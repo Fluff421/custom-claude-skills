@@ -73,7 +73,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -1020 | 92% | +0.9% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars -1.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 47.5 | 54% | +1.0 pts | No Play | 0 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -123 | 57% | +2.2% | No Play | 0 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -131 | 60% | +3.4% | Lean | 0.5 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +3 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 46.5 | 57% | +1.6 pts | Lean | 0.5 |
 | Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -164 | 60% | -1.7% | No Play | 0 |
@@ -85,7 +85,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -152 | 71% | +10.6% | Max Play | 1 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 52.5 | 57% | +1.6 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +150 | 39% | -1.3% | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +154 | 39% | -0.7% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | total | Under 45.5 | 52% | +0.3 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +147 | 40% | -0.4% | No Play | 0 |
