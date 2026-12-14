@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T03:38:59.427315+00:00",
- "snapshot_age_hours": 83.4,
+ "generated_at": "2026-12-14T03:58:39.762110+00:00",
+ "snapshot_age_hours": 83.7,
  "games": [
   {
    "game": "Buffalo Bills @ Green Bay Packers",
@@ -20,28 +20,28 @@
     "pick": "Buffalo Bills -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.503,
-    "edge": 0.09,
+    "prob": 0.5041,
+    "edge": 0.13,
     "proj": -2.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Buffalo Bills +3.5 (teased)",
-     "prob": 0.6976
+     "prob": 0.6985
     }
    },
    "total": {
     "pick": "Under 49.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5667,
-    "edge": 1.46,
-    "proj": 48.04,
+    "prob": 0.5463,
+    "edge": 1.01,
+    "proj": 48.49,
     "import_side": "under",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
-     "prob": 0.7722
+     "prob": 0.7584
     }
    },
    "moneyline": {
@@ -70,14 +70,14 @@
     "pick": "Pittsburgh Steelers +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5112,
-    "edge": 0.35,
+    "prob": 0.5152,
+    "edge": 0.47,
     "proj": 5.1,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +12.5 (teased)",
-     "prob": 0.7213
+     "prob": 0.7246
     }
    },
    "total": {
