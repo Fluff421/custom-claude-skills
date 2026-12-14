@@ -39,6 +39,7 @@ jobs:
       SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       LEDGER_TABLE_ID: ${{ vars.LEDGER_TABLE_ID }}
       INJURY_SNAPSHOT_PATH: injury_snapshot.json
+      INJURY_DEGRADED_EXIT_ZERO: "1"
       # Dry run unless: manual dispatch with live=true, or a scheduled run with the repo variable INJURY_PULL_LIVE=true.
       INJURY_PULL_LIVE: ${{ ((github.event_name == 'workflow_dispatch' && inputs.live == true) || (github.event_name == 'schedule' && vars.INJURY_PULL_LIVE == 'true')) && '1' || '0' }}
     steps:

@@ -116,8 +116,22 @@ def validate(root, now, narrative_hours=4, grade_hours=2, board_hours=168, price
             continue
         latest = max(candidates, key=lambda r: timestamp(r.get("created_at")))
         fresh(name, latest.get("created_at"), max_age)
-        if (latest.get("conclusion") != "success" or latest.get("health") != "ok"
-                or latest.get("summary", {}).get("mode") != "LIVE"):
+        stale_fpi_only = (
+            name == "espn-sync.yml"
+            and latest.get("conclusion") == "success"
+            and latest.get("health") == "warn"
+            and latest.get("summary", {}).get("mode") == "LIVE"
+            and latest.get("reasons") == ["stale FPI warning"]
+        )
+        if stale_fpi_only:
+            checks[name]["status"] = "warn"
+            degraded.append("fpi_stale")
+            warnings.append(
+                "espn-sync.yml: stale FPI warning (non-blocking between regular season and bowls; "
+                "last published FPI ratings remain in use)."
+            )
+        elif (latest.get("conclusion") != "success" or latest.get("health") != "ok"
+              or latest.get("summary", {}).get("mode") != "LIVE"):
             errors.append(f"{name}: latest producer run is not healthy, successful and LIVE")
     health_path = root / "data/producer_health/markets.json"
     if health_path.exists():
