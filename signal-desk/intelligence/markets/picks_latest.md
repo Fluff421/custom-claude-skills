@@ -58,7 +58,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -503 | 83% | -0.7% | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 44.5 | 63% | +2.9 pts | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -314 | 80% | +3.9% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -276 | 80% | +6.3% | Strong Play | 1 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Dallas Cowboys +5.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 56% | +1.2 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -226 | 71% | +2.2% | No Play | 0 |
@@ -102,10 +102,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Green Bay Packers ML -1140 + Pittsburgh Steelers ML -152: model 74.6%, needs -124 to break even (reference payout -124), edge +19.1%, Max Play
+- Green Bay Packers ML -1140 + Tampa Bay Buccaneers ML -276 + Pittsburgh Steelers ML -152: model 59.5%, needs +146 to break even (reference payout +146), edge +18.8%, Max Play
 - Green Bay Packers ML -1140 + Under 44.5 + Pittsburgh Steelers ML -152: model 47.2%, needs +244 to break even (reference payout +244), edge +18.2%, Max Play
 - Green Bay Packers ML -1140 + Pittsburgh Steelers ML -152 + Under 53.5: model 46.3%, needs +254 to break even (reference payout +254), edge +18.0%, Max Play
 - Green Bay Packers ML -1140 + Denver Broncos ML -247 + Pittsburgh Steelers ML -152: model 57.3%, needs +153 to break even (reference payout +153), edge +17.8%, Max Play
-- Green Bay Packers ML -1140 + Tampa Bay Buccaneers ML -314 + Pittsburgh Steelers ML -152: model 59.5%, needs +138 to break even (reference payout +138), edge +17.4%, Max Play
 
 ### NFL Best 6-point teasers
 

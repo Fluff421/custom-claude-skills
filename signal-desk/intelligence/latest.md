@@ -125,7 +125,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -1140 | 100% | Strong Play | 1.0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 44.5 | 63% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -314 | 80% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -276 | 80% | Strong Play | 1.0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 67% | Strong Play | 1.0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -247 | 77% | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML -131 | 61% | Lean | 0.5 |
@@ -139,8 +139,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | UConn @ Florida Atlantic | total | Under 65.5 | 54% | Lean | 0.5 |
 | Texas Tech @ Miami | total | Under 64.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Green Bay Packers ML -1140 + Pittsburgh Steelers ML -152 | model 74.6%, needs -124 to break even, edge +19.1%, Max Play
+- NFL parlay: Green Bay Packers ML -1140 + Tampa Bay Buccaneers ML -276 + Pittsburgh Steelers ML -152 | model 59.5%, needs +146 to break even, edge +18.8%, Max Play
 - NFL parlay: Green Bay Packers ML -1140 + Under 44.5 + Pittsburgh Steelers ML -152 | model 47.2%, needs +244 to break even, edge +18.2%, Max Play
-- NFL parlay: Green Bay Packers ML -1140 + Pittsburgh Steelers ML -152 + Under 53.5 | model 46.3%, needs +254 to break even, edge +18.0%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 51.8%, needs +160 to break even, edge +13.4%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 46.5 -> 52.5 | model 50.9%, needs +160 to break even, edge +12.4%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 50.3%, needs +160 to break even, edge +11.8%, Max Play
