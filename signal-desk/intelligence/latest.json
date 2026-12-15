@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T18:39:04+00:00",
+ "generated_at": "2026-12-15T19:38:54+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -7251,7 +7251,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-15T18:38:51+00:00",
+   "generated_at": "2026-12-15T19:38:44+00:00",
    "date": "2026-12-15",
    "games": [
     {
@@ -7579,7 +7579,7 @@
        "market": "total",
        "side": "over",
        "line": 40.5,
-       "price": -102.0,
+       "price": -109.0,
        "proj": 41.32,
        "prob": 0.5376,
        "edge": 0.82,
@@ -8246,11 +8246,11 @@
      "league": "NCAAF",
      "date": "2026-12-15",
      "frozen": false,
-     "line": 12.5,
-     "total_line": 57.5,
+     "line": 13.5,
+     "total_line": 56.5,
      "model_margin": 11.5,
-     "blend_margin": 12.47,
-     "proj_total": 56.919999999999995,
+     "blend_margin": 13.32,
+     "proj_total": 56.22,
      "factors": [
       "travel +0.3 to home",
       "injuries: home -0.09, away -0.56",
@@ -8265,7 +8265,7 @@
        "side": "away",
        "team": "Buffalo",
        "line": 12.5,
-       "price": -108.0,
+       "price": -112.0,
        "proj": 11.5,
        "prob": 0.5008,
        "edge": 0.2,
@@ -8281,15 +8281,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 57.5,
-       "price": -112.0,
-       "proj": 56.92,
-       "prob": 0.5071,
-       "edge": 0.58,
+       "line": 56.5,
+       "price": -105.0,
+       "proj": 56.22,
+       "prob": 0.5034,
+       "edge": 0.28,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 57.5",
+       "selection": "Under 56.5",
        "game_id": "rec_ec5e0d13107b4e",
        "game": "Buffalo @ North Texas",
        "priority": "primary",
@@ -8324,13 +8324,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Buffalo",
-       "base_line": 12.5,
-       "line": 18.5,
+       "base_line": 13.5,
+       "line": 19.5,
        "price": 0.0,
-       "prob": 0.6184,
+       "prob": 0.6205,
        "push": 0,
        "crosses": [],
-       "selection": "Buffalo +12.5 -> +18.5",
+       "selection": "Buffalo +13.5 -> +19.5",
        "game_id": "rec_ec5e0d13107b4e",
        "game": "Buffalo @ North Texas",
        "priority": "secondary",
@@ -8341,13 +8341,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 57.5,
-       "line": 63.5,
+       "base_line": 56.5,
+       "line": 62.5,
        "price": 0.0,
-       "prob": 0.6355,
+       "prob": 0.6298,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 57.5 -> 63.5",
+       "selection": "Under 56.5 -> 62.5",
        "game_id": "rec_ec5e0d13107b4e",
        "game": "Buffalo @ North Texas",
        "priority": "secondary",
@@ -8358,23 +8358,23 @@
      "alt_spreads": [
       {
        "team": "North Texas",
-       "line": -15.5,
-       "prob": 0.4054
+       "line": -16.5,
+       "prob": 0.4021
       },
       {
        "team": "Buffalo",
-       "line": 9.5,
-       "prob": 0.4346
+       "line": 10.5,
+       "prob": 0.4413
       },
       {
        "team": "North Texas",
-       "line": -9.5,
-       "prob": 0.5654
+       "line": -10.5,
+       "prob": 0.5587
       },
       {
        "team": "Buffalo",
-       "line": 15.5,
-       "prob": 0.5946
+       "line": 16.5,
+       "prob": 0.5979
       }
      ]
     },
@@ -8522,11 +8522,11 @@
      "league": "NCAAF",
      "date": "2026-12-19",
      "frozen": false,
-     "line": 7.0,
-     "total_line": 64.5,
+     "line": 9.5,
+     "total_line": 62.5,
      "model_margin": 8.8,
-     "blend_margin": 7.225,
-     "proj_total": 60.979000000000006,
+     "blend_margin": 9.35,
+     "proj_total": 59.579,
      "factors": [
       "weather -0.2 to home",
       "injuries: home -0.27, away -0.21",
@@ -8542,7 +8542,7 @@
        "side": "home",
        "team": "Miami",
        "line": -7.0,
-       "price": -112.0,
+       "price": -110.0,
        "proj": 8.8,
        "prob": 0.506,
        "edge": 1.5,
@@ -8558,15 +8558,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 64.5,
-       "price": -108.0,
-       "proj": 60.98,
-       "prob": 0.5427,
-       "edge": 3.52,
+       "line": 62.5,
+       "price": -110.0,
+       "proj": 59.58,
+       "prob": 0.5356,
+       "edge": 2.92,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Under 64.5",
+       "selection": "Under 62.5",
        "game_id": "rec_1b5ad7f589d042",
        "game": "Texas Tech @ Miami",
        "priority": "primary",
@@ -8601,13 +8601,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Texas Tech",
-       "base_line": 7.0,
-       "line": 13.0,
+       "base_line": 9.5,
+       "line": 15.5,
        "price": 0.0,
-       "prob": 0.6043,
-       "push": 0.0236,
+       "prob": 0.6205,
+       "push": 0,
        "crosses": [],
-       "selection": "Texas Tech +7 -> +13",
+       "selection": "Texas Tech +9.5 -> +15.5",
        "game_id": "rec_1b5ad7f589d042",
        "game": "Texas Tech @ Miami",
        "priority": "secondary",
@@ -8618,13 +8618,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 64.5,
-       "line": 70.5,
+       "base_line": 62.5,
+       "line": 68.5,
        "price": 0.0,
-       "prob": 0.6876,
+       "prob": 0.6776,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 64.5 -> 70.5",
+       "selection": "Under 62.5 -> 68.5",
        "game_id": "rec_1b5ad7f589d042",
        "game": "Texas Tech @ Miami",
        "priority": "secondary",
@@ -8635,23 +8635,23 @@
      "alt_spreads": [
       {
        "team": "Miami",
-       "line": -10.0,
-       "prob": 0.3998
+       "line": -12.5,
+       "prob": 0.4041
       },
       {
        "team": "Texas Tech",
-       "line": 4.0,
-       "prob": 0.4101
+       "line": 6.5,
+       "prob": 0.4327
       },
       {
        "team": "Miami",
-       "line": -4.0,
-       "prob": 0.5651
+       "line": -6.5,
+       "prob": 0.5673
       },
       {
        "team": "Texas Tech",
-       "line": 10.0,
-       "prob": 0.5715
+       "line": 12.5,
+       "prob": 0.5959
       }
      ]
     },
@@ -9248,7 +9248,7 @@
        "side": "home",
        "team": "Tulsa",
        "line": -4.0,
-       "price": -112.0,
+       "price": -108.0,
        "proj": 10.1,
        "prob": 0.5231,
        "edge": 5.8,
@@ -11189,10 +11189,10 @@
      "league": "NCAAF",
      "date": "2026-12-16",
      "frozen": false,
-     "line": 4.5,
+     "line": 4.0,
      "total_line": 55.5,
      "model_margin": 7.7,
-     "blend_margin": 5.01,
+     "blend_margin": 4.585,
      "proj_total": 55.562,
      "factors": [
       "injuries: home -0.12, away -0.32"
@@ -11265,15 +11265,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Fresno State",
-       "base_line": -4.5,
-       "line": 1.5,
+       "base_line": -4.0,
+       "line": 2.0,
        "price": 0.0,
-       "prob": 0.6145,
-       "push": 0,
+       "prob": 0.6073,
+       "push": 0.023,
        "crosses": [
         3
        ],
-       "selection": "Fresno State -4.5 -> +1.5 (crosses 3)",
+       "selection": "Fresno State -4 -> +2 (crosses 3)",
        "game_id": "rec_19f4691a189248",
        "game": "South Alabama @ Fresno State",
        "priority": "secondary",
@@ -11301,23 +11301,23 @@
      "alt_spreads": [
       {
        "team": "Fresno State",
-       "line": -7.5,
-       "prob": 0.4218
+       "line": -7.0,
+       "prob": 0.4109
       },
       {
        "team": "South Alabama",
-       "line": 1.5,
-       "prob": 0.4083
+       "line": 1.0,
+       "prob": 0.3945
       },
       {
        "team": "Fresno State",
-       "line": -1.5,
-       "prob": 0.5917
+       "line": -1.0,
+       "prob": 0.5809
       },
       {
        "team": "South Alabama",
-       "line": 7.5,
-       "prob": 0.5782
+       "line": 7.0,
+       "prob": 0.5565
       }
      ]
     },
@@ -12054,45 +12054,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_3a9a1edbfb5e47",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.5597,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Under 65.5",
-         "game": "UConn @ Florida Atlantic",
-         "line": 65.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_1b5ad7f589d042",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.5427,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Under 64.5",
-         "game": "Texas Tech @ Miami",
-         "line": 64.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.3037,
-       "price": 271,
-       "break_even_prob": 0.2696,
-       "break_even_price": 271,
-       "edge": 0.0341,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_600ba26490544d",
          "market_kind": "total",
          "side": "over",
@@ -12132,15 +12093,66 @@
        "market": "parlay",
        "legs": [
         {
+         "game_id": "rec_3a9a1edbfb5e47",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5597,
+         "price": -108.0,
+         "pro_favorite": false,
+         "selection": "Under 65.5",
+         "game": "UConn @ Florida Atlantic",
+         "line": 65.5,
+         "grade_market": "total"
+        },
+        {
          "game_id": "rec_1b5ad7f589d042",
          "market_kind": "total",
          "side": "under",
-         "prob": 0.5427,
+         "prob": 0.5356,
+         "price": -110.0,
+         "pro_favorite": false,
+         "selection": "Under 62.5",
+         "game": "Texas Tech @ Miami",
+         "line": 62.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2998,
+       "price": 268,
+       "break_even_prob": 0.272,
+       "break_even_price": 268,
+       "edge": 0.0278,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_3a9a1edbfb5e47",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5597,
          "price": -108.0,
          "pro_favorite": false,
-         "selection": "Under 64.5",
-         "game": "Texas Tech @ Miami",
-         "line": 64.5,
+         "selection": "Under 65.5",
+         "game": "UConn @ Florida Atlantic",
+         "line": 65.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_600ba26490544d",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5686,
+         "price": -120.0,
+         "pro_favorite": false,
+         "selection": "Over 36.5",
+         "game": "Iowa @ Tennessee",
+         "line": 36.5,
          "grade_market": "total"
         },
         {
@@ -12156,12 +12168,12 @@
          "grade_market": "total"
         }
        ],
-       "n_legs": 2,
-       "prob": 0.2938,
-       "price": 276,
-       "break_even_prob": 0.2659,
-       "break_even_price": 276,
-       "edge": 0.0278,
+       "n_legs": 3,
+       "prob": 0.1723,
+       "price": 589,
+       "break_even_prob": 0.1451,
+       "break_even_price": 589,
+       "edge": 0.0272,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14140,5 +14152,5 @@
    "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "b1cec20673a14628efb4d3d025de2ae3272b48367a0fb8e0ff8088e4d3fdaf8d"
+ "narrative_sha256": "b9379627f3602343c91ef6f93b842f6122ef61f190b070ec70a6af9a4ba87edb"
 }

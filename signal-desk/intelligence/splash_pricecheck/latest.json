@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T18:39:23.942127+00:00",
- "snapshot_age_hours": 1.6,
+ "generated_at": "2026-12-15T19:38:53.701327+00:00",
+ "snapshot_age_hours": 2.6,
  "games": [
   {
    "game": "Buffalo @ North Texas",
@@ -62,7 +62,7 @@
    "splash_home_margin": 4.5,
    "splash_total": 52.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 55.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_b2f1411503a74d",
    "model_status": "",
@@ -87,8 +87,8 @@
     "prob": 0.5019,
     "edge": 0.16,
     "proj": 52.66,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 46.5 (teased)",
      "prob": 0.6821

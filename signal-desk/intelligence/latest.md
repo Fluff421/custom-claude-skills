@@ -119,7 +119,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -319 | 80% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
-| Texas Tech @ Miami | total | Under 64.5 | 54% | Lean | 0.5 |
+| Texas Tech @ Miami | total | Under 62.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 63% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -142 | 64% | Lean | 0.5 |
@@ -138,7 +138,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 56.5 -> 62.5 + Over 38.5 -> 32.5 + Under 42.5 -> 48.5 | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
 - NCAAF parlay: Under 65.5 + Over 44.5 | model 30.3%, needs +276 to break even, edge +3.7%, Lean
 - NCAAF parlay: Under 65.5 + Over 36.5 | model 31.8%, needs +253 to break even, edge +3.5%, Lean
-- NCAAF parlay: Under 65.5 + Under 64.5 | model 30.4%, needs +271 to break even, edge +3.4%, Lean
+- NCAAF parlay: Over 36.5 + Over 44.5 | model 30.8%, needs +258 to break even, edge +2.8%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 65.5 -> 71.5 | model 51.3%, needs -120 to break even, edge -3.2%, No Play
 
 ## Results and learning by market

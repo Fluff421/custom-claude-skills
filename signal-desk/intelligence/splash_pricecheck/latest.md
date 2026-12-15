@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-15 18:39Z
+# Pick-time check at the newest Splash lines, 2026-12-15 19:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -17,6 +17,12 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 58.9% | 1.96 |  |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.2% | 1.07 |  |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.7% | 1.24 |  |
+
+Tier or side changed since the early-week line:
+
+| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
+|---|---|---|---|---|---|---|---|
+| Kennesaw State @ Tulsa | 2026-12-15 | total | Over 52.5 | No Play | 50.2% | 0.16 | was under No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 

@@ -13,13 +13,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Cincinnati ML +450 | 16% | -1.7% | No Play | 0 |
 | Buffalo @ North Texas | spread | Buffalo +12.5 (spread) | 50% | +0.2 pts | No Play | 0 |
-| Buffalo @ North Texas | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
+| Buffalo @ North Texas | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | Buffalo ML +350 | 20% | -1.9% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.9 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.8% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.5 pts | No Play | 0 |
-| Texas Tech @ Miami | total | Under 64.5 | 54% | +3.5 pts | Lean | 0.5 |
+| Texas Tech @ Miami | total | Under 62.5 | 54% | +2.9 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 33% | +1.8% | No Play | 0 |
 | Kennesaw State @ Tulsa | spread | Tulsa -4 (spread) | 52% | +5.8 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | total | Under 55.5 | 51% | +0.7 pts | No Play | 0 |
@@ -53,9 +53,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 65.5 + Over 44.5: model 30.3%, needs +276 to break even (reference payout +276), edge +3.7%, Lean
 - Under 65.5 + Over 36.5: model 31.8%, needs +253 to break even (reference payout +253), edge +3.5%, Lean
-- Under 65.5 + Under 64.5: model 30.4%, needs +271 to break even (reference payout +271), edge +3.4%, Lean
 - Over 36.5 + Over 44.5: model 30.8%, needs +258 to break even (reference payout +258), edge +2.8%, Lean
-- Under 64.5 + Over 44.5: model 29.4%, needs +276 to break even (reference payout +276), edge +2.8%, Lean
+- Under 65.5 + Under 62.5: model 30.0%, needs +268 to break even (reference payout +268), edge +2.8%, Lean
+- Under 65.5 + Over 36.5 + Over 44.5: model 17.2%, needs +589 to break even (reference payout +589), edge +2.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
