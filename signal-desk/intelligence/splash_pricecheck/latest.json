@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T20:39:27.817001+00:00",
- "snapshot_age_hours": 3.6,
+ "generated_at": "2026-12-15T21:39:11.844608+00:00",
+ "snapshot_age_hours": 4.6,
  "games": [
   {
    "game": "Buffalo @ North Texas",
@@ -45,10 +45,10 @@
     }
    },
    "moneyline": {
-    "pick": "Buffalo ML +350",
+    "pick": "North Texas ML -465",
     "tier": "No Play",
-    "prob": 0.2035,
-    "edge": -0.0188,
+    "prob": 0.8095,
+    "edge": -0.0135,
     "model_ml_side": "away"
    }
   },
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Tulsa ML -188",
     "tier": "No Play",
-    "prob": 0.649,
-    "edge": -0.0038,
+    "prob": 0.6403,
+    "edge": -0.0125,
     "model_ml_side": "home"
    }
   },
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "Fresno State ML -182",
     "tier": "No Play",
-    "prob": 0.6436,
-    "edge": -0.0018,
+    "prob": 0.6348,
+    "edge": -0.0106,
     "model_ml_side": "home"
    }
   },
@@ -497,9 +497,9 @@
    "moneyline": {
     "pick": "Texas Tech ML +225",
     "tier": "No Play",
-    "prob": 0.3097,
-    "edge": 0.002,
-    "model_ml_side": "home"
+    "prob": 0.2855,
+    "edge": -0.0222,
+    "model_ml_side": "away"
    }
   },
   {
@@ -570,35 +570,35 @@
     "pick": "Philadelphia Eagles +10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5041,
-    "edge": 0.13,
+    "prob": 0.5055,
+    "edge": 0.17,
     "proj": -11.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +16.5 (teased)",
-     "prob": 0.7154
+     "prob": 0.7166
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5418,
-    "edge": 0.91,
-    "proj": 40.41,
+    "prob": 0.5412,
+    "edge": 0.9,
+    "proj": 40.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7553
+     "prob": 0.7548
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +540",
     "tier": "No Play",
-    "prob": 0.1871,
-    "edge": 0.0308,
+    "prob": 0.1877,
+    "edge": 0.0315,
     "model_ml_side": "away"
    }
   },
@@ -947,8 +947,8 @@
    "moneyline": {
     "pick": "Detroit Lions ML +160",
     "tier": "No Play",
-    "prob": 0.4045,
-    "edge": 0.0199,
+    "prob": 0.383,
+    "edge": -0.0016,
     "model_ml_side": "home"
    }
   },
@@ -1070,35 +1070,35 @@
     "pick": "Miami Dolphins +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5275,
-    "edge": 0.85,
+    "prob": 0.5302,
+    "edge": 0.94,
     "proj": 12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +19.5 (teased)",
-     "prob": 0.7337
+     "prob": 0.736
     }
    },
    "total": {
     "pick": "Under 42.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.565,
+    "prob": 0.5648,
     "edge": 1.42,
     "proj": 41.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 48.5 (teased)",
-     "prob": 0.771
+     "prob": 0.7709
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +750",
     "tier": "No Play",
-    "prob": 0.151,
-    "edge": 0.0334,
+    "prob": 0.1522,
+    "edge": 0.0345,
     "model_ml_side": "home"
    }
   },
@@ -1320,35 +1320,35 @@
     "pick": "New England Patriots +10.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5041,
-    "edge": 0.13,
+    "prob": 0.5014,
+    "edge": 0.04,
     "proj": 11.1,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New England Patriots +16.5 (teased)",
-     "prob": 0.7154
+     "prob": 0.7131
     }
    },
    "total": {
     "pick": "Over 38.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.536,
-    "edge": 0.79,
-    "proj": 39.29,
+    "prob": 0.535,
+    "edge": 0.76,
+    "proj": 39.26,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
-     "prob": 0.7513
+     "prob": 0.7506
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +440",
     "tier": "No Play",
-    "prob": 0.2025,
-    "edge": 0.0173,
+    "prob": 0.2011,
+    "edge": 0.0159,
     "model_ml_side": "home"
    }
   }
