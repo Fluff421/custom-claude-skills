@@ -10,11 +10,11 @@ Overall graded picks: 207-201 (Brier 0.254).
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -14 (spread) | 0.5 | 52.5% | 7.0 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.3% | 2.6 |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 55.0% | 3.9 |
+| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 54.6% | 3.6 |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | Lean | Indianapolis Colts +1.5 (spread) | 0.5 | 53.2% | 2.5 |
 - Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts; weather: 65F, wind 10mph, precip 0% | sev=0.00 | open-meteo
 - Atlanta Falcons @ Washington Commanders: injuries: home loses 1.56 pts, away loses 1.8 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 45F, wind 9mph, precip 3% | sev=0.00 | open-meteo
-- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 2.22 pts, away loses 1.62 pts; rest +0.5 pts to home; revenge -0.3 pts to home; weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo
+- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 2.52 pts, away loses 1.62 pts; rest +0.5 pts to home; revenge -0.3 pts to home; weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Tennessee Titans: injuries: home loses 1.41 pts, away loses 1.56 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: 47F, wind 6mph, precip 3% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 24. Examples: Boise State @ Texas -> Boise State +18.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Buffalo @ North Texas -> Buffalo +12.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> New England Patriots +10.5 (spread); Kennesaw State @ Tulsa -> Tulsa -4.5 (spread)
@@ -117,20 +117,20 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -980 | 96% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -620 | 91% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -314 | 79% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -304 | 79% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 63% | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -146 | 63% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -147 | 63% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 76% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 79% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
-- NFL parlay: Green Bay Packers ML -980 + Seattle Seahawks ML -620 + Under 55.5 | model 54.2%, needs +144 to break even, edge +13.3%, Max Play
-- NFL parlay: Green Bay Packers ML -980 + Under 55.5 | model 59.9%, needs +110 to break even, edge +12.3%, Max Play
-- NFL parlay: Green Bay Packers ML -980 + Under 55.5 + Washington Commanders ML -250 | model 45.8%, needs +195 to break even, edge +11.8%, Max Play
-- NFL teaser: Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5 | model 48.4%, needs +160 to break even, edge +10.0%, Max Play
+- NFL parlay: Green Bay Packers ML -980 + Seattle Seahawks ML -620 + Under 55.5 | model 54.2%, needs +151 to break even, edge +14.4%, Max Play
+- NFL parlay: Green Bay Packers ML -980 + Under 55.5 | model 59.9%, needs +116 to break even, edge +13.6%, Max Play
+- NFL parlay: Seattle Seahawks ML -620 + Under 55.5 | model 56.7%, needs +128 to break even, edge +12.8%, Max Play
+- NFL teaser: Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5 | model 48.3%, needs +160 to break even, edge +9.9%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
 - NCAAF parlay: Over 44.5 + Under 65.5 | model 30.3%, needs +270 to break even, edge +3.2%, Lean

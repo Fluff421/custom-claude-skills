@@ -79,7 +79,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML +133 (price estimated from the line) | 44% | +0.6% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +3.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 45.5 | 56% | +1.2 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +163 | 37% | -0.6% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +167 | 37% | +0.0% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.6 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +157 | 37% | -1.8% | No Play | 0 |
