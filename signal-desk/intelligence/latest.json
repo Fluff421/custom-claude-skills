@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T09:38:57+00:00",
+ "generated_at": "2026-12-15T10:17:34+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -13,7 +13,7 @@
    "adj_edge": 7.0,
    "why": [
     "injuries: home loses 0.28 pts, away loses 0.04 pts",
-    "weather: 65F, wind 10mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 68F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -23,46 +23,13 @@
    "tier": "Lean",
    "pick": "Washington Commanders -5.5 (spread)",
    "units": 0.5,
-   "prob": 0.5333,
+   "prob": 0.5329,
    "adj_edge": 2.6,
    "why": [
     "injuries: home loses 1.56 pts, away loses 1.8 pts",
     "revenge +0.3 pts to home",
     "look-ahead -0.5 pts to home",
-    "weather: 45F, wind 9mph, precip 3% | sev=0.00 | open-meteo"
-   ]
-  },
-  {
-   "game": "Baltimore Ravens @ Pittsburgh Steelers",
-   "date": "2026-12-20",
-   "league": "NFL",
-   "tier": "Lean",
-   "pick": "Pittsburgh Steelers -2.5 (spread)",
-   "units": 0.5,
-   "prob": 0.5358,
-   "adj_edge": 2.8,
-   "why": [
-    "injuries: home loses 2.02 pts, away loses 1.62 pts",
-    "rest +0.5 pts to home",
-    "revenge -0.3 pts to home",
-    "weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo"
-   ]
-  },
-  {
-   "game": "Jacksonville Jaguars @ Houston Texans",
-   "date": "2026-12-20",
-   "league": "NFL",
-   "tier": "Lean",
-   "pick": "Jacksonville Jaguars +1.5 (spread)",
-   "units": 0.5,
-   "prob": 0.532,
-   "adj_edge": 2.5,
-   "why": [
-    "injuries: home loses 1.99 pts, away loses 2.94 pts",
-    "rest -0.5 pts to home",
-    "travel +0.3 pts to home",
-    "revenge -0.3 pts to home",
-    "weather: indoor | sev=0.00"
+    "weather: 46F, wind 10mph, precip 4% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -72,13 +39,14 @@
    "tier": "Lean",
    "pick": "Indianapolis Colts +1.5 (spread)",
    "units": 0.5,
-   "prob": 0.5333,
-   "adj_edge": 2.6,
+   "prob": 0.5316,
+   "adj_edge": 2.5,
    "why": [
     "injuries: home loses 1.41 pts, away loses 1.56 pts",
     "revenge -0.3 pts to home",
     "look-ahead +0.5 pts to home",
-    "weather: 47F, wind 6mph, precip 3% | sev=0.00 | open-meteo"
+    "weather +0.0 pts to home",
+    "weather: 49F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
    ]
   }
  ],
@@ -89,19 +57,19 @@
    "prob": 0.5032,
    "why": [
     "injuries: home loses 0.25 pts, away loses 0.05 pts",
-    "weather: 60F, Mostly sunny | no severity"
+    "weather: 64F, wind 1mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Miami Dolphins @ Green Bay Packers",
    "pick": "Miami Dolphins +13.5 (spread)",
-   "prob": 0.5209,
+   "prob": 0.5206,
    "why": [
     "injuries: home loses 1.89 pts, away loses 1.55 pts",
     "travel +0.3 pts to home",
     "look-ahead -0.5 pts to home",
     "weather -0.3 pts to home",
-    "weather: 36F, wind 12mph, precip 8% | sev=0.25 | open-meteo"
+    "weather: 36F, wind 12mph, precip 10% | sev=0.25 | open-meteo"
    ]
   },
   {
@@ -117,24 +85,24 @@
   {
    "game": "Seattle Seahawks @ Philadelphia Eagles",
    "pick": "Philadelphia Eagles +11.5 (spread)",
-   "prob": 0.5167,
+   "prob": 0.5165,
    "why": [
     "injuries: home loses 1.77 pts, away loses 1.71 pts",
     "travel +0.7 pts to home",
     "look-ahead +0.5 pts to home",
-    "weather: 42F, Partly cloudy | no severity"
+    "weather: 42F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "New England Patriots @ Kansas City Chiefs",
-   "pick": "New England Patriots +10.5 (spread)",
-   "prob": 0.5084,
+   "pick": "Kansas City Chiefs -10.5 (spread)",
+   "prob": 0.5055,
    "why": [
-    "injuries: home loses 1.48 pts, away loses 0.45 pts",
+    "injuries: home loses 1.48 pts, away loses 1.45 pts",
     "travel +0.3 pts to home",
     "look-ahead -0.5 pts to home",
-    "QB: HOME QB QUESTIONABLE Patrick Mahomes -> Justin Fields [auto espn 2026-12-14] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-14] [priced: Drake Maye led passing 2026-11-08]",
-    "weather: 47F, Cloudy | no severity"
+    "QB: HOME QB QUESTIONABLE Patrick Mahomes -> Justin Fields [auto espn 2026-12-15] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-15]",
+    "weather: 51F, Cloudy | no severity"
    ]
   },
   {
@@ -144,44 +112,44 @@
    "why": [
     "injuries: home loses 0.05 pts, away loses 0.04 pts",
     "weather -0.2 pts to home",
-    "weather: 42F, wind 11mph, precip 0% | sev=0.25 | open-meteo"
+    "weather: 40F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
    ]
   },
   {
    "game": "San Francisco 49ers @ Los Angeles Chargers",
    "pick": "Los Angeles Chargers +11.5 (spread)",
-   "prob": 0.5223,
+   "prob": 0.522,
    "why": [
     "injuries: home loses 1.21 pts, away loses 0.6 pts",
     "look-ahead +0.5 pts to home",
-    "weather: 66F, wind 8mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 67F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Texas Tech @ Miami",
    "pick": "Miami -7 (spread)",
-   "prob": 0.5068,
+   "prob": 0.506,
    "why": [
     "injuries: home loses 0.27 pts, away loses 0.21 pts",
-    "weather: 68F, Cloudy | no severity"
+    "weather -0.2 pts to home",
+    "weather: 71F, wind 13mph, precip 13% | sev=0.25 | open-meteo"
    ]
   },
   {
    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
    "pick": "Tampa Bay Buccaneers -6.5 (spread)",
-   "prob": 0.5264,
+   "prob": 0.5289,
    "why": [
     "injuries: home loses 1.38 pts, away loses 1.02 pts",
     "revenge +0.3 pts to home",
-    "weather -0.2 pts to home",
-    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-14] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-14] [priced: Spencer Rattler led passing 2026-12-13]",
-    "weather: 58F, wind 13mph, precip 17% | sev=0.25 | open-meteo"
+    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-15] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-15] [priced: Spencer Rattler led passing 2026-12-13]",
+    "weather: 59F, wind 7mph, precip 4% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Denver Broncos @ Las Vegas Raiders",
    "pick": "Denver Broncos -6.5 (spread)",
-   "prob": 0.5278,
+   "prob": 0.5275,
    "why": [
     "injuries: home loses 1.08 pts, away loses 0.42 pts",
     "revenge +0.3 pts to home",
@@ -192,10 +160,11 @@
   {
    "game": "Western Michigan @ Texas State",
    "pick": "Western Michigan +13.5 (spread)",
-   "prob": 0.5223,
+   "prob": 0.5231,
    "why": [
     "injuries: home loses 0.14 pts, away loses 0.0 pts",
-    "weather: 38F, Showers | no severity"
+    "weather -0.2 pts to home",
+    "weather: 37F, wind 11mph, precip 25% | sev=0.25 | open-meteo"
    ]
   },
   {
@@ -209,24 +178,40 @@
   {
    "game": "Toledo @ Georgia Southern",
    "pick": "Toledo +7.5 (spread)",
-   "prob": 0.5016,
-   "why": []
+   "prob": 0.5012,
+   "why": [
+    "injuries: home loses 0.19 pts, away loses 0.33 pts",
+    "weather: 74F, Rain | no severity"
+   ]
   },
   {
    "game": "Arizona State @ Washington",
    "pick": "Washington -6 (spread)",
-   "prob": 0.5012,
-   "why": []
+   "prob": 0.502,
+   "why": [
+    "injuries: home loses 0.32 pts, away loses 0.47 pts",
+    "weather: 64F, Mostly clear | no severity"
+   ]
+  },
+  {
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "pick": "Pittsburgh Steelers -2.5 (spread)",
+   "prob": 0.5316,
+   "why": [
+    "injuries: home loses 2.02 pts, away loses 1.62 pts",
+    "revenge -0.3 pts to home",
+    "weather: 40F, wind 10mph, precip 9% | sev=0.00 | open-meteo"
+   ]
   },
   {
    "game": "Dallas Cowboys @ Los Angeles Rams",
    "pick": "Los Angeles Rams -3.5 (spread)",
-   "prob": 0.532,
+   "prob": 0.5316,
    "why": [
     "injuries: home loses 1.08 pts, away loses 1.57 pts",
     "rest -0.5 pts to home",
     "travel +0.5 pts to home",
-    "weather: 70F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 71F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -235,27 +220,27 @@
    "prob": 0.5016,
    "why": [
     "injuries: home loses 0.2 pts, away loses 0.17 pts",
-    "weather: 41F, Partly sunny | no severity"
+    "weather: 37F, wind 6mph, precip 11% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Cleveland Browns @ New York Giants",
    "pick": "New York Giants -2.5 (spread)",
-   "prob": 0.5125,
+   "prob": 0.5124,
    "why": [
     "injuries: home loses 0.33 pts, away loses 0.42 pts",
     "look-ahead -0.5 pts to home",
-    "weather: 41F, wind 9mph, precip 3% | sev=0.00 | open-meteo"
+    "weather: 41F, wind 9mph, precip 5% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Chicago Bears @ Buffalo Bills",
    "pick": "Buffalo Bills -2.5 (spread)",
-   "prob": 0.5237,
+   "prob": 0.5234,
    "why": [
     "injuries: home loses 0.6 pts, away loses 1.53 pts",
     "weather -0.1 pts to home",
-    "weather: 28F, wind 7mph, precip 9% | sev=0.15 | open-meteo"
+    "weather: 29F, wind 3mph, precip 7% | sev=0.15 | open-meteo"
    ]
   },
   {
@@ -264,18 +249,18 @@
    "prob": 0.5136,
    "why": [
     "injuries: home loses 0.02 pts, away loses 0.2 pts",
-    "weather: 47F, Sunny | no severity"
+    "weather: 53F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "New York Jets @ Arizona Cardinals",
    "pick": "Arizona Cardinals +3.5 (spread)",
-   "prob": 0.5139,
+   "prob": 0.5138,
    "why": [
     "injuries: home loses 1.62 pts, away loses 0.48 pts",
     "rest +0.5 pts to home",
     "travel +0.7 pts to home",
-    "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-14] [priced: Jacoby Brissett led passing 2026-10-25] | AWAY QB PLAYING Geno Smith [auto espn 2026-12-14]",
+    "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-15] [priced: Kedon Slovis led passing 2026-12-06] | AWAY QB PLAYING Geno Smith [auto espn 2026-12-15]",
     "weather: indoor | sev=0.00"
    ]
   },
@@ -285,7 +270,7 @@
    "prob": 0.5014,
    "why": [
     "injuries: home loses 1.26 pts, away loses 0.0 pts",
-    "weather: 51F, wind 4mph, precip 8% | sev=0.00 | open-meteo"
+    "weather: 49F, wind 7mph, precip 7% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -294,7 +279,7 @@
    "prob": 0.514,
    "why": [
     "injuries: home loses 0.2 pts, away loses 0.02 pts",
-    "weather: 35F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 37F, wind 4mph, precip 1% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -305,19 +290,33 @@
     "injuries: home loses 0.02 pts, away loses 0.15 pts",
     "revenge +0.3 pts to home",
     "weather -0.1 pts to home",
-    "weather: 72F, wind 15mph, precip 15% | sev=0.60 | open-meteo"
+    "weather: 74F, wind 17mph, precip 20% | sev=0.60 | open-meteo"
+   ]
+  },
+  {
+   "game": "Jacksonville Jaguars @ Houston Texans",
+   "pick": "Jacksonville Jaguars +1.5 (spread)",
+   "prob": 0.5138,
+   "why": [
+    "injuries: home loses 1.99 pts, away loses 3.94 pts",
+    "travel +0.3 pts to home",
+    "revenge -0.3 pts to home",
+    "QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-15] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-15]",
+    "weather: indoor | sev=0.00"
    ]
   },
   {
    "game": "Delaware @ Miami (OH)",
    "pick": "Miami (OH) +3 (spread)",
-   "prob": 0.5171,
-   "why": []
+   "prob": 0.5155,
+   "why": [
+    "injuries: home loses 0.59 pts, away loses 0.21 pts"
+   ]
   },
   {
    "game": "Detroit Lions @ Minnesota Vikings",
    "pick": "Detroit Lions +3.5 (spread)",
-   "prob": 0.5139,
+   "prob": 0.5138,
    "why": [
     "injuries: home loses 1.38 pts, away loses 2.77 pts",
     "revenge +0.3 pts to home",
@@ -355,6 +354,37 @@
     "weather -0.2"
    ],
    "cover_margin": -12.0
+  },
+  {
+   "game": "New York Giants @ Seattle Seahawks",
+   "date": "2026-12-13",
+   "league": "NFL",
+   "tier": "No Play",
+   "pick": "New York Giants +9.5 (spread)",
+   "grade": "Loss",
+   "units": 0.0,
+   "prob": 0.5183,
+   "clv": 0.0,
+   "actual_home_margin": 28.0,
+   "model_margin": 8.6,
+   "line_margin": null,
+   "closing_spread_home": -9.5,
+   "notes": [
+    "adjusted margin +7.7 (farther than base model)",
+    "factors that pointed the right way: travel +0.7",
+    "factors that pointed the wrong way: injuries -1.3, weather -0.3",
+    "pick covered by -18.5 points"
+   ],
+   "model_error": 19.4,
+   "adjusted_margin": 7.7,
+   "factors_helped": [
+    "travel +0.7"
+   ],
+   "factors_hurt": [
+    "injuries -1.3",
+    "weather -0.3"
+   ],
+   "cover_margin": -18.5
   },
   {
    "game": "Houston Texans @ Washington Commanders",
@@ -566,37 +596,6 @@
     "weather -0.1"
    ],
    "cover_margin": 11.0
-  },
-  {
-   "game": "New York Giants @ Seattle Seahawks",
-   "date": "2026-12-13",
-   "league": "NFL",
-   "tier": "No Play",
-   "pick": "New York Giants +9.5 (spread)",
-   "grade": "Loss",
-   "units": 0.0,
-   "prob": 0.5183,
-   "clv": 0.0,
-   "actual_home_margin": 28.0,
-   "model_margin": 8.6,
-   "line_margin": null,
-   "closing_spread_home": -9.5,
-   "notes": [
-    "adjusted margin +7.7 (farther than base model)",
-    "factors that pointed the right way: travel +0.7",
-    "factors that pointed the wrong way: injuries -1.3, weather -0.3",
-    "pick covered by -18.5 points"
-   ],
-   "model_error": 19.4,
-   "adjusted_margin": 7.7,
-   "factors_helped": [
-    "travel +0.7"
-   ],
-   "factors_hurt": [
-    "injuries -1.3",
-    "weather -0.3"
-   ],
-   "cover_margin": -18.5
   },
   {
    "game": "Los Angeles Rams @ San Francisco 49ers",
@@ -982,8 +981,8 @@
    "graded": 327,
    "graded_with_factor_record": 1,
    "brier": 0.254,
-   "last_calibrated": "2026-12-14T12:24:48.000Z",
-   "scorecard": "NCAAF factor scorecard 2026-12-14 (shadow; picks unchanged)\nmarket blend: k=0.15 (raw -0.318 +/- 0.531, n=110); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 1\nmargin RMSE base 1.8 vs adjusted 1.47 vs line 6.0 (n=1); ATS base 1.0 vs adjusted 1.0 (n=1)"
+   "last_calibrated": "2026-12-15T10:15:41.000Z",
+   "scorecard": "NCAAF factor scorecard 2026-12-15 (shadow; picks unchanged)\nmarket blend: k=0.15 (raw -0.318 +/- 0.531, n=110); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 1\nmargin RMSE base 1.8 vs adjusted 1.47 vs line 6.0 (n=1); ATS base 1.0 vs adjusted 1.0 (n=1)"
   },
   {
    "league": "NFL",
@@ -992,7 +991,7 @@
    "strong": null,
    "max": null,
    "tier_multipliers": "{\"Lean\": 0.92}",
-   "market_k": 0.432,
+   "market_k": 0.427,
    "scale_injury": null,
    "scale_lookahead": null,
    "scale_rest": null,
@@ -1002,8 +1001,8 @@
    "graded": 88,
    "graded_with_factor_record": 15,
    "brier": 0.2541,
-   "last_calibrated": "2026-12-14T12:24:48.000Z",
-   "scorecard": "NFL factor scorecard 2026-12-14 (shadow; picks unchanged)\nmarket blend: k=0.432 (raw 1.44 +/- 0.831, n=43); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 14\nmargin RMSE base 12.54 vs adjusted 12.28 vs line 13.67 (n=14); ATS base 0.714 vs adjusted 0.786 (n=14)"
+   "last_calibrated": "2026-12-15T10:15:41.000Z",
+   "scorecard": "NFL factor scorecard 2026-12-15 (shadow; picks unchanged)\nmarket blend: k=0.427 (raw 1.399 +/- 0.831, n=44); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 15\nmargin RMSE base 12.55 vs adjusted 12.29 vs line 13.57 (n=15); ATS base 0.667 vs adjusted 0.733 (n=15)"
   }
  ],
  "automatic_changes": [
@@ -1081,7 +1080,7 @@
   {
    "league": "NFL",
    "setting": "Market blend k (does the model add to the line)",
-   "now": 0.432,
+   "now": 0.427,
    "gate": ">= 30 graded with scores",
    "progress": "44/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
@@ -1103,8 +1102,7 @@
   }
  ],
  "data_gaps": [
-  "30 of 30 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cleveland Browns @ New York Giants; Cincinnati Bengals @ Carolina Panthers; Dallas Cowboys @ Los Angeles Rams; Jacksonville Jaguars @ Houston Texans; Detroit Lions @ Minnesota Vikings",
-  "3 upcoming games have no injury notes",
+  "30 of 30 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; Cleveland Browns @ New York Giants; New Orleans Saints @ Tampa Bay Buccaneers; Cincinnati Bengals @ Carolina Panthers; Dallas Cowboys @ Los Angeles Rams; Jacksonville Jaguars @ Houston Texans; Detroit Lions @ Minnesota Vikings",
   "1 games inside the forecast window have no weather note",
   "NCAAF quarterback checks cover 0 of 14 games (comes from the Grok feed only)"
  ],
@@ -7250,7 +7248,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-15T09:38:48+00:00",
+   "generated_at": "2026-12-15T10:17:26+00:00",
    "date": "2026-12-15",
    "games": [
     {
@@ -7262,15 +7260,15 @@
      "line": 13.5,
      "total_line": 43.5,
      "model_margin": 12.9,
-     "blend_margin": 12.852,
+     "blend_margin": 12.8595,
      "proj_total": 42.599906250000004,
      "factors": [
       "travel +0.3 to home",
       "look-ahead -0.5 to home",
       "weather -0.3 to home",
       "injuries: home -1.89, away -1.55",
-      "QB: HOME QB PLAYING Jordan Love [auto espn 2026-12-14] | AWAY QB PLAYING Kyle McCord [auto espn 2026-12-14]",
-      "weather: 36F, wind 12mph, precip 8% | sev=0.25 | open-meteo"
+      "QB: HOME QB PLAYING Jordan Love [auto espn 2026-12-15] | AWAY QB PLAYING Kyle McCord [auto espn 2026-12-15]",
+      "weather: 36F, wind 12mph, precip 10% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
       "weather -0.8",
@@ -7284,7 +7282,7 @@
        "line": 13.5,
        "price": -114.0,
        "proj": 12.9,
-       "prob": 0.5209,
+       "prob": 0.5206,
        "edge": 1.5,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -7319,9 +7317,9 @@
        "line": 0.0,
        "price": -980.0,
        "price_estimated": false,
-       "proj": 12.85,
-       "prob": 0.9555,
-       "edge": 0.0481,
+       "proj": 12.86,
+       "prob": 0.9557,
+       "edge": 0.0483,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -7344,7 +7342,7 @@
        "base_line": 13.5,
        "line": 19.5,
        "price": 0.0,
-       "prob": 0.7282,
+       "prob": 0.728,
        "push": 0,
        "crosses": [],
        "selection": "Miami Dolphins +13.5 -> +19.5",
@@ -7376,22 +7374,22 @@
       {
        "team": "Green Bay Packers",
        "line": -16.5,
-       "prob": 0.356
+       "prob": 0.3562
       },
       {
        "team": "Miami Dolphins",
        "line": 10.5,
-       "prob": 0.4622
+       "prob": 0.462
       },
       {
        "team": "Green Bay Packers",
        "line": -10.5,
-       "prob": 0.5378
+       "prob": 0.538
       },
       {
        "team": "Miami Dolphins",
        "line": 16.5,
-       "prob": 0.644
+       "prob": 0.6438
       }
      ]
     },
@@ -7404,14 +7402,14 @@
      "line": -11.5,
      "total_line": 39.5,
      "model_margin": -11.4,
-     "blend_margin": -10.9816,
+     "blend_margin": -10.9876,
      "proj_total": 40.10271875,
      "factors": [
       "travel +0.7 to home",
       "look-ahead +0.5 to home",
       "injuries: home -1.77, away -1.71",
-      "QB: HOME QB PLAYING Joe Milton III [auto espn 2026-12-14] | AWAY QB PLAYING Sam Darnold [auto espn 2026-12-14]",
-      "weather: 42F, Partly cloudy | no severity"
+      "QB: HOME QB PLAYING Joe Milton III [auto espn 2026-12-15] | AWAY QB PLAYING Sam Darnold [auto espn 2026-12-15]",
+      "weather: 42F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.5"
@@ -7424,7 +7422,7 @@
        "line": 11.5,
        "price": -111.0,
        "proj": -11.4,
-       "prob": 0.5167,
+       "prob": 0.5165,
        "edge": 1.2,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -7457,18 +7455,18 @@
        "side": "away",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -660.0,
+       "price": -690.0,
        "price_estimated": false,
-       "proj": -10.98,
-       "prob": 0.9062,
-       "edge": 0.0378,
+       "proj": -10.99,
+       "prob": 0.9064,
+       "edge": 0.033,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Seattle Seahawks ML -660",
+       "selection": "Seattle Seahawks ML -690",
        "game_id": "rec_903e9314827d46",
        "game": "Seattle Seahawks @ Philadelphia Eagles",
        "priority": "primary",
@@ -7484,7 +7482,7 @@
        "base_line": 11.5,
        "line": 17.5,
        "price": 0.0,
-       "prob": 0.7272,
+       "prob": 0.7271,
        "push": 0,
        "crosses": [],
        "selection": "Philadelphia Eagles +11.5 -> +17.5",
@@ -7516,165 +7514,22 @@
       {
        "team": "Philadelphia Eagles",
        "line": 8.5,
-       "prob": 0.4561
+       "prob": 0.456
       },
       {
        "team": "Seattle Seahawks",
        "line": -14.5,
-       "prob": 0.3564
+       "prob": 0.3566
       },
       {
        "team": "Philadelphia Eagles",
        "line": 14.5,
-       "prob": 0.6436
+       "prob": 0.6434
       },
       {
        "team": "Seattle Seahawks",
        "line": -8.5,
-       "prob": 0.5439
-      }
-     ]
-    },
-    {
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "league": "NFL",
-     "date": "2026-12-20",
-     "frozen": false,
-     "line": 6.5,
-     "total_line": 42.5,
-     "model_margin": 8.7,
-     "blend_margin": 7.3208,
-     "proj_total": 42.673812500000004,
-     "factors": [
-      "revenge +0.3 to home",
-      "weather -0.2 to home",
-      "injuries: home -1.38, away -1.02",
-      "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-14] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-14] [priced: Spencer Rattler led passing 2026-12-13]",
-      "weather: 58F, wind 13mph, precip 17% | sev=0.25 | open-meteo"
-     ],
-     "total_factor_why": [
-      "weather -0.8",
-      "injuries -0.4"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Tampa Bay Buccaneers",
-       "line": -6.5,
-       "price": -115.0,
-       "proj": 8.7,
-       "prob": 0.5264,
-       "edge": 1.9,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Tampa Bay Buccaneers -6.5 (spread)",
-       "game_id": "rec_89114433da3c43",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 42.5,
-       "price": -114.0,
-       "proj": 42.67,
-       "prob": 0.508,
-       "edge": 0.17,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 42.5",
-       "game_id": "rec_89114433da3c43",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Tampa Bay Buccaneers",
-       "line": 0.0,
-       "price": -304.0,
-       "price_estimated": false,
-       "proj": 7.32,
-       "prob": 0.7897,
-       "edge": 0.0372,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Tampa Bay Buccaneers ML -304",
-       "game_id": "rec_89114433da3c43",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Tampa Bay Buccaneers",
-       "base_line": -6.5,
-       "line": -0.5,
-       "price": 0.0,
-       "prob": 0.7014,
-       "push": 0,
-       "crosses": [
-        3
-       ],
-       "selection": "Tampa Bay Buccaneers -6.5 -> -0.5 (crosses 3)",
-       "game_id": "rec_89114433da3c43",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 42.5,
-       "line": 36.5,
-       "price": 0.0,
-       "prob": 0.7315,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 42.5 -> 36.5",
-       "game_id": "rec_89114433da3c43",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Tampa Bay Buccaneers",
-       "line": -9.5,
-       "prob": 0.4005
-      },
-      {
-       "team": "New Orleans Saints",
-       "line": 3.5,
-       "prob": 0.4034
-      },
-      {
-       "team": "Tampa Bay Buccaneers",
-       "line": -3.5,
-       "prob": 0.5966
-      },
-      {
-       "team": "New Orleans Saints",
-       "line": 9.5,
-       "prob": 0.5995
+       "prob": 0.544
       }
      ]
     },
@@ -7687,13 +7542,13 @@
      "line": 2.5,
      "total_line": 39.5,
      "model_margin": 3.8000000000000003,
-     "blend_margin": 2.8888,
+     "blend_margin": 2.8843,
      "proj_total": 40.587781250000006,
      "factors": [
       "look-ahead -0.5 to home",
       "injuries: home -0.33, away -0.42",
-      "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-14] | AWAY QB PLAYING Shedeur Sanders [auto espn 2026-12-14]",
-      "weather: 41F, wind 9mph, precip 3% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING J.J. McCarthy [auto espn 2026-12-15] | AWAY QB PLAYING Shedeur Sanders [auto espn 2026-12-15]",
+      "weather: 41F, wind 9mph, precip 5% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -7706,7 +7561,7 @@
        "line": -2.5,
        "price": -115.0,
        "proj": 3.8000000000000003,
-       "prob": 0.5125,
+       "prob": 0.5124,
        "edge": 0.9,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -7741,9 +7596,9 @@
        "line": 0.0,
        "price": -143.0,
        "price_estimated": false,
-       "proj": 2.89,
-       "prob": 0.6199,
-       "edge": 0.0315,
+       "proj": 2.88,
+       "prob": 0.6197,
+       "edge": 0.0313,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -7766,7 +7621,7 @@
        "base_line": -2.5,
        "line": 3.5,
        "price": 0.0,
-       "prob": 0.7054,
+       "prob": 0.7053,
        "push": 0,
        "crosses": [
         3
@@ -7800,22 +7655,163 @@
       {
        "team": "New York Giants",
        "line": -5.5,
-       "prob": 0.4017
+       "prob": 0.4016
       },
       {
        "team": "Cleveland Browns",
        "line": -0.5,
-       "prob": 0.3982
+       "prob": 0.3984
       },
       {
        "team": "New York Giants",
        "line": 0.5,
-       "prob": 0.6018
+       "prob": 0.6016
       },
       {
        "team": "Cleveland Browns",
        "line": 5.5,
-       "prob": 0.5983
+       "prob": 0.5984
+      }
+     ]
+    },
+    {
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+     "league": "NFL",
+     "date": "2026-12-20",
+     "frozen": false,
+     "line": 6.5,
+     "total_line": 42.5,
+     "model_margin": 8.7,
+     "blend_margin": 7.3967,
+     "proj_total": 43.423812500000004,
+     "factors": [
+      "revenge +0.3 to home",
+      "injuries: home -1.38, away -1.02",
+      "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-15] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-15] [priced: Spencer Rattler led passing 2026-12-13]",
+      "weather: 59F, wind 7mph, precip 4% | sev=0.00 | open-meteo"
+     ],
+     "total_factor_why": [
+      "injuries -0.4"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Tampa Bay Buccaneers",
+       "line": -6.5,
+       "price": -115.0,
+       "proj": 8.7,
+       "prob": 0.5289,
+       "edge": 2.1,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Tampa Bay Buccaneers -6.5 (spread)",
+       "game_id": "rec_89114433da3c43",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 42.5,
+       "price": -114.0,
+       "proj": 43.42,
+       "prob": 0.5423,
+       "edge": 0.92,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 42.5",
+       "game_id": "rec_89114433da3c43",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Tampa Bay Buccaneers",
+       "line": 0.0,
+       "price": -304.0,
+       "price_estimated": false,
+       "proj": 7.4,
+       "prob": 0.7924,
+       "edge": 0.0399,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Tampa Bay Buccaneers ML -304",
+       "game_id": "rec_89114433da3c43",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Tampa Bay Buccaneers",
+       "base_line": -6.5,
+       "line": -0.5,
+       "price": 0.0,
+       "prob": 0.7035,
+       "push": 0,
+       "crosses": [
+        3
+       ],
+       "selection": "Tampa Bay Buccaneers -6.5 -> -0.5 (crosses 3)",
+       "game_id": "rec_89114433da3c43",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 42.5,
+       "line": 36.5,
+       "price": 0.0,
+       "prob": 0.7557,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 42.5 -> 36.5",
+       "game_id": "rec_89114433da3c43",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Tampa Bay Buccaneers",
+       "line": -9.5,
+       "prob": 0.4028
+      },
+      {
+       "team": "New Orleans Saints",
+       "line": 3.5,
+       "prob": 0.4011
+      },
+      {
+       "team": "Tampa Bay Buccaneers",
+       "line": -3.5,
+       "prob": 0.5989
+      },
+      {
+       "team": "New Orleans Saints",
+       "line": 9.5,
+       "prob": 0.5972
       }
      ]
     },
@@ -7828,12 +7824,12 @@
      "line": -3.5,
      "total_line": 55.5,
      "model_margin": -2.3,
-     "blend_margin": -3.5432,
+     "blend_margin": -3.5427,
      "proj_total": 53.78315625,
      "factors": [
       "injuries: home -1.26, away -0.0",
-      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-14] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-14]",
-      "weather: 51F, wind 4mph, precip 8% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-15] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-15]",
+      "weather: 49F, wind 7mph, precip 7% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.2"
@@ -7906,7 +7902,7 @@
        "base_line": 3.5,
        "line": 9.5,
        "price": 0.0,
-       "prob": 0.7079,
+       "prob": 0.708,
        "push": 0,
        "crosses": [
         7
@@ -7968,14 +7964,14 @@
      "line": 3.5,
      "total_line": 51.5,
      "model_margin": 5.3,
-     "blend_margin": 4.4936,
+     "blend_margin": 4.4821,
      "proj_total": 50.484593749999995,
      "factors": [
       "rest -0.5 to home",
       "travel +0.5 to home",
       "injuries: home -1.08, away -1.57",
-      "QB: HOME QB PLAYING Matthew Stafford [auto espn 2026-12-14] | AWAY QB PLAYING Dak Prescott [auto espn 2026-12-14]",
-      "weather: 70F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Matthew Stafford [auto espn 2026-12-15] | AWAY QB PLAYING Dak Prescott [auto espn 2026-12-15]",
+      "weather: 71F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.4"
@@ -7988,7 +7984,7 @@
        "line": -3.5,
        "price": -113.0,
        "proj": 5.3,
-       "prob": 0.532,
+       "prob": 0.5316,
        "edge": 2.3,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -8023,9 +8019,9 @@
        "line": 0.0,
        "price": -214.0,
        "price_estimated": false,
-       "proj": 4.49,
-       "prob": 0.6842,
-       "edge": 0.0027,
+       "proj": 4.48,
+       "prob": 0.6837,
+       "edge": 0.0022,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -8048,7 +8044,7 @@
        "base_line": -3.5,
        "line": 2.5,
        "price": 0.0,
-       "prob": 0.7009,
+       "prob": 0.7006,
        "push": 0,
        "crosses": [
         3
@@ -8082,22 +8078,22 @@
       {
        "team": "Los Angeles Rams",
        "line": -6.5,
-       "prob": 0.4146
+       "prob": 0.4143
       },
       {
        "team": "Dallas Cowboys",
        "line": 0.5,
-       "prob": 0.3783
+       "prob": 0.3786
       },
       {
        "team": "Los Angeles Rams",
        "line": -0.5,
-       "prob": 0.6217
+       "prob": 0.6214
       },
       {
        "team": "Dallas Cowboys",
        "line": 6.5,
-       "prob": 0.5854
+       "prob": 0.5857
       }
      ]
     },
@@ -8110,18 +8106,18 @@
      "line": 1.5,
      "total_line": 45.5,
      "model_margin": -1.4000000000000004,
-     "blend_margin": 0.41999999999999993,
-     "proj_total": 44.76419375,
+     "blend_margin": 1.073,
+     "proj_total": 44.15009375,
      "factors": [
-      "rest -0.5 to home",
       "travel +0.3 to home",
       "revenge -0.3 to home",
-      "injuries: home -1.99, away -2.94",
-      "QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-14] | AWAY QB PLAYING Trevor Lawrence [auto espn 2026-12-14]",
+      "injuries: home -1.99, away -3.94",
+      "QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-15] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-15]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
-      "injuries -0.7"
+      "away QB questionable -0.4",
+      "injuries -0.9"
      ],
      "picks": [
       {
@@ -8131,11 +8127,11 @@
        "line": 1.5,
        "price": -115.0,
        "proj": -1.4000000000000004,
-       "prob": 0.532,
-       "edge": 2.5,
+       "prob": 0.5138,
+       "edge": 1.0,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
+       "tier": "No Play",
+       "units": 0.0,
        "selection": "Jacksonville Jaguars +1.5 (spread)",
        "game_id": "rec_f4da93ffb87047",
        "game": "Jacksonville Jaguars @ Houston Texans",
@@ -8147,9 +8143,9 @@
        "side": "under",
        "line": 45.5,
        "price": -106.0,
-       "proj": 44.76,
-       "prob": 0.5337,
-       "edge": 0.74,
+       "proj": 44.15,
+       "prob": 0.5617,
+       "edge": 1.35,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8161,25 +8157,25 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Jacksonville Jaguars",
+       "side": "home",
+       "team": "Houston Texans",
        "line": 0.0,
-       "price": -101.0,
+       "price": -117.0,
        "price_estimated": false,
-       "proj": 0.42,
-       "prob": 0.4824,
-       "edge": -0.0201,
+       "proj": 1.07,
+       "prob": 0.5449,
+       "edge": 0.0057,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML -101",
+       "selection": "Houston Texans ML -117",
        "game_id": "rec_f4da93ffb87047",
        "game": "Jacksonville Jaguars @ Houston Texans",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -8191,7 +8187,7 @@
        "base_line": 1.5,
        "line": 7.5,
        "price": 0.0,
-       "prob": 0.739,
+       "prob": 0.7224,
        "push": 0,
        "crosses": [
         3,
@@ -8211,7 +8207,7 @@
        "base_line": 45.5,
        "line": 51.5,
        "price": 0.0,
-       "prob": 0.7497,
+       "prob": 0.7688,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 45.5 -> 51.5",
@@ -8226,22 +8222,22 @@
       {
        "team": "Houston Texans",
        "line": -4.5,
-       "prob": 0.3571
+       "prob": 0.376
       },
       {
        "team": "Jacksonville Jaguars",
        "line": -1.5,
-       "prob": 0.4431
+       "prob": 0.4233
       },
       {
        "team": "Houston Texans",
        "line": 1.5,
-       "prob": 0.5569
+       "prob": 0.5767
       },
       {
        "team": "Jacksonville Jaguars",
        "line": 4.5,
-       "prob": 0.6429
+       "prob": 0.624
       }
      ]
     },
@@ -8254,12 +8250,12 @@
      "line": 3.5,
      "total_line": 45.5,
      "model_margin": 0.8000000000000003,
-     "blend_margin": 3.068,
+     "blend_margin": 3.073,
      "proj_total": 44.2960625,
      "factors": [
       "revenge +0.3 to home",
       "injuries: home -1.38, away -2.77",
-      "QB: HOME QB PLAYING Kirk Cousins [auto espn 2026-12-14] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-14]",
+      "QB: HOME QB PLAYING Kirk Cousins [auto espn 2026-12-15] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-15]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -8273,7 +8269,7 @@
        "line": 3.5,
        "price": -109.0,
        "proj": 0.8000000000000003,
-       "prob": 0.5139,
+       "prob": 0.5138,
        "edge": 1.0,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -8309,8 +8305,8 @@
        "price": 166.0,
        "price_estimated": false,
        "proj": 3.07,
-       "prob": 0.3728,
-       "edge": -0.0032,
+       "prob": 0.3726,
+       "edge": -0.0034,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -8333,7 +8329,7 @@
        "base_line": 3.5,
        "line": 9.5,
        "price": 0.0,
-       "prob": 0.7205,
+       "prob": 0.7204,
        "push": 0,
        "crosses": [
         7
@@ -8367,22 +8363,22 @@
       {
        "team": "Minnesota Vikings",
        "line": -6.5,
-       "prob": 0.3723
+       "prob": 0.3724
       },
       {
        "team": "Detroit Lions",
        "line": 0.5,
-       "prob": 0.4207
+       "prob": 0.4205
       },
       {
        "team": "Minnesota Vikings",
        "line": -0.5,
-       "prob": 0.5793
+       "prob": 0.5795
       },
       {
        "team": "Detroit Lions",
        "line": 6.5,
-       "prob": 0.6277
+       "prob": 0.6276
       }
      ]
     },
@@ -8395,13 +8391,13 @@
      "line": -3.5,
      "total_line": 43.5,
      "model_margin": -2.5999999999999996,
-     "blend_margin": -3.068,
+     "blend_margin": -3.073,
      "proj_total": 44.0566875,
      "factors": [
       "rest +0.5 to home",
       "travel +0.7 to home",
       "injuries: home -1.62, away -0.48",
-      "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-14] [priced: Jacoby Brissett led passing 2026-10-25] | AWAY QB PLAYING Geno Smith [auto espn 2026-12-14]",
+      "QB: HOME QB OUT Carson Beck -> Kedon Slovis [auto espn 2026-12-15] [priced: Kedon Slovis led passing 2026-12-06] | AWAY QB PLAYING Geno Smith [auto espn 2026-12-15]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -8415,7 +8411,7 @@
        "line": 3.5,
        "price": -117.0,
        "proj": -2.5999999999999996,
-       "prob": 0.5139,
+       "prob": 0.5138,
        "edge": 1.0,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -8451,8 +8447,8 @@
        "price": 157.0,
        "price_estimated": false,
        "proj": -3.07,
-       "prob": 0.3728,
-       "edge": -0.0163,
+       "prob": 0.3726,
+       "edge": -0.0165,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -8475,7 +8471,7 @@
        "base_line": 3.5,
        "line": 9.5,
        "price": 0.0,
-       "prob": 0.7205,
+       "prob": 0.7204,
        "push": 0,
        "crosses": [
         7
@@ -8509,22 +8505,22 @@
       {
        "team": "Arizona Cardinals",
        "line": 0.5,
-       "prob": 0.4207
+       "prob": 0.4205
       },
       {
        "team": "New York Jets",
        "line": -6.5,
-       "prob": 0.3723
+       "prob": 0.3724
       },
       {
        "team": "Arizona Cardinals",
        "line": 6.5,
-       "prob": 0.6277
+       "prob": 0.6276
       },
       {
        "team": "New York Jets",
        "line": -0.5,
-       "prob": 0.5793
+       "prob": 0.5795
       }
      ]
     },
@@ -8537,16 +8533,18 @@
      "line": 1.5,
      "total_line": 47.5,
      "model_margin": -1.4000000000000004,
-     "blend_margin": 0.3768,
-     "proj_total": 47.008937499999995,
+     "blend_margin": 0.4325000000000001,
+     "proj_total": 46.258937499999995,
      "factors": [
       "revenge -0.3 to home",
       "look-ahead +0.5 to home",
+      "weather +0.0 to home",
       "injuries: home -1.41, away -1.56",
-      "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-14] | AWAY QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-14]",
-      "weather: 47F, wind 6mph, precip 3% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-15] | AWAY QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-15]",
+      "weather: 49F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -0.8",
       "injuries -0.4"
      ],
      "picks": [
@@ -8557,8 +8555,8 @@
        "line": 1.5,
        "price": -122.0,
        "proj": -1.4000000000000004,
-       "prob": 0.5333,
-       "edge": 2.6,
+       "prob": 0.5316,
+       "edge": 2.5,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
@@ -8573,9 +8571,9 @@
        "side": "under",
        "line": 47.5,
        "price": -104.0,
-       "proj": 47.01,
-       "prob": 0.5225,
-       "edge": 0.49,
+       "proj": 46.26,
+       "prob": 0.5568,
+       "edge": 1.24,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -8590,18 +8588,18 @@
        "side": "home",
        "team": "Tennessee Titans",
        "line": 0.0,
-       "price": -111.0,
+       "price": -116.0,
        "price_estimated": false,
-       "proj": 0.38,
-       "prob": 0.5158,
-       "edge": -0.0103,
+       "proj": 0.43,
+       "prob": 0.5181,
+       "edge": -0.0189,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tennessee Titans ML -111",
+       "selection": "Tennessee Titans ML -116",
        "game_id": "rec_b82b8ca70ed04a",
        "game": "Indianapolis Colts @ Tennessee Titans",
        "priority": "primary",
@@ -8617,7 +8615,7 @@
        "base_line": 1.5,
        "line": 7.5,
        "price": 0.0,
-       "prob": 0.7401,
+       "prob": 0.7387,
        "push": 0,
        "crosses": [
         3,
@@ -8637,7 +8635,7 @@
        "base_line": 47.5,
        "line": 53.5,
        "price": 0.0,
-       "prob": 0.7419,
+       "prob": 0.7655,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 47.5 -> 53.5",
@@ -8652,22 +8650,22 @@
       {
        "team": "Tennessee Titans",
        "line": -4.5,
-       "prob": 0.3559
+       "prob": 0.3574
       },
       {
        "team": "Indianapolis Colts",
        "line": -1.5,
-       "prob": 0.4444
+       "prob": 0.4427
       },
       {
        "team": "Tennessee Titans",
        "line": 1.5,
-       "prob": 0.5556
+       "prob": 0.5573
       },
       {
        "team": "Indianapolis Colts",
        "line": 4.5,
-       "prob": 0.6441
+       "prob": 0.6426
       }
      ]
     },
@@ -8680,13 +8678,13 @@
      "line": 2.5,
      "total_line": 56.5,
      "model_margin": 3.3000000000000007,
-     "blend_margin": 3.2344,
+     "blend_margin": 3.2259,
      "proj_total": 53.42490625,
      "factors": [
       "weather -0.1 to home",
       "injuries: home -0.6, away -1.53",
-      "QB: HOME QB PLAYING Josh Allen [auto espn 2026-12-14] | AWAY QB PLAYING Caleb Williams [auto espn 2026-12-14]",
-      "weather: 28F, wind 7mph, precip 9% | sev=0.15 | open-meteo"
+      "QB: HOME QB PLAYING Josh Allen [auto espn 2026-12-15] | AWAY QB PLAYING Caleb Williams [auto espn 2026-12-15]",
+      "weather: 29F, wind 3mph, precip 7% | sev=0.15 | open-meteo"
      ],
      "total_factor_why": [
       "weather -0.4",
@@ -8700,7 +8698,7 @@
        "line": -2.5,
        "price": -118.0,
        "proj": 3.3000000000000007,
-       "prob": 0.5237,
+       "prob": 0.5234,
        "edge": 1.7,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -8736,8 +8734,8 @@
        "price": -148.0,
        "price_estimated": false,
        "proj": 3.23,
-       "prob": 0.634,
-       "edge": 0.0372,
+       "prob": 0.6336,
+       "edge": 0.0369,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -8760,7 +8758,7 @@
        "base_line": -2.5,
        "line": 3.5,
        "price": 0.0,
-       "prob": 0.7145,
+       "prob": 0.7143,
        "push": 0,
        "crosses": [
         3
@@ -8794,22 +8792,22 @@
       {
        "team": "Buffalo Bills",
        "line": -5.5,
-       "prob": 0.4121
+       "prob": 0.4118
       },
       {
        "team": "Chicago Bears",
        "line": -0.5,
-       "prob": 0.388
+       "prob": 0.3882
       },
       {
        "team": "Buffalo Bills",
        "line": 0.5,
-       "prob": 0.612
+       "prob": 0.6118
       },
       {
        "team": "Chicago Bears",
        "line": 5.5,
-       "prob": 0.5879
+       "prob": 0.5882
       }
      ]
     },
@@ -8826,7 +8824,7 @@
      "proj_total": 52.79,
      "factors": [
       "injuries: home -0.25, away -0.05",
-      "weather: 60F, Mostly sunny | no severity"
+      "weather: 64F, wind 1mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -8959,13 +8957,13 @@
      "line": -11.5,
      "total_line": 49.5,
      "model_margin": -9.8,
-     "blend_margin": -10.8088,
+     "blend_margin": -10.8168,
      "proj_total": 48.38549999999999,
      "factors": [
       "look-ahead +0.5 to home",
       "injuries: home -1.21, away -0.6",
-      "QB: HOME QB PLAYING Justin Herbert [auto espn 2026-12-14] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-14]",
-      "weather: 66F, wind 8mph, precip 0% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Justin Herbert [auto espn 2026-12-15] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-15]",
+      "weather: 67F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.3"
@@ -8978,7 +8976,7 @@
        "line": 11.5,
        "price": -112.0,
        "proj": -9.8,
-       "prob": 0.5223,
+       "prob": 0.522,
        "edge": 1.6,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -9013,9 +9011,9 @@
        "line": 0.0,
        "price": -700.0,
        "price_estimated": false,
-       "proj": -10.81,
-       "prob": 0.9013,
-       "edge": 0.0263,
+       "proj": -10.82,
+       "prob": 0.9015,
+       "edge": 0.0265,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -9038,7 +9036,7 @@
        "base_line": 11.5,
        "line": 17.5,
        "price": 0.0,
-       "prob": 0.7319,
+       "prob": 0.7316,
        "push": 0,
        "crosses": [],
        "selection": "Los Angeles Chargers +11.5 -> +17.5",
@@ -9070,22 +9068,22 @@
       {
        "team": "Los Angeles Chargers",
        "line": 8.5,
-       "prob": 0.4616
+       "prob": 0.4613
       },
       {
        "team": "San Francisco 49ers",
        "line": -14.5,
-       "prob": 0.3512
+       "prob": 0.3515
       },
       {
        "team": "Los Angeles Chargers",
        "line": 14.5,
-       "prob": 0.6488
+       "prob": 0.6485
       },
       {
        "team": "San Francisco 49ers",
        "line": -8.5,
-       "prob": 0.5384
+       "prob": 0.5387
       }
      ]
     },
@@ -9098,14 +9096,14 @@
      "line": 5.5,
      "total_line": 41.5,
      "model_margin": 8.100000000000001,
-     "blend_margin": 6.6232,
+     "blend_margin": 6.6102,
      "proj_total": 42.009437500000004,
      "factors": [
       "revenge +0.3 to home",
       "look-ahead -0.5 to home",
       "injuries: home -1.56, away -1.8",
-      "QB: HOME QB PLAYING Jayden Daniels [auto espn 2026-12-14] | AWAY QB PLAYING Andy Dalton [auto espn 2026-12-14]",
-      "weather: 45F, wind 9mph, precip 3% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Jayden Daniels [auto espn 2026-12-15] | AWAY QB PLAYING Andy Dalton [auto espn 2026-12-15]",
+      "weather: 46F, wind 10mph, precip 4% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.5"
@@ -9118,7 +9116,7 @@
        "line": -5.5,
        "price": -108.0,
        "proj": 8.100000000000001,
-       "prob": 0.5333,
+       "prob": 0.5329,
        "edge": 2.6,
        "edge_unit": "pts",
        "tier": "Lean",
@@ -9153,9 +9151,9 @@
        "line": 0.0,
        "price": -250.0,
        "price_estimated": false,
-       "proj": 6.62,
-       "prob": 0.7648,
-       "edge": 0.0505,
+       "proj": 6.61,
+       "prob": 0.7643,
+       "edge": 0.05,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -9178,7 +9176,7 @@
        "base_line": -5.5,
        "line": 0.5,
        "price": 0.0,
-       "prob": 0.7075,
+       "prob": 0.7071,
        "push": 0,
        "crosses": [
         3
@@ -9212,22 +9210,22 @@
       {
        "team": "Washington Commanders",
        "line": -8.5,
-       "prob": 0.4079
+       "prob": 0.4075
       },
       {
        "team": "Atlanta Falcons",
        "line": 2.5,
-       "prob": 0.3718
+       "prob": 0.3722
       },
       {
        "team": "Washington Commanders",
        "line": -2.5,
-       "prob": 0.6282
+       "prob": 0.6278
       },
       {
        "team": "Atlanta Falcons",
        "line": 8.5,
-       "prob": 0.5921
+       "prob": 0.5925
       }
      ]
     },
@@ -9240,13 +9238,13 @@
      "line": -6.5,
      "total_line": 45.5,
      "model_margin": -8.6,
-     "blend_margin": -7.364,
+     "blend_margin": -7.354,
      "proj_total": 46.01590625,
      "factors": [
       "revenge +0.3 to home",
       "look-ahead +0.5 to home",
       "injuries: home -1.08, away -0.42",
-      "QB: HOME QB PLAYING Fernando Mendoza [auto espn 2026-12-14] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-14]",
+      "QB: HOME QB PLAYING Fernando Mendoza [auto espn 2026-12-15] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-15]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
@@ -9260,7 +9258,7 @@
        "line": -6.5,
        "price": -106.0,
        "proj": -8.6,
-       "prob": 0.5278,
+       "prob": 0.5275,
        "edge": 2.0,
        "edge_unit": "pts",
        "tier": "No Play",
@@ -9295,9 +9293,9 @@
        "line": 0.0,
        "price": -306.0,
        "price_estimated": false,
-       "proj": -7.36,
-       "prob": 0.7912,
-       "edge": 0.0375,
+       "proj": -7.35,
+       "prob": 0.7909,
+       "edge": 0.0372,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -9320,7 +9318,7 @@
        "base_line": -6.5,
        "line": -0.5,
        "price": 0.0,
-       "prob": 0.7026,
+       "prob": 0.7023,
        "push": 0,
        "crosses": [
         3
@@ -9354,22 +9352,22 @@
       {
        "team": "Las Vegas Raiders",
        "line": 3.5,
-       "prob": 0.4021
+       "prob": 0.4024
       },
       {
        "team": "Denver Broncos",
        "line": -9.5,
-       "prob": 0.4018
+       "prob": 0.4015
       },
       {
        "team": "Las Vegas Raiders",
        "line": 9.5,
-       "prob": 0.5982
+       "prob": 0.5985
       },
       {
        "team": "Denver Broncos",
        "line": -3.5,
-       "prob": 0.5979
+       "prob": 0.5976
       }
      ]
     },
@@ -9382,14 +9380,13 @@
      "line": 2.5,
      "total_line": 38.5,
      "model_margin": 5.5,
-     "blend_margin": 3.7096,
-     "proj_total": 39.813775,
+     "blend_margin": 3.4821,
+     "proj_total": 39.772375000000004,
      "factors": [
-      "rest +0.5 to home",
       "revenge -0.3 to home",
       "injuries: home -2.02, away -1.62",
-      "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-14] | AWAY QB PLAYING Jacoby Brissett [auto espn 2026-12-14]",
-      "weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo"
+      "QB: HOME QB PLAYING Mason Rudolph [auto espn 2026-12-15] | AWAY QB PLAYING Jacoby Brissett [auto espn 2026-12-15]",
+      "weather: 40F, wind 10mph, precip 9% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.5"
@@ -9402,11 +9399,11 @@
        "line": -2.5,
        "price": -115.0,
        "proj": 5.5,
-       "prob": 0.5358,
-       "edge": 2.8,
+       "prob": 0.5316,
+       "edge": 2.3,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
+       "tier": "No Play",
+       "units": 0.0,
        "selection": "Pittsburgh Steelers -2.5 (spread)",
        "game_id": "rec_4e023d8d25cd48",
        "game": "Baltimore Ravens @ Pittsburgh Steelers",
@@ -9417,10 +9414,10 @@
        "market": "total",
        "side": "over",
        "line": 38.5,
-       "price": -110.0,
-       "proj": 39.81,
-       "prob": 0.5601,
-       "edge": 1.31,
+       "price": -116.0,
+       "proj": 39.77,
+       "prob": 0.5582,
+       "edge": 1.27,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9437,15 +9434,15 @@
        "line": 0.0,
        "price": -143.0,
        "price_estimated": false,
-       "proj": 3.71,
-       "prob": 0.6531,
-       "edge": 0.0646,
+       "proj": 3.48,
+       "prob": 0.644,
+       "edge": 0.0555,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
-       "tier": "Strong Play",
-       "units": 1.0,
+       "tier": "Lean",
+       "units": 0.5,
        "selection": "Pittsburgh Steelers ML -143",
        "game_id": "rec_4e023d8d25cd48",
        "game": "Baltimore Ravens @ Pittsburgh Steelers",
@@ -9462,7 +9459,7 @@
        "base_line": -2.5,
        "line": 3.5,
        "price": 0.0,
-       "prob": 0.7267,
+       "prob": 0.7209,
        "push": 0,
        "crosses": [
         3
@@ -9481,7 +9478,7 @@
        "base_line": 38.5,
        "line": 32.5,
        "price": 0.0,
-       "prob": 0.7677,
+       "prob": 0.7665,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 38.5 -> 32.5",
@@ -9496,22 +9493,720 @@
       {
        "team": "Pittsburgh Steelers",
        "line": -5.5,
-       "prob": 0.4264
+       "prob": 0.4195
       },
       {
        "team": "Baltimore Ravens",
        "line": -0.5,
-       "prob": 0.374
+       "prob": 0.3807
       },
       {
        "team": "Pittsburgh Steelers",
        "line": 0.5,
-       "prob": 0.626
+       "prob": 0.6193
       },
       {
        "team": "Baltimore Ravens",
        "line": 5.5,
-       "prob": 0.5736
+       "prob": 0.5805
+      }
+     ]
+    },
+    {
+     "game_id": "rec_600ba26490544d",
+     "game": "Iowa @ Tennessee",
+     "league": "NCAAF",
+     "date": "2026-12-19",
+     "frozen": false,
+     "line": 4.5,
+     "total_line": 36.5,
+     "model_margin": 4.099999999999998,
+     "blend_margin": 4.4399999999999995,
+     "proj_total": 42.276,
+     "factors": [
+      "injuries: home -0.2, away -0.17",
+      "weather: 37F, wind 6mph, precip 11% | sev=0.00 | open-meteo"
+     ],
+     "total_factor_why": [
+      "injuries -0.1"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "away",
+       "team": "Iowa",
+       "line": 4.5,
+       "price": -110.0,
+       "proj": 4.099999999999998,
+       "prob": 0.5016,
+       "edge": 0.4,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Iowa +4.5 (spread)",
+       "game_id": "rec_600ba26490544d",
+       "game": "Iowa @ Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 36.5,
+       "price": -120.0,
+       "proj": 42.28,
+       "prob": 0.5686,
+       "edge": 5.78,
+       "edge_unit": "pts",
+       "tier": "Strong Play",
+       "units": 1.0,
+       "selection": "Over 36.5",
+       "game_id": "rec_600ba26490544d",
+       "game": "Iowa @ Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Iowa",
+       "line": 0.0,
+       "price": 185.0,
+       "price_estimated": false,
+       "proj": 4.44,
+       "prob": 0.3837,
+       "edge": 0.0328,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Iowa ML +185",
+       "game_id": "rec_600ba26490544d",
+       "game": "Iowa @ Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "Iowa",
+       "base_line": 4.5,
+       "line": 10.5,
+       "price": 0.0,
+       "prob": 0.6182,
+       "push": 0,
+       "crosses": [
+        7
+       ],
+       "selection": "Iowa +4.5 -> +10.5 (crosses 7)",
+       "game_id": "rec_600ba26490544d",
+       "game": "Iowa @ Tennessee",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 36.5,
+       "line": 30.5,
+       "price": 0.0,
+       "prob": 0.7222,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 36.5 -> 30.5",
+       "game_id": "rec_600ba26490544d",
+       "game": "Iowa @ Tennessee",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Tennessee",
+       "line": -7.5,
+       "prob": 0.4072
+      },
+      {
+       "team": "Iowa",
+       "line": 1.5,
+       "prob": 0.4228
+      },
+      {
+       "team": "Tennessee",
+       "line": -1.5,
+       "prob": 0.5772
+      },
+      {
+       "team": "Iowa",
+       "line": 7.5,
+       "prob": 0.5928
+      }
+     ]
+    },
+    {
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "league": "NCAAF",
+     "date": "2026-12-21",
+     "frozen": false,
+     "line": -6.0,
+     "total_line": 52.5,
+     "model_margin": -2.799999999999999,
+     "blend_margin": -5.49,
+     "proj_total": 53.506,
+     "factors": [
+      "injuries: home -0.02, away -0.2",
+      "weather: 53F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
+     ],
+     "total_factor_why": [
+      "injuries -0.0"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Middle Tennessee",
+       "line": 6.0,
+       "price": -108.0,
+       "proj": -2.799999999999999,
+       "prob": 0.5136,
+       "edge": 3.4,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Middle Tennessee +6 (spread)",
+       "game_id": "rec_07b3da831dee4e",
+       "game": "App State @ Middle Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 52.5,
+       "price": -110.0,
+       "proj": 53.51,
+       "prob": 0.5123,
+       "edge": 1.01,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 52.5",
+       "game_id": "rec_07b3da831dee4e",
+       "game": "App State @ Middle Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Middle Tennessee",
+       "line": 0.0,
+       "price": 185.0,
+       "price_estimated": false,
+       "proj": -5.49,
+       "prob": 0.3573,
+       "edge": 0.0064,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Middle Tennessee ML +185",
+       "game_id": "rec_07b3da831dee4e",
+       "game": "App State @ Middle Tennessee",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Middle Tennessee",
+       "base_line": 6.0,
+       "line": 12.0,
+       "price": 0.0,
+       "prob": 0.617,
+       "push": 0.0231,
+       "crosses": [
+        7
+       ],
+       "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
+       "game_id": "rec_07b3da831dee4e",
+       "game": "App State @ Middle Tennessee",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 52.5,
+       "line": 46.5,
+       "price": 0.0,
+       "prob": 0.6435,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 52.5 -> 46.5",
+       "game_id": "rec_07b3da831dee4e",
+       "game": "App State @ Middle Tennessee",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Middle Tennessee",
+       "line": 3.0,
+       "prob": 0.4209
+      },
+      {
+       "team": "App State",
+       "line": -9.0,
+       "prob": 0.3844
+      },
+      {
+       "team": "Middle Tennessee",
+       "line": 9.0,
+       "prob": 0.5909
+      },
+      {
+       "team": "App State",
+       "line": -3.0,
+       "prob": 0.5454
+      }
+     ]
+    },
+    {
+     "game_id": "rec_a7574b700e4445",
+     "game": "Arizona State @ Washington",
+     "league": "NCAAF",
+     "date": "2026-12-22",
+     "frozen": false,
+     "line": 6.0,
+     "total_line": 49.5,
+     "model_margin": 6.300000000000001,
+     "blend_margin": 6.075,
+     "proj_total": 51.292,
+     "factors": [
+      "injuries: home -0.32, away -0.47",
+      "weather: 64F, Mostly clear | no severity"
+     ],
+     "total_factor_why": [
+      "injuries -0.2"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Washington",
+       "line": -6.0,
+       "price": -110.0,
+       "proj": 6.300000000000001,
+       "prob": 0.502,
+       "edge": 0.5,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Washington -6 (spread)",
+       "game_id": "rec_a7574b700e4445",
+       "game": "Arizona State @ Washington",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 49.5,
+       "price": -115.0,
+       "proj": 51.29,
+       "prob": 0.5219,
+       "edge": 1.79,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 49.5",
+       "game_id": "rec_a7574b700e4445",
+       "game": "Arizona State @ Washington",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Arizona State",
+       "line": 0.0,
+       "price": 190.0,
+       "price_estimated": false,
+       "proj": 6.08,
+       "prob": 0.3428,
+       "edge": -0.002,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Arizona State ML +190",
+       "game_id": "rec_a7574b700e4445",
+       "game": "Arizona State @ Washington",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "Arizona State",
+       "base_line": 6.0,
+       "line": 12.0,
+       "price": 0.0,
+       "prob": 0.6072,
+       "push": 0.0235,
+       "crosses": [
+        7
+       ],
+       "selection": "Arizona State +6 -> +12 (crosses 7)",
+       "game_id": "rec_a7574b700e4445",
+       "game": "Arizona State @ Washington",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 49.5,
+       "line": 43.5,
+       "price": 0.0,
+       "prob": 0.6579,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 49.5 -> 43.5",
+       "game_id": "rec_a7574b700e4445",
+       "game": "Arizona State @ Washington",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Washington",
+       "line": -9.0,
+       "prob": 0.3991
+      },
+      {
+       "team": "Arizona State",
+       "line": 3.0,
+       "prob": 0.406
+      },
+      {
+       "team": "Washington",
+       "line": -3.0,
+       "prob": 0.5605
+      },
+      {
+       "team": "Arizona State",
+       "line": 9.0,
+       "prob": 0.576
+      }
+     ]
+    },
+    {
+     "game_id": "rec_1b5ad7f589d042",
+     "game": "Texas Tech @ Miami",
+     "league": "NCAAF",
+     "date": "2026-12-19",
+     "frozen": false,
+     "line": 7.0,
+     "total_line": 64.5,
+     "model_margin": 8.8,
+     "blend_margin": 7.225,
+     "proj_total": 60.979000000000006,
+     "factors": [
+      "weather -0.2 to home",
+      "injuries: home -0.27, away -0.21",
+      "weather: 71F, wind 13mph, precip 13% | sev=0.25 | open-meteo"
+     ],
+     "total_factor_why": [
+      "weather -0.9",
+      "injuries -0.1"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Miami",
+       "line": -7.0,
+       "price": -110.0,
+       "proj": 8.8,
+       "prob": 0.506,
+       "edge": 1.5,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Miami -7 (spread)",
+       "game_id": "rec_1b5ad7f589d042",
+       "game": "Texas Tech @ Miami",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 64.5,
+       "price": -108.0,
+       "proj": 60.98,
+       "prob": 0.5427,
+       "edge": 3.52,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Under 64.5",
+       "game_id": "rec_1b5ad7f589d042",
+       "game": "Texas Tech @ Miami",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Texas Tech",
+       "line": 0.0,
+       "price": 215.0,
+       "price_estimated": false,
+       "proj": 7.22,
+       "prob": 0.3151,
+       "edge": -0.0023,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Texas Tech ML +215",
+       "game_id": "rec_1b5ad7f589d042",
+       "game": "Texas Tech @ Miami",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "Texas Tech",
+       "base_line": 7.0,
+       "line": 13.0,
+       "price": 0.0,
+       "prob": 0.6043,
+       "push": 0.0236,
+       "crosses": [],
+       "selection": "Texas Tech +7 -> +13",
+       "game_id": "rec_1b5ad7f589d042",
+       "game": "Texas Tech @ Miami",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 64.5,
+       "line": 70.5,
+       "price": 0.0,
+       "prob": 0.6876,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 64.5 -> 70.5",
+       "game_id": "rec_1b5ad7f589d042",
+       "game": "Texas Tech @ Miami",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Miami",
+       "line": -10.0,
+       "prob": 0.3998
+      },
+      {
+       "team": "Texas Tech",
+       "line": 4.0,
+       "prob": 0.4101
+      },
+      {
+       "team": "Miami",
+       "line": -4.0,
+       "prob": 0.5651
+      },
+      {
+       "team": "Texas Tech",
+       "line": 10.0,
+       "prob": 0.5715
+      }
+     ]
+    },
+    {
+     "game_id": "rec_df1bb579917b49",
+     "game": "New England Patriots @ Kansas City Chiefs",
+     "league": "NFL",
+     "date": "2026-12-21",
+     "frozen": false,
+     "line": 10.5,
+     "total_line": 38.5,
+     "model_margin": 11.1,
+     "blend_margin": 10.6708,
+     "proj_total": 38.707187499999996,
+     "factors": [
+      "travel +0.3 to home",
+      "look-ahead -0.5 to home",
+      "injuries: home -1.48, away -1.45",
+      "QB: HOME QB QUESTIONABLE Patrick Mahomes -> Justin Fields [auto espn 2026-12-15] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-15]",
+      "weather: 51F, Cloudy | no severity"
+     ],
+     "total_factor_why": [
+      "home QB questionable -0.4",
+      "away QB questionable -0.4",
+      "injuries -0.4"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Kansas City Chiefs",
+       "line": -10.5,
+       "price": -110.0,
+       "proj": 11.1,
+       "prob": 0.5055,
+       "edge": 0.4,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Kansas City Chiefs -10.5 (spread)",
+       "game_id": "rec_df1bb579917b49",
+       "game": "New England Patriots @ Kansas City Chiefs",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 38.5,
+       "price": -117.0,
+       "proj": 38.71,
+       "prob": 0.5095,
+       "edge": 0.21,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 38.5",
+       "game_id": "rec_df1bb579917b49",
+       "game": "New England Patriots @ Kansas City Chiefs",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Kansas City Chiefs",
+       "line": 0.0,
+       "price": -610.0,
+       "price_estimated": false,
+       "proj": 10.67,
+       "prob": 0.8973,
+       "edge": 0.0382,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Kansas City Chiefs ML -610",
+       "game_id": "rec_df1bb579917b49",
+       "game": "New England Patriots @ Kansas City Chiefs",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "New England Patriots",
+       "base_line": 10.5,
+       "line": 16.5,
+       "price": 0.0,
+       "prob": 0.7072,
+       "push": 0,
+       "crosses": [],
+       "selection": "New England Patriots +10.5 -> +16.5",
+       "game_id": "rec_df1bb579917b49",
+       "game": "New England Patriots @ Kansas City Chiefs",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 38.5,
+       "line": 32.5,
+       "price": 0.0,
+       "prob": 0.7326,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 38.5 -> 32.5",
+       "game_id": "rec_df1bb579917b49",
+       "game": "New England Patriots @ Kansas City Chiefs",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Kansas City Chiefs",
+       "line": -13.5,
+       "prob": 0.3811
+      },
+      {
+       "team": "New England Patriots",
+       "line": 7.5,
+       "prob": 0.4373
+      },
+      {
+       "team": "Kansas City Chiefs",
+       "line": -7.5,
+       "prob": 0.5627
+      },
+      {
+       "team": "New England Patriots",
+       "line": 13.5,
+       "prob": 0.6189
       }
      ]
     },
@@ -9528,7 +10223,7 @@
      "proj_total": 47.906000000000006,
      "factors": [
       "injuries: home -0.2, away -0.02",
-      "weather: 35F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 37F, wind 4mph, precip 1% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.0"
@@ -9656,421 +10351,6 @@
      ]
     },
     {
-     "game_id": "rec_600ba26490544d",
-     "game": "Iowa @ Tennessee",
-     "league": "NCAAF",
-     "date": "2026-12-19",
-     "frozen": false,
-     "line": 4.5,
-     "total_line": 36.5,
-     "model_margin": 4.099999999999998,
-     "blend_margin": 4.4399999999999995,
-     "proj_total": 42.276,
-     "factors": [
-      "injuries: home -0.2, away -0.17",
-      "weather: 41F, Partly sunny | no severity"
-     ],
-     "total_factor_why": [
-      "injuries -0.1"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "away",
-       "team": "Iowa",
-       "line": 4.5,
-       "price": -110.0,
-       "proj": 4.099999999999998,
-       "prob": 0.5016,
-       "edge": 0.4,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Iowa +4.5 (spread)",
-       "game_id": "rec_600ba26490544d",
-       "game": "Iowa @ Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 36.5,
-       "price": -120.0,
-       "proj": 42.28,
-       "prob": 0.5686,
-       "edge": 5.78,
-       "edge_unit": "pts",
-       "tier": "Strong Play",
-       "units": 1.0,
-       "selection": "Over 36.5",
-       "game_id": "rec_600ba26490544d",
-       "game": "Iowa @ Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Iowa",
-       "line": 0.0,
-       "price": 185.0,
-       "price_estimated": false,
-       "proj": 4.44,
-       "prob": 0.3837,
-       "edge": 0.0328,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Iowa ML +185",
-       "game_id": "rec_600ba26490544d",
-       "game": "Iowa @ Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "Iowa",
-       "base_line": 4.5,
-       "line": 10.5,
-       "price": 0.0,
-       "prob": 0.6182,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "Iowa +4.5 -> +10.5 (crosses 7)",
-       "game_id": "rec_600ba26490544d",
-       "game": "Iowa @ Tennessee",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 36.5,
-       "line": 30.5,
-       "price": 0.0,
-       "prob": 0.7222,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 36.5 -> 30.5",
-       "game_id": "rec_600ba26490544d",
-       "game": "Iowa @ Tennessee",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Tennessee",
-       "line": -7.5,
-       "prob": 0.4072
-      },
-      {
-       "team": "Iowa",
-       "line": 1.5,
-       "prob": 0.4228
-      },
-      {
-       "team": "Tennessee",
-       "line": -1.5,
-       "prob": 0.5772
-      },
-      {
-       "team": "Iowa",
-       "line": 7.5,
-       "prob": 0.5928
-      }
-     ]
-    },
-    {
-     "game_id": "rec_de808ee2ca9747",
-     "game": "Cincinnati @ Alabama",
-     "league": "NCAAF",
-     "date": "2026-12-18",
-     "frozen": false,
-     "line": 14.0,
-     "total_line": 54.5,
-     "model_margin": 21.2,
-     "blend_margin": 15.05,
-     "proj_total": 54.886,
-     "factors": [
-      "injuries: home -0.28, away -0.04",
-      "weather: 65F, wind 10mph, precip 0% | sev=0.00 | open-meteo"
-     ],
-     "total_factor_why": [
-      "injuries -0.1"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Alabama",
-       "line": -14.0,
-       "price": -110.0,
-       "proj": 21.2,
-       "prob": 0.5246,
-       "edge": 7.0,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Alabama -14 (spread)",
-       "game_id": "rec_de808ee2ca9747",
-       "game": "Cincinnati @ Alabama",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 54.5,
-       "price": -110.0,
-       "proj": 54.89,
-       "prob": 0.5047,
-       "edge": 0.39,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 54.5",
-       "game_id": "rec_de808ee2ca9747",
-       "game": "Cincinnati @ Alabama",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Alabama",
-       "line": 0.0,
-       "price": -550.0,
-       "price_estimated": false,
-       "proj": 15.05,
-       "prob": 0.842,
-       "edge": -0.0042,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Alabama ML -550",
-       "game_id": "rec_de808ee2ca9747",
-       "game": "Cincinnati @ Alabama",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Alabama",
-       "base_line": -14.0,
-       "line": -8.0,
-       "price": 0.0,
-       "prob": 0.6084,
-       "push": 0.023,
-       "crosses": [],
-       "selection": "Alabama -14 -> -8",
-       "game_id": "rec_de808ee2ca9747",
-       "game": "Cincinnati @ Alabama",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 54.5,
-       "line": 48.5,
-       "price": 0.0,
-       "prob": 0.6319,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 54.5 -> 48.5",
-       "game_id": "rec_de808ee2ca9747",
-       "game": "Cincinnati @ Alabama",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Alabama",
-       "line": -17.0,
-       "prob": 0.4204
-      },
-      {
-       "team": "Cincinnati",
-       "line": 11.0,
-       "prob": 0.3967
-      },
-      {
-       "team": "Alabama",
-       "line": -11.0,
-       "prob": 0.5786
-      },
-      {
-       "team": "Cincinnati",
-       "line": 17.0,
-       "prob": 0.5528
-      }
-     ]
-    },
-    {
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "league": "NCAAF",
-     "date": "2026-12-21",
-     "frozen": false,
-     "line": -6.0,
-     "total_line": 52.5,
-     "model_margin": -2.799999999999999,
-     "blend_margin": -5.49,
-     "proj_total": 53.506,
-     "factors": [
-      "injuries: home -0.02, away -0.2",
-      "weather: 47F, Sunny | no severity"
-     ],
-     "total_factor_why": [
-      "injuries -0.0"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Middle Tennessee",
-       "line": 6.0,
-       "price": -108.0,
-       "proj": -2.799999999999999,
-       "prob": 0.5136,
-       "edge": 3.4,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Middle Tennessee +6 (spread)",
-       "game_id": "rec_07b3da831dee4e",
-       "game": "App State @ Middle Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 52.5,
-       "price": -110.0,
-       "proj": 53.51,
-       "prob": 0.5123,
-       "edge": 1.01,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 52.5",
-       "game_id": "rec_07b3da831dee4e",
-       "game": "App State @ Middle Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Middle Tennessee",
-       "line": 0.0,
-       "price": 185.0,
-       "price_estimated": false,
-       "proj": -5.49,
-       "prob": 0.3573,
-       "edge": 0.0064,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Middle Tennessee ML +185",
-       "game_id": "rec_07b3da831dee4e",
-       "game": "App State @ Middle Tennessee",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Middle Tennessee",
-       "base_line": 6.0,
-       "line": 12.0,
-       "price": 0.0,
-       "prob": 0.617,
-       "push": 0.0231,
-       "crosses": [
-        7
-       ],
-       "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
-       "game_id": "rec_07b3da831dee4e",
-       "game": "App State @ Middle Tennessee",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 52.5,
-       "line": 46.5,
-       "price": 0.0,
-       "prob": 0.6435,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 52.5 -> 46.5",
-       "game_id": "rec_07b3da831dee4e",
-       "game": "App State @ Middle Tennessee",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Middle Tennessee",
-       "line": 3.0,
-       "prob": 0.4209
-      },
-      {
-       "team": "App State",
-       "line": -9.0,
-       "prob": 0.3844
-      },
-      {
-       "team": "Middle Tennessee",
-       "line": 9.0,
-       "prob": 0.5909
-      },
-      {
-       "team": "App State",
-       "line": -3.0,
-       "prob": 0.5454
-      }
-     ]
-    },
-    {
      "game_id": "rec_8e694a46878042",
      "game": "Western Michigan @ Texas State",
      "league": "NCAAF",
@@ -10079,13 +10359,15 @@
      "line": 13.5,
      "total_line": 55.5,
      "model_margin": 8.0,
-     "blend_margin": 12.66,
-     "proj_total": 55.622,
+     "blend_margin": 12.63,
+     "proj_total": 54.747,
      "factors": [
+      "weather -0.2 to home",
       "injuries: home -0.14, away -0.0",
-      "weather: 38F, Showers | no severity"
+      "weather: 37F, wind 11mph, precip 25% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -0.9",
       "injuries -0.0"
      ],
      "picks": [
@@ -10096,8 +10378,8 @@
        "line": 13.5,
        "price": -108.0,
        "proj": 8.0,
-       "prob": 0.5223,
-       "edge": 5.6,
+       "prob": 0.5231,
+       "edge": 5.8,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10109,16 +10391,16 @@
       },
       {
        "market": "total",
-       "side": "over",
+       "side": "under",
        "line": 55.5,
-       "price": -115.0,
-       "proj": 55.62,
-       "prob": 0.5015,
-       "edge": 0.12,
+       "price": -105.0,
+       "proj": 54.75,
+       "prob": 0.5092,
+       "edge": 0.75,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 55.5",
+       "selection": "Under 55.5",
        "game_id": "rec_8e694a46878042",
        "game": "Western Michigan @ Texas State",
        "priority": "primary",
@@ -10131,9 +10413,9 @@
        "line": 0.0,
        "price": -440.0,
        "price_estimated": false,
-       "proj": 12.66,
-       "prob": 0.8005,
-       "edge": -0.0143,
+       "proj": 12.63,
+       "prob": 0.7999,
+       "edge": -0.0149,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -10156,7 +10438,7 @@
        "base_line": 13.5,
        "line": 19.5,
        "price": 0.0,
-       "prob": 0.6315,
+       "prob": 0.632,
        "push": 0,
        "crosses": [],
        "selection": "Western Michigan +13.5 -> +19.5",
@@ -10169,14 +10451,14 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "over",
+       "side": "under",
        "base_line": 55.5,
-       "line": 49.5,
+       "line": 61.5,
        "price": 0.0,
-       "prob": 0.6268,
+       "prob": 0.6388,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 55.5 -> 49.5",
+       "selection": "Under 55.5 -> 61.5",
        "game_id": "rec_8e694a46878042",
        "game": "Western Michigan @ Texas State",
        "priority": "secondary",
@@ -10188,563 +10470,22 @@
       {
        "team": "Texas State",
        "line": -16.5,
-       "prob": 0.3853
+       "prob": 0.3845
       },
       {
        "team": "Western Michigan",
        "line": 10.5,
-       "prob": 0.4586
+       "prob": 0.4594
       },
       {
        "team": "Texas State",
        "line": -10.5,
-       "prob": 0.5414
+       "prob": 0.5406
       },
       {
        "team": "Western Michigan",
        "line": 16.5,
-       "prob": 0.6147
-      }
-     ]
-    },
-    {
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "league": "NCAAF",
-     "date": "2026-12-22",
-     "frozen": false,
-     "line": -3.0,
-     "total_line": 55.5,
-     "model_margin": 1.3000000000000007,
-     "blend_margin": -2.355,
-     "proj_total": 55.5,
-     "factors": [],
-     "total_factor_why": [],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Miami (OH)",
-       "line": 3.0,
-       "price": -118.0,
-       "proj": 1.3000000000000007,
-       "prob": 0.5171,
-       "edge": 4.3,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Miami (OH) +3 (spread)",
-       "game_id": "rec_a218437e13684d",
-       "game": "Delaware @ Miami (OH)",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 55.5,
-       "price": -112.0,
-       "proj": 55.5,
-       "prob": 0.5,
-       "edge": 0.0,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 55.5",
-       "game_id": "rec_a218437e13684d",
-       "game": "Delaware @ Miami (OH)",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Miami (OH)",
-       "line": 0.0,
-       "price": 120.0,
-       "price_estimated": false,
-       "proj": -2.35,
-       "prob": 0.4377,
-       "edge": -0.0169,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Miami (OH) ML +120",
-       "game_id": "rec_a218437e13684d",
-       "game": "Delaware @ Miami (OH)",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Miami (OH)",
-       "base_line": 3.0,
-       "line": 9.0,
-       "price": 0.0,
-       "prob": 0.6177,
-       "push": 0.023,
-       "crosses": [
-        7
-       ],
-       "selection": "Miami (OH) +3 -> +9 (crosses 7)",
-       "game_id": "rec_a218437e13684d",
-       "game": "Delaware @ Miami (OH)",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 55.5,
-       "line": 49.5,
-       "price": 0.0,
-       "prob": 0.6245,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 55.5 -> 49.5",
-       "game_id": "rec_a218437e13684d",
-       "game": "Delaware @ Miami (OH)",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Miami (OH)",
-       "line": 0.0,
-       "prob": 0.4265
-      },
-      {
-       "team": "Delaware",
-       "line": -6.0,
-       "prob": 0.3868
-      },
-      {
-       "team": "Miami (OH)",
-       "line": 6.0,
-       "prob": 0.5862
-      },
-      {
-       "team": "Delaware",
-       "line": 0.0,
-       "prob": 0.5485
-      }
-     ]
-    },
-    {
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "league": "NCAAF",
-     "date": "2026-12-22",
-     "frozen": false,
-     "line": 7.5,
-     "total_line": 53.5,
-     "model_margin": 7.1,
-     "blend_margin": 7.4399999999999995,
-     "proj_total": 53.5,
-     "factors": [],
-     "total_factor_why": [],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "away",
-       "team": "Toledo",
-       "line": 7.5,
-       "price": -115.0,
-       "proj": 7.1,
-       "prob": 0.5016,
-       "edge": 0.4,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Toledo +7.5 (spread)",
-       "game_id": "rec_3f65032687ac4d",
-       "game": "Toledo @ Georgia Southern",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 53.5,
-       "price": -115.0,
-       "proj": 53.5,
-       "prob": 0.5,
-       "edge": 0.0,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 53.5",
-       "game_id": "rec_3f65032687ac4d",
-       "game": "Toledo @ Georgia Southern",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Toledo",
-       "line": 0.0,
-       "price": 235.0,
-       "price_estimated": false,
-       "proj": 7.44,
-       "prob": 0.3101,
-       "edge": 0.0116,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Toledo ML +235",
-       "game_id": "rec_3f65032687ac4d",
-       "game": "Toledo @ Georgia Southern",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "Toledo",
-       "base_line": 7.5,
-       "line": 13.5,
-       "price": 0.0,
-       "prob": 0.6172,
-       "push": 0,
-       "crosses": [],
-       "selection": "Toledo +7.5 -> +13.5",
-       "game_id": "rec_3f65032687ac4d",
-       "game": "Toledo @ Georgia Southern",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 53.5,
-       "line": 47.5,
-       "price": 0.0,
-       "prob": 0.6245,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 53.5 -> 47.5",
-       "game_id": "rec_3f65032687ac4d",
-       "game": "Toledo @ Georgia Southern",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Georgia Southern",
-       "line": -10.5,
-       "prob": 0.4052
-      },
-      {
-       "team": "Toledo",
-       "line": 4.5,
-       "prob": 0.4294
-      },
-      {
-       "team": "Georgia Southern",
-       "line": -4.5,
-       "prob": 0.5706
-      },
-      {
-       "team": "Toledo",
-       "line": 10.5,
-       "prob": 0.5948
-      }
-     ]
-    },
-    {
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "league": "NCAAF",
-     "date": "2026-12-22",
-     "frozen": false,
-     "line": 6.0,
-     "total_line": 49.5,
-     "model_margin": 6.300000000000001,
-     "blend_margin": 6.045,
-     "proj_total": 49.5,
-     "factors": [],
-     "total_factor_why": [],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Washington",
-       "line": -6.0,
-       "price": -110.0,
-       "proj": 6.300000000000001,
-       "prob": 0.5012,
-       "edge": 0.3,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Washington -6 (spread)",
-       "game_id": "rec_a7574b700e4445",
-       "game": "Arizona State @ Washington",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 49.5,
-       "price": -115.0,
-       "proj": 49.5,
-       "prob": 0.5,
-       "edge": 0.0,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 49.5",
-       "game_id": "rec_a7574b700e4445",
-       "game": "Arizona State @ Washington",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Arizona State",
-       "line": 0.0,
-       "price": 190.0,
-       "price_estimated": false,
-       "proj": 6.04,
-       "prob": 0.3436,
-       "edge": -0.0013,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Arizona State ML +190",
-       "game_id": "rec_a7574b700e4445",
-       "game": "Arizona State @ Washington",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "Arizona State",
-       "base_line": 6.0,
-       "line": 12.0,
-       "price": 0.0,
-       "prob": 0.6077,
-       "push": 0.0235,
-       "crosses": [
-        7
-       ],
-       "selection": "Arizona State +6 -> +12 (crosses 7)",
-       "game_id": "rec_a7574b700e4445",
-       "game": "Arizona State @ Washington",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 49.5,
-       "line": 43.5,
-       "price": 0.0,
-       "prob": 0.6245,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 49.5 -> 43.5",
-       "game_id": "rec_a7574b700e4445",
-       "game": "Arizona State @ Washington",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Washington",
-       "line": -9.0,
-       "prob": 0.3984
-      },
-      {
-       "team": "Arizona State",
-       "line": 3.0,
-       "prob": 0.4068
-      },
-      {
-       "team": "Washington",
-       "line": -3.0,
-       "prob": 0.5597
-      },
-      {
-       "team": "Arizona State",
-       "line": 9.0,
-       "prob": 0.5768
-      }
-     ]
-    },
-    {
-     "game_id": "rec_b2f1411503a74d",
-     "game": "Kennesaw State @ Tulsa",
-     "league": "NCAAF",
-     "date": "2026-12-15",
-     "frozen": false,
-     "line": 4.0,
-     "total_line": 53.5,
-     "model_margin": 10.1,
-     "blend_margin": 4.87,
-     "proj_total": 53.357,
-     "factors": [
-      "weather -0.2 to home",
-      "injuries: home -0.05, away -0.04",
-      "weather: 42F, wind 11mph, precip 0% | sev=0.25 | open-meteo"
-     ],
-     "total_factor_why": [
-      "weather -0.9",
-      "injuries -0.0"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Tulsa",
-       "line": -4.0,
-       "price": -110.0,
-       "proj": 10.1,
-       "prob": 0.5231,
-       "edge": 5.8,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Tulsa -4 (spread)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 53.5,
-       "price": -110.0,
-       "proj": 53.36,
-       "prob": 0.5018,
-       "edge": 0.14,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Under 53.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Kennesaw State",
-       "line": 0.0,
-       "price": 164.0,
-       "price_estimated": false,
-       "proj": 4.87,
-       "prob": 0.3728,
-       "edge": -0.006,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Kennesaw State ML +164",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Tulsa",
-       "base_line": -4.0,
-       "line": 2.0,
-       "price": 0.0,
-       "prob": 0.6121,
-       "push": 0.0228,
-       "crosses": [
-        3
-       ],
-       "selection": "Tulsa -4 -> +2 (crosses 3)",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 53.5,
-       "line": 59.5,
-       "price": 0.0,
-       "prob": 0.6272,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 53.5 -> 59.5",
-       "game_id": "rec_b2f1411503a74d",
-       "game": "Kennesaw State @ Tulsa",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Tulsa",
-       "line": -7.0,
-       "prob": 0.4182
-      },
-      {
-       "team": "Kennesaw State",
-       "line": 1.0,
-       "prob": 0.3874
-      },
-      {
-       "team": "Tulsa",
-       "line": -1.0,
-       "prob": 0.5881
-      },
-      {
-       "team": "Kennesaw State",
-       "line": 7.0,
-       "prob": 0.5492
+       "prob": 0.6155
       }
      ]
     },
@@ -10887,19 +10628,19 @@
      ]
     },
     {
-     "game_id": "rec_1b5ad7f589d042",
-     "game": "Texas Tech @ Miami",
+     "game_id": "rec_de808ee2ca9747",
+     "game": "Cincinnati @ Alabama",
      "league": "NCAAF",
-     "date": "2026-12-19",
+     "date": "2026-12-18",
      "frozen": false,
-     "line": 7.0,
-     "total_line": 64.5,
-     "model_margin": 8.8,
-     "blend_margin": 7.255,
-     "proj_total": 61.854000000000006,
+     "line": 14.0,
+     "total_line": 54.5,
+     "model_margin": 21.2,
+     "blend_margin": 15.05,
+     "proj_total": 54.886,
      "factors": [
-      "injuries: home -0.27, away -0.21",
-      "weather: 68F, Cloudy | no severity"
+      "injuries: home -0.28, away -0.04",
+      "weather: 68F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -10908,76 +10649,76 @@
       {
        "market": "spread",
        "side": "home",
-       "team": "Miami",
-       "line": -7.0,
+       "team": "Alabama",
+       "line": -14.0,
        "price": -110.0,
-       "proj": 8.8,
-       "prob": 0.5068,
-       "edge": 1.7,
+       "proj": 21.2,
+       "prob": 0.5246,
+       "edge": 7.0,
        "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Miami -7 (spread)",
-       "game_id": "rec_1b5ad7f589d042",
-       "game": "Texas Tech @ Miami",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Alabama -14 (spread)",
+       "game_id": "rec_de808ee2ca9747",
+       "game": "Cincinnati @ Alabama",
        "priority": "primary",
        "pro_favorite": true
       },
       {
        "market": "total",
-       "side": "under",
-       "line": 64.5,
-       "price": -108.0,
-       "proj": 61.85,
-       "prob": 0.5323,
-       "edge": 2.65,
+       "side": "over",
+       "line": 54.5,
+       "price": -110.0,
+       "proj": 54.89,
+       "prob": 0.5047,
+       "edge": 0.39,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Under 64.5",
-       "game_id": "rec_1b5ad7f589d042",
-       "game": "Texas Tech @ Miami",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 54.5",
+       "game_id": "rec_de808ee2ca9747",
+       "game": "Cincinnati @ Alabama",
        "priority": "primary",
        "pro_favorite": false
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Texas Tech",
+       "side": "home",
+       "team": "Alabama",
        "line": 0.0,
-       "price": 215.0,
+       "price": -550.0,
        "price_estimated": false,
-       "proj": 7.25,
-       "prob": 0.3144,
-       "edge": -0.003,
+       "proj": 15.05,
+       "prob": 0.842,
+       "edge": -0.0042,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Texas Tech ML +215",
-       "game_id": "rec_1b5ad7f589d042",
-       "game": "Texas Tech @ Miami",
+       "selection": "Alabama ML -550",
+       "game_id": "rec_de808ee2ca9747",
+       "game": "Cincinnati @ Alabama",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "away",
-       "team": "Texas Tech",
-       "base_line": 7.0,
-       "line": 13.0,
+       "side": "home",
+       "team": "Alabama",
+       "base_line": -14.0,
+       "line": -8.0,
        "price": 0.0,
-       "prob": 0.6038,
-       "push": 0.0236,
+       "prob": 0.6084,
+       "push": 0.023,
        "crosses": [],
-       "selection": "Texas Tech +7 -> +13",
-       "game_id": "rec_1b5ad7f589d042",
-       "game": "Texas Tech @ Miami",
+       "selection": "Alabama -14 -> -8",
+       "game_id": "rec_de808ee2ca9747",
+       "game": "Cincinnati @ Alabama",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -10985,16 +10726,16 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "under",
-       "base_line": 64.5,
-       "line": 70.5,
+       "side": "over",
+       "base_line": 54.5,
+       "line": 48.5,
        "price": 0.0,
-       "prob": 0.6729,
+       "prob": 0.6319,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 64.5 -> 70.5",
-       "game_id": "rec_1b5ad7f589d042",
-       "game": "Texas Tech @ Miami",
+       "selection": "Over 54.5 -> 48.5",
+       "game_id": "rec_de808ee2ca9747",
+       "game": "Cincinnati @ Alabama",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -11002,24 +10743,24 @@
      ],
      "alt_spreads": [
       {
-       "team": "Miami",
-       "line": -10.0,
-       "prob": 0.4005
+       "team": "Alabama",
+       "line": -17.0,
+       "prob": 0.4204
       },
       {
-       "team": "Texas Tech",
-       "line": 4.0,
-       "prob": 0.4093
+       "team": "Cincinnati",
+       "line": 11.0,
+       "prob": 0.3967
       },
       {
-       "team": "Miami",
-       "line": -4.0,
-       "prob": 0.5659
+       "team": "Alabama",
+       "line": -11.0,
+       "prob": 0.5786
       },
       {
-       "team": "Texas Tech",
-       "line": 10.0,
-       "prob": 0.5707
+       "team": "Cincinnati",
+       "line": 17.0,
+       "prob": 0.5528
       }
      ]
     },
@@ -11162,101 +10903,101 @@
      ]
     },
     {
-     "game_id": "rec_df1bb579917b49",
-     "game": "New England Patriots @ Kansas City Chiefs",
-     "league": "NFL",
-     "date": "2026-12-21",
+     "game_id": "rec_b2f1411503a74d",
+     "game": "Kennesaw State @ Tulsa",
+     "league": "NCAAF",
+     "date": "2026-12-15",
      "frozen": false,
-     "line": 10.5,
-     "total_line": 38.5,
-     "model_margin": 11.1,
-     "blend_margin": 10.2408,
-     "proj_total": 39.2321875,
+     "line": 4.0,
+     "total_line": 53.5,
+     "model_margin": 10.1,
+     "blend_margin": 4.87,
+     "proj_total": 53.357,
      "factors": [
-      "travel +0.3 to home",
-      "look-ahead -0.5 to home",
-      "injuries: home -1.48, away -0.45",
-      "QB: HOME QB QUESTIONABLE Patrick Mahomes -> Justin Fields [auto espn 2026-12-14] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-14] [priced: Drake Maye led passing 2026-11-08]",
-      "weather: 47F, Cloudy | no severity"
+      "weather -0.2 to home",
+      "injuries: home -0.05, away -0.04",
+      "weather: 40F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
-      "home QB questionable -0.4",
-      "injuries -0.3"
+      "weather -0.9",
+      "injuries -0.0"
      ],
      "picks": [
       {
        "market": "spread",
-       "side": "away",
-       "team": "New England Patriots",
-       "line": 10.5,
-       "price": -109.0,
-       "proj": 11.1,
-       "prob": 0.5084,
-       "edge": 0.6,
+       "side": "home",
+       "team": "Tulsa",
+       "line": -4.0,
+       "price": -110.0,
+       "proj": 10.1,
+       "prob": 0.5231,
+       "edge": 5.8,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "New England Patriots +10.5 (spread)",
-       "game_id": "rec_df1bb579917b49",
-       "game": "New England Patriots @ Kansas City Chiefs",
+       "selection": "Tulsa -4 (spread)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       },
       {
        "market": "total",
-       "side": "over",
-       "line": 38.5,
-       "price": -117.0,
-       "proj": 39.23,
-       "prob": 0.5336,
-       "edge": 0.73,
+       "side": "under",
+       "line": 53.5,
+       "price": -110.0,
+       "proj": 53.36,
+       "prob": 0.5018,
+       "edge": 0.14,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 38.5",
-       "game_id": "rec_df1bb579917b49",
-       "game": "New England Patriots @ Kansas City Chiefs",
+       "selection": "Under 53.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
        "priority": "primary",
        "pro_favorite": false
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "Kansas City Chiefs",
+       "side": "away",
+       "team": "Kennesaw State",
        "line": 0.0,
-       "price": -610.0,
+       "price": 164.0,
        "price_estimated": false,
-       "proj": 10.24,
-       "prob": 0.8847,
-       "edge": 0.0256,
+       "proj": 4.87,
+       "prob": 0.3728,
+       "edge": -0.006,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kansas City Chiefs ML -610",
-       "game_id": "rec_df1bb579917b49",
-       "game": "New England Patriots @ Kansas City Chiefs",
+       "selection": "Kennesaw State ML +164",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "away",
-       "team": "New England Patriots",
-       "base_line": 10.5,
-       "line": 16.5,
+       "side": "home",
+       "team": "Tulsa",
+       "base_line": -4.0,
+       "line": 2.0,
        "price": 0.0,
-       "prob": 0.719,
-       "push": 0,
-       "crosses": [],
-       "selection": "New England Patriots +10.5 -> +16.5",
-       "game_id": "rec_df1bb579917b49",
-       "game": "New England Patriots @ Kansas City Chiefs",
+       "prob": 0.6121,
+       "push": 0.0228,
+       "crosses": [
+        3
+       ],
+       "selection": "Tulsa -4 -> +2 (crosses 3)",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -11264,16 +11005,16 @@
       {
        "market": "teaser_leg",
        "kind": "total",
-       "side": "over",
-       "base_line": 38.5,
-       "line": 32.5,
+       "side": "under",
+       "base_line": 53.5,
+       "line": 59.5,
        "price": 0.0,
-       "prob": 0.7496,
+       "prob": 0.6272,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 38.5 -> 32.5",
-       "game_id": "rec_df1bb579917b49",
-       "game": "New England Patriots @ Kansas City Chiefs",
+       "selection": "Under 53.5 -> 59.5",
+       "game_id": "rec_b2f1411503a74d",
+       "game": "Kennesaw State @ Tulsa",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -11281,24 +11022,24 @@
      ],
      "alt_spreads": [
       {
-       "team": "Kansas City Chiefs",
-       "line": -13.5,
-       "prob": 0.368
+       "team": "Tulsa",
+       "line": -7.0,
+       "prob": 0.4182
       },
       {
-       "team": "New England Patriots",
-       "line": 7.5,
-       "prob": 0.4507
+       "team": "Kennesaw State",
+       "line": 1.0,
+       "prob": 0.3874
       },
       {
-       "team": "Kansas City Chiefs",
-       "line": -7.5,
-       "prob": 0.5493
+       "team": "Tulsa",
+       "line": -1.0,
+       "prob": 0.5881
       },
       {
-       "team": "New England Patriots",
-       "line": 13.5,
-       "prob": 0.632
+       "team": "Kennesaw State",
+       "line": 7.0,
+       "prob": 0.5492
       }
      ]
     },
@@ -11317,7 +11058,7 @@
       "revenge +0.3 to home",
       "weather -0.1 to home",
       "injuries: home -0.02, away -0.15",
-      "weather: 72F, wind 15mph, precip 15% | sev=0.60 | open-meteo"
+      "weather: 74F, wind 17mph, precip 20% | sev=0.60 | open-meteo"
      ],
      "total_factor_why": [
       "weather -2.1",
@@ -11444,6 +11185,281 @@
        "prob": 0.5599
       }
      ]
+    },
+    {
+     "game_id": "rec_a218437e13684d",
+     "game": "Delaware @ Miami (OH)",
+     "league": "NCAAF",
+     "date": "2026-12-22",
+     "frozen": false,
+     "line": -3.0,
+     "total_line": 55.5,
+     "model_margin": 1.3000000000000007,
+     "blend_margin": -2.415,
+     "proj_total": 55.49,
+     "factors": [
+      "injuries: home -0.59, away -0.21"
+     ],
+     "total_factor_why": [
+      "injuries -0.2"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Miami (OH)",
+       "line": 3.0,
+       "price": -118.0,
+       "proj": 1.3000000000000007,
+       "prob": 0.5155,
+       "edge": 3.9,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Miami (OH) +3 (spread)",
+       "game_id": "rec_a218437e13684d",
+       "game": "Delaware @ Miami (OH)",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 55.5,
+       "price": -108.0,
+       "proj": 55.49,
+       "prob": 0.5001,
+       "edge": 0.01,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Under 55.5",
+       "game_id": "rec_a218437e13684d",
+       "game": "Delaware @ Miami (OH)",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Miami (OH)",
+       "line": 0.0,
+       "price": 120.0,
+       "price_estimated": false,
+       "proj": -2.42,
+       "prob": 0.4361,
+       "edge": -0.0185,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Miami (OH) ML +120",
+       "game_id": "rec_a218437e13684d",
+       "game": "Delaware @ Miami (OH)",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Miami (OH)",
+       "base_line": 3.0,
+       "line": 9.0,
+       "price": 0.0,
+       "prob": 0.6167,
+       "push": 0.023,
+       "crosses": [
+        7
+       ],
+       "selection": "Miami (OH) +3 -> +9 (crosses 7)",
+       "game_id": "rec_a218437e13684d",
+       "game": "Delaware @ Miami (OH)",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 55.5,
+       "line": 61.5,
+       "price": 0.0,
+       "prob": 0.6246,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 55.5 -> 61.5",
+       "game_id": "rec_a218437e13684d",
+       "game": "Delaware @ Miami (OH)",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Miami (OH)",
+       "line": 0.0,
+       "prob": 0.4249
+      },
+      {
+       "team": "Delaware",
+       "line": -6.0,
+       "prob": 0.3883
+      },
+      {
+       "team": "Miami (OH)",
+       "line": 6.0,
+       "prob": 0.5847
+      },
+      {
+       "team": "Delaware",
+       "line": 0.0,
+       "prob": 0.5501
+      }
+     ]
+    },
+    {
+     "game_id": "rec_3f65032687ac4d",
+     "game": "Toledo @ Georgia Southern",
+     "league": "NCAAF",
+     "date": "2026-12-22",
+     "frozen": false,
+     "line": 7.5,
+     "total_line": 53.5,
+     "model_margin": 7.1,
+     "blend_margin": 7.455,
+     "proj_total": 54.146,
+     "factors": [
+      "injuries: home -0.19, away -0.33",
+      "weather: 74F, Rain | no severity"
+     ],
+     "total_factor_why": [
+      "injuries -0.1"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "away",
+       "team": "Toledo",
+       "line": 7.5,
+       "price": -115.0,
+       "proj": 7.1,
+       "prob": 0.5012,
+       "edge": 0.3,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Toledo +7.5 (spread)",
+       "game_id": "rec_3f65032687ac4d",
+       "game": "Toledo @ Georgia Southern",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 53.5,
+       "price": -115.0,
+       "proj": 54.15,
+       "prob": 0.5079,
+       "edge": 0.65,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 53.5",
+       "game_id": "rec_3f65032687ac4d",
+       "game": "Toledo @ Georgia Southern",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Toledo",
+       "line": 0.0,
+       "price": 235.0,
+       "price_estimated": false,
+       "proj": 7.46,
+       "prob": 0.3097,
+       "edge": 0.0112,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Toledo ML +235",
+       "game_id": "rec_3f65032687ac4d",
+       "game": "Toledo @ Georgia Southern",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "away",
+       "team": "Toledo",
+       "base_line": 7.5,
+       "line": 13.5,
+       "price": 0.0,
+       "prob": 0.617,
+       "push": 0,
+       "crosses": [],
+       "selection": "Toledo +7.5 -> +13.5",
+       "game_id": "rec_3f65032687ac4d",
+       "game": "Toledo @ Georgia Southern",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 53.5,
+       "line": 47.5,
+       "price": 0.0,
+       "prob": 0.6368,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 53.5 -> 47.5",
+       "game_id": "rec_3f65032687ac4d",
+       "game": "Toledo @ Georgia Southern",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Georgia Southern",
+       "line": -10.5,
+       "prob": 0.4056
+      },
+      {
+       "team": "Toledo",
+       "line": 4.5,
+       "prob": 0.429
+      },
+      {
+       "team": "Georgia Southern",
+       "line": -4.5,
+       "prob": 0.571
+      },
+      {
+       "team": "Toledo",
+       "line": 10.5,
+       "prob": 0.5944
+      }
+     ]
     }
    ],
    "combos": {
@@ -11456,7 +11472,58 @@
          "game_id": "rec_38046bae97ff4d",
          "market_kind": "moneyline",
          "side": "home",
-         "prob": 0.9555,
+         "prob": 0.9557,
+         "price": -980.0,
+         "pro_favorite": true,
+         "selection": "Green Bay Packers ML -980",
+         "game": "Miami Dolphins @ Green Bay Packers",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6389,
+         "price": -107.0,
+         "pro_favorite": false,
+         "selection": "Under 56.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 56.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_df1bb579917b49",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.8973,
+         "price": -610.0,
+         "pro_favorite": true,
+         "selection": "Kansas City Chiefs ML -610",
+         "game": "New England Patriots @ Kansas City Chiefs",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.5479,
+       "price": 148,
+       "break_even_prob": 0.403,
+       "break_even_price": 148,
+       "edge": 0.1449,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_38046bae97ff4d",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.9557,
          "price": -980.0,
          "pro_favorite": true,
          "selection": "Green Bay Packers ML -980",
@@ -11468,10 +11535,10 @@
          "game_id": "rec_903e9314827d46",
          "market_kind": "moneyline",
          "side": "away",
-         "prob": 0.9062,
-         "price": -660.0,
+         "prob": 0.9064,
+         "price": -690.0,
          "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -660",
+         "selection": "Seattle Seahawks ML -690",
          "game": "Seattle Seahawks @ Philadelphia Eagles",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -11490,11 +11557,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.5532,
-       "price": 146,
-       "break_even_prob": 0.4073,
-       "break_even_price": 146,
-       "edge": 0.1459,
+       "prob": 0.5534,
+       "price": 144,
+       "break_even_prob": 0.4097,
+       "break_even_price": 144,
+       "edge": 0.1438,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11507,7 +11574,7 @@
          "game_id": "rec_38046bae97ff4d",
          "market_kind": "moneyline",
          "side": "home",
-         "prob": 0.9555,
+         "prob": 0.9557,
          "price": -980.0,
          "pro_favorite": true,
          "selection": "Green Bay Packers ML -980",
@@ -11529,11 +11596,62 @@
         }
        ],
        "n_legs": 2,
-       "prob": 0.6105,
+       "prob": 0.6106,
        "price": 113,
        "break_even_prob": 0.469,
        "break_even_price": 113,
-       "edge": 0.1414,
+       "edge": 0.1416,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_903e9314827d46",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.9064,
+         "price": -690.0,
+         "pro_favorite": true,
+         "selection": "Seattle Seahawks ML -690",
+         "game": "Seattle Seahawks @ Philadelphia Eagles",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6389,
+         "price": -107.0,
+         "pro_favorite": false,
+         "selection": "Under 56.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 56.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_df1bb579917b49",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.8973,
+         "price": -610.0,
+         "pro_favorite": true,
+         "selection": "Kansas City Chiefs ML -610",
+         "game": "New England Patriots @ Kansas City Chiefs",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.5196,
+       "price": 158,
+       "break_even_prob": 0.3879,
+       "break_even_price": 158,
+       "edge": 0.1317,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11546,7 +11664,7 @@
          "game_id": "rec_38046bae97ff4d",
          "market_kind": "moneyline",
          "side": "home",
-         "prob": 0.9555,
+         "prob": 0.9557,
          "price": -980.0,
          "pro_favorite": true,
          "selection": "Green Bay Packers ML -980",
@@ -11570,7 +11688,7 @@
          "game_id": "rec_f6cb6b5aee6441",
          "market_kind": "moneyline",
          "side": "home",
-         "prob": 0.7648,
+         "prob": 0.7643,
          "price": -250.0,
          "pro_favorite": true,
          "selection": "Washington Commanders ML -250",
@@ -11580,101 +11698,11 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4669,
+       "prob": 0.4667,
        "price": 198,
        "break_even_prob": 0.335,
        "break_even_price": 198,
-       "edge": 0.1319,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_903e9314827d46",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.9062,
-         "price": -660.0,
-         "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -660",
-         "game": "Seattle Seahawks @ Philadelphia Eagles",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6389,
-         "price": -107.0,
-         "pro_favorite": false,
-         "selection": "Under 56.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 56.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.579,
-       "price": 123,
-       "break_even_prob": 0.4489,
-       "break_even_price": 123,
-       "edge": 0.1301,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_38046bae97ff4d",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.9555,
-         "price": -980.0,
-         "pro_favorite": true,
-         "selection": "Green Bay Packers ML -980",
-         "game": "Miami Dolphins @ Green Bay Packers",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6389,
-         "price": -107.0,
-         "pro_favorite": false,
-         "selection": "Under 56.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 56.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_a48ca2b741d64d",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.7912,
-         "price": -306.0,
-         "pro_favorite": true,
-         "selection": "Denver Broncos ML -306",
-         "game": "Denver Broncos @ Las Vegas Raiders",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.483,
-       "price": 183,
-       "break_even_prob": 0.3535,
-       "break_even_price": 183,
-       "edge": 0.1295,
+       "edge": 0.1316,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11714,10 +11742,67 @@
          "base_line": 55.5
         },
         {
+         "game_id": "rec_f4da93ffb87047",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7688,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 45.5 -> 51.5",
+         "game": "Jacksonville Jaguars @ Houston Texans",
+         "line": 51.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 45.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4903,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.1057,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8179,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 56.5 -> 62.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 62.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 56.5
+        },
+        {
+         "game_id": "rec_08edb95298e640",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7798,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 55.5 -> 61.5",
+         "game": "Cincinnati Bengals @ Carolina Panthers",
+         "line": 61.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 55.5
+        },
+        {
          "game_id": "rec_4e023d8d25cd48",
          "market_kind": "total",
          "side": "over",
-         "prob": 0.7677,
+         "prob": 0.7665,
          "price": null,
          "pro_favorite": false,
          "selection": "Over 38.5 -> 32.5",
@@ -11729,11 +11814,68 @@
         }
        ],
        "n_legs": 3,
-       "prob": 0.4896,
+       "prob": 0.4889,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.105,
+       "edge": 0.1043,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8179,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 56.5 -> 62.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 62.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 56.5
+        },
+        {
+         "game_id": "rec_08edb95298e640",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7798,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 55.5 -> 61.5",
+         "game": "Cincinnati Bengals @ Carolina Panthers",
+         "line": 61.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 55.5
+        },
+        {
+         "game_id": "rec_b82b8ca70ed04a",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7655,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 47.5 -> 53.5",
+         "game": "Indianapolis Colts @ Tennessee Titans",
+         "line": 53.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 47.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4882,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.1036,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11848,120 +11990,6 @@
        "break_even_prob": 0.3846,
        "break_even_price": 160,
        "edge": 0.1011,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8179,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 56.5 -> 62.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 62.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 56.5
-        },
-        {
-         "game_id": "rec_08edb95298e640",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7798,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 55.5 -> 61.5",
-         "game": "Cincinnati Bengals @ Carolina Panthers",
-         "line": 61.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 55.5
-        },
-        {
-         "game_id": "rec_49973c7dd01d4a",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7608,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 39.5 -> 33.5",
-         "game": "Cleveland Browns @ New York Giants",
-         "line": 33.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 39.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4852,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1006,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8179,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 56.5 -> 62.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 62.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 56.5
-        },
-        {
-         "game_id": "rec_08edb95298e640",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7798,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 55.5 -> 61.5",
-         "game": "Cincinnati Bengals @ Carolina Panthers",
-         "line": 61.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 55.5
-        },
-        {
-         "game_id": "rec_c3abf11672bd4e",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7585,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 51.5 -> 57.5",
-         "game": "Dallas Cowboys @ Los Angeles Rams",
-         "line": 57.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 51.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4838,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.0992,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -12092,17 +12120,44 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_78cb247f7d6248",
+         "game_id": "rec_1b5ad7f589d042",
          "market_kind": "total",
-         "side": "over",
-         "prob": 0.5413,
-         "price": -105.0,
+         "side": "under",
+         "prob": 0.5427,
+         "price": -108.0,
          "pro_favorite": false,
-         "selection": "Over 44.5",
-         "game": "Indiana @ BYU",
-         "line": 44.5,
+         "selection": "Under 64.5",
+         "game": "Texas Tech @ Miami",
+         "line": 64.5,
          "grade_market": "total"
         },
+        {
+         "game_id": "rec_3a9a1edbfb5e47",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5597,
+         "price": -112.0,
+         "pro_favorite": false,
+         "selection": "Under 65.5",
+         "game": "UConn @ Florida Atlantic",
+         "line": 65.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.3037,
+       "price": 265,
+       "break_even_prob": 0.2743,
+       "break_even_price": 265,
+       "edge": 0.0294,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
         {
          "game_id": "rec_600ba26490544d",
          "market_kind": "total",
@@ -12114,22 +12169,7 @@
          "game": "Iowa @ Tennessee",
          "line": 36.5,
          "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.3078,
-       "price": 258,
-       "break_even_prob": 0.2794,
-       "break_even_price": 258,
-       "edge": 0.0284,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
+        },
         {
          "game_id": "rec_78cb247f7d6248",
          "market_kind": "total",
@@ -12141,26 +12181,14 @@
          "game": "Indiana @ BYU",
          "line": 44.5,
          "grade_market": "total"
-        },
-        {
-         "game_id": "rec_600ba26490544d",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.3837,
-         "price": 185.0,
-         "pro_favorite": false,
-         "selection": "Iowa ML +185",
-         "game": "Iowa @ Tennessee",
-         "line": 0.0,
-         "grade_market": "moneyline"
         }
        ],
        "n_legs": 2,
-       "prob": 0.2077,
-       "price": 456,
-       "break_even_prob": 0.1797,
-       "break_even_price": 456,
-       "edge": 0.028,
+       "prob": 0.3078,
+       "price": 258,
+       "break_even_prob": 0.2794,
+       "break_even_price": 258,
+       "edge": 0.0284,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -12219,21 +12247,21 @@
   "scorecards": {
    "ALL": {
     "spread": {
-     "n": 342,
+     "n": 343,
      "wins": 173,
-     "losses": 169,
+     "losses": 170,
      "pushes": 6,
-     "win_rate": 0.506,
+     "win_rate": 0.504,
      "units": -4.02,
      "avg_clv": 0.37,
-     "n_clv": 335,
+     "n_clv": 336,
      "brier": 0.2515,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 313,
+       "n": 314,
        "predicted": 0.51,
-       "actual": 0.502
+       "actual": 0.5
       },
       {
        "bucket": "55%-60%",
@@ -12274,73 +12302,73 @@
        "enough": true
       },
       "No Play": {
-       "n": 287,
-       "win_rate": 0.516,
+       "n": 288,
+       "win_rate": 0.514,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 340,
-       "win_rate_with": 0.506,
+       "n_with": 341,
+       "win_rate_with": 0.504,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 79,
-       "win_rate_with": 0.456,
+       "n_with": 80,
+       "win_rate_with": 0.45,
        "win_rate_without": 0.521,
        "enough": true
       },
       "injuries": {
-       "n_with": 102,
-       "win_rate_with": 0.5,
+       "n_with": 103,
+       "win_rate_with": 0.495,
        "win_rate_without": 0.508,
        "enough": true
       },
       "rest": {
        "n_with": 25,
        "win_rate_with": 0.36,
-       "win_rate_without": 0.517,
+       "win_rate_without": 0.516,
        "enough": false
       },
       "travel": {
        "n_with": 29,
        "win_rate_with": 0.379,
-       "win_rate_without": 0.518,
+       "win_rate_without": 0.516,
        "enough": false
       },
       "revenge": {
        "n_with": 52,
        "win_rate_with": 0.423,
-       "win_rate_without": 0.521,
+       "win_rate_without": 0.519,
        "enough": true
       },
       "look-ahead": {
        "n_with": 34,
        "win_rate_with": 0.647,
-       "win_rate_without": 0.49,
+       "win_rate_without": 0.489,
        "enough": true
       }
      }
     },
     "total": {
-     "n": 349,
+     "n": 350,
      "wins": 174,
-     "losses": 175,
+     "losses": 176,
      "pushes": 0,
-     "win_rate": 0.499,
+     "win_rate": 0.497,
      "units": 1.9,
      "avg_clv": 0.06,
-     "n_clv": 331,
+     "n_clv": 332,
      "brier": 0.2513,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 300,
+       "n": 301,
        "predicted": 0.516,
-       "actual": 0.503
+       "actual": 0.502
       },
       {
        "bucket": "55%-60%",
@@ -12369,67 +12397,67 @@
        "enough": true
       },
       "No Play": {
-       "n": 308,
-       "win_rate": 0.49,
+       "n": 309,
+       "win_rate": 0.489,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 346,
-       "win_rate_with": 0.5,
+       "n_with": 347,
+       "win_rate_with": 0.499,
        "win_rate_without": 0.333,
        "enough": true
       },
       "qb": {
-       "n_with": 81,
-       "win_rate_with": 0.58,
+       "n_with": 82,
+       "win_rate_with": 0.573,
        "win_rate_without": 0.474,
        "enough": true
       },
       "injuries": {
-       "n_with": 102,
-       "win_rate_with": 0.471,
+       "n_with": 103,
+       "win_rate_with": 0.466,
        "win_rate_without": 0.51,
        "enough": true
       },
       "rest": {
        "n_with": 25,
        "win_rate_with": 0.36,
-       "win_rate_without": 0.509,
+       "win_rate_without": 0.508,
        "enough": false
       },
       "travel": {
        "n_with": 29,
        "win_rate_with": 0.621,
-       "win_rate_without": 0.487,
+       "win_rate_without": 0.486,
        "enough": false
       },
       "revenge": {
        "n_with": 52,
        "win_rate_with": 0.442,
-       "win_rate_without": 0.508,
+       "win_rate_without": 0.507,
        "enough": true
       },
       "look-ahead": {
        "n_with": 34,
        "win_rate_with": 0.412,
-       "win_rate_without": 0.508,
+       "win_rate_without": 0.506,
        "enough": true
       }
      }
     },
     "moneyline": {
-     "n": 348,
-     "wins": 132,
+     "n": 349,
+     "wins": 133,
      "losses": 216,
      "pushes": 0,
-     "win_rate": 0.379,
+     "win_rate": 0.381,
      "units": 0.11,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.1879,
+     "brier": 0.1875,
      "calibration": [
       {
        "bucket": "0%-45%",
@@ -12463,9 +12491,9 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 41,
-       "predicted": 0.883,
-       "actual": 0.805
+       "n": 42,
+       "predicted": 0.879,
+       "actual": 0.81
       }
      ],
      "tiers": {
@@ -12488,67 +12516,67 @@
        "enough": false
       },
       "No Play": {
-       "n": 325,
-       "win_rate": 0.363,
+       "n": 326,
+       "win_rate": 0.365,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 346,
-       "win_rate_with": 0.379,
+       "n_with": 347,
+       "win_rate_with": 0.38,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 81,
-       "win_rate_with": 0.494,
+       "n_with": 82,
+       "win_rate_with": 0.5,
        "win_rate_without": 0.345,
        "enough": true
       },
       "injuries": {
-       "n_with": 102,
-       "win_rate_with": 0.412,
+       "n_with": 103,
+       "win_rate_with": 0.417,
        "win_rate_without": 0.366,
        "enough": true
       },
       "rest": {
        "n_with": 25,
        "win_rate_with": 0.44,
-       "win_rate_without": 0.375,
+       "win_rate_without": 0.377,
        "enough": false
       },
       "travel": {
        "n_with": 29,
        "win_rate_with": 0.483,
-       "win_rate_without": 0.37,
+       "win_rate_without": 0.372,
        "enough": false
       },
       "revenge": {
        "n_with": 52,
        "win_rate_with": 0.423,
-       "win_rate_without": 0.372,
+       "win_rate_without": 0.374,
        "enough": true
       },
       "look-ahead": {
        "n_with": 34,
        "win_rate_with": 0.471,
-       "win_rate_without": 0.369,
+       "win_rate_without": 0.371,
        "enough": true
       }
      }
     },
     "teaser_leg": {
-     "n": 695,
-     "wins": 470,
-     "losses": 225,
+     "n": 697,
+     "wins": 471,
+     "losses": 226,
      "pushes": 2,
      "win_rate": 0.676,
      "units": null,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.2213,
+     "brier": 0.2215,
      "calibration": [
       {
        "bucket": "55%-60%",
@@ -12564,14 +12592,14 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 183,
+       "n": 185,
        "predicted": 0.741,
-       "actual": 0.721
+       "actual": 0.719
       }
      ],
      "tiers": {
       "No Play": {
-       "n": 695,
+       "n": 697,
        "win_rate": 0.676,
        "units": 0,
        "enough": true
@@ -12579,20 +12607,20 @@
      },
      "factors": {
       "weather": {
-       "n_with": 690,
-       "win_rate_with": 0.677,
+       "n_with": 692,
+       "win_rate_with": 0.676,
        "win_rate_without": 0.6,
        "enough": true
       },
       "qb": {
-       "n_with": 162,
-       "win_rate_with": 0.753,
+       "n_with": 164,
+       "win_rate_with": 0.75,
        "win_rate_without": 0.653,
        "enough": true
       },
       "injuries": {
-       "n_with": 204,
-       "win_rate_with": 0.662,
+       "n_with": 206,
+       "win_rate_with": 0.66,
        "win_rate_without": 0.682,
        "enough": true
       },
@@ -12605,7 +12633,7 @@
       "travel": {
        "n_with": 58,
        "win_rate_with": 0.759,
-       "win_rate_without": 0.669,
+       "win_rate_without": 0.668,
        "enough": true
       },
       "revenge": {
@@ -12617,7 +12645,7 @@
       "look-ahead": {
        "n_with": 68,
        "win_rate_with": 0.588,
-       "win_rate_without": 0.686,
+       "win_rate_without": 0.685,
        "enough": true
       }
      }
@@ -13293,21 +13321,21 @@
    },
    "NFL": {
     "spread": {
-     "n": 76,
+     "n": 77,
      "wins": 36,
-     "losses": 40,
+     "losses": 41,
      "pushes": 2,
-     "win_rate": 0.474,
+     "win_rate": 0.468,
      "units": -2.5,
      "avg_clv": 0.03,
-     "n_clv": 73,
+     "n_clv": 74,
      "brier": 0.2568,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 47,
-       "predicted": 0.523,
-       "actual": 0.426
+       "n": 48,
+       "predicted": 0.522,
+       "actual": 0.417
       },
       {
        "bucket": "55%-60%",
@@ -13348,73 +13376,73 @@
        "enough": true
       },
       "No Play": {
-       "n": 26,
-       "win_rate": 0.462,
+       "n": 27,
+       "win_rate": 0.444,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 74,
-       "win_rate_with": 0.473,
+       "n_with": 75,
+       "win_rate_with": 0.467,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 76,
-       "win_rate_with": 0.474,
+       "n_with": 77,
+       "win_rate_with": 0.468,
        "win_rate_without": null,
        "enough": true
       },
       "injuries": {
-       "n_with": 32,
-       "win_rate_with": 0.531,
+       "n_with": 33,
+       "win_rate_with": 0.515,
        "win_rate_without": 0.432,
        "enough": true
       },
       "rest": {
        "n_with": 9,
        "win_rate_with": 0.444,
-       "win_rate_without": 0.478,
+       "win_rate_without": 0.471,
        "enough": false
       },
       "travel": {
        "n_with": 11,
        "win_rate_with": 0.273,
-       "win_rate_without": 0.508,
+       "win_rate_without": 0.5,
        "enough": false
       },
       "revenge": {
        "n_with": 8,
        "win_rate_with": 0.25,
-       "win_rate_without": 0.5,
+       "win_rate_without": 0.493,
        "enough": false
       },
       "look-ahead": {
        "n_with": 8,
        "win_rate_with": 0.625,
-       "win_rate_without": 0.456,
+       "win_rate_without": 0.449,
        "enough": false
       }
      }
     },
     "total": {
-     "n": 79,
+     "n": 80,
      "wins": 45,
-     "losses": 34,
+     "losses": 35,
      "pushes": 0,
-     "win_rate": 0.57,
+     "win_rate": 0.562,
      "units": 0.02,
      "avg_clv": 0.04,
-     "n_clv": 70,
-     "brier": 0.2496,
+     "n_clv": 71,
+     "brier": 0.2497,
      "calibration": [
       {
        "bucket": "50%-55%",
-       "n": 50,
+       "n": 51,
        "predicted": 0.522,
-       "actual": 0.6
+       "actual": 0.588
       },
       {
        "bucket": "55%-60%",
@@ -13437,67 +13465,67 @@
        "enough": false
       },
       "No Play": {
-       "n": 60,
-       "win_rate": 0.583,
+       "n": 61,
+       "win_rate": 0.574,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 76,
-       "win_rate_with": 0.579,
+       "n_with": 77,
+       "win_rate_with": 0.571,
        "win_rate_without": 0.333,
        "enough": true
       },
       "qb": {
-       "n_with": 78,
-       "win_rate_with": 0.577,
+       "n_with": 79,
+       "win_rate_with": 0.57,
        "win_rate_without": 0.0,
        "enough": true
       },
       "injuries": {
-       "n_with": 32,
-       "win_rate_with": 0.625,
+       "n_with": 33,
+       "win_rate_with": 0.606,
        "win_rate_without": 0.532,
        "enough": true
       },
       "rest": {
        "n_with": 9,
        "win_rate_with": 0.667,
-       "win_rate_without": 0.557,
+       "win_rate_without": 0.549,
        "enough": false
       },
       "travel": {
        "n_with": 11,
        "win_rate_with": 0.727,
-       "win_rate_without": 0.544,
+       "win_rate_without": 0.536,
        "enough": false
       },
       "revenge": {
        "n_with": 8,
        "win_rate_with": 0.875,
-       "win_rate_without": 0.535,
+       "win_rate_without": 0.528,
        "enough": false
       },
       "look-ahead": {
        "n_with": 8,
        "win_rate_with": 0.625,
-       "win_rate_without": 0.563,
+       "win_rate_without": 0.556,
        "enough": false
       }
      }
     },
     "moneyline": {
-     "n": 78,
-     "wins": 38,
+     "n": 79,
+     "wins": 39,
      "losses": 40,
      "pushes": 0,
-     "win_rate": 0.487,
+     "win_rate": 0.494,
      "units": 0.36,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.1817,
+     "brier": 0.1803,
      "calibration": [
       {
        "bucket": "0%-45%",
@@ -13531,9 +13559,9 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 18,
-       "predicted": 0.848,
-       "actual": 0.778
+       "n": 19,
+       "predicted": 0.842,
+       "actual": 0.789
       }
      ],
      "tiers": {
@@ -13556,67 +13584,67 @@
        "enough": false
       },
       "No Play": {
-       "n": 58,
-       "win_rate": 0.431,
+       "n": 59,
+       "win_rate": 0.441,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 76,
-       "win_rate_with": 0.487,
+       "n_with": 77,
+       "win_rate_with": 0.494,
        "win_rate_without": 0.5,
        "enough": true
       },
       "qb": {
-       "n_with": 78,
-       "win_rate_with": 0.487,
+       "n_with": 79,
+       "win_rate_with": 0.494,
        "win_rate_without": null,
        "enough": true
       },
       "injuries": {
-       "n_with": 32,
-       "win_rate_with": 0.469,
+       "n_with": 33,
+       "win_rate_with": 0.485,
        "win_rate_without": 0.5,
        "enough": true
       },
       "rest": {
        "n_with": 9,
        "win_rate_with": 0.556,
-       "win_rate_without": 0.478,
+       "win_rate_without": 0.486,
        "enough": false
       },
       "travel": {
        "n_with": 11,
        "win_rate_with": 0.364,
-       "win_rate_without": 0.507,
+       "win_rate_without": 0.515,
        "enough": false
       },
       "revenge": {
        "n_with": 8,
        "win_rate_with": 0.5,
-       "win_rate_without": 0.486,
+       "win_rate_without": 0.493,
        "enough": false
       },
       "look-ahead": {
        "n_with": 8,
        "win_rate_with": 0.625,
-       "win_rate_without": 0.471,
+       "win_rate_without": 0.479,
        "enough": false
       }
      }
     },
     "teaser_leg": {
-     "n": 157,
-     "wins": 118,
-     "losses": 39,
+     "n": 159,
+     "wins": 119,
+     "losses": 40,
      "pushes": 0,
-     "win_rate": 0.752,
+     "win_rate": 0.748,
      "units": null,
      "avg_clv": null,
      "n_clv": 0,
-     "brier": 0.1891,
+     "brier": 0.1903,
      "calibration": [
       {
        "bucket": "60%-70%",
@@ -13626,60 +13654,60 @@
       },
       {
        "bucket": "70%-100%",
-       "n": 145,
+       "n": 147,
        "predicted": 0.746,
-       "actual": 0.759
+       "actual": 0.755
       }
      ],
      "tiers": {
       "No Play": {
-       "n": 157,
-       "win_rate": 0.752,
+       "n": 159,
+       "win_rate": 0.748,
        "units": 0,
        "enough": true
       }
      },
      "factors": {
       "weather": {
-       "n_with": 152,
-       "win_rate_with": 0.757,
+       "n_with": 154,
+       "win_rate_with": 0.753,
        "win_rate_without": 0.6,
        "enough": true
       },
       "qb": {
-       "n_with": 156,
-       "win_rate_with": 0.75,
+       "n_with": 158,
+       "win_rate_with": 0.747,
        "win_rate_without": 1.0,
        "enough": true
       },
       "injuries": {
-       "n_with": 64,
-       "win_rate_with": 0.75,
+       "n_with": 66,
+       "win_rate_with": 0.742,
        "win_rate_without": 0.753,
        "enough": true
       },
       "rest": {
        "n_with": 18,
        "win_rate_with": 0.722,
-       "win_rate_without": 0.755,
+       "win_rate_without": 0.752,
        "enough": false
       },
       "travel": {
        "n_with": 22,
        "win_rate_with": 0.818,
-       "win_rate_without": 0.741,
+       "win_rate_without": 0.737,
        "enough": false
       },
       "revenge": {
        "n_with": 16,
        "win_rate_with": 0.688,
-       "win_rate_without": 0.759,
+       "win_rate_without": 0.755,
        "enough": false
       },
       "look-ahead": {
        "n_with": 16,
        "win_rate_with": 0.75,
-       "win_rate_without": 0.752,
+       "win_rate_without": 0.748,
        "enough": false
       }
      }
@@ -14134,10 +14162,10 @@
    "NCAAF moneyline: n=270, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)",
    "NCAAF total: n=270, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)",
    "NCAAF teaser_leg: n=538, shrink 0.7 -> 0.7 (no meaningful gain; best 1.05, Brier gain 0.002)",
-   "NFL moneyline: n=78, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0011)",
-   "NFL total: n=79, shrink 1.15 -> 1.15 (no meaningful gain; best 0.6, Brier gain 0.0009)",
-   "NFL teaser_leg: n=157, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
+   "NFL moneyline: n=79, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0009)",
+   "NFL total: n=80, shrink 1.15 -> 1.15 (no meaningful gain; best 0.55, Brier gain 0.0009)",
+   "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "60271dcaea81d77d9965854676ed95e0c9fb4dde10e2842336b12f63ae4ef107"
+ "narrative_sha256": "afd3daba203289ea95b253902080221a30ee6c036016766c8d7e3f1cc2633e04"
 }
