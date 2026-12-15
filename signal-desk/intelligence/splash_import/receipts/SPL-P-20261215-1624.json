@@ -1,0 +1,104 @@
+{
+  "schema": "signal-desk.splash-picks.v1",
+  "kind": "picks",
+  "date_code": "SPL-P-20261215-1624",
+  "expected_rows": 2,
+  "duplicates": [],
+  "matches": [
+    "rec_b2f1411503a74d",
+    "rec_b2f1411503a74d"
+  ],
+  "unposted_games": [],
+  "age_hours": 0.1,
+  "freshness_warning": null,
+  "reference_matches": [
+    {
+      "reference_id": "rec_b2f1411503a74d",
+      "league": "NCAAF",
+      "date_central": "2026-12-15",
+      "away_team": "Kennesaw State",
+      "home_team": "Tulsa",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_b2f1411503a74d",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_b2f1411503a74d",
+      "league": "NCAAF",
+      "date_central": "2026-12-15",
+      "away_team": "Kennesaw State",
+      "home_team": "Tulsa",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_b2f1411503a74d",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-15T22:30:40.359891+00:00",
+  "input_sha256": "5551369db594a9b860ae4f2fd622c4910c872a7bf144b5fd11f6f5cb748d726a",
+  "owner_review": null,
+  "actual_new_rows": 2,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [
+    {
+      "ticket_id": "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+400|50u|20261215_1630CST|KennesawStateML|Over55.5",
+      "ticket_id_basis": "Source-derived identity from contest ID contest_01M1C39WSS065P66ECQE7T30HT, ticket type (2-leg parlay), odds (+400), stake (50u), kickoff (2026-12-15 16:30 CST), and ordered selections.",
+      "ticket_type": "parlay",
+      "source": "Splash Sports Picks",
+      "date_code": "SPL-P-20261215-1624",
+      "placed_at_central": null,
+      "locked_at_central": null,
+      "stake": 50,
+      "potential_payout": 250,
+      "payout": null,
+      "payout_multiplier": 400,
+      "reported_result": "Pending",
+      "legs": [
+        {
+          "league": "NCAAF",
+          "away_team": "Kennesaw State",
+          "home_team": "Tulsa",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-15",
+          "kickoff_central": "2026-12-15 16:30",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "Tue, Dec 15, 5:30 PM EST",
+          "market": "moneyline",
+          "selection": "Kennesaw State",
+          "line": null,
+          "price": 150,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Kennesaw State ML +150 (at Tulsa)"
+        },
+        {
+          "league": "NCAAF",
+          "away_team": "Kennesaw State",
+          "home_team": "Tulsa",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-15",
+          "kickoff_central": "2026-12-15 16:30",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "Tue, Dec 15, 5:30 PM EST",
+          "market": "total",
+          "selection": "Over",
+          "line": 55.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Over 55.5 (Kennesaw State @ Tulsa) +100"
+        }
+      ]
+    }
+  ],
+  "source_tickets": {
+    "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+400|50u|20261215_1630CST|KennesawStateML|Over55.5": "6c5cc5527a4b79264ef21921b56ad908b8015c13dd506fcbf30372ed722b41e0"
+  },
+  "line_report": null,
+  "pick_report": "signal-desk/intelligence/splash_picks/SPL-P-20261215-1624.md"
+}
