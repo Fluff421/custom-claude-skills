@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-15 22:39Z
+# Pick-time check at the newest Splash lines, 2026-12-15 23:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -22,6 +22,7 @@ Tier or side changed since the early-week line:
 
 | Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
 |---|---|---|---|---|---|---|---|
+| Buffalo @ North Texas | 2026-12-15 | total | Under 57.5 | No Play | 50.7% | 0.58 | was over No Play at the early line |
 | Kennesaw State @ Tulsa | 2026-12-15 | total | Over 52.5 | No Play | 50.2% | 0.16 | was under No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):

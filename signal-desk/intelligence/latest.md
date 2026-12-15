@@ -128,8 +128,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas Tech @ Miami | moneyline | Texas Tech ML +275 | 31% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 63% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -149 | 64% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -241 | 75% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -292 | 78% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -245 | 75% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -284 | 78% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 38.5 | 57% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 65% | Strong Play | 1.0 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
@@ -142,9 +142,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5 | model 49.2%, needs +160 to break even, edge +10.8%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 42.5 -> 48.5 | model 48.9%, needs +160 to break even, edge +10.4%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Over 38.5 -> 32.5 + Under 42.5 -> 48.5 | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
-- NCAAF parlay: Under 67.5 + Over 44.5 | model 30.7%, needs +265 to break even, edge +3.3%, Lean
-- NCAAF parlay: Under 67.5 + Over 36.5 | model 32.2%, needs +243 to break even, edge +3.0%, Lean
-- NCAAF parlay: Under 67.5 + Texas Tech ML +275 | model 17.3%, needs +601 to break even, edge +3.0%, Lean
+- NCAAF parlay: Under 67.5 + Over 44.5 | model 30.7%, needs +273 to break even, edge +3.8%, Lean
+- NCAAF parlay: Under 67.5 + Over 36.5 | model 32.2%, needs +250 to break even, edge +3.6%, Lean
+- NCAAF parlay: Under 67.5 + Iowa ML +185 | model 21.7%, needs +444 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 67.5 -> 73.5 | model 52.0%, needs -120 to break even, edge -2.6%, No Play
 
 ## Results and learning by market
