@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-14
+# Signal Desk intelligence report, 2026-12-15
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -10,14 +10,14 @@ Overall graded picks: 207-202 (Brier 0.254).
 |---|---|---|---|---|---|---|
 | Cincinnati @ Alabama | 2026-12-18 | Lean | Alabama -14 (spread) | 0.5 | 52.5% | 7.0 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.3% | 2.6 |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 54.6% | 3.6 |
+| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 55.2% | 4.1 |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | Lean | Indianapolis Colts +1.5 (spread) | 0.5 | 53.2% | 2.5 |
 - Cincinnati @ Alabama: injuries: home loses 0.28 pts, away loses 0.04 pts; weather: 65F, wind 10mph, precip 0% | sev=0.00 | open-meteo
 - Atlanta Falcons @ Washington Commanders: injuries: home loses 1.56 pts, away loses 1.8 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 45F, wind 9mph, precip 3% | sev=0.00 | open-meteo
-- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 2.52 pts, away loses 1.62 pts; rest +0.5 pts to home; revenge -0.3 pts to home; weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo
+- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 2.02 pts, away loses 1.62 pts; rest +0.5 pts to home; revenge -0.3 pts to home; weather: 37F, wind 8mph, precip 7% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Tennessee Titans: injuries: home loses 1.41 pts, away loses 1.56 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: 47F, wind 6mph, precip 3% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 23. Examples: Boise State @ Texas -> Boise State +18.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Buffalo @ North Texas -> Buffalo +12.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> New England Patriots +10.5 (spread); Kennesaw State @ Tulsa -> Tulsa -4.5 (spread)
+Tracking picks (paper, 0u): 26. Examples: Boise State @ Texas -> Boise State +18.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Buffalo @ North Texas -> Buffalo +12.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> New England Patriots +10.5 (spread); Kennesaw State @ Tulsa -> Tulsa -4 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -107,9 +107,10 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 27 of 27 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cleveland Browns @ New York Giants; Cincinnati Bengals @ Carolina Panthers; Dallas Cowboys @ Los Angeles Rams; Cincinnati @ Alabama; Jacksonville Jaguars @ Houston Texans
+- 30 of 30 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cleveland Browns @ New York Giants; Cincinnati Bengals @ Carolina Panthers; Dallas Cowboys @ Los Angeles Rams; Cincinnati @ Alabama; Jacksonville Jaguars @ Houston Texans
+- 3 upcoming games have no injury notes
 - 1 games inside the forecast window have no weather note
-- NCAAF quarterback checks cover 0 of 11 games (comes from the Grok feed only)
+- NCAAF quarterback checks cover 0 of 14 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -126,7 +127,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -148 | 63% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 76% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 79% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -143 | 67% | Strong Play | 1.0 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -143 | 68% | Strong Play | 1.0 |
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Iowa @ Tennessee | moneyline | Iowa ML +185 | 38% | Lean | 0.5 |
@@ -134,8 +135,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | UConn @ Florida Atlantic | total | Under 65.5 | 56% | Strong Play | 1.0 |
 - NFL parlay: Green Bay Packers ML -980 + Seattle Seahawks ML -620 + Under 56.5 | model 55.4%, needs +143 to break even, edge +14.3%, Max Play
 - NFL parlay: Green Bay Packers ML -980 + Under 56.5 | model 61.1%, needs +109 to break even, edge +13.4%, Max Play
-- NFL parlay: Green Bay Packers ML -980 + Under 56.5 + Pittsburgh Steelers ML -143 | model 40.8%, needs +256 to break even, edge +12.7%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5 | model 48.8%, needs +160 to break even, edge +10.4%, Max Play
+- NFL parlay: Green Bay Packers ML -980 + Under 56.5 + Pittsburgh Steelers ML -143 | model 41.3%, needs +256 to break even, edge +13.2%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5 | model 49.0%, needs +160 to break even, edge +10.5%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5 | model 48.6%, needs +160 to break even, edge +10.1%, Max Play
 - NCAAF parlay: Over 44.5 + Under 65.5 | model 30.3%, needs +270 to break even, edge +3.2%, Lean
