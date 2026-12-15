@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-15 17:13Z
+# Pick-time check at the newest Splash lines, 2026-12-15 17:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -14,10 +14,10 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Texas Tech @ Miami | 2026-12-19 | total | Under 64.5 | Lean | 54.3% | 3.52 |  |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.4% | 1.15 |  |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | total | Over 38.5 | Lean | 57.4% | 1.61 |  |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.7% | 1.24 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 58.9% | 1.96 |  |
-| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | spread | Jacksonville Jaguars +3.5 | Lean | 55.7% | 1.92 |  |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.2% | 1.07 |  |
+| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | spread | Jacksonville Jaguars +3.5 | Lean | 55.7% | 1.92 |  |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.7% | 1.24 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
