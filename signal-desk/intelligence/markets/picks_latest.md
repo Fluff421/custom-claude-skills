@@ -7,7 +7,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
-| UConn @ Florida Atlantic | total | Under 65.5 | 56% | +5.0 pts | Strong Play | 1 |
+| UConn @ Florida Atlantic | total | Under 66.5 | 56% | +5.3 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +116 | 45% | -1.1% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -14 (spread) | 52% | +7.0 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.8% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.5 pts | No Play | 0 |
-| Texas Tech @ Miami | total | Under 62.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Texas Tech @ Miami | total | Under 61.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 33% | +1.8% | No Play | 0 |
 | Kennesaw State @ Tulsa | spread | Tulsa -4 (spread) | 52% | +5.8 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | total | Under 55.5 | 51% | +0.7 pts | No Play | 0 |
@@ -51,15 +51,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Under 65.5 + Over 44.5: model 30.3%, needs +276 to break even (reference payout +276), edge +3.7%, Lean
-- Under 65.5 + Over 36.5: model 31.8%, needs +253 to break even (reference payout +253), edge +3.5%, Lean
+- Under 66.5 + Over 44.5: model 30.5%, needs +276 to break even (reference payout +276), edge +3.9%, Lean
+- Under 66.5 + Over 36.5: model 32.0%, needs +253 to break even (reference payout +253), edge +3.7%, Lean
 - Over 36.5 + Over 44.5: model 30.8%, needs +258 to break even (reference payout +258), edge +2.8%, Lean
-- Under 65.5 + Under 62.5: model 30.0%, needs +268 to break even (reference payout +268), edge +2.8%, Lean
-- Under 65.5 + Over 36.5 + Over 44.5: model 17.2%, needs +589 to break even (reference payout +589), edge +2.7%, Lean
+- Under 66.5 + Over 36.5 + Over 44.5: model 17.3%, needs +589 to break even (reference payout +589), edge +2.8%, Lean
+- Under 66.5 + Alabama -14 (spread): model 29.5%, needs +268 to break even (reference payout +268), edge +2.3%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 36.5 -> 30.5 + Under 65.5 -> 71.5: model 51.3%, needs -120 to break even (reference payout -120), edge -3.2%, No Play
+- Over 36.5 -> 30.5 + Under 66.5 -> 72.5: model 51.6%, needs -120 to break even (reference payout -120), edge -2.9%, No Play
 
 ## NFL
 
