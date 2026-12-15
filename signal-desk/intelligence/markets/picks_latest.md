@@ -112,7 +112,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -143 | 68% | +8.7% | Strong Play | 1 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 38.5 | 53% | +0.7 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -599 | 88% | +2.8% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -592 | 88% | +2.9% | No Play | 0 |
 
 ### NFL Best parlays
 

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T07:39:03+00:00",
+ "generated_at": "2026-12-15T08:39:00+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -7245,7 +7245,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-15T07:38:51+00:00",
+   "generated_at": "2026-12-15T08:38:51+00:00",
    "date": "2026-12-15",
    "games": [
     {
@@ -7452,18 +7452,18 @@
        "side": "away",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -620.0,
+       "price": -660.0,
        "price_estimated": false,
        "proj": -10.98,
        "prob": 0.9062,
-       "edge": 0.0451,
+       "edge": 0.0378,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Seattle Seahawks ML -620",
+       "selection": "Seattle Seahawks ML -660",
        "game_id": "rec_903e9314827d46",
        "game": "Seattle Seahawks @ Philadelphia Eagles",
        "priority": "primary",
@@ -11219,18 +11219,18 @@
        "side": "home",
        "team": "Kansas City Chiefs",
        "line": 0.0,
-       "price": -630.0,
+       "price": -592.0,
        "price_estimated": false,
        "proj": 10.24,
        "prob": 0.8847,
-       "edge": 0.0217,
+       "edge": 0.0292,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Kansas City Chiefs ML -630",
+       "selection": "Kansas City Chiefs ML -592",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "primary",
@@ -11464,9 +11464,9 @@
          "market_kind": "moneyline",
          "side": "away",
          "prob": 0.9062,
-         "price": -620.0,
+         "price": -660.0,
          "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -620",
+         "selection": "Seattle Seahawks ML -660",
          "game": "Seattle Seahawks @ Philadelphia Eagles",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -11486,10 +11486,10 @@
        ],
        "n_legs": 3,
        "prob": 0.5538,
-       "price": 148,
-       "break_even_prob": 0.4039,
-       "break_even_price": 148,
-       "edge": 0.1499,
+       "price": 146,
+       "break_even_prob": 0.4073,
+       "break_even_price": 146,
+       "edge": 0.1465,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -11589,45 +11589,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_903e9314827d46",
-         "market_kind": "moneyline",
-         "side": "away",
-         "prob": 0.9062,
-         "price": -620.0,
-         "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -620",
-         "game": "Seattle Seahawks @ Philadelphia Eagles",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.6389,
-         "price": -107.0,
-         "pro_favorite": false,
-         "selection": "Under 56.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 56.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.579,
-       "price": 125,
-       "break_even_prob": 0.4451,
-       "break_even_price": 125,
-       "edge": 0.1339,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_38046bae97ff4d",
          "market_kind": "moneyline",
          "side": "home",
@@ -11670,6 +11631,45 @@
        "break_even_prob": 0.335,
        "break_even_price": 198,
        "edge": 0.1324,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_903e9314827d46",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.9062,
+         "price": -660.0,
+         "pro_favorite": true,
+         "selection": "Seattle Seahawks ML -660",
+         "game": "Seattle Seahawks @ Philadelphia Eagles",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.6389,
+         "price": -107.0,
+         "pro_favorite": false,
+         "selection": "Under 56.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 56.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.579,
+       "price": 123,
+       "break_even_prob": 0.4489,
+       "break_even_price": 123,
+       "edge": 0.1301,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -14134,5 +14134,5 @@
    "NFL teaser_leg: n=157, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "313d42d56750e982fe515bdeaf46e54d7dfdd03a6b73df79973e23e9e4d374c5"
+ "narrative_sha256": "4f69c52b26caf6cb77f0671710a265a98d2d2264567ce21be737ef7bf445eeca"
 }
