@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo @ North Texas | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Buffalo @ North Texas | moneyline | North Texas ML -440 | 80% | -1.8% | No Play | 0 |
 | Kennesaw State @ Tulsa | spread | Tulsa -4 (spread) | 52% | +5.8 pts | No Play | 0 |
-| Kennesaw State @ Tulsa | total | Under 53.5 | 50% | +0.1 pts | No Play | 0 |
+| Kennesaw State @ Tulsa | total | Over 52.5 | 50% | +0.2 pts | No Play | 0 |
 | Kennesaw State @ Tulsa | moneyline | Kennesaw State ML +160 | 37% | -1.2% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.9 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
@@ -80,9 +80,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 54% | +0.8 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -215 | 67% | -0.9% | No Play | 0 |
-| New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +1.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +158 | 39% | -0.1% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars +3.5 (spread) | 56% | +4.5 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 43.5 | 51% | +0.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML +144 | 43% | +2.4% | No Play | 0 |
@@ -92,6 +89,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +175 | 36% | -0.3% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +3.5 (spread) | 52% | +1.8 pts | No Play | 0 |
+| New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +158 | 39% | -0.1% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Indianapolis Colts +1.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 52% | +0.5 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Tennessee Titans ML -111 | 52% | -0.8% | No Play | 0 |
