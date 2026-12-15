@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15T12:34:23Z",
+ "generated_at_utc": "2026-12-15T12:38:28Z",
  "generated_for_central_date": "2026-12-15",
  "graded_picks_csv_rows": 415,
  "ledger_health": {
@@ -588,7 +588,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-15T12:27:02Z",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -597,7 +597,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-15T12:33:21Z",
-   "age_h": 0.0,
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -624,7 +624,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-15T10:59:19Z",
-   "age_h": 1.6,
+   "age_h": 1.7,
    "status": "ok"
   },
   {
@@ -644,7 +644,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-15T12:33:02Z",
-   "age_h": 0.0,
+   "age_h": 0.1,
    "status": "ok"
   }
  ],
