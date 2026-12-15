@@ -59,6 +59,30 @@ class Weather(unittest.TestCase):
         c = fx.compute({**base, "Weather Note": "20F | sev=1.00"}, dt.date(2026, 11, 1), "x", scales={"weather": 0.0})
         self.assertEqual(c["adj_model"], a["adj_model"])  # a learned scale of 0 switches it off
 
+    def test_puerto_rico_and_neutral_site_lookup_and_forecast(self):
+        now = dt.datetime(2026, 12, 15, 18, tzinfo=dt.timezone.utc)
+        kickoff = dt.datetime(2026, 12, 17, 0, 30, tzinfo=dt.timezone.utc)
+        calls = []
+
+        def fake_get(url):
+            calls.append(url)
+            if "geocoding-api" in url:
+                self.assertNotIn("countryCode=US", url)
+                return {"results": [{"latitude": 18.4663, "longitude": -66.1057, "country": "Puerto Rico", "country_code": "PR"}]}
+            return {"hourly": {
+                "time": [f"2026-12-17T{i:02d}:00" for i in range(6)],
+                "temperature_2m": [82] * 6, "wind_speed_10m": [15] * 6,
+                "precipitation_probability": [30] * 6, "snowfall": [0] * 6,
+            }}
+
+        n = wx.forecast_note("San Juan", "PR", kickoff, now, False, fake_get, {}, {})
+        self.assertIn("82F", n)
+        self.assertIn("wind 15mph", n)
+        self.assertIn("sev=0.60", n)
+        # Known neutral venue fallback works even if geocoder fails
+        pos = wx.lookup("San Juan", "PR", lambda _u: (_ for _ in ()).throw(RuntimeError("offline")), {})
+        self.assertEqual(pos, (18.45, -66.06))
+
 
 class NflQb(unittest.TestCase):
     DEPTH = {"depthchart": [{"positions": {"qb": {"athletes": [{"displayName": "Starter One"}, {"displayName": "Backup Two"}]}}}]}

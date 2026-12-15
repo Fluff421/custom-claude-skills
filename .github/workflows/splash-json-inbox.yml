@@ -120,8 +120,19 @@ jobs:
           git commit -m "Signal Desk Splash JSON import $(date -u +%F-%H%M)" \
             -m "Co-authored-by: Perplexity <noreply@perplexity.ai>"
           # Unlike commit_data.sh, a rebase conflict MUST fail, not skip silently.
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Retry only on non-fast-forward push races with concurrent workflows (e.g. Snapshot).
+          for attempt in 1 2 3 4; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 4 ]; then
+              echo "::error::Failed to push Splash JSON import after 4 attempts."
+              exit 1
+            fi
+            echo "Push race detected (attempt $attempt); rebasing and retrying..."
+            sleep 2
+          done
       - name: Mark rejected or failed processing as unsuccessful
         if: ${{ steps.process.outcome == 'failure' }}
         run: |
