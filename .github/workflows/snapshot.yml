@@ -15,6 +15,8 @@ on:
       - signal-desk/markets.py
       - signal-desk/validate_artifacts.py
       - signal-desk/producer_health.py
+      - signal-desk/shadow_eval.py
+      - signal-desk/tests/test_shadow_eval.py
       - .github/workflows/snapshot.yml
       - .github/workflows/signal-desk-ci.yml
   schedule:
@@ -146,6 +148,10 @@ jobs:
       - name: Build the daily intelligence report (read-only; picks, results, learning state)
         if: steps.gate.outputs.run == 'true'
         run: python signal-desk/intelligence_report.py
+      - name: Run shadow-only efficiency & totals evaluation (non-blocking)
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        run: python signal-desk/shadow_eval.py
       - name: Validate briefing readiness (failure remains visible)
         if: ${{ !cancelled() && steps.gate.outputs.run == 'true' && steps.config.outcome == 'success' }}
         run: python signal-desk/validate_artifacts.py --output signal-desk/data/artifact_validation.json
@@ -168,6 +174,7 @@ jobs:
             python signal-desk/markets.py run &&
             python signal-desk/splash_pricecheck.py &&
             python signal-desk/intelligence_report.py &&
+            { python signal-desk/shadow_eval.py || true; } &&
             { python signal-desk/validate_artifacts.py --output signal-desk/data/artifact_validation.json || true; }
         run: |
           bash .github/scripts/commit_data.sh "Signal Desk snapshot $(date -u +%F) (auto, readiness checked)" \
