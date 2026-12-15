@@ -29,6 +29,8 @@ SCORE_PATH = os.path.join(OUT, "markets", "scorecards.json")
 MIN_MARKET, MIN_TIER = 30, 20
 MIN_GAIN, MAX_STEP, BOUNDS = 0.002, 0.15, (0.3, 1.3)
 TUNABLE = ("moneyline", "total", "teaser_leg")
+CLV_UNIT = {"spread": "pts", "total": "pts", "teaser_leg": "pts", "teaser": "pts",
+            "moneyline": "prob", "parlay": "prob", "parlay_leg": "prob"}
 FACTOR_WORDS = {"weather": "weather", "qb": "QB:", "injuries": "injuries", "rest": "rest", "travel": "travel", "revenge": "revenge", "look-ahead": "look-ahead"}
 
 
@@ -102,8 +104,12 @@ def scorecard(rows: list[dict]) -> dict:
             factors[name] = {"n_with": len(with_), "win_rate_with": round(sum(r["result"] == "Win" for r in with_) / len(with_), 3),
                              "win_rate_without": round(sum(r["result"] == "Win" for r in without) / len(without), 3) if without else None,
                              "enough": len(with_) >= MIN_MARKET}
+    markets_seen = {r.get("market") for r in rows if r.get("market")}
+    unit = CLV_UNIT.get(next(iter(markets_seen)), "pts") if len(markets_seen) == 1 else "pts"
+    clv_digits = 4 if unit == "prob" else 2
     return {"n": n, "wins": wins, "losses": n - wins, "pushes": len(rows) - n, "win_rate": round(wins / n, 3) if n else None,
-            "units": round(sum(units), 2) if units else None, "avg_clv": round(sum(clv) / len(clv), 2) if clv else None, "n_clv": len(clv),
+            "units": round(sum(units), 2) if units else None,
+            "avg_clv": round(sum(clv) / len(clv), clv_digits) if clv else None, "clv_unit": unit, "n_clv": len(clv),
             "brier": None if brier(dec) is None else round(brier(dec), 4), "calibration": _bins(dec), "tiers": tiers, "factors": factors}
 
 

@@ -533,13 +533,20 @@ def units_won(result: str, units: float, price: float) -> float:
 
 def clv_points(market: str, side: str, pick_line: float, close_line: float | None) -> float | None:
     """Positive means the bettor got a better number than the close."""
-    if close_line is None:
+    if close_line is None or pick_line is None:
         return None
     if market == "total" or side in ("over", "under"):
         return round((close_line - pick_line) if side == "over" else (pick_line - close_line), 2)
     if abs(pick_line) >= 5.0 and pick_line * close_line < 0 and abs(pick_line + close_line) <= 2.0:
      close_line = -close_line
     return round(pick_line - close_line, 2)
+
+
+def clv_prob(pick_price: float | None, close_fair_prob: float | None) -> float | None:
+    """Probability-point CLV: positive means the bettor got a better payout than closing fair prob."""
+    if pick_price is None or close_fair_prob is None or abs(pick_price) < 100:
+        return None
+    return round(close_fair_prob - be_prob(pick_price), 4)
 
 
 # ======================= odds I/O =======================
@@ -668,6 +675,120 @@ def market_close(market: str, side: str, g: dict, game_lines: list[dict]):
     return None, "no_valid_close"
 
 
+def moneyline_close(side: str, g: dict, game_lines: list[dict]):
+    """De-vigged closing fair probability for a moneyline pick from pre-kickoff lines_log rows."""
+    cut = close_cutoff(g)
+    if cut is None:
+        return None, "no_pregame_close_evidence"
+    rows = [r for r in game_lines if str(r.get("in_progress", "")).strip().lower() not in ("1", "true")]
+    rows = [r for r in rows if _ts(r.get("ts")) is not None and _ts(r.get("ts")) <= cut]
+    rows.sort(key=lambda r: _ts(r["ts"]))
+    for r in reversed(rows):
+        mh, ma = _num(r.get("ml_home")), _num(r.get("ml_away"))
+        if mh is not None and ma is not None and abs(mh) >= 100 and abs(ma) >= 100:
+            p = fair_prob_from_prices(mh, ma) if side == "home" else fair_prob_from_prices(ma, mh)
+            return round(p, 4), "lines_log_pre_close"
+    return None, "no_valid_close"
+
+
+def teaser_leg_close(kind: str, side: str, g: dict, game_lines: list[dict]):
+    """Closing teased line (6-point shift from the closing spread or total), in bet-side terms."""
+    base, src = market_close(kind, side, g, game_lines)
+    if base is None:
+        return None, src
+    if kind == "total":
+        return round(base - TEASER_PTS if side == "over" else base + TEASER_PTS, 2), src
+    return round(base + TEASER_PTS, 2), src
+
+
+def _parlay_leg_close_prob(leg: dict, g: dict, game_lines: list[dict]) -> float | None:
+    """Closing fair probability of a single parlay leg at its locked line/side."""
+    gm = leg.get("grade_market") or leg.get("market_kind")
+    side = leg.get("side")
+    if gm == "moneyline":
+        p, _ = moneyline_close(side, g, game_lines)
+        return p
+    if gm in ("spread", "total"):
+        close_ln, _ = market_close(gm, side, g, game_lines)
+        pick_ln = _num(leg.get("line"))
+        if close_ln is None or pick_ln is None:
+            return None
+        diff = clv_points(gm, side, pick_ln, close_ln)
+        if diff is None:
+            return None
+        lg = g.get("League") or "NCAAF"
+        sigma = DEFAULTS.get(lg, DEFAULTS["NCAAF"])["sigma_margin" if gm == "spread" else "sigma_total"]
+        return round(ND.cdf(diff / sigma), 4)
+    return None
+
+
+def combo_close_clv(market: str, legs: list[dict], pick_price: float | None, by_id: dict, bg: dict):
+    """Closing value and CLV for teaser (avg leg pt CLV) and parlay (joint closing fair prob CLV)."""
+    if not legs:
+        return None, None, "no_legs"
+    if market == "teaser":
+        closes, clvs = [], []
+        for l in legs:
+            gid = l.get("game_id")
+            g = by_id.get(gid)
+            if g is None:
+                return None, None, "missing_game"
+            kind = l.get("kind") or "spread"
+            c, _ = teaser_leg_close(kind, l.get("side"), g, bg.get(gid, []))
+            v = clv_points(kind, l.get("side"), _num(l.get("line")), c)
+            if c is None or v is None:
+                return None, None, "incomplete_leg_closes"
+            closes.append(c)
+            clvs.append(v)
+        return round(sum(closes) / len(closes), 2), round(sum(clvs) / len(clvs), 2), "avg_leg_clv_pts"
+    if market == "parlay":
+        close_legs = []
+        for l in legs:
+            gid = l.get("game_id")
+            g = by_id.get(gid)
+            if g is None:
+                return None, None, "missing_game"
+            cp = _parlay_leg_close_prob(l, g, bg.get(gid, []))
+            if cp is None:
+                return None, None, "incomplete_leg_closes"
+            close_legs.append({**l, "prob": cp})
+        jp = round(joint_prob(close_legs), 4)
+        return jp, clv_prob(pick_price, jp), "joint_close_fair_prob"
+    return None, None, "unsupported_market"
+
+
+def _pick_close_and_clv(r: dict, by_id: dict, bg: dict):
+    """Compute (close_line, clv, source) for any supported market pick row."""
+    m = r.get("market")
+    gids = [x for x in (r.get("game_ids") or "").split("+") if x]
+    if m in ("spread", "total"):
+        g = by_id.get(gids[0]) if gids else None
+        if g is None:
+            return None, None, "missing_game"
+        close, src = market_close(m, r.get("side"), g, bg.get(gids[0], []))
+        clv = clv_points(m, r.get("side"), _num(r.get("line")), close) if close is not None else None
+        return close, clv, src
+    if m == "moneyline":
+        g = by_id.get(gids[0]) if gids else None
+        if g is None:
+            return None, None, "missing_game"
+        close, src = moneyline_close(r.get("side"), g, bg.get(gids[0], []))
+        clv = clv_prob(_num(r.get("price")), close) if close is not None else None
+        return close, clv, src
+    if m == "teaser_leg":
+        g = by_id.get(gids[0]) if gids else None
+        if g is None:
+            return None, None, "missing_game"
+        kind = json.loads(r["legs_json"]).get("kind", "spread") if r.get("legs_json") else "spread"
+        close, src = teaser_leg_close(kind, r.get("side"), g, bg.get(gids[0], []))
+        clv = clv_points(kind, r.get("side"), _num(r.get("line")), close) if close is not None else None
+        return close, clv, src
+    if m in ("teaser", "parlay"):
+        legs = json.loads(r.get("legs_json") or "[]")
+        return combo_close_clv(m, legs, _num(r.get("price")), by_id, bg)
+    return None, None, "unsupported_market"
+
+
 def lines_by_game(rows: list[dict]) -> dict:
     out: dict[str, list[dict]] = {}
     for r in rows:
@@ -676,17 +797,14 @@ def lines_by_game(rows: list[dict]) -> dict:
 
 
 def regrade_clv(games: list[dict], picks_rows: dict, lines_rows: list[dict]) -> list[dict]:
-    """One-time repair: recompute close_line/clv on graded spread/total rows. Result and units are untouched."""
+    """Repair/backfill close_line and clv on graded picks across all tracked markets. Result and units are untouched."""
     by_id, bg, changes = {g["_id"]: g for g in games}, lines_by_game(lines_rows), []
     for r in picks_rows.values():
-        if r.get("market") not in ("spread", "total") or r.get("result") not in ("Win", "Loss", "Push"):
+        if r.get("market") not in ("spread", "total", "moneyline", "teaser_leg", "teaser", "parlay") or r.get("result") not in ("Win", "Loss", "Push"):
             continue
-        gid = (r.get("game_ids") or "").split("+")[0]
-        g = by_id.get(gid)
-        if g is None:
+        close, clv, src = _pick_close_and_clv(r, by_id, bg)
+        if src == "missing_game":
             continue
-        close, src = market_close(r["market"], r.get("side"), g, bg.get(gid, []))
-        clv = clv_points(r["market"], r.get("side"), _num(r.get("line")), close) if close is not None else None
         new_c, new_v = ("" if close is None else close), ("" if clv is None else clv)
         if str(r.get("close_line", "")) != str(new_c) or str(r.get("clv", "")) != str(new_v):
             changes.append({"pick_id": r["pick_id"], "game": r.get("game"), "market": r["market"], "side": r.get("side"),
@@ -924,10 +1042,10 @@ def grade_picks(games: list[dict], picks_rows: dict, lines_rows: list[dict], now
             res = grade_leg(m, r.get("side"), _num(r.get("line")) or 0.0, g["Home Score"], g["Away Score"], kind)
             r["result"] = res
             r["units_won"] = units_won(res, _num(r.get("units")) or 0.0, price) if m != "teaser_leg" else ""
-            if m in ("spread", "total"):
-                close, _src = market_close(m, r.get("side"), g, bg.get(gids[0], []))
+            if m in ("spread", "total", "moneyline", "teaser_leg"):
+                close, clv, _src = _pick_close_and_clv(r, by_id, bg)
                 if close is not None:
-                    r["close_line"], r["clv"] = close, clv_points(m, r.get("side"), _num(r.get("line")), close)
+                    r["close_line"], r["clv"] = close, clv
         elif m in ("parlay", "teaser"):
             legs = json.loads(r.get("legs_json") or "[]")
             results = []
@@ -946,6 +1064,9 @@ def grade_picks(games: list[dict], picks_rows: dict, lines_rows: list[dict], now
                 r["units_won"] = round((_num(r.get("units")) or 0.0) * (dec - 1), 3)
             else:
                 r["units_won"] = units_won(res, _num(r.get("units")) or 0.0, price)
+            close, clv, _src = combo_close_clv(m, legs, _num(r.get("price")), by_id, bg)
+            if close is not None:
+                r["close_line"], r["clv"] = close, clv
         else:
             continue
         r["frozen"], r["graded_at"] = "1", now

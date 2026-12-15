@@ -459,8 +459,13 @@ def render_markets(m: dict) -> list[str]:
     cards = (m.get("scorecards") or {}).get("ALL", {})
     L += ["", "## Results and learning by market", ""]
     if cards:
+        def _fmt_clv(v):
+            c = v.get("avg_clv")
+            if c is None:
+                return None
+            return f"{c * 100:+.2f}%" if v.get("clv_unit") == "prob" else c
         L.append(md_table(["Market", "W-L-P", "Win rate", "Units", "Avg CLV", "Brier"],
-                          [[k, f"{v['wins']}-{v['losses']}-{v['pushes']}", v["win_rate"], v["units"], v["avg_clv"], v["brier"]] for k, v in cards.items()]))
+                          [[k, f"{v['wins']}-{v['losses']}-{v['pushes']}", v["win_rate"], v["units"], _fmt_clv(v), v["brier"]] for k, v in cards.items()]))
         L.append("")
         L.append("Tuning only starts at 30 graded picks per league and market; tier tables need 20 per tier.")
     else:
