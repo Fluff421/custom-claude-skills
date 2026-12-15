@@ -14,6 +14,19 @@ import re
 import urllib.parse
 
 GEOCODE = "https://geocoding-api.open-meteo.com/v1/search?name={name}&count=10&countryCode=US"
+GEOCODE_GLOBAL = "https://geocoding-api.open-meteo.com/v1/search?name={name}&count=10"
+# Fallback coordinates for non-US / US-territory bowl and international venues where countryCode=US omits results.
+KNOWN_NEUTRAL_COORDS = {
+    ("san juan", "pr"): (18.45, -66.06),
+    ("san juan", "puerto rico"): (18.45, -66.06),
+    ("san juan", ""): (18.45, -66.06),
+    ("nassau", ""): (25.04, -77.35),
+    ("london", ""): (51.556, -0.2795),
+    ("dublin", ""): (53.3352, -6.2285),
+    ("munich", ""): (48.2188, 11.6247),
+    ("mexico city", ""): (19.3029, -99.1505),
+    ("sao paulo", ""): (-23.5453, -46.4742),
+}
 FORECAST = ("https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
             "&hourly=temperature_2m,wind_speed_10m,precipitation_probability,snowfall,rain"
             "&wind_speed_unit=mph&temperature_unit=fahrenheit&forecast_days=7&timezone=UTC")
@@ -97,16 +110,31 @@ def lookup(city: str, state: str, get_json, cache: dict) -> tuple[float, float] 
     if key in cache:
         return cache[key]
     out = None
+    st_clean = (state or "").strip()
+    city_clean = (city or "").strip()
+    norm_key = (city_clean.lower(), st_clean.lower())
     try:
-        res = get_json(GEOCODE.format(name=urllib.parse.quote(city))).get("results") or []
-        for r in res:
-            if (r.get("admin1") or "").lower() == STATE_NAMES.get(state, state).lower():
-                out = (r["latitude"], r["longitude"])
+        use_global = st_clean.upper() in ("PR", "PUERTO RICO") or not st_clean
+        urls = [GEOCODE_GLOBAL] if use_global else [GEOCODE, GEOCODE_GLOBAL]
+        target = STATE_NAMES.get(st_clean.upper(), st_clean).lower()
+        for tpl in urls:
+            res = get_json(tpl.format(name=urllib.parse.quote(city_clean))).get("results") or []
+            if target:
+                for r in res:
+                    admin1 = (r.get("admin1") or "").lower()
+                    country = (r.get("country") or "").lower()
+                    cc = (r.get("country_code") or "").lower()
+                    if admin1 == target or country == target or cc == st_clean.lower():
+                        out = (r["latitude"], r["longitude"])
+                        break
+            if out is None and res:
+                out = (res[0]["latitude"], res[0]["longitude"])
+            if out is not None:
                 break
-        if out is None and res:
-            out = (res[0]["latitude"], res[0]["longitude"])
     except Exception:  # noqa: BLE001
         out = None
+    if out is None and norm_key in KNOWN_NEUTRAL_COORDS:
+        out = KNOWN_NEUTRAL_COORDS[norm_key]
     cache[key] = out
     return out
 
@@ -116,7 +144,9 @@ def forecast_note(city: str, state: str, kickoff: dt.datetime | None, now: dt.da
     """Weather note for one game, or '' when unknown. Never raises."""
     if indoor:
         return note(None, True)
-    if kickoff is None or not city or not state:
+    if kickoff is None or not city:
+        return ""
+    if not state and (city.strip().lower(), "") not in KNOWN_NEUTRAL_COORDS:
         return ""
     ahead = (kickoff - now).total_seconds() / 86400
     if ahead < -0.1 or ahead > MAX_AHEAD_DAYS:
@@ -140,7 +170,7 @@ STATE_NAMES = {
     "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana",
     "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico",
     "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
-    "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
-    "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington",
-    "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
+    "OR": "Oregon", "PA": "Pennsylvania", "PR": "Puerto Rico", "RI": "Rhode Island", "SC": "South Carolina",
+    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
+    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
 }
