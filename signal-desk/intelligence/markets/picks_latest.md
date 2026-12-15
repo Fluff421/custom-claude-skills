@@ -88,7 +88,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Tennessee Titans | moneyline | Tennessee Titans ML -111 | 52% | -0.9% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -2.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 63% | +2.8 pts | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -146 | 63% | +4.0% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -147 | 63% | +3.9% | Lean | 0.5 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +11.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 49.5 | 55% | +1.1 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -690 | 90% | +2.8% | No Play | 0 |
@@ -98,12 +98,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -6.5 (spread) | 53% | +2.0 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 52% | +0.5 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 79% | +3.8% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 55% | +3.9 pts | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | total | Over 38.5 | 56% | +1.3 pts | No Play | 0 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -146 (price estimated from the line) | 67% | +7.8% | No Play | 0 |
+| Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 55% | +3.6 pts | Lean | 0.5 |
+| Baltimore Ravens @ Pittsburgh Steelers | total | Over 38.5 | 56% | +1.2 pts | No Play | 0 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -146 (price estimated from the line) | 67% | +7.3% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 38.5 | 53% | +0.7 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -630 | 88% | +2.2% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -640 | 88% | +2.0% | No Play | 0 |
 
 ### NFL Best parlays
 
@@ -115,7 +115,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best 6-point teasers
 
-- Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5: model 48.4%, needs +160 to break even (reference payout +160), edge +10.0%, Max Play
+- Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5: model 48.3%, needs +160 to break even (reference payout +160), edge +9.9%, Max Play
 - Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5: model 48.3%, needs +160 to break even (reference payout +160), edge +9.8%, Max Play
 - Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.6%, Max Play
 - Under 55.5 -> 61.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5: model 48.0%, needs +160 to break even (reference payout +160), edge +9.6%, Max Play
