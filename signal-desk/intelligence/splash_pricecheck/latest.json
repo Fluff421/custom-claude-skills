@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T14:39:37.618024+00:00",
- "snapshot_age_hours": 21.6,
+ "generated_at": "2026-12-16T15:39:06.465246+00:00",
+ "snapshot_age_hours": 22.6,
  "games": [
   {
    "game": "South Alabama @ Fresno State",
@@ -947,8 +947,8 @@
    "moneyline": {
     "pick": "Jacksonville Jaguars ML +150",
     "tier": "No Play",
-    "prob": 0.4073,
-    "edge": 0.0073,
+    "prob": 0.4182,
+    "edge": 0.0182,
     "model_ml_side": "home"
    }
   },
@@ -1020,35 +1020,35 @@
     "pick": "Tampa Bay Buccaneers -6.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5367,
-    "edge": 1.24,
+    "prob": 0.5354,
+    "edge": 1.2,
     "proj": 8.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers -0.5 (teased)",
-     "prob": 0.7126
+     "prob": 0.7114
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5372,
-    "edge": 0.81,
-    "proj": 44.31,
+    "prob": 0.5368,
+    "edge": 0.8,
+    "proj": 44.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7522
+     "prob": 0.7518
     }
    },
    "moneyline": {
     "pick": "New Orleans Saints ML +260",
     "tier": "No Play",
-    "prob": 0.2777,
-    "edge": -0.0,
+    "prob": 0.2785,
+    "edge": 0.0008,
     "model_ml_side": "home"
    }
   },
