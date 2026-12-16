@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T02:39:33.667031+00:00",
- "snapshot_age_hours": 9.6,
+ "generated_at": "2026-12-16T03:38:48.581715+00:00",
+ "snapshot_age_hours": 10.6,
  "games": [
   {
    "game": "Buffalo @ North Texas",
@@ -120,35 +120,35 @@
     "pick": "Los Angeles Chargers +10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5179,
-    "edge": 0.56,
+    "prob": 0.5165,
+    "edge": 0.51,
     "proj": -9.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +16.5 (teased)",
-     "prob": 0.7269
+     "prob": 0.7258
     }
    },
    "total": {
     "pick": "Under 50.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5609,
-    "edge": 1.33,
-    "proj": 49.17,
+    "prob": 0.5614,
+    "edge": 1.34,
+    "proj": 49.16,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 56.5 (teased)",
-     "prob": 0.7683
+     "prob": 0.7686
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +570",
     "tier": "No Play",
-    "prob": 0.2093,
-    "edge": 0.0601,
+    "prob": 0.2086,
+    "edge": 0.0594,
     "model_ml_side": "away"
    }
   },
@@ -484,14 +484,14 @@
     "pick": "Under 56.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.6303,
-    "edge": 2.88,
-    "proj": 53.62,
+    "prob": 0.6317,
+    "edge": 2.91,
+    "proj": 53.59,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 62.5 (teased)",
-     "prob": 0.8127
+     "prob": 0.8136
     }
    },
    "moneyline": {
@@ -520,35 +520,35 @@
     "pick": "Philadelphia Eagles +10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5041,
-    "edge": 0.13,
+    "prob": 0.5096,
+    "edge": 0.3,
     "proj": -11.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +16.5 (teased)",
-     "prob": 0.7154
+     "prob": 0.7201
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5401,
-    "edge": 0.88,
-    "proj": 40.38,
+    "prob": 0.5389,
+    "edge": 0.85,
+    "proj": 40.35,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7541
+     "prob": 0.7533
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +540",
     "tier": "No Play",
-    "prob": 0.1871,
-    "edge": 0.0308,
+    "prob": 0.1896,
+    "edge": 0.0334,
     "model_ml_side": "away"
    }
   },
