@@ -44,7 +44,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.9% | No Play | 0 |
 | South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 51% | +3.4 pts | No Play | 0 |
 | South Alabama @ Fresno State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
-| South Alabama @ Fresno State | moneyline | South Alabama ML +160 | 38% | -0.3% | No Play | 0 |
+| South Alabama @ Fresno State | moneyline | South Alabama ML +154 | 38% | -1.2% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 62.5 | 55% | +4.2 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +260 | 31% | +2.8% | No Play | 0 |
