@@ -1,0 +1,104 @@
+{
+  "schema": "signal-desk.splash-picks.v1",
+  "kind": "picks",
+  "date_code": "SPL-P-20261215-1922",
+  "expected_rows": 2,
+  "duplicates": [],
+  "matches": [
+    "rec_ec5e0d13107b4e",
+    "rec_ec5e0d13107b4e"
+  ],
+  "unposted_games": [],
+  "age_hours": 0.52,
+  "freshness_warning": null,
+  "reference_matches": [
+    {
+      "reference_id": "rec_ec5e0d13107b4e",
+      "league": "NCAAF",
+      "date_central": "2026-12-15",
+      "away_team": "Buffalo",
+      "home_team": "North Texas",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_ec5e0d13107b4e",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_ec5e0d13107b4e",
+      "league": "NCAAF",
+      "date_central": "2026-12-15",
+      "away_team": "Buffalo",
+      "home_team": "North Texas",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_ec5e0d13107b4e",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-16T01:53:18.991727+00:00",
+  "input_sha256": "a48c41a2bef6c3ceabe3c6c80eaba21a94aeb5871ba2a688863812d8d4e4e88b",
+  "owner_review": null,
+  "actual_new_rows": 2,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [
+    {
+      "ticket_id": "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+300|50u|20261215_2000CST|Buffalo+13.5|Under56.5",
+      "ticket_id_basis": "Source-derived identity from contest ID contest_01M1C39WSS065P66ECQE7T30HT, ticket type (2-leg parlay), odds (+300), stake (50u), kickoff (2026-12-15 20:00 CST), and ordered selections.",
+      "ticket_type": "parlay",
+      "source": "Splash Sports Picks",
+      "date_code": "SPL-P-20261215-1922",
+      "placed_at_central": null,
+      "locked_at_central": null,
+      "stake": 50,
+      "potential_payout": 200,
+      "payout": null,
+      "payout_multiplier": 300,
+      "reported_result": "Pending",
+      "legs": [
+        {
+          "league": "NCAAF",
+          "away_team": "Buffalo",
+          "home_team": "North Texas",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-15",
+          "kickoff_central": "2026-12-15 20:00",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "Tue, Dec 15, 9:00 PM EST",
+          "market": "spread",
+          "selection": "Buffalo",
+          "line": 13.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Buffalo +13.5 (at North Texas) +100"
+        },
+        {
+          "league": "NCAAF",
+          "away_team": "Buffalo",
+          "home_team": "North Texas",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-15",
+          "kickoff_central": "2026-12-15 20:00",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "Tue, Dec 15, 9:00 PM EST",
+          "market": "total",
+          "selection": "Under",
+          "line": 56.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Under 56.5 (Buffalo @ North Texas) +100"
+        }
+      ]
+    }
+  ],
+  "source_tickets": {
+    "contest_01M1C39WSS065P66ECQE7T30HT|parlay|+300|50u|20261215_2000CST|Buffalo+13.5|Under56.5": "00874b64a87253670af507da387a7facc786841897a8c7e65a34b302424b3ac6"
+  },
+  "line_report": null,
+  "pick_report": "signal-desk/intelligence/splash_picks/SPL-P-20261215-1922.md"
+}
