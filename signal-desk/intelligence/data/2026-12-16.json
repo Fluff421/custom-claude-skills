@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T09:39:07+00:00",
+ "generated_at": "2026-12-16T10:38:50+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -7503,7 +7503,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-16T09:38:54+00:00",
+   "generated_at": "2026-12-16T10:38:40+00:00",
    "date": "2026-12-16",
    "games": [
     {
@@ -8917,10 +8917,10 @@
      "date": "2026-12-20",
      "frozen": false,
      "line": 1.5,
-     "total_line": 47.5,
+     "total_line": 48.5,
      "model_margin": -1.4000000000000004,
      "blend_margin": 0.4325000000000001,
-     "proj_total": 47.2654375,
+     "proj_total": 47.9654375,
      "factors": [
       "revenge -0.3 to home",
       "look-ahead +0.5 to home",
@@ -8953,15 +8953,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 47.5,
-       "price": -104.0,
-       "proj": 47.27,
-       "prob": 0.5108,
-       "edge": 0.23,
+       "line": 48.5,
+       "price": -115.0,
+       "proj": 47.97,
+       "prob": 0.5245,
+       "edge": 0.53,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 47.5",
+       "selection": "Under 48.5",
        "game_id": "rec_b82b8ca70ed04a",
        "game": "Indianapolis Colts @ Tennessee Titans",
        "priority": "primary",
@@ -9016,13 +9016,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 47.5,
-       "line": 53.5,
+       "base_line": 48.5,
+       "line": 54.5,
        "price": 0.0,
-       "prob": 0.7335,
+       "prob": 0.7433,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 47.5 -> 53.5",
+       "selection": "Under 48.5 -> 54.5",
        "game_id": "rec_b82b8ca70ed04a",
        "game": "Indianapolis Colts @ Tennessee Titans",
        "priority": "secondary",
@@ -10789,18 +10789,18 @@
        "side": "home",
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "price": -135.0,
+       "price": -136.0,
        "price_estimated": false,
        "proj": 3.61,
        "prob": 0.6491,
-       "edge": 0.0747,
+       "edge": 0.0729,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
        "units": 1.0,
-       "selection": "Pittsburgh Steelers ML -135",
+       "selection": "Pittsburgh Steelers ML -136",
        "game_id": "rec_4e023d8d25cd48",
        "game": "Baltimore Ravens @ Pittsburgh Steelers",
        "priority": "primary",
@@ -14949,5 +14949,5 @@
    "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "877837161f13b2dcd255b128ad16cde924e380cb32632f07c7dc1c5a3813a398"
+ "narrative_sha256": "6319e47da399b72de2bc811a0042e1a8a2029c15ed71588014418af008d3c275"
 }

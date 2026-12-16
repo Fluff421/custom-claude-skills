@@ -133,7 +133,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -238 | 75% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -135 | 65% | Strong Play | 1.0 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 65% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | Strong Play | 1.0 |
 | Texas Tech @ Miami | total | Under 62.5 | 54% | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +275 | 31% | Lean | 0.5 |
