@@ -118,7 +118,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 63% | +2.6% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -6.5 (spread) | 52% | +1.6 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | total | Over 44.5 | 54% | +0.9 pts | No Play | 0 |
+| Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.7 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -281 | 78% | +4.7% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 38.5 | 57% | +1.6 pts | Lean | 0.5 |

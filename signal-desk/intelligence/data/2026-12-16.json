@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T07:38:56+00:00",
+ "generated_at": "2026-12-16T08:11:38+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -7503,7 +7503,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-16T07:38:46+00:00",
+   "generated_at": "2026-12-16T08:11:23+00:00",
    "date": "2026-12-16",
    "games": [
     {
@@ -11715,10 +11715,10 @@
      "date": "2026-12-20",
      "frozen": false,
      "line": -6.5,
-     "total_line": 44.5,
+     "total_line": 45.5,
      "model_margin": -8.6,
      "blend_margin": -7.183199999999999,
-     "proj_total": 45.450906249999996,
+     "proj_total": 46.15090625,
      "factors": [
       "revenge +0.3 to home",
       "look-ahead +0.5 to home",
@@ -11751,15 +11751,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 44.5,
-       "price": -116.0,
-       "proj": 45.45,
-       "prob": 0.5436,
-       "edge": 0.95,
+       "line": 45.5,
+       "price": -103.0,
+       "proj": 46.15,
+       "prob": 0.5298,
+       "edge": 0.65,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 44.5",
+       "selection": "Over 45.5",
        "game_id": "rec_a48ca2b741d64d",
        "game": "Denver Broncos @ Las Vegas Raiders",
        "priority": "primary",
@@ -11813,13 +11813,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 44.5,
-       "line": 38.5,
+       "base_line": 45.5,
+       "line": 39.5,
        "price": 0.0,
-       "prob": 0.7565,
+       "prob": 0.747,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 44.5 -> 38.5",
+       "selection": "Over 45.5 -> 39.5",
        "game_id": "rec_a48ca2b741d64d",
        "game": "Denver Broncos @ Las Vegas Raiders",
        "priority": "secondary",
