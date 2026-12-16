@@ -6,30 +6,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 52% | +6.1 pts | No Play | 0 |
-| Western Michigan @ Texas State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Texas State ML -440 | 80% | -1.6% | No Play | 0 |
-| Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
-| Indiana @ BYU | total | Over 44.5 | 54% | +3.4 pts | Lean | 0.5 |
-| Indiana @ BYU | moneyline | Indiana ML -108 | 54% | +2.3% | No Play | 0 |
-| South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 51% | +3.4 pts | No Play | 0 |
-| South Alabama @ Fresno State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
-| South Alabama @ Fresno State | moneyline | Fresno State ML -175 | 62% | -1.8% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +8.5 (spread) | 53% | +8.3 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Under 53.5 | 50% | +0.1 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | +3.7% | Lean | 0.5 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 67.5 | 57% | +5.6 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | UConn ML -130 | 55% | -1.7% | No Play | 0 |
-| Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.3 pts | No Play | 0 |
-| Stanford @ Oregon State | total | Under 65.5 | 50% | +0.1 pts | No Play | 0 |
-| Stanford @ Oregon State | moneyline | Oregon State ML -130 | 59% | +2.6% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -14 (spread) | 52% | +7.0 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -550 | 84% | -0.4% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +0.6% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.9 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.8% | No Play | 0 |
@@ -39,6 +24,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Georgia Southern | spread | Toledo +7.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Under 53.5 | 50% | +0.2 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +235 | 31% | +1.2% | No Play | 0 |
+| Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 52% | +6.1 pts | No Play | 0 |
+| Western Michigan @ Texas State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
+| Western Michigan @ Texas State | moneyline | Texas State ML -440 | 80% | -1.6% | No Play | 0 |
+| Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
+| Indiana @ BYU | total | Over 44.5 | 54% | +3.4 pts | Lean | 0.5 |
+| Indiana @ BYU | moneyline | Indiana ML -108 | 54% | +2.3% | No Play | 0 |
+| South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 51% | +3.4 pts | No Play | 0 |
+| South Alabama @ Fresno State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
+| South Alabama @ Fresno State | moneyline | Fresno State ML -175 | 62% | -1.8% | No Play | 0 |
+| Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.3 pts | No Play | 0 |
+| Stanford @ Oregon State | total | Under 65.5 | 50% | +0.1 pts | No Play | 0 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -130 | 59% | +2.6% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +0.6% | No Play | 0 |
 | Boise State @ Texas | spread | Boise State +18.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Boise State ML +750 | 11% | -0.8% | No Play | 0 |
@@ -57,7 +57,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 44.5 + Under 67.5: model 30.7%, needs +273 to break even (reference payout +273), edge +3.8%, Lean
+- Under 67.5 + Over 44.5: model 30.7%, needs +273 to break even (reference payout +273), edge +3.8%, Lean
 - Under 67.5 + Over 36.5: model 32.2%, needs +250 to break even (reference payout +250), edge +3.6%, Lean
 - Under 67.5 + Iowa ML +185: model 21.7%, needs +444 to break even (reference payout +444), edge +3.4%, Lean
 - Under 67.5 + Texas Tech ML +275: model 17.3%, needs +616 to break even (reference payout +616), edge +3.3%, Lean
@@ -87,21 +87,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 54% | +0.8 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -199 | 67% | +0.8% | No Play | 0 |
-| New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +188 | 36% | +1.4% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars +3.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Over 42.5 | 50% | +0.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML +152 | 39% | -0.9% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 53% | +2.0 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 45.5 | 54% | +0.8 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +179 | 35% | -0.9% | No Play | 0 |
-| Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +164 | 36% | -1.8% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Indianapolis Colts +1.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 47.5 | 51% | +0.2 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Tennessee Titans ML -113 | 52% | -1.2% | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +164 | 36% | -1.8% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
+| New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +188 | 36% | +1.4% | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 50.5 | 56% | +1.3 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -640 | 88% | +1.2% | No Play | 0 |
