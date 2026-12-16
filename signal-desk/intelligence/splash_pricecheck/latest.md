@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-16 17:39Z
+# Pick-time check at the newest Splash lines, 2026-12-16 18:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 25 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 26 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 11 Lean-or-better plays at the current Splash lines (25 games checked).
 
@@ -16,7 +16,7 @@ Warning: the newest Splash snapshot is 25 hours old. Paste a fresh File 1 dump b
 | Indiana @ BYU | 2026-12-18 | total | Over 44.5 | Lean | 54.1% | 3.41 |  |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.3% | 1.11 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 58.9% | 1.96 |  |
-| Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.2% | 1.07 |  |
+| Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.5% | 1.2 |  |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.5% | 1.2 |  |
 | New England Patriots @ Kansas City Chiefs | 2026-12-21 | total | Under 38.5 | Lean | 57.1% | 1.56 |  |
 
@@ -32,7 +32,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | New England Patriots @ Kansas City Chiefs | Under 44.5 (teased) | 77.5% |
 | San Francisco 49ers @ Los Angeles Chargers | Under 56.5 (teased) | 76.9% |
 | Indiana @ BYU | Over 38.5 (teased) | 76.5% |
-| Cleveland Browns @ New York Giants | Over 33.5 (teased) | 76.2% |
+| Cleveland Browns @ New York Giants | Over 33.5 (teased) | 76.0% |
 | Denver Broncos @ Las Vegas Raiders | Over 38.5 (teased) | 75.6% |
 
 All games and markets are in latest.json.
