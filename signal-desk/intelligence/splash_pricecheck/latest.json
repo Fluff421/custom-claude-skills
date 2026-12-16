@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T20:39:27.977835+00:00",
- "snapshot_age_hours": 27.6,
+ "generated_at": "2026-12-16T21:18:08.539505+00:00",
+ "snapshot_age_hours": 28.2,
  "games": [
   {
    "game": "South Alabama @ Fresno State",
@@ -20,35 +20,35 @@
     "pick": "Fresno State -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5159,
-    "edge": 0.6,
+    "prob": 0.5171,
+    "edge": 0.64,
     "proj": 7.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Fresno State +2.5 (teased)",
-     "prob": 0.6648
+     "prob": 0.6659
     }
    },
    "total": {
     "pick": "Under 55.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5249,
-    "edge": 2.04,
-    "proj": 53.46,
+    "prob": 0.51,
+    "edge": 0.81,
+    "proj": 54.69,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 61.5 (teased)",
-     "prob": 0.7318
+     "prob": 0.6999
     }
    },
    "moneyline": {
-    "pick": "South Alabama ML +150",
+    "pick": "Fresno State ML -182",
     "tier": "No Play",
-    "prob": 0.3778,
-    "edge": -0.0222,
+    "prob": 0.6245,
+    "edge": -0.0209,
     "model_ml_side": "home"
    }
   },
@@ -120,35 +120,35 @@
     "pick": "Alabama -13.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5269,
-    "edge": 1.15,
+    "prob": 0.5248,
+    "edge": 1.06,
     "proj": 21.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Alabama -7.5 (teased)",
-     "prob": 0.6683
+     "prob": 0.6661
     }
    },
    "total": {
-    "pick": "Over 54.5",
-    "side": "over",
+    "pick": "Under 54.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5047,
-    "edge": 0.39,
-    "proj": 54.89,
+    "prob": 0.506,
+    "edge": 0.49,
+    "proj": 54.01,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 48.5 (teased)",
-     "prob": 0.6884
+     "pick": "Under 60.5 (teased)",
+     "prob": 0.6912
     }
    },
    "moneyline": {
     "pick": "Alabama ML -629",
     "tier": "No Play",
-    "prob": 0.883,
-    "edge": 0.0202,
+    "prob": 0.8806,
+    "edge": 0.0178,
     "model_ml_side": "home"
    }
   },
@@ -220,35 +220,35 @@
     "pick": "Florida Atlantic +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5179,
-    "edge": 0.67,
+    "prob": 0.5183,
+    "edge": 0.69,
     "proj": 1.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Florida Atlantic +8.5 (teased)",
-     "prob": 0.6806
+     "prob": 0.681
     }
    },
    "total": {
     "pick": "Under 65.5",
     "side": "under",
-    "tier": "Strong Play",
-    "prob": 0.5597,
-    "edge": 4.98,
-    "proj": 60.52,
+    "tier": "Lean",
+    "prob": 0.5351,
+    "edge": 2.88,
+    "proj": 62.62,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 71.5 (teased)",
-     "prob": 0.8009
+     "prob": 0.7528
     }
    },
    "moneyline": {
     "pick": "Florida Atlantic ML +116",
     "tier": "No Play",
-    "prob": 0.4686,
-    "edge": 0.0057,
+    "prob": 0.4694,
+    "edge": 0.0065,
     "model_ml_side": "home"
    }
   },
@@ -684,14 +684,14 @@
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5481,
-    "edge": 1.05,
-    "proj": 40.55,
+    "prob": 0.5138,
+    "edge": 0.3,
+    "proj": 39.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7596
+     "prob": 0.7357
     }
    },
    "moneyline": {
@@ -970,35 +970,35 @@
     "pick": "Miami Dolphins +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5261,
-    "edge": 0.81,
+    "prob": 0.522,
+    "edge": 0.68,
     "proj": 12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +19.5 (teased)",
-     "prob": 0.7326
+     "prob": 0.7291
     }
    },
    "total": {
-    "pick": "Under 42.5",
-    "side": "under",
+    "pick": "Over 42.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5158,
-    "edge": 0.35,
-    "proj": 42.15,
+    "prob": 0.5186,
+    "edge": 0.4,
+    "proj": 42.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 48.5 (teased)",
-     "prob": 0.7371
+     "pick": "Over 36.5 (teased)",
+     "prob": 0.7391
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +750",
     "tier": "No Play",
-    "prob": 0.1505,
-    "edge": 0.0328,
+    "prob": 0.1488,
+    "edge": 0.0312,
     "model_ml_side": "home"
    }
   },
@@ -1170,35 +1170,35 @@
     "pick": "Western Michigan +12.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5187,
-    "edge": 0.7,
+    "prob": 0.5195,
+    "edge": 0.73,
     "proj": 8.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Western Michigan +18.5 (teased)",
-     "prob": 0.6852
+     "prob": 0.6859
     }
    },
    "total": {
-    "pick": "Over 55.5",
-    "side": "over",
+    "pick": "Under 55.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5015,
-    "edge": 0.12,
-    "proj": 55.62,
+    "prob": 0.5092,
+    "edge": 0.75,
+    "proj": 54.75,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 49.5 (teased)",
-     "prob": 0.6812
+     "pick": "Under 61.5 (teased)",
+     "prob": 0.6983
     }
    },
    "moneyline": {
     "pick": "Western Michigan ML +340",
     "tier": "No Play",
-    "prob": 0.2153,
-    "edge": -0.0119,
+    "prob": 0.2165,
+    "edge": -0.0108,
     "model_ml_side": "away"
    }
   },
@@ -1217,8 +1217,8 @@
    "ledger_record_id": "rec_df1bb579917b49",
    "model_status": "",
    "spread": {
-    "pick": "Kansas City Chiefs -10.5",
-    "side": "home",
+    "pick": "New England Patriots +10.5",
+    "side": "away",
     "tier": "No Play",
     "prob": 0.5028,
     "edge": 0.09,
@@ -1226,29 +1226,29 @@
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Kansas City Chiefs -4.5 (teased)",
-     "prob": 0.663
+     "pick": "New England Patriots +16.5 (teased)",
+     "prob": 0.7142
     }
    },
    "total": {
     "pick": "Under 38.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5713,
-    "edge": 1.56,
-    "proj": 36.94,
+    "prob": 0.6251,
+    "edge": 2.76,
+    "proj": 35.74,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 44.5 (teased)",
-     "prob": 0.7752
+     "prob": 0.8095
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +440",
     "tier": "No Play",
-    "prob": 0.1991,
-    "edge": 0.0139,
+    "prob": 0.2018,
+    "edge": 0.0166,
     "model_ml_side": "home"
    }
   }
