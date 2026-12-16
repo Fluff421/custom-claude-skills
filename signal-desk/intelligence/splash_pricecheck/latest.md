@@ -1,10 +1,10 @@
-# Pick-time check at the newest Splash lines, 2026-12-16 05:39Z
+# Pick-time check at the newest Splash lines, 2026-12-16 06:08Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
 Warning: the newest Splash snapshot is 13 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-11 Lean-or-better plays at the current Splash lines (26 games checked).
+11 Lean-or-better plays at the current Splash lines (25 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -19,12 +19,6 @@ Warning: the newest Splash snapshot is 13 hours old. Paste a fresh File 1 dump b
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 58.9% | 1.96 |  |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.2% | 1.07 |  |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.7% | 1.24 |  |
-
-Tier or side changed since the early-week line:
-
-| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
-|---|---|---|---|---|---|---|---|
-| Buffalo @ North Texas | 2026-12-15 | total | Under 57.5 | No Play | 50.7% | 0.58 | was over No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
