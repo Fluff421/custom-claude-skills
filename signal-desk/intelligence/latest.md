@@ -141,10 +141,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas Tech @ Miami | moneyline | Texas Tech ML +275 | 31% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Iowa @ Tennessee | moneyline | Iowa ML +185 | 38% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -281 | 78% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -280 | 78% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | total | Under 38.5 | 57% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 89% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -930 + Under 56.5 + Kansas City Chiefs ML -600 | model 55.0%, needs +152 to break even, edge +15.3%, Max Play
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -599 | 89% | Lean | 0.5 |
+- NFL parlay: Green Bay Packers ML -930 + Under 56.5 + Kansas City Chiefs ML -599 | model 55.0%, needs +152 to break even, edge +15.3%, Max Play
 - NFL parlay: Green Bay Packers ML -930 + Under 56.5 | model 61.4%, needs +116 to break even, edge +15.2%, Max Play
 - NFL parlay: Green Bay Packers ML -930 + Seattle Seahawks ML -660 + Under 56.5 | model 55.3%, needs +149 to break even, edge +15.1%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 38.5 -> 44.5 | model 49.5%, needs +160 to break even, edge +11.1%, Max Play
