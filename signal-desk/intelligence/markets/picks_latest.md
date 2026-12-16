@@ -15,27 +15,27 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | South Alabama @ Fresno State | spread | Fresno State -4 (spread) | 51% | +3.4 pts | No Play | 0 |
 | South Alabama @ Fresno State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
 | South Alabama @ Fresno State | moneyline | Fresno State ML -175 | 62% | -1.8% | No Play | 0 |
-| Louisiana @ Jacksonville State | spread | Jacksonville State +2.5 (spread) | 51% | +1.8 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Louisiana ML -135 | 56% | -1.6% | No Play | 0 |
-| UTSA @ Air Force | spread | UTSA +8.5 (spread) | 53% | +8.2 pts | Lean | 0.5 |
-| UTSA @ Air Force | total | Over 53.5 | 50% | +0.0 pts | No Play | 0 |
+| UTSA @ Air Force | spread | UTSA +8.5 (spread) | 53% | +8.3 pts | Lean | 0.5 |
+| UTSA @ Air Force | total | Under 53.5 | 50% | +0.1 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | +3.7% | Lean | 0.5 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 67.5 | 57% | +5.6 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | UConn ML -130 | 55% | -1.7% | No Play | 0 |
-| Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 52% | +6.1 pts | No Play | 0 |
-| Stanford @ Oregon State | total | Over 65.5 | 50% | +0.0 pts | No Play | 0 |
-| Stanford @ Oregon State | moneyline | Oregon State ML -130 | 59% | +2.5% | No Play | 0 |
+| Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.3 pts | No Play | 0 |
+| Stanford @ Oregon State | total | Under 65.5 | 50% | +0.1 pts | No Play | 0 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -130 | 59% | +2.6% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -14 (spread) | 52% | +7.0 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -550 | 84% | -0.4% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.5 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +0.8% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +0.6% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.9 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.8% | No Play | 0 |
+| Louisiana @ Jacksonville State | spread | Jacksonville State +2.5 (spread) | 51% | +1.5 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Under 50.5 | 50% | +0.1 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Louisiana ML -135 | 56% | -1.4% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +7.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Under 53.5 | 50% | +0.2 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +235 | 31% | +1.2% | No Play | 0 |
