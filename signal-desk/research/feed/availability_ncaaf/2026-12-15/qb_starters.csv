@@ -1,5 +1,29 @@
-game,team,side,starter,classification,replacement,evidence_text,source_url,source_date,checked_at_central,verified,report_utc
-Buffalo @ North Texas,North Texas,home,Tayven Jackson,game_time_decision,James Tyre,"Coach Neal Brown (Mon 2026-12-14): feels better than a week ago about Jackson availability; Jackson practiced; Chaston Ditta ruled out. Game-time decision for Frisco Football Classic. James Tyre (converted WR) likely if Jackson sits.",https://meangreensports.com/news/2026/12/14/mean-green-eyeing-history-in-frisco-football-classic,2026-12-14,2026-12-15 14:20 CT,verified,2026-12-14T18:49:00Z
-Buffalo @ North Texas,Buffalo,away,Jason Wright,starter_playing,,ESPN/CBS list Jason Wright as Buffalo starting QB; no late change reports,https://www.cbssports.com/college-football/news/buffalo-north-texas-seek-rebound-in-frisco-football-classic/,2026-12-14,2026-12-15 14:20 CT,verified,
-Kennesaw State @ Tulsa,Tulsa,home,Dexter Williams II,starter_playing,Baylor Hayes (portal opt-out),"Coach Tre Lamb confirmed Baylor Hayes entered transfer portal and will not play. Dexter Williams II (ex-Kennesaw State) will start. Williams had 340 yds / 3 TD in limited 2026 action.",https://www.nationalfootballpost.com/2026/12/14/tulsa-turns-to-new-qb-vs-kennesaw-state-in-salute-to-veterans-bowl,2026-12-14,2026-12-15 14:25 CT,verified,2026-12-09T00:00:00Z
-Kennesaw State @ Tulsa,Kennesaw State,away,Landon Varnes,likely_starter,Rickie Collins (questionable),"Kennesaw switched to Landon Varnes in early November and has not lost since. Rickie Collins remains questionable with injury; Varnes threw for 311 yds / 3 TD in RS finale.",https://www.al.com/sports/2026/12/scouting-report-what-you-need-to-know-about-tuesdays-salute-to-veterans-bowl.html,2026-12-15,2026-12-15 14:25 CT,verified,
+game,team,side,starter,classification,replacement,evidence_text,source_url,source_date,checked_at_central,verified
+Buffalo @ North Texas,North Texas,home,Tayven Jackson,starter_questionable,James Tyre,"Coach Neal Brown (Mon): feels better than a week ago about Jackson availability; Jackson practiced; Chaston Ditta ruled out. Game-time decision. James Tyre likely if Jackson sits.",https://meangreensports.com/news/2026/12/14/mean-green-eyeing-history-in-frisco-football-classic,2026-12-14,2026-12-15 21:50 CT,true
+Buffalo @ North Texas,Buffalo,away,Jason Wright,starter_playing,,ESPN/CBS list Jason Wright as Buffalo starting QB; no late change reports,https://www.cbssports.com/college-football/news/buffalo-north-texas-seek-rebound-in-frisco-football-classic/,2026-12-14,2026-12-15 21:50 CT,false
+Kennesaw State @ Tulsa,Tulsa,home,Dexter Williams II,starter_playing,,Coach Tre Lamb confirmed Baylor Hayes entered transfer portal and will not play. Dexter Williams II will start.,https://www.nationalfootballpost.com/2026/12/14/tulsa-turns-to-new-qb-vs-kennesaw-state-in-salute-to-veterans-bowl,2026-12-14,2026-12-15 21:50 CT,false
+Kennesaw State @ Tulsa,Kennesaw State,away,Landon Varnes,starter_playing,Rickie Collins,Kennesaw switched to Landon Varnes; Rickie Collins questionable with injury.,https://www.al.com/sports/2026/12/scouting-report-what-you-need-to-know-about-tuesdays-salute-to-veterans-bowl.html,2026-12-15,2026-12-15 21:50 CT,false
+South Alabama @ Fresno State,South Alabama,away,unknown,unknown,,Not rechecked this run; official conference report not published or not opened,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+South Alabama @ Fresno State,Fresno State,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Cincinnati @ Alabama,Cincinnati,away,unknown,unknown,,Not rechecked this run; bowl game,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Cincinnati @ Alabama,Alabama,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Indiana @ BYU,Indiana,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Indiana @ BYU,BYU,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+UConn @ Florida Atlantic,UConn,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+UConn @ Florida Atlantic,Florida Atlantic,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Boise State @ Texas,Boise State,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Boise State @ Texas,Texas,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Iowa @ Tennessee,Iowa,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Iowa @ Tennessee,Tennessee,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Texas Tech @ Miami,Texas Tech,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Texas Tech @ Miami,Miami,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+App State @ Middle Tennessee,App State,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+App State @ Middle Tennessee,Middle Tennessee,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Western Michigan @ Texas State,Western Michigan,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Western Michigan @ Texas State,Texas State,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Arizona State @ Washington,Arizona State,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Arizona State @ Washington,Washington,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Delaware @ Miami (OH),Delaware,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Delaware @ Miami (OH),Miami (OH),home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Toledo @ Georgia Southern,Toledo,away,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
+Toledo @ Georgia Southern,Georgia Southern,home,unknown,unknown,,Not rechecked this run,https://www.nfl.com/injuries/,2026-12-15,2026-12-15 21:50 CT,false
