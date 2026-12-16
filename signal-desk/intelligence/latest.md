@@ -126,25 +126,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -890 | 95% | Lean | 0.5 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -670 | 90% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 80% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 90% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -320 | 80% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 67.5 | 57% | Strong Play | 1.0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -247 | 75% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 75% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 65% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -154 | 64% | Lean | 0.5 |
 | Texas Tech @ Miami | total | Under 62.5 | 55% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -324 | 79% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -323 | 79% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -577 | 89% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -890 + Under 56.5 + Kansas City Chiefs ML -577 | model 55.0%, needs +158 to break even, edge +16.3%, Max Play
 - NFL parlay: Green Bay Packers ML -890 + Under 56.5 | model 61.4%, needs +120 to break even, edge +16.0%, Max Play
-- NFL parlay: Green Bay Packers ML -890 + Seattle Seahawks ML -670 + Under 56.5 | model 55.3%, needs +153 to break even, edge +15.8%, Max Play
+- NFL parlay: Green Bay Packers ML -890 + Seattle Seahawks ML -650 + Under 56.5 | model 55.3%, needs +154 to break even, edge +16.0%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 37.5 -> 43.5 | model 49.0%, needs +160 to break even, edge +10.5%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 42.5 -> 36.5 | model 48.6%, needs +160 to break even, edge +10.2%, Max Play
