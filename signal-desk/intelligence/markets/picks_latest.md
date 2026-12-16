@@ -83,10 +83,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -630 | 90% | +3.7% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 54% | +2.9 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 55% | +1.1 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -350 | 80% | +2.6% | No Play | 0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -351 | 80% | +2.6% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 54% | +0.8 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -183 | 67% | +2.7% | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -188 | 67% | +2.1% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars +3 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Over 42.5 | 51% | +0.2 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -155 | 61% | +0.1% | No Play | 0 |
@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +166 | 36% | -1.6% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 36% | +0.9% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +182 | 36% | +0.7% | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 50.5 | 56% | +1.3 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -670 | 88% | +0.7% | No Play | 0 |
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 65% | +6.9% | Strong Play | 1 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | +3.2 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -154 | 64% | +3.5% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -149 | 64% | +4.3% | Lean | 0.5 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 63% | +3.3% | Lean | 0.5 |
