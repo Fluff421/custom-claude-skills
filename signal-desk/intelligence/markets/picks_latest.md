@@ -8,9 +8,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 24% | +0.5% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.3 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +124 | 43% | -1.5% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 57% | +5.9 pts | Strong Play | 1 |
@@ -19,14 +19,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.6 pts | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 65.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
 | Cincinnati @ Alabama | spread | Alabama -16.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -800 | 88% | -1.2% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +8.5 (spread) | 54% | +8.3 pts | Lean | 0.5 |
-| UTSA @ Air Force | total | Under 53.5 | 50% | +0.2 pts | No Play | 0 |
-| UTSA @ Air Force | moneyline | UTSA ML +260 | 32% | +4.3% | Lean | 0.5 |
+| UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
+| UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
 | Boise State @ Texas | spread | Boise State +18.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Boise State ML +810 | 11% | +0.0% | No Play | 0 |
@@ -52,8 +52,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas Tech @ Miami | total | Under 62.5 | 55% | +4.2 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +270 | 29% | +1.7% | No Play | 0 |
 | Arizona State @ Washington | spread | Washington -6 (spread) | 50% | +0.4 pts | No Play | 0 |
-| Arizona State @ Washington | total | Over 50.5 | 51% | +0.6 pts | No Play | 0 |
-| Arizona State @ Washington | moneyline | Arizona State ML +195 | 34% | +0.4% | No Play | 0 |
+| Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
+| Arizona State @ Washington | moneyline | Arizona State ML +195 | 33% | -0.6% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +385 | 20% | -0.2% | No Play | 0 |
@@ -61,10 +61,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Under 68.5 + Over 36.5: model 32.4%, needs +261 to break even (reference payout +261), edge +4.7%, Lean
-- Under 65.5 + Over 36.5: model 30.4%, needs +278 to break even (reference payout +278), edge +4.0%, Lean
 - Over 44.5 + Over 36.5: model 30.7%, needs +273 to break even (reference payout +273), edge +3.9%, Lean
-- Under 68.5 + Under 65.5: model 30.5%, needs +275 to break even (reference payout +275), edge +3.8%, Lean
 - Under 68.5 + Over 44.5: model 30.8%, needs +270 to break even (reference payout +270), edge +3.7%, Lean
+- Under 66.5 + Over 36.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
+- Over 45.5 + Over 36.5: model 30.5%, needs +268 to break even (reference payout +268), edge +3.3%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -72,7 +72,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.5%, needs +160 to break even (reference payout +160), edge +5.0%, Lean
 - Under 68.5 -> 74.5 + Over 36.5 -> 30.5: model 59.4%, needs -120 to break even (reference payout -120), edge +4.9%, Lean
 - Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5: model 43.0%, needs +160 to break even (reference payout +160), edge +4.5%, Lean
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 45.5 -> 39.5: model 42.7%, needs +160 to break even (reference payout +160), edge +4.2%, Lean
+- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 66.5 -> 72.5: model 42.9%, needs +160 to break even (reference payout +160), edge +4.4%, Lean
 
 ## NFL
 

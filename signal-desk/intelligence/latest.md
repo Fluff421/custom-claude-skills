@@ -133,10 +133,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 86% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +220 | 35% | Lean | 0.5 |
-| UTSA @ Air Force | moneyline | UTSA ML +260 | 32% | Lean | 0.5 |
+| UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
@@ -147,8 +147,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -592 | 89% | Lean | 0.5 |
 - NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +261 to break even, edge +4.7%, Lean
-- NCAAF parlay: Under 65.5 + Over 36.5 | model 30.4%, needs +278 to break even, edge +4.0%, Lean
 - NCAAF parlay: Over 44.5 + Over 36.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
+- NCAAF parlay: Under 68.5 + Over 44.5 | model 30.8%, needs +270 to break even, edge +3.7%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 62.5 -> 68.5 | model 44.0%, needs +160 to break even, edge +5.5%, Strong Play
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.5%, needs +160 to break even, edge +5.0%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 | model 59.4%, needs -120 to break even, edge +4.9%, Lean
