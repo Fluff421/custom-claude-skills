@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas Tech @ Miami | moneyline | Texas Tech ML +270 | 29% | +1.7% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +7 (spread) | 50% | +0.6 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
-| Arizona State @ Washington | moneyline | Arizona State ML +205 | 32% | -0.5% | No Play | 0 |
+| Arizona State @ Washington | moneyline | Arizona State ML +245 | 29% | +0.4% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +385 | 20% | -0.2% | No Play | 0 |
