@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T23:39:42.175685+00:00",
- "snapshot_age_hours": 30.6,
+ "generated_at": "2026-12-17T00:39:03.801987+00:00",
+ "snapshot_age_hours": 31.6,
  "games": [
   {
    "game": "South Alabama @ Fresno State",
@@ -397,9 +397,9 @@
    "moneyline": {
     "pick": "Texas Tech ML +225",
     "tier": "No Play",
-    "prob": 0.3036,
-    "edge": -0.0041,
-    "model_ml_side": "home"
+    "prob": 0.2875,
+    "edge": -0.0202,
+    "model_ml_side": "away"
    }
   },
   {
@@ -470,35 +470,35 @@
     "pick": "Philadelphia Eagles +10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.3,
+    "prob": 0.5041,
+    "edge": 0.13,
     "proj": -11.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +16.5 (teased)",
-     "prob": 0.7201
+     "prob": 0.7154
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5389,
-    "edge": 0.85,
-    "proj": 40.35,
+    "prob": 0.5414,
+    "edge": 0.9,
+    "proj": 40.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7533
+     "prob": 0.755
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +540",
     "tier": "No Play",
-    "prob": 0.1896,
-    "edge": 0.0334,
+    "prob": 0.1871,
+    "edge": 0.0308,
     "model_ml_side": "away"
    }
   },
@@ -519,36 +519,36 @@
    "spread": {
     "pick": "Washington Commanders -5.5",
     "side": "home",
-    "tier": "No Play",
-    "prob": 0.5302,
-    "edge": 0.94,
+    "tier": "Lean",
+    "prob": 0.5303,
+    "edge": 1.02,
     "proj": 8.100000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Washington Commanders +0.5 (teased)",
-     "prob": 0.7026
+     "prob": 0.7048
     }
    },
    "total": {
     "pick": "Over 41.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5351,
-    "edge": 0.77,
-    "proj": 42.27,
+    "prob": 0.5365,
+    "edge": 0.8,
+    "proj": 42.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 35.5 (teased)",
-     "prob": 0.7507
+     "prob": 0.7516
     }
    },
    "moneyline": {
     "pick": "Washington Commanders ML -240",
     "tier": "No Play",
-    "prob": 0.6889,
-    "edge": -0.017,
+    "prob": 0.6906,
+    "edge": -0.0153,
     "model_ml_side": "home"
    }
   },
@@ -569,36 +569,36 @@
    "spread": {
     "pick": "Pittsburgh Steelers -2.5",
     "side": "home",
-    "tier": "Lean",
-    "prob": 0.5341,
-    "edge": 1.15,
+    "tier": "No Play",
+    "prob": 0.5289,
+    "edge": 0.9,
     "proj": 5.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +3.5 (teased)",
-     "prob": 0.7253
+     "prob": 0.7187
     }
    },
    "total": {
     "pick": "Over 38.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5399,
-    "edge": 0.87,
-    "proj": 39.37,
+    "prob": 0.5376,
+    "edge": 0.82,
+    "proj": 39.32,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
-     "prob": 0.754
+     "prob": 0.7524
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML -142",
     "tier": "No Play",
-    "prob": 0.6044,
-    "edge": 0.0176,
+    "prob": 0.5989,
+    "edge": 0.0121,
     "model_ml_side": "home"
    }
   },
@@ -720,35 +720,35 @@
     "pick": "Los Angeles Rams -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.522,
-    "edge": 0.68,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": 5.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Rams +2.5 (teased)",
-     "prob": 0.6926
+     "prob": 0.6903
     }
    },
    "total": {
     "pick": "Under 51.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5386,
-    "edge": 0.84,
-    "proj": 50.66,
+    "prob": 0.5351,
+    "edge": 0.77,
+    "proj": 50.73,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
-     "prob": 0.7531
+     "prob": 0.7507
     }
    },
    "moneyline": {
     "pick": "Dallas Cowboys ML +168",
     "tier": "No Play",
-    "prob": 0.3858,
-    "edge": 0.0126,
+    "prob": 0.3769,
+    "edge": 0.0038,
     "model_ml_side": "home"
    }
   },
@@ -820,35 +820,35 @@
     "pick": "Detroit Lions +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5151,
-    "edge": 0.47,
+    "prob": 0.5165,
+    "edge": 0.51,
     "proj": 0.8000000000000003,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Detroit Lions +9.5 (teased)",
-     "prob": 0.7215
+     "prob": 0.7226
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5394,
-    "edge": 0.86,
-    "proj": 44.64,
+    "prob": 0.5379,
+    "edge": 0.83,
+    "proj": 44.67,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7536
+     "prob": 0.7526
     }
    },
    "moneyline": {
     "pick": "Detroit Lions ML +160",
     "tier": "No Play",
-    "prob": 0.3784,
-    "edge": -0.0062,
+    "prob": 0.3793,
+    "edge": -0.0053,
     "model_ml_side": "home"
    }
   },
@@ -920,35 +920,35 @@
     "pick": "Jacksonville Jaguars +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5193,
-    "edge": 0.6,
+    "prob": 0.5206,
+    "edge": 0.64,
     "proj": 1.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville Jaguars +9.5 (teased)",
-     "prob": 0.7248
+     "prob": 0.7259
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5078,
-    "edge": 0.17,
-    "proj": 42.67,
+    "prob": 0.5045,
+    "edge": 0.1,
+    "proj": 42.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7314
+     "prob": 0.729
     }
    },
    "moneyline": {
     "pick": "Jacksonville Jaguars ML +150",
     "tier": "No Play",
-    "prob": 0.4136,
-    "edge": 0.0136,
+    "prob": 0.4145,
+    "edge": 0.0145,
     "model_ml_side": "home"
    }
   },
@@ -970,35 +970,35 @@
     "pick": "Miami Dolphins +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5179,
-    "edge": 0.56,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": 12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +19.5 (teased)",
-     "prob": 0.7257
+     "prob": 0.7268
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5206,
-    "edge": 0.45,
-    "proj": 42.95,
+    "prob": 0.5173,
+    "edge": 0.38,
+    "proj": 42.88,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7405
+     "prob": 0.7382
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +750",
     "tier": "No Play",
-    "prob": 0.1471,
-    "edge": 0.0295,
+    "prob": 0.1477,
+    "edge": 0.03,
     "model_ml_side": "home"
    }
   },
@@ -1020,35 +1020,35 @@
     "pick": "Tampa Bay Buccaneers -6.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5367,
-    "edge": 1.24,
+    "prob": 0.5341,
+    "edge": 1.15,
     "proj": 8.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers -0.5 (teased)",
-     "prob": 0.7126
+     "prob": 0.7103
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5376,
-    "edge": 0.82,
-    "proj": 44.32,
+    "prob": 0.5384,
+    "edge": 0.84,
+    "proj": 44.34,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7524
+     "prob": 0.753
     }
    },
    "moneyline": {
     "pick": "New Orleans Saints ML +260",
     "tier": "No Play",
-    "prob": 0.2777,
-    "edge": -0.0,
+    "prob": 0.2793,
+    "edge": 0.0016,
     "model_ml_side": "home"
    }
   },
@@ -1070,35 +1070,35 @@
     "pick": "Arizona Cardinals +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5234,
-    "edge": 0.73,
+    "prob": 0.5261,
+    "edge": 0.81,
     "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Arizona Cardinals +9.5 (teased)",
-     "prob": 0.7281
+     "prob": 0.7303
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5371,
-    "edge": 0.81,
-    "proj": 44.31,
+    "prob": 0.5355,
+    "edge": 0.77,
+    "proj": 44.27,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7521
+     "prob": 0.7509
     }
    },
    "moneyline": {
     "pick": "Arizona Cardinals ML +156",
     "tier": "No Play",
-    "prob": 0.3839,
-    "edge": -0.0067,
+    "prob": 0.3858,
+    "edge": -0.0049,
     "model_ml_side": "away"
    }
   },

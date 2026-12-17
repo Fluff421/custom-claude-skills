@@ -51,9 +51,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona State @ Washington | spread | Washington -6 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +190 | 34% | -0.2% | No Play | 0 |
-| South Alabama @ Fresno State | spread | Fresno State -3.5 (spread) | 52% | +4.2 pts | No Play | 0 |
-| South Alabama @ Fresno State | total | Under 56.5 | 51% | +1.1 pts | No Play | 0 |
-| South Alabama @ Fresno State | moneyline | Fresno State ML -135 | 59% | +1.2% | No Play | 0 |
 
 ### NCAAF Best parlays
 

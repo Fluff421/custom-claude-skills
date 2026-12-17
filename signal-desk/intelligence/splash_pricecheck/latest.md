@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-16 23:39Z
+# Pick-time check at the newest Splash lines, 2026-12-17 00:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 31 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 32 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 11 Lean-or-better plays at the current Splash lines (25 games checked).
 
@@ -14,10 +14,10 @@ Warning: the newest Splash snapshot is 31 hours old. Paste a fresh File 1 dump b
 | Cincinnati @ Alabama | 2026-12-18 | spread | Alabama -13.5 | Lean | 52.5% | 1.06 |  |
 | Indiana @ BYU | 2026-12-18 | total | Over 44.5 | Lean | 54.1% | 3.41 |  |
 | UConn @ Florida Atlantic | 2026-12-18 | total | Under 65.5 | Lean | 53.5% | 2.88 |  |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.4% | 1.15 |  |
+| Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.0% | 1.02 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 59.2% | 2.02 |  |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.7% | 1.24 |  |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.7% | 1.24 |  |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.4% | 1.15 |  |
 | New England Patriots @ Kansas City Chiefs | 2026-12-21 | total | Under 38.5 | Lean | 62.5% | 2.76 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
@@ -32,7 +32,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | San Francisco 49ers @ Los Angeles Chargers | Under 56.5 (teased) | 76.9% |
 | Indiana @ BYU | Over 38.5 (teased) | 76.5% |
 | Denver Broncos @ Las Vegas Raiders | Over 38.5 (teased) | 75.6% |
-| Baltimore Ravens @ Pittsburgh Steelers | Over 32.5 (teased) | 75.4% |
-| Detroit Lions @ Minnesota Vikings | Under 51.5 (teased) | 75.4% |
+| Seattle Seahawks @ Philadelphia Eagles | Over 33.5 (teased) | 75.5% |
+| UConn @ Florida Atlantic | Under 71.5 (teased) | 75.3% |
 
 All games and markets are in latest.json.

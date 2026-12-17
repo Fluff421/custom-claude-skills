@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:33:34+00:00",
+ "generated_at": "2026-12-17T00:38:50+00:00",
  "date": "2026-12-16",
  "games": [
   {
@@ -4355,7 +4355,7 @@
    "game": "South Alabama @ Fresno State",
    "league": "NCAAF",
    "date": "2026-12-16",
-   "frozen": false,
+   "frozen": true,
    "line": 2.5,
    "total_line": 56.5,
    "model_margin": 7.7,
@@ -4376,7 +4376,7 @@
      "side": "home",
      "team": "Fresno State",
      "line": -3.5,
-     "price": -115.0,
+     "price": -112.0,
      "proj": 7.7,
      "prob": 0.5171,
      "edge": 4.2,
@@ -4393,7 +4393,7 @@
      "market": "total",
      "side": "under",
      "line": 56.5,
-     "price": -105.0,
+     "price": -110.0,
      "proj": 55.39,
      "prob": 0.5136,
      "edge": 1.11,
