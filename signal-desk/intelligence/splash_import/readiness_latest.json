@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-16T01:53:18.991727+00:00",
-  "central_date": "2026-12-15",
+  "checked_at": "2026-12-17T17:24:10.058765+00:00",
+  "central_date": "2026-12-17",
   "ready": true,
   "policy": {
     "narrative_hours": 4,
@@ -10,74 +10,74 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.244,
+      "age_hours": 0.743,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.252,
+      "age_hours": 0.756,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 8.805,
+      "age_hours": 48.319,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.239,
+      "age_hours": 0.205,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 8.839,
+      "age_hours": 48.305,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.252,
+      "age_hours": 0.756,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.271,
+      "age_hours": 0.786,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
-      "max_age_hours": 26,
+      "max_age_hours": 4,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 13.338
+      "age_hours": 1.852
     },
     "espn-sync.yml": {
-      "age_hours": 1.438,
+      "age_hours": 1.952,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.421,
+      "age_hours": 1.845,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 13.671,
+      "age_hours": 5.186,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 8.81h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 8.84h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 48.32h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 48.31h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
     "injury_data"
   ],
   "paper_picks_only": true,
-  "source_revision": "e7e346abd30e8a0fab9493eee1347d1b8c03ee3d",
+  "source_revision": "722600b6f7963ae7b5ae788f16428369d9f08faa",
   "input_git_blobs": {
     "validate_artifacts.py": "c7ce614262f44c867f00634afa7f01c91b4e8b77",
-    "intelligence/latest.json": "82135ecf9dcde1add27c747ceb51d4e338efa2b9",
-    "intelligence/latest.md": "367e208ba18e391d96cdff224baffded3cb445ea",
-    "intelligence/data/2026-12-15.json": "82135ecf9dcde1add27c747ceb51d4e338efa2b9",
-    "data/snapshot.json": "0843945f2dacb6bcb684d2a77664a3ce18d85dff",
-    "data/ops_status.json": "3200024d38c7ed701c62c00be3a323bd52961ea6",
-    "data/producer_health/markets.json": "29a11d6fcbab31f15c5439764d7a3ce6ca8cdb59",
+    "intelligence/latest.json": "ad6186cb89d2ed13ec77cbe822c6abd45c027842",
+    "intelligence/latest.md": "49771fa8ed430bf924675ea213530a797064d0b8",
+    "intelligence/data/2026-12-17.json": "ad6186cb89d2ed13ec77cbe822c6abd45c027842",
+    "data/snapshot.json": "124be76fcb448eb9e06d4e2ae238249ddac7db07",
+    "data/ops_status.json": "13fb5848e64e0ce4747cb58b02b0664bb54ac401",
+    "data/producer_health/markets.json": "b576a1fe266376b254152997c25bcfad055a99f4",
     "intelligence/splash_lines/latest.md": "8ff9595b02e776aa558bea2d81e8f1742abf5c65",
-    "intelligence/splash_pricecheck/latest.json": "2c26a252cfd0a50830da2c709cf67342351473de",
-    "intelligence/splash_pricecheck/latest.md": "532bd84ebf518f705308c6c173cf4263fd498614"
+    "intelligence/splash_pricecheck/latest.json": "95258e0b1d910a67eeceac877a3954eaff4b46f2",
+    "intelligence/splash_pricecheck/latest.md": "ffc1bc159e8da452f8fa07b73fd77c35b03b03da"
   },
   "note": "Repository-executed readiness; import acceptance is a separate decision."
 }
