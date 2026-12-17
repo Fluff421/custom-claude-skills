@@ -6,12 +6,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.3 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Louisiana ML -142 | 57% | -1.9% | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 65.5 | 54% | +2.9 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
@@ -42,7 +42,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 55% | +3.8 pts | Lean | 0.5 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +110 | 46% | -2.1% | No Play | 0 |
-| Cincinnati @ Alabama | spread | Alabama -16.5 (spread) | 52% | +4.5 pts | No Play | 0 |
+| Cincinnati @ Alabama | spread | Alabama -15.5 (spread) | 52% | +5.5 pts | Lean | 0.5 |
 | Cincinnati @ Alabama | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | Cincinnati @ Alabama | moneyline | Alabama ML -650 | 87% | -0.1% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
@@ -114,12 +114,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -253 | 76% | +4.5% | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 51% | +1.0 pts | No Play | 0 |
-| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | +3.2 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -163 | 64% | +2.2% | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.2 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 56% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 64% | +6.8% | Strong Play | 1 |
+| Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 51% | +1.0 pts | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | +3.2 pts | Strong Play | 1 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -163 | 64% | +2.2% | No Play | 0 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.4 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 63% | +3.5% | Lean | 0.5 |
