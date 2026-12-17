@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-17 01:40Z
+# Pick-time check at the newest Splash lines, 2026-12-17 02:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 33 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 34 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 11 Lean-or-better plays at the current Splash lines (25 games checked).
 
@@ -17,7 +17,7 @@ Warning: the newest Splash snapshot is 33 hours old. Paste a fresh File 1 dump b
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.0% | 1.02 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 56.5 | Lean | 59.2% | 2.02 |  |
 | Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.7% | 1.24 |  |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.4% | 1.15 |  |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.9% | 1.32 |  |
 | New England Patriots @ Kansas City Chiefs | 2026-12-21 | total | Under 38.5 | Lean | 62.5% | 2.76 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):

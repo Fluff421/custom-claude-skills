@@ -8,11 +8,11 @@ Overall graded picks: 209-202 (Brier 0.2539).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.4% | 2.7 |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.9% | 3.1 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.0% | 2.4 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +4.5 (spread) | 0.5 | 53.7% | 2.9 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +8.5 (spread) | 0.5 | 52.9% | 8.2 |
-- New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 0.4 pts, away loses 0.57 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-16] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-16] [priced: Spencer Rattler led passing 2026-12-13]; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
+- New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 0.4 pts, away loses 1.02 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-16] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-16] [priced: Spencer Rattler led passing 2026-12-13]; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.73 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 47F, wind 9mph, precip 1% | sev=0.00 | open-meteo
 - New York Jets @ Arizona Cardinals: injuries: home loses 0.41 pts, away loses 0.24 pts; rest +0.5 pts to home; travel +0.7 pts to home; weather: indoor | sev=0.00
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather: 58F, Mostly cloudy | no severity
@@ -111,7 +111,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; Cincinnati Bengals @ Carolina Panthers; Stanford @ Oregon State; New Orleans Saints @ Tampa Bay Buccaneers; Louisiana @ Jacksonville State; UTSA @ Air Force; Liberty @ New Mexico
+- 32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Stanford @ Oregon State; Louisiana @ Jacksonville State; UTSA @ Air Force; Cincinnati Bengals @ Carolina Panthers; Liberty @ New Mexico
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
 
@@ -123,10 +123,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -870 | 96% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -640 | 91% | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -323 | 81% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -323 | 80% | Lean | 0.5 |
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -113 | 56% | Lean | 0.5 |
@@ -141,10 +141,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -870 + Seattle Seahawks ML -640 + Under 56.5 | model 55.8%, needs +155 to break even, edge +16.7%, Max Play
 - NFL parlay: Green Bay Packers ML -870 + Under 56.5 | model 61.7%, needs +121 to break even, edge +16.4%, Max Play
-- NFL parlay: Green Bay Packers ML -870 + Washington Commanders ML -243 + Under 56.5 | model 47.0%, needs +212 to break even, edge +14.9%, Max Play
+- NFL parlay: Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -323 + Under 56.5 | model 49.8%, needs +189 to break even, edge +15.2%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5 | model 51.3%, needs +160 to break even, edge +12.9%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 50.5 -> 56.5 | model 50.6%, needs +160 to break even, edge +12.1%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 42.5 -> 36.5 | model 50.2%, needs +160 to break even, edge +11.7%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 42.5 -> 36.5 | model 50.0%, needs +160 to break even, edge +11.6%, Max Play
 - NCAAF parlay: Under 65.5 + Over 36.5 | model 30.4%, needs +278 to break even, edge +4.0%, Lean
 - NCAAF parlay: Over 44.5 + Over 36.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
 - NCAAF parlay: Under 62.5 + Over 36.5 | model 31.3%, needs +264 to break even, edge +3.8%, Lean
