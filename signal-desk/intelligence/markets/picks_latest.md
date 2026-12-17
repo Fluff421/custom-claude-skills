@@ -12,23 +12,23 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UTSA @ Air Force | spread | UTSA +8.5 (spread) | 53% | +8.2 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | +3.7% | Lean | 0.5 |
-| App State @ Middle Tennessee | spread | Middle Tennessee +6 (spread) | 51% | +3.4 pts | No Play | 0 |
-| App State @ Middle Tennessee | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
-| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +185 | 36% | +0.7% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
+| App State @ Middle Tennessee | spread | Middle Tennessee +6 (spread) | 51% | +3.4 pts | No Play | 0 |
+| App State @ Middle Tennessee | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
+| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +185 | 36% | +0.7% | No Play | 0 |
 | Boise State @ Texas | spread | Boise State +18.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Boise State ML +700 | 11% | -1.6% | No Play | 0 |
-| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.3 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 50% | +0.0 pts | No Play | 0 |
-| Wyoming @ Tulane | moneyline | Wyoming ML -130 | 55% | -1.6% | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.6 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Under 45.5 | 50% | +0.1 pts | No Play | 0 |
+| Wyoming @ Tulane | moneyline | Wyoming ML -130 | 55% | -1.8% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.8 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 44% | -1.9% | No Play | 0 |
-| San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.5 pts | No Play | 0 |
-| San Diego State @ UNLV | total | Over 51.5 | 50% | +0.0 pts | No Play | 0 |
+| San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.6 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Under 51.5 | 50% | +0.1 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 55% | +3.8 pts | Lean | 0.5 |

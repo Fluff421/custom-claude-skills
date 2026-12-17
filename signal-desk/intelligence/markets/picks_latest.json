@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:28:29+00:00",
+ "generated_at": "2026-12-17T06:33:36+00:00",
  "date": "2026-12-17",
  "games": [
   {
@@ -1547,145 +1547,6 @@
    ]
   },
   {
-   "game_id": "rec_07b3da831dee4e",
-   "game": "App State @ Middle Tennessee",
-   "league": "NCAAF",
-   "date": "2026-12-21",
-   "frozen": false,
-   "line": -6.0,
-   "total_line": 52.5,
-   "model_margin": -2.799999999999999,
-   "blend_margin": -5.4798,
-   "proj_total": 53.506,
-   "factors": [
-    "injuries: home -0.02, away -0.2",
-    "weather: 54F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "line": 6.0,
-     "price": -105.0,
-     "proj": -2.799999999999999,
-     "prob": 0.5138,
-     "edge": 3.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Middle Tennessee +6 (spread)",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 52.5,
-     "price": -105.0,
-     "proj": 53.51,
-     "prob": 0.5123,
-     "edge": 1.01,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 52.5",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "line": 0.0,
-     "price": 185.0,
-     "price_estimated": false,
-     "proj": -5.48,
-     "prob": 0.3575,
-     "edge": 0.0066,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Middle Tennessee ML +185",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "base_line": 6.0,
-     "line": 12.0,
-     "price": 0.0,
-     "prob": 0.6423,
-     "push": 0.0231,
-     "crosses": [
-      7
-     ],
-     "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 52.5,
-     "line": 46.5,
-     "price": 0.0,
-     "prob": 0.6743,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 52.5 -> 46.5",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Middle Tennessee",
-     "line": 3.0,
-     "prob": 0.4211
-    },
-    {
-     "team": "App State",
-     "line": -9.0,
-     "prob": 0.3841
-    },
-    {
-     "team": "Middle Tennessee",
-     "line": 9.0,
-     "prob": 0.5912
-    },
-    {
-     "team": "App State",
-     "line": -3.0,
-     "prob": 0.5451
-    }
-   ]
-  },
-  {
    "game_id": "rec_78cb247f7d6248",
    "game": "Indiana @ BYU",
    "league": "NCAAF",
@@ -1822,6 +1683,145 @@
      "team": "Indiana",
      "line": 1.5,
      "prob": 0.5785
+    }
+   ]
+  },
+  {
+   "game_id": "rec_07b3da831dee4e",
+   "game": "App State @ Middle Tennessee",
+   "league": "NCAAF",
+   "date": "2026-12-21",
+   "frozen": false,
+   "line": -6.0,
+   "total_line": 52.5,
+   "model_margin": -2.799999999999999,
+   "blend_margin": -5.4798,
+   "proj_total": 53.506,
+   "factors": [
+    "injuries: home -0.02, away -0.2",
+    "weather: 54F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "line": 6.0,
+     "price": -105.0,
+     "proj": -2.799999999999999,
+     "prob": 0.5138,
+     "edge": 3.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Middle Tennessee +6 (spread)",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 52.5,
+     "price": -105.0,
+     "proj": 53.51,
+     "prob": 0.5123,
+     "edge": 1.01,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 52.5",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "line": 0.0,
+     "price": 185.0,
+     "price_estimated": false,
+     "proj": -5.48,
+     "prob": 0.3575,
+     "edge": 0.0066,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Middle Tennessee ML +185",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "base_line": 6.0,
+     "line": 12.0,
+     "price": 0.0,
+     "prob": 0.6423,
+     "push": 0.0231,
+     "crosses": [
+      7
+     ],
+     "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 52.5,
+     "line": 46.5,
+     "price": 0.0,
+     "prob": 0.6743,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 52.5 -> 46.5",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Middle Tennessee",
+     "line": 3.0,
+     "prob": 0.4211
+    },
+    {
+     "team": "App State",
+     "line": -9.0,
+     "prob": 0.3841
+    },
+    {
+     "team": "Middle Tennessee",
+     "line": 9.0,
+     "prob": 0.5912
+    },
+    {
+     "team": "App State",
+     "line": -3.0,
+     "prob": 0.5451
     }
    ]
   },
@@ -2113,10 +2113,14 @@
    "line": -2.5,
    "total_line": 45.5,
    "model_margin": 1.799999999999999,
-   "blend_margin": -1.8421,
-   "proj_total": 45.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -1.7962,
+   "proj_total": 45.398,
+   "factors": [
+    "injuries: home -0.12, away -0.39"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -2125,8 +2129,8 @@
      "line": 2.5,
      "price": -115.0,
      "proj": 1.799999999999999,
-     "prob": 0.5175,
-     "edge": 4.3,
+     "prob": 0.5187,
+     "edge": 4.6,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2138,16 +2142,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 45.5,
-     "price": -108.0,
-     "proj": 45.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -112.0,
+     "proj": 45.4,
+     "prob": 0.5013,
+     "edge": 0.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 45.5",
+     "selection": "Under 45.5",
      "game_id": "rec_e84d479e99fe49",
      "game": "Wyoming @ Tulane",
      "priority": "primary",
@@ -2160,9 +2164,9 @@
      "line": 0.0,
      "price": -130.0,
      "price_estimated": false,
-     "proj": -1.84,
-     "prob": 0.5488,
-     "edge": -0.0164,
+     "proj": -1.8,
+     "prob": 0.5476,
+     "edge": -0.0176,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2185,7 +2189,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.6532,
+     "prob": 0.6541,
      "push": 0,
      "crosses": [
       3,
@@ -2201,14 +2205,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 45.5,
-     "line": 39.5,
+     "line": 51.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6535,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 45.5 -> 39.5",
+     "selection": "Under 45.5 -> 51.5",
      "game_id": "rec_e84d479e99fe49",
      "game": "Wyoming @ Tulane",
      "priority": "secondary",
@@ -2220,22 +2224,22 @@
     {
      "team": "Tulane",
      "line": -0.5,
-     "prob": 0.4396
+     "prob": 0.4408
     },
     {
      "team": "Wyoming",
      "line": -5.5,
-     "prob": 0.4008
+     "prob": 0.3997
     },
     {
      "team": "Tulane",
      "line": 5.5,
-     "prob": 0.5992
+     "prob": 0.6003
     },
     {
      "team": "Wyoming",
      "line": 0.5,
-     "prob": 0.5604
+     "prob": 0.5592
     }
    ]
   },
@@ -2386,10 +2390,14 @@
    "line": 2.5,
    "total_line": 51.5,
    "model_margin": 3.0,
-   "blend_margin": 2.5765,
-   "proj_total": 51.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 2.5918,
+   "proj_total": 51.418,
+   "factors": [
+    "injuries: home -0.14, away -0.27"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -2398,8 +2406,8 @@
      "line": -2.5,
      "price": -108.0,
      "proj": 3.0,
-     "prob": 0.502,
-     "edge": 0.5,
+     "prob": 0.5024,
+     "edge": 0.6,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2411,16 +2419,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 51.5,
-     "price": -108.0,
-     "proj": 51.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -112.0,
+     "proj": 51.42,
+     "prob": 0.501,
+     "edge": 0.08,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 51.5",
+     "selection": "Under 51.5",
      "game_id": "rec_c0e8b9fcb3df45",
      "game": "San Diego State @ UNLV",
      "priority": "primary",
@@ -2433,9 +2441,9 @@
      "line": 0.0,
      "price": -130.0,
      "price_estimated": false,
-     "proj": 2.58,
-     "prob": 0.5681,
-     "edge": 0.0029,
+     "proj": 2.59,
+     "prob": 0.5685,
+     "edge": 0.0033,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2458,7 +2466,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.6385,
+     "prob": 0.6382,
      "push": 0,
      "crosses": [
       3,
@@ -2474,14 +2482,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 51.5,
-     "line": 45.5,
+     "line": 57.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.653,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 51.5 -> 45.5",
+     "selection": "Under 51.5 -> 57.5",
      "game_id": "rec_c0e8b9fcb3df45",
      "game": "San Diego State @ UNLV",
      "priority": "secondary",
@@ -2493,22 +2501,22 @@
     {
      "team": "UNLV",
      "line": -5.5,
-     "prob": 0.4194
+     "prob": 0.4198
     },
     {
      "team": "San Diego State",
      "line": -0.5,
-     "prob": 0.4208
+     "prob": 0.4204
     },
     {
      "team": "UNLV",
      "line": 0.5,
-     "prob": 0.5792
+     "prob": 0.5796
     },
     {
      "team": "San Diego State",
      "line": 5.5,
-     "prob": 0.5806
+     "prob": 0.5802
     }
    ]
   },
