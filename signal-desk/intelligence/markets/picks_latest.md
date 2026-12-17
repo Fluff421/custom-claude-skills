@@ -35,7 +35,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +124 | 44% | -0.7% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.5 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 52.5 | 50% | +0.1 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +310 | 26% | +1.2% | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
 | Iowa @ Tennessee | spread | Iowa +4.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 38% | +0.5% | No Play | 0 |
@@ -86,13 +86,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +3.9% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 54% | +3.1 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 55% | +1.1 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -332 | 81% | +3.9% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -333 | 81% | +3.8% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 36% | -1.9% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | +1.5 pts | Lean | 0.5 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -189 | 67% | +1.3% | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -188 | 67% | +1.4% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Houston Texans -6.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 41.5 | 54% | +0.9 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -313 | 78% | +1.8% | No Play | 0 |
@@ -135,8 +135,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Green Bay Packers ML -880 + Seattle Seahawks ML -650 + Under 56.5: model 55.6%, needs +151 to break even (reference payout +151), edge +15.7%, Max Play
 - Green Bay Packers ML -880 + Under 56.5 + Kansas City Chiefs ML -566: model 54.7%, needs +156 to break even (reference payout +156), edge +15.6%, Max Play
 - Green Bay Packers ML -880 + Under 56.5: model 61.4%, needs +117 to break even (reference payout +117), edge +15.4%, Max Play
-- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -332 + Under 56.5: model 49.6%, needs +183 to break even (reference payout +183), edge +14.2%, Max Play
 - Seattle Seahawks ML -650 + Under 56.5 + Kansas City Chiefs ML -566: model 51.9%, needs +165 to break even (reference payout +165), edge +14.2%, Max Play
+- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -333 + Under 56.5: model 49.6%, needs +183 to break even (reference payout +183), edge +14.2%, Max Play
 
 ### NFL Best 6-point teasers
 
