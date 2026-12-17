@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-17T03:39:08+00:00",
+ "generated_at": "2026-12-17T04:38:59+00:00",
  "upcoming_best": [
   {
    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
@@ -168,16 +168,6 @@
     "injuries: home loses 0.14 pts, away loses 0.0 pts",
     "weather -0.2 pts to home",
     "weather: 34F, wind 13mph, precip 25% | sev=0.25 | open-meteo"
-   ]
-  },
-  {
-   "game": "South Alabama @ Fresno State",
-   "pick": "Fresno State -3.5 (spread)",
-   "prob": 0.5171,
-   "why": [
-    "injuries: home loses 0.12 pts, away loses 0.32 pts",
-    "weather -0.2 pts to home",
-    "weather: 78F, wind 14mph, precip 59% | sev=0.25 | open-meteo"
    ]
   },
   {
@@ -349,6 +339,36 @@
   }
  ],
  "recent_closed": [
+  {
+   "game": "South Alabama @ Fresno State",
+   "date": "2026-12-16",
+   "league": "NCAAF",
+   "tier": "No Play",
+   "pick": "Fresno State -3.5 (spread)",
+   "grade": "Win",
+   "units": 0.0,
+   "prob": 0.5171,
+   "clv": 0.0,
+   "actual_home_margin": 31.0,
+   "model_margin": 7.7,
+   "line_margin": null,
+   "closing_spread_home": -3.5,
+   "notes": [
+    "adjusted margin +7.7 (closer than base model)",
+    "factors that pointed the right way: injuries +0.2",
+    "factors that pointed the wrong way: weather -0.2",
+    "pick covered by +27.5 points"
+   ],
+   "model_error": 23.3,
+   "adjusted_margin": 7.7,
+   "factors_helped": [
+    "injuries +0.2"
+   ],
+   "factors_hurt": [
+    "weather -0.2"
+   ],
+   "cover_margin": 27.5
+  },
   {
    "game": "Kennesaw State @ Tulsa",
    "date": "2026-12-15",
@@ -913,13 +933,13 @@
   {
    "league": "NCAAF",
    "tier": "No Play",
-   "wins": 140,
+   "wins": 141,
    "losses": 125,
    "pushes": 4,
-   "hit": 0.528,
+   "hit": 0.53,
    "brier": 0.2498,
    "avg_clv": 0.43,
-   "n": 269
+   "n": 270
   },
   {
    "league": "NFL",
@@ -1001,13 +1021,13 @@
   {
    "league": "ALL",
    "tier": "No Play",
-   "wins": 155,
+   "wins": 156,
    "losses": 139,
    "pushes": 5,
-   "hit": 0.527,
-   "brier": 0.2497,
+   "hit": 0.529,
+   "brier": 0.2496,
    "avg_clv": 0.4,
-   "n": 299
+   "n": 300
   }
  ],
  "edge_buckets": [
@@ -1031,9 +1051,9 @@
   },
   {
    "edge": "4-6",
-   "wins": 9,
+   "wins": 10,
    "losses": 7,
-   "hit": 0.562
+   "hit": 0.588
   },
   {
    "edge": "6-+",
@@ -1057,9 +1077,9 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 329,
-   "graded_with_factor_record": 3,
-   "brier": 0.2539,
+   "graded": 330,
+   "graded_with_factor_record": 4,
+   "brier": 0.2538,
    "last_calibrated": "2026-12-16T21:16:45.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-16 (shadow; picks unchanged)\nmarket blend: k=0.153 (raw -0.278 +/- 0.514, n=112); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 3\nmargin RMSE base 2.96 vs adjusted 3.03 vs line 4.56 (n=3); ATS base 1.0 vs adjusted 1.0 (n=3)"
   },
@@ -1090,7 +1110,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "329/30",
+   "progress": "330/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1114,7 +1134,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.153,
    "gate": ">= 30 graded with scores",
-   "progress": "112/30",
+   "progress": "113/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1129,7 +1149,7 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "3/30",
+   "progress": "4/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   },
   {
@@ -1181,13 +1201,13 @@
   }
  ],
  "data_gaps": [
-  "32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cincinnati Bengals @ Carolina Panthers; Stanford @ Oregon State; Louisiana @ Jacksonville State; UTSA @ Air Force; Liberty @ New Mexico",
+  "31 of 31 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cincinnati Bengals @ Carolina Panthers; Stanford @ Oregon State; Louisiana @ Jacksonville State; UTSA @ Air Force; Liberty @ New Mexico",
   "1 games inside the forecast window have no weather note",
-  "NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)"
+  "NCAAF quarterback checks cover 0 of 15 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 417,
-  "wins": 209,
+  "graded": 418,
+  "wins": 210,
   "losses": 202,
   "brier": 0.2539
  },
@@ -7496,7 +7516,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-17T03:38:53+00:00",
+   "generated_at": "2026-12-17T04:38:46+00:00",
    "date": "2026-12-16",
    "games": [
     {
@@ -8362,7 +8382,7 @@
        "side": "away",
        "team": "UTSA",
        "line": 8.5,
-       "price": -115.0,
+       "price": -108.0,
        "proj": 0.3999999999999999,
        "prob": 0.5294,
        "edge": 8.2,
@@ -10080,18 +10100,18 @@
        "side": "home",
        "team": "Arizona Cardinals",
        "line": 0.0,
-       "price": 178.0,
+       "price": 179.0,
        "price_estimated": false,
        "proj": -3.05,
        "prob": 0.3736,
-       "edge": 0.0139,
+       "edge": 0.0152,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Arizona Cardinals ML +178",
+       "selection": "Arizona Cardinals ML +179",
        "game_id": "rec_7788be69b67b46",
        "game": "New York Jets @ Arizona Cardinals",
        "priority": "primary",
@@ -10359,18 +10379,18 @@
        "side": "away",
        "team": "San Francisco 49ers",
        "line": 0.0,
-       "price": -650.0,
+       "price": -640.0,
        "price_estimated": false,
        "proj": -9.99,
        "prob": 0.8771,
-       "edge": 0.0105,
+       "edge": 0.0123,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "San Francisco 49ers ML -650",
+       "selection": "San Francisco 49ers ML -640",
        "game_id": "rec_90e94cf2c55543",
        "game": "San Francisco 49ers @ Los Angeles Chargers",
        "priority": "primary",
@@ -11853,10 +11873,10 @@
      "league": "NCAAF",
      "date": "2026-12-16",
      "frozen": true,
-     "line": 2.5,
+     "line": 3.5,
      "total_line": 56.5,
      "model_margin": 7.7,
-     "blend_margin": 3.2956,
+     "blend_margin": 4.1426,
      "proj_total": 55.387,
      "factors": [
       "weather -0.2 to home",
@@ -11873,7 +11893,7 @@
        "side": "home",
        "team": "Fresno State",
        "line": -3.5,
-       "price": -112.0,
+       "price": -110.0,
        "proj": 7.7,
        "prob": 0.5171,
        "edge": 4.2,
@@ -11908,18 +11928,18 @@
        "side": "home",
        "team": "Fresno State",
        "line": 0.0,
-       "price": -135.0,
-       "price_estimated": false,
-       "proj": 3.3,
-       "prob": 0.5869,
-       "edge": 0.0124,
+       "price": -153,
+       "price_estimated": true,
+       "proj": 4.14,
+       "prob": 0.6087,
+       "edge": 0.004,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Fresno State ML -135",
+       "selection": "Fresno State ML -153 (price estimated from the line)",
        "game_id": "rec_19f4691a189248",
        "game": "South Alabama @ Fresno State",
        "priority": "primary",
@@ -11932,15 +11952,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Fresno State",
-       "base_line": -2.5,
-       "line": 3.5,
+       "base_line": -3.5,
+       "line": 2.5,
        "price": 0.0,
-       "prob": 0.6504,
+       "prob": 0.641,
        "push": 0,
        "crosses": [
         3
        ],
-       "selection": "Fresno State -2.5 -> +3.5 (crosses 3)",
+       "selection": "Fresno State -3.5 -> +2.5 (crosses 3)",
        "game_id": "rec_19f4691a189248",
        "game": "South Alabama @ Fresno State",
        "priority": "secondary",
@@ -11968,23 +11988,23 @@
      "alt_spreads": [
       {
        "team": "Fresno State",
-       "line": -5.5,
-       "prob": 0.4379
+       "line": -6.5,
+       "prob": 0.4321
       },
       {
        "team": "South Alabama",
-       "line": -0.5,
-       "prob": 0.4025
+       "line": 0.5,
+       "prob": 0.4057
       },
       {
        "team": "Fresno State",
-       "line": 0.5,
-       "prob": 0.5975
+       "line": -0.5,
+       "prob": 0.5943
       },
       {
        "team": "South Alabama",
-       "line": 5.5,
-       "prob": 0.5621
+       "line": 6.5,
+       "prob": 0.5679
       }
      ]
     }
@@ -14917,5 +14937,5 @@
    "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "0260821d4461592773b0981639cead04b749e10ffbf037f718ac2305d3dc9399"
+ "narrative_sha256": "e5537adb601060e10bb6810671c45bf7423c147542d9c13028abcff3df17f61b"
 }
