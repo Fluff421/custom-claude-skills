@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T20:39:44.659490+00:00",
- "snapshot_age_hours": 2.8,
+ "generated_at": "2026-12-17T21:39:28.631793+00:00",
+ "snapshot_age_hours": 3.8,
  "games": [
   {
    "game": "San Francisco 49ers @ Los Angeles Chargers",
@@ -20,35 +20,35 @@
     "pick": "Los Angeles Chargers +10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5165,
-    "edge": 0.51,
+    "prob": 0.5151,
+    "edge": 0.47,
     "proj": -9.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +16.5 (teased)",
-     "prob": 0.7258
+     "prob": 0.7247
     }
    },
    "total": {
     "pick": "Under 50.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.563,
-    "edge": 1.38,
-    "proj": 49.12,
+    "prob": 0.5636,
+    "edge": 1.39,
+    "proj": 49.11,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 56.5 (teased)",
-     "prob": 0.7697
+     "prob": 0.7701
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +520",
     "tier": "No Play",
-    "prob": 0.2168,
-    "edge": 0.0555,
+    "prob": 0.2161,
+    "edge": 0.0548,
     "model_ml_side": "away"
    }
   },
@@ -197,8 +197,8 @@
    "moneyline": {
     "pick": "Florida Atlantic ML +106",
     "tier": "No Play",
-    "prob": 0.4686,
-    "edge": -0.0168,
+    "prob": 0.4872,
+    "edge": 0.0018,
     "model_ml_side": "home"
    }
   },
@@ -297,8 +297,8 @@
    "moneyline": {
     "pick": "Iowa ML +162",
     "tier": "No Play",
-    "prob": 0.3851,
-    "edge": 0.0035,
+    "prob": 0.3941,
+    "edge": 0.0124,
     "model_ml_side": "away"
    }
   },
@@ -370,35 +370,35 @@
     "pick": "Buffalo Bills -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5179,
-    "edge": 0.56,
+    "prob": 0.5275,
+    "edge": 0.85,
     "proj": 3.3000000000000007,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Buffalo Bills +3.5 (teased)",
-     "prob": 0.7098
+     "prob": 0.7176
     }
    },
    "total": {
     "pick": "Under 56.5",
     "side": "under",
     "tier": "Strong Play",
-    "prob": 0.6463,
-    "edge": 3.24,
-    "proj": 53.26,
+    "prob": 0.651,
+    "edge": 3.35,
+    "proj": 53.15,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 62.5 (teased)",
-     "prob": 0.8224
+     "prob": 0.8252
     }
    },
    "moneyline": {
     "pick": "Buffalo Bills ML -152",
     "tier": "No Play",
-    "prob": 0.6023,
-    "edge": -0.0009,
+    "prob": 0.6087,
+    "edge": 0.0056,
     "model_ml_side": "home"
    }
   },
@@ -420,35 +420,35 @@
     "pick": "Philadelphia Eagles +11.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5179,
-    "edge": 0.56,
+    "prob": 0.5028,
+    "edge": 0.09,
     "proj": -11.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +17.5 (teased)",
-     "prob": 0.7282
+     "prob": 0.7155
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5414,
-    "edge": 0.9,
-    "proj": 40.4,
+    "prob": 0.534,
+    "edge": 0.74,
+    "proj": 40.24,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.755
+     "prob": 0.7499
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +590",
     "tier": "No Play",
-    "prob": 0.1871,
-    "edge": 0.0421,
+    "prob": 0.18,
+    "edge": 0.0351,
     "model_ml_side": "away"
    }
   },
@@ -520,35 +520,35 @@
     "pick": "Pittsburgh Steelers -2.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5316,
-    "edge": 1.07,
+    "prob": 0.5329,
+    "edge": 1.11,
     "proj": 5.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh Steelers +3.5 (teased)",
-     "prob": 0.7231
+     "prob": 0.7242
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5598,
-    "edge": 1.31,
-    "proj": 40.81,
+    "prob": 0.5608,
+    "edge": 1.33,
+    "proj": 40.83,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7675
+     "prob": 0.7682
     }
    },
    "moneyline": {
     "pick": "Pittsburgh Steelers ML -152",
     "tier": "No Play",
-    "prob": 0.6026,
-    "edge": -0.0006,
+    "prob": 0.6035,
+    "edge": 0.0003,
     "model_ml_side": "home"
    }
   },
@@ -620,35 +620,35 @@
     "pick": "New York Giants -3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5069,
-    "edge": 0.21,
+    "prob": 0.5041,
+    "edge": 0.13,
     "proj": 4.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New York Giants +3 (teased)",
-     "prob": 0.666
+     "prob": 0.6636
     }
    },
    "total": {
     "pick": "Under 41.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5184,
-    "edge": 0.4,
-    "proj": 41.1,
+    "prob": 0.5193,
+    "edge": 0.42,
+    "proj": 41.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 47.5 (teased)",
-     "prob": 0.739
+     "prob": 0.7396
     }
    },
    "moneyline": {
     "pick": "New York Giants ML -154",
     "tier": "No Play",
-    "prob": 0.5995,
-    "edge": -0.0068,
+    "prob": 0.5976,
+    "edge": -0.0087,
     "model_ml_side": "home"
    }
   },
@@ -820,35 +820,35 @@
     "pick": "Tennessee Titans +1.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5014,
-    "edge": 0.04,
+    "prob": 0.5028,
+    "edge": 0.09,
     "proj": -1.4000000000000004,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +7.5 (teased)",
-     "prob": 0.7124
+     "prob": 0.7135
     }
    },
    "total": {
     "pick": "Under 47.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5098,
-    "edge": 0.21,
-    "proj": 47.29,
+    "prob": 0.5064,
+    "edge": 0.14,
+    "proj": 47.36,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 53.5 (teased)",
-     "prob": 0.7328
+     "prob": 0.7304
     }
    },
    "moneyline": {
     "pick": "Indianapolis Colts ML -118",
     "tier": "No Play",
-    "prob": 0.5468,
-    "edge": 0.0055,
+    "prob": 0.5459,
+    "edge": 0.0046,
     "model_ml_side": "away"
    }
   },
