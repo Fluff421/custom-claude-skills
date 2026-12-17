@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -115 | 54% | +0.7% | No Play | 0 |
 | App State @ Middle Tennessee | spread | Middle Tennessee +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
-| App State @ Middle Tennessee | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
+| App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +190 | 35% | +0.6% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:28:26+00:00",
+ "generated_at": "2026-12-17T18:33:30+00:00",
  "date": "2026-12-17",
  "games": [
   {
@@ -2137,7 +2137,7 @@
      "side": "away",
      "team": "Jacksonville Jaguars",
      "line": 3.0,
-     "price": -119.0,
+     "price": -114.0,
      "proj": 1.5,
      "prob": 0.5138,
      "edge": 1.0,
@@ -2958,11 +2958,11 @@
    "league": "NCAAF",
    "date": "2026-12-21",
    "frozen": false,
-   "line": -6.0,
-   "total_line": 52.5,
+   "line": -6.5,
+   "total_line": 51.5,
    "model_margin": -2.6999999999999993,
-   "blend_margin": -5.3595,
-   "proj_total": 53.506,
+   "blend_margin": -5.768,
+   "proj_total": 52.806000000000004,
    "factors": [
     "injuries: home -0.02, away -0.2",
     "weather: 54F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
@@ -2992,15 +2992,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 52.5,
-     "price": -105.0,
-     "proj": 53.51,
-     "prob": 0.5123,
-     "edge": 1.01,
+     "line": 51.5,
+     "price": -115.0,
+     "proj": 52.81,
+     "prob": 0.516,
+     "edge": 1.31,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 52.5",
+     "selection": "Over 51.5",
      "game_id": "rec_07b3da831dee4e",
      "game": "App State @ Middle Tennessee",
      "priority": "primary",
@@ -3035,15 +3035,15 @@
      "kind": "spread",
      "side": "home",
      "team": "Middle Tennessee",
-     "base_line": 6.0,
-     "line": 12.0,
+     "base_line": 6.5,
+     "line": 12.5,
      "price": 0.0,
-     "prob": 0.6448,
-     "push": 0.023,
+     "prob": 0.6562,
+     "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
+     "selection": "Middle Tennessee +6.5 -> +12.5 (crosses 7)",
      "game_id": "rec_07b3da831dee4e",
      "game": "App State @ Middle Tennessee",
      "priority": "secondary",
@@ -3054,13 +3054,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 52.5,
-     "line": 46.5,
+     "base_line": 51.5,
+     "line": 45.5,
      "price": 0.0,
-     "prob": 0.6743,
+     "prob": 0.681,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 52.5 -> 46.5",
+     "selection": "Over 51.5 -> 45.5",
      "game_id": "rec_07b3da831dee4e",
      "game": "App State @ Middle Tennessee",
      "priority": "secondary",
@@ -3071,23 +3071,23 @@
    "alt_spreads": [
     {
      "team": "Middle Tennessee",
-     "line": 3.0,
-     "prob": 0.4242
+     "line": 3.5,
+     "prob": 0.4475
     },
     {
      "team": "App State",
-     "line": -9.0,
-     "prob": 0.3811
+     "line": -9.5,
+     "prob": 0.3914
     },
     {
      "team": "Middle Tennessee",
-     "line": 9.0,
-     "prob": 0.5942
+     "line": 9.5,
+     "prob": 0.6086
     },
     {
      "team": "App State",
-     "line": -3.0,
-     "prob": 0.542
+     "line": -3.5,
+     "prob": 0.5525
     }
    ]
   },
