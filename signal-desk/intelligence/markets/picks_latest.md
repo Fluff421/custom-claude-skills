@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +3.9% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 54% | +3.1 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 55% | +1.1 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -332 | 81% | +3.9% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -334 | 81% | +3.8% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 36% | -1.9% | No Play | 0 |
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -620 | 88% | +1.6% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -254 | 76% | +4.4% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -253 | 76% | +4.5% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.2 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 56% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 64% | +6.8% | Strong Play | 1 |
@@ -134,7 +134,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Green Bay Packers ML -880 + Seattle Seahawks ML -650 + Under 56.5: model 55.6%, needs +151 to break even (reference payout +151), edge +15.7%, Max Play
 - Green Bay Packers ML -880 + Under 56.5: model 61.4%, needs +117 to break even (reference payout +117), edge +15.4%, Max Play
-- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -332 + Under 56.5: model 49.6%, needs +183 to break even (reference payout +183), edge +14.2%, Max Play
+- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -334 + Under 56.5: model 49.6%, needs +183 to break even (reference payout +183), edge +14.2%, Max Play
 - Green Bay Packers ML -880 + Under 56.5 + Denver Broncos ML -310: model 48.8%, needs +188 to break even (reference payout +188), edge +14.1%, Max Play
 - Seattle Seahawks ML -650 + Under 56.5: model 58.4%, needs +125 to break even (reference payout +125), edge +14.0%, Max Play
 
