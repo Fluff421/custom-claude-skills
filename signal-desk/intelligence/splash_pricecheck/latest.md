@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-17 18:09Z
+# Pick-time check at the newest Splash lines, 2026-12-17 18:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -8,7 +8,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 |---|---|---|---|---|---|---|---|
 | UConn @ Florida Atlantic | 2026-12-18 | total | Under 68.5 | Strong Play | 57.0% | 5.88 |  |
 | Iowa @ Tennessee | 2026-12-19 | total | Over 36.5 | Strong Play | 56.9% | 5.78 |  |
-| Chicago Bears @ Buffalo Bills | 2026-12-19 | total | Under 56.5 | Strong Play | 64.5% | 3.21 |  |
+| Chicago Bears @ Buffalo Bills | 2026-12-19 | total | Under 56.5 | Strong Play | 64.6% | 3.24 |  |
 | Indiana @ BYU | 2026-12-18 | total | Over 43.5 | Lean | 54.5% | 3.71 |  |
 | Texas Tech @ Miami | 2026-12-19 | total | Under 62.5 | Lean | 55.0% | 4.15 |  |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.0% | 1.02 |  |

@@ -119,7 +119,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; Toledo @ Georgia Southern; New Orleans Saints @ Tampa Bay Buccaneers; Louisiana @ Jacksonville State; UConn @ Florida Atlantic; Cincinnati Bengals @ Carolina Panthers; Wyoming @ Tulane
+- 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Toledo @ Georgia Southern; Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; Louisiana @ Jacksonville State; UConn @ Florida Atlantic; New Orleans Saints @ Tampa Bay Buccaneers; Wyoming @ Tulane; Cincinnati Bengals @ Carolina Panthers
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 17 games (comes from the Grok feed only)
 
@@ -129,15 +129,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 86% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 57% | Strong Play | 1.0 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 86% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
-| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | Strong Play | 1.0 |
-| Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
-| UTSA @ Air Force | moneyline | UTSA ML +260 | 32% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +220 | 35% | Lean | 0.5 |
+| UTSA @ Air Force | moneyline | UTSA ML +260 | 32% | Lean | 0.5 |
+| Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
@@ -146,18 +146,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas Tech @ Miami | total | Under 62.5 | 55% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -592 | 89% | Lean | 0.5 |
-- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 | model 55.6%, needs +160 to break even, edge +17.2%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 + Kansas City Chiefs ML -592 | model 49.5%, needs +204 to break even, edge +16.7%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 + Washington Commanders ML -260 | model 42.4%, needs +260 to break even, edge +14.6%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5 | model 51.3%, needs +160 to break even, edge +12.9%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 51.5 -> 57.5 | model 50.9%, needs +160 to break even, edge +12.5%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 50.5 -> 56.5 | model 50.7%, needs +160 to break even, edge +12.2%, Max Play
 - NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +261 to break even, edge +4.7%, Lean
 - NCAAF parlay: Under 65.5 + Over 36.5 | model 30.4%, needs +278 to break even, edge +4.0%, Lean
 - NCAAF parlay: Over 44.5 + Over 36.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 62.5 -> 68.5 | model 44.0%, needs +160 to break even, edge +5.5%, Strong Play
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.5%, needs +160 to break even, edge +5.0%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 | model 59.4%, needs -120 to break even, edge +4.9%, Lean
+- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 | model 55.8%, needs +160 to break even, edge +17.4%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 + Kansas City Chiefs ML -592 | model 49.6%, needs +204 to break even, edge +16.8%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -300 + Under 56.5 + Washington Commanders ML -260 | model 42.5%, needs +260 to break even, edge +14.7%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5 | model 51.4%, needs +160 to break even, edge +12.9%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 51.5 -> 57.5 | model 51.0%, needs +160 to break even, edge +12.5%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 50.5 -> 56.5 | model 50.7%, needs +160 to break even, edge +12.3%, Max Play
 
 ## Results and learning by market
 

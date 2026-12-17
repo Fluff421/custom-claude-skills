@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T18:09:58.057111+00:00",
- "snapshot_age_hours": 0.3,
+ "generated_at": "2026-12-17T18:39:26.094747+00:00",
+ "snapshot_age_hours": 0.8,
  "games": [
   {
    "game": "San Francisco 49ers @ Los Angeles Chargers",
@@ -370,35 +370,35 @@
     "pick": "Buffalo Bills -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5206,
-    "edge": 0.64,
+    "prob": 0.5179,
+    "edge": 0.56,
     "proj": 3.3000000000000007,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Buffalo Bills +3.5 (teased)",
-     "prob": 0.712
+     "prob": 0.7098
     }
    },
    "total": {
     "pick": "Under 56.5",
     "side": "under",
     "tier": "Strong Play",
-    "prob": 0.6448,
-    "edge": 3.21,
-    "proj": 53.29,
+    "prob": 0.6463,
+    "edge": 3.24,
+    "proj": 53.26,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 62.5 (teased)",
-     "prob": 0.8215
+     "prob": 0.8224
     }
    },
    "moneyline": {
     "pick": "Buffalo Bills ML -152",
     "tier": "No Play",
-    "prob": 0.6041,
-    "edge": 0.0009,
+    "prob": 0.6023,
+    "edge": -0.0009,
     "model_ml_side": "home"
    }
   },
@@ -920,35 +920,35 @@
     "pick": "Miami Dolphins +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5248,
-    "edge": 0.77,
+    "prob": 0.5261,
+    "edge": 0.81,
     "proj": 12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +19.5 (teased)",
-     "prob": 0.7314
+     "prob": 0.7326
     }
    },
    "total": {
     "pick": "Under 42.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5171,
-    "edge": 0.37,
-    "proj": 42.13,
+    "prob": 0.5179,
+    "edge": 0.39,
+    "proj": 42.11,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 48.5 (teased)",
-     "prob": 0.738
+     "prob": 0.7386
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +750",
     "tier": "No Play",
-    "prob": 0.1499,
-    "edge": 0.0323,
+    "prob": 0.1505,
+    "edge": 0.0328,
     "model_ml_side": "home"
    }
   },
@@ -1097,8 +1097,8 @@
    "moneyline": {
     "pick": "Middle Tennessee ML +190",
     "tier": "No Play",
-    "prob": 0.3707,
-    "edge": 0.0259,
+    "prob": 0.3619,
+    "edge": 0.0171,
     "model_ml_side": "home"
    }
   },
