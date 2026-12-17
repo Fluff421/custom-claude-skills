@@ -146,9 +146,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas Tech @ Miami | total | Under 62.5 | 55% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -592 | 89% | Lean | 0.5 |
-- NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +261 to break even, edge +4.7%, Lean
+- NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +268 to break even, edge +5.2%, Strong Play
+- NCAAF parlay: Under 68.5 + Over 44.5 | model 30.8%, needs +276 to break even, edge +4.2%, Lean
 - NCAAF parlay: Over 44.5 + Over 36.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
-- NCAAF parlay: Under 68.5 + Over 44.5 | model 30.8%, needs +270 to break even, edge +3.7%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 62.5 -> 68.5 | model 44.0%, needs +160 to break even, edge +5.5%, Strong Play
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.5%, needs +160 to break even, edge +5.0%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 | model 59.4%, needs -120 to break even, edge +4.9%, Lean

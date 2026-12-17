@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:38:46+00:00",
+ "generated_at": "2026-12-17T19:59:15+00:00",
  "date": "2026-12-17",
  "games": [
   {
@@ -8,11 +8,11 @@
    "league": "NCAAF",
    "date": "2026-12-22",
    "frozen": false,
-   "line": 11.5,
-   "total_line": 52.5,
+   "line": 10.5,
+   "total_line": 53.5,
    "model_margin": 7.0,
-   "blend_margin": 10.6948,
-   "proj_total": 53.446,
+   "blend_margin": 9.8778,
+   "proj_total": 54.146,
    "factors": [
     "injuries: home -0.19, away -0.33",
     "weather: 71F, wind 3mph, precip 15% | sev=0.00 | open-meteo"
@@ -26,7 +26,7 @@
      "side": "away",
      "team": "Toledo",
      "line": 10.5,
-     "price": -115.0,
+     "price": -108.0,
      "proj": 7.0,
      "prob": 0.5165,
      "edge": 3.4,
@@ -42,15 +42,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 52.5,
-     "price": -112.0,
-     "proj": 53.45,
-     "prob": 0.5116,
-     "edge": 0.95,
+     "line": 53.5,
+     "price": -110.0,
+     "proj": 54.15,
+     "prob": 0.5079,
+     "edge": 0.65,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 52.5",
+     "selection": "Over 53.5",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "primary",
@@ -63,9 +63,9 @@
      "line": 0.0,
      "price": 330.0,
      "price_estimated": false,
-     "proj": 10.69,
-     "prob": 0.2381,
-     "edge": 0.0055,
+     "proj": 9.88,
+     "prob": 0.2552,
+     "edge": 0.0227,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -85,13 +85,13 @@
      "kind": "spread",
      "side": "away",
      "team": "Toledo",
-     "base_line": 11.5,
-     "line": 17.5,
+     "base_line": 10.5,
+     "line": 16.5,
      "price": 0.0,
-     "prob": 0.6598,
+     "prob": 0.6555,
      "push": 0,
      "crosses": [],
-     "selection": "Toledo +11.5 -> +17.5",
+     "selection": "Toledo +10.5 -> +16.5",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "secondary",
@@ -102,13 +102,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 52.5,
-     "line": 46.5,
+     "base_line": 53.5,
+     "line": 47.5,
      "price": 0.0,
-     "prob": 0.6729,
+     "prob": 0.6661,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 52.5 -> 46.5",
+     "selection": "Over 53.5 -> 47.5",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "secondary",
@@ -119,23 +119,23 @@
    "alt_spreads": [
     {
      "team": "Georgia Southern",
-     "line": -14.5,
-     "prob": 0.385
+     "line": -13.5,
+     "prob": 0.3927
     },
     {
      "team": "Toledo",
-     "line": 8.5,
-     "prob": 0.4556
+     "line": 7.5,
+     "prob": 0.4516
     },
     {
      "team": "Georgia Southern",
-     "line": -8.5,
-     "prob": 0.5444
+     "line": -7.5,
+     "prob": 0.5484
     },
     {
      "team": "Toledo",
-     "line": 14.5,
-     "prob": 0.615
+     "line": 13.5,
+     "prob": 0.6073
     }
    ]
   },
@@ -566,10 +566,10 @@
    "league": "NCAAF",
    "date": "2026-12-18",
    "frozen": false,
-   "line": -2.5,
+   "line": -1.5,
    "total_line": 68.5,
    "model_margin": 1.5999999999999996,
-   "blend_margin": -1.6947999999999999,
+   "blend_margin": -0.8778,
    "proj_total": 62.616,
    "factors": [
     "revenge +0.3 to home",
@@ -587,7 +587,7 @@
      "side": "home",
      "team": "Florida Atlantic",
      "line": 2.5,
-     "price": -112.0,
+     "price": -105.0,
      "proj": 1.5999999999999996,
      "prob": 0.5214,
      "edge": 4.4,
@@ -604,7 +604,7 @@
      "market": "total",
      "side": "under",
      "line": 68.5,
-     "price": -112.0,
+     "price": -108.0,
      "proj": 62.62,
      "prob": 0.5698,
      "edge": 5.88,
@@ -646,16 +646,16 @@
      "kind": "spread",
      "side": "home",
      "team": "Florida Atlantic",
-     "base_line": 2.5,
-     "line": 8.5,
+     "base_line": 1.5,
+     "line": 7.5,
      "price": 0.0,
-     "prob": 0.6561,
+     "prob": 0.6529,
      "push": 0,
      "crosses": [
       3,
       7
      ],
-     "selection": "Florida Atlantic +2.5 -> +8.5 (crosses 3 and 7)",
+     "selection": "Florida Atlantic +1.5 -> +7.5 (crosses 3 and 7)",
      "game_id": "rec_3a9a1edbfb5e47",
      "game": "UConn @ Florida Atlantic",
      "priority": "secondary",
@@ -683,23 +683,23 @@
    "alt_spreads": [
     {
      "team": "Florida Atlantic",
-     "line": -0.5,
-     "prob": 0.4434
+     "line": -1.5,
+     "prob": 0.4394
     },
     {
      "team": "UConn",
-     "line": -5.5,
-     "prob": 0.3971
+     "line": -4.5,
+     "prob": 0.4011
     },
     {
      "team": "Florida Atlantic",
-     "line": 5.5,
-     "prob": 0.6029
+     "line": 4.5,
+     "prob": 0.5989
     },
     {
      "team": "UConn",
-     "line": 0.5,
-     "prob": 0.5566
+     "line": 1.5,
+     "prob": 0.5606
     }
    ]
   },
@@ -2697,7 +2697,7 @@
      "side": "away",
      "team": "Indiana",
      "line": -1.5,
-     "price": 100.0,
+     "price": -105.0,
      "proj": -1.8000000000000007,
      "prob": 0.5024,
      "edge": 0.5,
@@ -2714,7 +2714,7 @@
      "market": "total",
      "side": "over",
      "line": 43.5,
-     "price": -115.0,
+     "price": -110.0,
      "proj": 47.21,
      "prob": 0.5449,
      "edge": 3.71,
@@ -4788,7 +4788,7 @@
        "market_kind": "total",
        "side": "under",
        "prob": 0.5698,
-       "price": -112.0,
+       "price": -108.0,
        "pro_favorite": false,
        "selection": "Under 68.5",
        "game": "UConn @ Florida Atlantic",
@@ -4810,10 +4810,49 @@
      ],
      "n_legs": 2,
      "prob": 0.324,
-     "price": 261,
-     "break_even_prob": 0.2767,
-     "break_even_price": 261,
-     "edge": 0.0473,
+     "price": 268,
+     "break_even_prob": 0.272,
+     "break_even_price": 268,
+     "edge": 0.052,
+     "edge_unit": "prob",
+     "tier": "Strong Play",
+     "units": 0.5,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_3a9a1edbfb5e47",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5698,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Under 68.5",
+       "game": "UConn @ Florida Atlantic",
+       "line": 68.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.54,
+       "price": -105.0,
+       "pro_favorite": false,
+       "selection": "Over 44.5",
+       "game": "Liberty @ New Mexico",
+       "line": 44.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3077,
+     "price": 276,
+     "break_even_prob": 0.2659,
+     "break_even_price": 276,
+     "edge": 0.0417,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,
@@ -4866,7 +4905,7 @@
        "market_kind": "total",
        "side": "under",
        "prob": 0.5698,
-       "price": -112.0,
+       "price": -108.0,
        "pro_favorite": false,
        "selection": "Under 68.5",
        "game": "UConn @ Florida Atlantic",
@@ -4874,24 +4913,24 @@
        "grade_market": "total"
       },
       {
-       "game_id": "rec_960cf423035946",
+       "game_id": "rec_78cb247f7d6248",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.54,
-       "price": -105.0,
+       "prob": 0.5449,
+       "price": -110.0,
        "pro_favorite": false,
-       "selection": "Over 44.5",
-       "game": "Liberty @ New Mexico",
-       "line": 44.5,
+       "selection": "Over 43.5",
+       "game": "Indiana @ BYU",
+       "line": 43.5,
        "grade_market": "total"
       }
      ],
      "n_legs": 2,
-     "prob": 0.3077,
-     "price": 270,
-     "break_even_prob": 0.2706,
-     "break_even_price": 270,
-     "edge": 0.0371,
+     "prob": 0.3105,
+     "price": 268,
+     "break_even_prob": 0.272,
+     "break_even_price": 268,
+     "edge": 0.0385,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,
@@ -4900,6 +4939,18 @@
     {
      "market": "parlay",
      "legs": [
+      {
+       "game_id": "rec_3a9a1edbfb5e47",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5698,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Under 68.5",
+       "game": "UConn @ Florida Atlantic",
+       "line": 68.5,
+       "grade_market": "total"
+      },
       {
        "game_id": "rec_3c7a3f1e7dfa40",
        "market_kind": "total",
@@ -4911,65 +4962,14 @@
        "game": "Stanford @ Oregon State",
        "line": 66.5,
        "grade_market": "total"
-      },
-      {
-       "game_id": "rec_600ba26490544d",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5686,
-       "price": -110.0,
-       "pro_favorite": false,
-       "selection": "Over 36.5",
-       "game": "Iowa @ Tennessee",
-       "line": 36.5,
-       "grade_market": "total"
       }
      ],
      "n_legs": 2,
-     "prob": 0.3064,
-     "price": 268,
-     "break_even_prob": 0.272,
-     "break_even_price": 268,
-     "edge": 0.0344,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_e84d479e99fe49",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5371,
-       "price": -108.0,
-       "pro_favorite": false,
-       "selection": "Over 45.5",
-       "game": "Wyoming @ Tulane",
-       "line": 45.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_600ba26490544d",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5686,
-       "price": -110.0,
-       "pro_favorite": false,
-       "selection": "Over 36.5",
-       "game": "Iowa @ Tennessee",
-       "line": 36.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3054,
-     "price": 268,
-     "break_even_prob": 0.272,
-     "break_even_price": 268,
-     "edge": 0.0334,
+     "prob": 0.307,
+     "price": 271,
+     "break_even_prob": 0.2696,
+     "break_even_price": 271,
+     "edge": 0.0374,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,

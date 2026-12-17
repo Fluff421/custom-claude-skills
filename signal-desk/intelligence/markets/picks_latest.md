@@ -7,8 +7,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| Toledo @ Georgia Southern | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 24% | +0.5% | No Play | 0 |
+| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.3 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +124 | 43% | -1.5% | No Play | 0 |
@@ -60,11 +60,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Under 68.5 + Over 36.5: model 32.4%, needs +261 to break even (reference payout +261), edge +4.7%, Lean
+- Under 68.5 + Over 36.5: model 32.4%, needs +268 to break even (reference payout +268), edge +5.2%, Strong Play
+- Under 68.5 + Over 44.5: model 30.8%, needs +276 to break even (reference payout +276), edge +4.2%, Lean
 - Over 44.5 + Over 36.5: model 30.7%, needs +273 to break even (reference payout +273), edge +3.9%, Lean
-- Under 68.5 + Over 44.5: model 30.8%, needs +270 to break even (reference payout +270), edge +3.7%, Lean
-- Under 66.5 + Over 36.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
-- Over 45.5 + Over 36.5: model 30.5%, needs +268 to break even (reference payout +268), edge +3.3%, Lean
+- Under 68.5 + Over 43.5: model 31.1%, needs +268 to break even (reference payout +268), edge +3.9%, Lean
+- Under 68.5 + Under 66.5: model 30.7%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
