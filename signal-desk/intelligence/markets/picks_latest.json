@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:47:44+00:00",
+ "generated_at": "2026-12-17T01:52:21+00:00",
  "date": "2026-12-16",
  "games": [
   {
@@ -70,7 +70,7 @@
      "prob": 0.9567,
      "edge": 0.0598,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -210,7 +210,7 @@
      "prob": 0.9052,
      "edge": 0.0403,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -283,20 +283,21 @@
    ]
   },
   {
-   "game_id": "rec_08edb95298e640",
-   "game": "Cincinnati Bengals @ Carolina Panthers",
+   "game_id": "rec_89114433da3c43",
+   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
    "league": "NFL",
    "date": "2026-12-20",
    "frozen": false,
-   "line": -3.5,
-   "total_line": 55.5,
-   "model_margin": -2.3,
-   "blend_margin": -3.4146,
-   "proj_total": 53.77865625,
+   "line": 6.5,
+   "total_line": 42.5,
+   "model_margin": 8.7,
+   "blend_margin": 7.8237,
+   "proj_total": 43.5708125,
    "factors": [
-    "injuries: home -1.17, away -0.12",
-    "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-16] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-16]",
-    "weather: 52F, Mostly sunny | no severity"
+    "revenge +0.3 to home",
+    "injuries: home -0.4, away -1.02",
+    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-16] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-16] [priced: Spencer Rattler led passing 2026-12-13]",
+    "weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.2"
@@ -305,57 +306,57 @@
     {
      "market": "spread",
      "side": "home",
-     "team": "Carolina Panthers",
-     "line": 3.5,
-     "price": -106.0,
-     "proj": -2.3,
-     "prob": 0.5028,
-     "edge": 0.2,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Carolina Panthers +3.5 (spread)",
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 55.5,
-     "price": -107.0,
-     "proj": 53.78,
-     "prob": 0.5786,
-     "edge": 1.72,
+     "team": "Tampa Bay Buccaneers",
+     "line": -6.5,
+     "price": -115.0,
+     "proj": 8.7,
+     "prob": 0.5392,
+     "edge": 3.1,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Under 55.5",
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "selection": "Tampa Bay Buccaneers -6.5 (spread)",
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 42.5,
+     "price": -114.0,
+     "proj": 43.57,
+     "prob": 0.549,
+     "edge": 1.07,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 42.5",
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "priority": "primary",
      "pro_favorite": false
     },
     {
      "market": "moneyline",
-     "side": "away",
-     "team": "Cincinnati Bengals",
+     "side": "home",
+     "team": "Tampa Bay Buccaneers",
      "line": 0.0,
-     "price": -194.0,
+     "price": -323.0,
      "price_estimated": false,
-     "proj": -3.41,
-     "prob": 0.6413,
-     "edge": -0.0186,
+     "proj": 7.82,
+     "prob": 0.8072,
+     "edge": 0.0436,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Cincinnati Bengals ML -194",
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Tampa Bay Buccaneers ML -323",
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "priority": "primary",
      "pro_favorite": true
     }
@@ -365,18 +366,18 @@
      "market": "teaser_leg",
      "kind": "spread",
      "side": "home",
-     "team": "Carolina Panthers",
-     "base_line": 3.5,
-     "line": 9.5,
+     "team": "Tampa Bay Buccaneers",
+     "base_line": -6.5,
+     "line": -0.5,
      "price": 0.0,
-     "prob": 0.7114,
+     "prob": 0.7148,
      "push": 0,
      "crosses": [
-      7
+      3
      ],
-     "selection": "Carolina Panthers +3.5 -> +9.5 (crosses 7)",
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "selection": "Tampa Bay Buccaneers -6.5 -> -0.5 (crosses 3)",
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -384,16 +385,16 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "under",
-     "base_line": 55.5,
-     "line": 61.5,
+     "side": "over",
+     "base_line": 42.5,
+     "line": 36.5,
      "price": 0.0,
-     "prob": 0.78,
+     "prob": 0.7602,
      "push": 0.0,
      "crosses": [],
-     "selection": "Under 55.5 -> 61.5",
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "selection": "Over 42.5 -> 36.5",
+     "game_id": "rec_89114433da3c43",
+     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -401,24 +402,24 @@
    ],
    "alt_spreads": [
     {
-     "team": "Carolina Panthers",
-     "line": 0.5,
-     "prob": 0.4103
+     "team": "Tampa Bay Buccaneers",
+     "line": -9.5,
+     "prob": 0.4159
     },
     {
-     "team": "Cincinnati Bengals",
-     "line": -6.5,
-     "prob": 0.3825
+     "team": "New Orleans Saints",
+     "line": 3.5,
+     "prob": 0.3883
     },
     {
-     "team": "Carolina Panthers",
-     "line": 6.5,
-     "prob": 0.6175
+     "team": "Tampa Bay Buccaneers",
+     "line": -3.5,
+     "prob": 0.6117
     },
     {
-     "team": "Cincinnati Bengals",
-     "line": -0.5,
-     "prob": 0.5897
+     "team": "New Orleans Saints",
+     "line": 9.5,
+     "prob": 0.5841
     }
    ]
   },
@@ -487,7 +488,7 @@
      "prob": 0.5913,
      "edge": 0.0168,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -562,147 +563,6 @@
    ]
   },
   {
-   "game_id": "rec_89114433da3c43",
-   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-   "league": "NFL",
-   "date": "2026-12-20",
-   "frozen": false,
-   "line": 6.5,
-   "total_line": 42.5,
-   "model_margin": 8.7,
-   "blend_margin": 7.6529,
-   "proj_total": 43.638312500000005,
-   "factors": [
-    "revenge +0.3 to home",
-    "injuries: home -0.4, away -0.57",
-    "QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-16] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-16] [priced: Spencer Rattler led passing 2026-12-13]",
-    "weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Tampa Bay Buccaneers",
-     "line": -6.5,
-     "price": -115.0,
-     "proj": 8.7,
-     "prob": 0.5341,
-     "edge": 2.7,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers -6.5 (spread)",
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -114.0,
-     "proj": 43.64,
-     "prob": 0.5521,
-     "edge": 1.14,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 42.5",
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "price": -323.0,
-     "price_estimated": false,
-     "proj": 7.65,
-     "prob": 0.8013,
-     "edge": 0.0377,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers ML -323",
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Tampa Bay Buccaneers",
-     "base_line": -6.5,
-     "line": -0.5,
-     "price": 0.0,
-     "prob": 0.7103,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Tampa Bay Buccaneers -6.5 -> -0.5 (crosses 3)",
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.7623,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_89114433da3c43",
-     "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": -9.5,
-     "prob": 0.4106
-    },
-    {
-     "team": "New Orleans Saints",
-     "line": 3.5,
-     "prob": 0.3934
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": -3.5,
-     "prob": 0.6066
-    },
-    {
-     "team": "New Orleans Saints",
-     "line": 9.5,
-     "prob": 0.5894
-    }
-   ]
-  },
-  {
    "game_id": "rec_1c17b728291b4f",
    "game": "Louisiana @ Jacksonville State",
    "league": "NCAAF",
@@ -767,7 +627,7 @@
      "prob": 0.5708,
      "edge": -0.016,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -906,7 +766,7 @@
      "prob": 0.3147,
      "edge": 0.0369,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -979,6 +839,146 @@
    ]
   },
   {
+   "game_id": "rec_08edb95298e640",
+   "game": "Cincinnati Bengals @ Carolina Panthers",
+   "league": "NFL",
+   "date": "2026-12-20",
+   "frozen": false,
+   "line": -3.5,
+   "total_line": 55.5,
+   "model_margin": -2.3,
+   "blend_margin": -3.4146,
+   "proj_total": 53.77865625,
+   "factors": [
+    "injuries: home -1.17, away -0.12",
+    "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-16] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-16]",
+    "weather: 52F, Mostly sunny | no severity"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Carolina Panthers",
+     "line": 3.5,
+     "price": -106.0,
+     "proj": -2.3,
+     "prob": 0.5028,
+     "edge": 0.2,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Carolina Panthers +3.5 (spread)",
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 55.5,
+     "price": -107.0,
+     "proj": 53.78,
+     "prob": 0.5786,
+     "edge": 1.72,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Under 55.5",
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Cincinnati Bengals",
+     "line": 0.0,
+     "price": -194.0,
+     "price_estimated": false,
+     "proj": -3.41,
+     "prob": 0.6413,
+     "edge": -0.0186,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Cincinnati Bengals ML -194",
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Carolina Panthers",
+     "base_line": 3.5,
+     "line": 9.5,
+     "price": 0.0,
+     "prob": 0.7114,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "Carolina Panthers +3.5 -> +9.5 (crosses 7)",
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 55.5,
+     "line": 61.5,
+     "price": 0.0,
+     "prob": 0.78,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 55.5 -> 61.5",
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Carolina Panthers",
+     "line": 0.5,
+     "prob": 0.4103
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "line": -6.5,
+     "prob": 0.3825
+    },
+    {
+     "team": "Carolina Panthers",
+     "line": 6.5,
+     "prob": 0.6175
+    },
+    {
+     "team": "Cincinnati Bengals",
+     "line": -0.5,
+     "prob": 0.5897
+    }
+   ]
+  },
+  {
    "game_id": "rec_960cf423035946",
    "game": "Liberty @ New Mexico",
    "league": "NCAAF",
@@ -1043,7 +1043,7 @@
      "prob": 0.4404,
      "edge": 0.0056,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1184,7 +1184,7 @@
      "prob": 0.8738,
      "edge": 0.0072,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1324,7 +1324,7 @@
      "prob": 0.6686,
      "edge": 0.0134,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1464,7 +1464,7 @@
      "prob": 0.548,
      "edge": -0.0172,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1608,7 +1608,7 @@
      "prob": 0.607,
      "edge": 0.0086,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1749,7 +1749,7 @@
      "prob": 0.3529,
      "edge": -0.0068,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1824,6 +1824,145 @@
    ]
   },
   {
+   "game_id": "rec_07b3da831dee4e",
+   "game": "App State @ Middle Tennessee",
+   "league": "NCAAF",
+   "date": "2026-12-21",
+   "frozen": false,
+   "line": -6.0,
+   "total_line": 52.5,
+   "model_margin": -2.799999999999999,
+   "blend_margin": -5.4798,
+   "proj_total": 53.506,
+   "factors": [
+    "injuries: home -0.02, away -0.2",
+    "weather: 54F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "line": 6.0,
+     "price": -105.0,
+     "proj": -2.799999999999999,
+     "prob": 0.5138,
+     "edge": 3.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Middle Tennessee +6 (spread)",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 52.5,
+     "price": -105.0,
+     "proj": 53.51,
+     "prob": 0.5123,
+     "edge": 1.01,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 52.5",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "line": 0.0,
+     "price": 185.0,
+     "price_estimated": false,
+     "proj": -5.48,
+     "prob": 0.3575,
+     "edge": 0.0066,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Middle Tennessee ML +185",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Middle Tennessee",
+     "base_line": 6.0,
+     "line": 12.0,
+     "price": 0.0,
+     "prob": 0.6423,
+     "push": 0.0231,
+     "crosses": [
+      7
+     ],
+     "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 52.5,
+     "line": 46.5,
+     "price": 0.0,
+     "prob": 0.6743,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 52.5 -> 46.5",
+     "game_id": "rec_07b3da831dee4e",
+     "game": "App State @ Middle Tennessee",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Middle Tennessee",
+     "line": 3.0,
+     "prob": 0.4211
+    },
+    {
+     "team": "App State",
+     "line": -9.0,
+     "prob": 0.3841
+    },
+    {
+     "team": "Middle Tennessee",
+     "line": 9.0,
+     "prob": 0.5912
+    },
+    {
+     "team": "App State",
+     "line": -3.0,
+     "prob": 0.5451
+    }
+   ]
+  },
+  {
    "game_id": "rec_b82b8ca70ed04a",
    "game": "Indianapolis Colts @ Tennessee Titans",
    "league": "NFL",
@@ -1891,7 +2030,7 @@
      "prob": 0.5609,
      "edge": 0.0304,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1967,145 +2106,6 @@
    ]
   },
   {
-   "game_id": "rec_07b3da831dee4e",
-   "game": "App State @ Middle Tennessee",
-   "league": "NCAAF",
-   "date": "2026-12-21",
-   "frozen": false,
-   "line": -6.0,
-   "total_line": 52.5,
-   "model_margin": -2.799999999999999,
-   "blend_margin": -5.4798,
-   "proj_total": 53.506,
-   "factors": [
-    "injuries: home -0.02, away -0.2",
-    "weather: 54F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "line": 6.0,
-     "price": -105.0,
-     "proj": -2.799999999999999,
-     "prob": 0.5138,
-     "edge": 3.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Middle Tennessee +6 (spread)",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 52.5,
-     "price": -105.0,
-     "proj": 53.51,
-     "prob": 0.5123,
-     "edge": 1.01,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 52.5",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "line": 0.0,
-     "price": 185.0,
-     "price_estimated": false,
-     "proj": -5.48,
-     "prob": 0.3575,
-     "edge": 0.0066,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Middle Tennessee ML +185",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Middle Tennessee",
-     "base_line": 6.0,
-     "line": 12.0,
-     "price": 0.0,
-     "prob": 0.6423,
-     "push": 0.0231,
-     "crosses": [
-      7
-     ],
-     "selection": "Middle Tennessee +6 -> +12 (crosses 7)",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 52.5,
-     "line": 46.5,
-     "price": 0.0,
-     "prob": 0.6743,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 52.5 -> 46.5",
-     "game_id": "rec_07b3da831dee4e",
-     "game": "App State @ Middle Tennessee",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Middle Tennessee",
-     "line": 3.0,
-     "prob": 0.4211
-    },
-    {
-     "team": "App State",
-     "line": -9.0,
-     "prob": 0.3841
-    },
-    {
-     "team": "Middle Tennessee",
-     "line": 9.0,
-     "prob": 0.5912
-    },
-    {
-     "team": "App State",
-     "line": -3.0,
-     "prob": 0.5451
-    }
-   ]
-  },
-  {
    "game_id": "rec_78cb247f7d6248",
    "game": "Indiana @ BYU",
    "league": "NCAAF",
@@ -2170,7 +2170,7 @@
      "prob": 0.5418,
      "edge": 0.0005,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2312,7 +2312,7 @@
      "prob": 0.2534,
      "edge": 0.0095,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2449,7 +2449,7 @@
      "prob": 0.1093,
      "edge": -0.0157,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2589,7 +2589,7 @@
      "prob": 0.3649,
      "edge": 0.0052,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2727,7 +2727,7 @@
      "prob": 0.436,
      "edge": -0.0186,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2868,7 +2868,7 @@
      "prob": 0.8771,
      "edge": 0.0087,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3008,7 +3008,7 @@
      "prob": 0.7612,
      "edge": 0.0527,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3151,7 +3151,7 @@
      "prob": 0.6405,
      "edge": 0.0625,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -3293,7 +3293,7 @@
      "prob": 0.6418,
      "edge": 0.0434,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3434,7 +3434,7 @@
      "prob": 0.2866,
      "edge": 0.02,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3575,7 +3575,7 @@
      "prob": 0.6297,
      "edge": 0.0297,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3716,7 +3716,7 @@
      "prob": 0.7996,
      "edge": -0.0152,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3853,7 +3853,7 @@
      "prob": 0.3837,
      "edge": 0.0134,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3992,7 +3992,7 @@
      "prob": 0.3428,
      "edge": -0.002,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4134,7 +4134,7 @@
      "prob": 0.7949,
      "edge": 0.0313,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -4278,7 +4278,7 @@
      "prob": 0.8899,
      "edge": 0.0288,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4417,7 +4417,7 @@
      "prob": 0.5869,
      "edge": 0.0124,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4601,6 +4601,57 @@
        "grade_market": "moneyline"
       },
       {
+       "game_id": "rec_89114433da3c43",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.8072,
+       "price": -323.0,
+       "pro_favorite": true,
+       "selection": "Tampa Bay Buccaneers ML -323",
+       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      },
+      {
+       "game_id": "rec_281c361a78f449",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.6448,
+       "price": -102.0,
+       "pro_favorite": false,
+       "selection": "Under 56.5",
+       "game": "Chicago Bears @ Buffalo Bills",
+       "line": 56.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.4979,
+     "price": 189,
+     "break_even_prob": 0.3458,
+     "break_even_price": 189,
+     "edge": 0.1521,
+     "edge_unit": "prob",
+     "tier": "Max Play",
+     "units": 0.5,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_38046bae97ff4d",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.9567,
+       "price": -870.0,
+       "pro_favorite": true,
+       "selection": "Green Bay Packers ML -870",
+       "game": "Miami Dolphins @ Green Bay Packers",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      },
+      {
        "game_id": "rec_f6cb6b5aee6441",
        "market_kind": "moneyline",
        "side": "home",
@@ -4631,57 +4682,6 @@
      "break_even_prob": 0.3209,
      "break_even_price": 212,
      "edge": 0.1487,
-     "edge_unit": "prob",
-     "tier": "Max Play",
-     "units": 0.5,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_38046bae97ff4d",
-       "market_kind": "moneyline",
-       "side": "home",
-       "prob": 0.9567,
-       "price": -870.0,
-       "pro_favorite": true,
-       "selection": "Green Bay Packers ML -870",
-       "game": "Miami Dolphins @ Green Bay Packers",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      },
-      {
-       "game_id": "rec_89114433da3c43",
-       "market_kind": "moneyline",
-       "side": "home",
-       "prob": 0.8013,
-       "price": -323.0,
-       "pro_favorite": true,
-       "selection": "Tampa Bay Buccaneers ML -323",
-       "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-       "line": 0.0,
-       "grade_market": "moneyline"
-      },
-      {
-       "game_id": "rec_281c361a78f449",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.6448,
-       "price": -102.0,
-       "pro_favorite": false,
-       "selection": "Under 56.5",
-       "game": "Chicago Bears @ Buffalo Bills",
-       "line": 56.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.4943,
-     "price": 189,
-     "break_even_prob": 0.3458,
-     "break_even_price": 189,
-     "edge": 0.1485,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -4877,7 +4877,7 @@
        "game_id": "rec_89114433da3c43",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.7623,
+       "prob": 0.7602,
        "price": null,
        "pro_favorite": false,
        "selection": "Over 42.5 -> 36.5",
@@ -4889,11 +4889,11 @@
       }
      ],
      "n_legs": 3,
-     "prob": 0.5018,
+     "prob": 0.5004,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.1172,
+     "edge": 0.1158,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
