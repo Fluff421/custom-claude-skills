@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-17T02:38:50+00:00",
+ "generated_at": "2026-12-17T03:39:08+00:00",
  "upcoming_best": [
   {
    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
@@ -41,10 +41,10 @@
    "tier": "Lean",
    "pick": "Arizona Cardinals +4.5 (spread)",
    "units": 0.5,
-   "prob": 0.5367,
-   "adj_edge": 2.9,
+   "prob": 0.5429,
+   "adj_edge": 3.4,
    "why": [
-    "injuries: home loses 0.41 pts, away loses 0.24 pts",
+    "injuries: home loses 0.41 pts, away loses 0.72 pts",
     "rest +0.5 pts to home",
     "travel +0.7 pts to home",
     "weather: indoor | sev=0.00"
@@ -331,9 +331,9 @@
   {
    "game": "Detroit Lions @ Minnesota Vikings",
    "pick": "Detroit Lions +4.5 (spread)",
-   "prob": 0.5302,
+   "prob": 0.5234,
    "why": [
-    "injuries: home loses 0.2 pts, away loses 1.44 pts",
+    "injuries: home loses 0.2 pts, away loses 1.92 pts",
     "revenge +0.3 pts to home",
     "weather: indoor | sev=0.00"
    ]
@@ -1181,7 +1181,7 @@
   }
  ],
  "data_gaps": [
-  "32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Stanford @ Oregon State; Louisiana @ Jacksonville State; UTSA @ Air Force; Cincinnati Bengals @ Carolina Panthers; Liberty @ New Mexico",
+  "32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Cincinnati Bengals @ Carolina Panthers; Stanford @ Oregon State; Louisiana @ Jacksonville State; UTSA @ Air Force; Liberty @ New Mexico",
   "1 games inside the forecast window have no weather note",
   "NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)"
  ],
@@ -7496,7 +7496,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-17T02:38:43+00:00",
+   "generated_at": "2026-12-17T03:38:53+00:00",
    "date": "2026-12-16",
    "games": [
     {
@@ -7567,7 +7567,7 @@
        "prob": 0.9567,
        "edge": 0.0598,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -7707,7 +7707,7 @@
        "prob": 0.9052,
        "edge": 0.0403,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -7846,7 +7846,7 @@
        "prob": 0.8072,
        "edge": 0.0436,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -7921,6 +7921,146 @@
      ]
     },
     {
+     "game_id": "rec_08edb95298e640",
+     "game": "Cincinnati Bengals @ Carolina Panthers",
+     "league": "NFL",
+     "date": "2026-12-20",
+     "frozen": false,
+     "line": -3.5,
+     "total_line": 55.5,
+     "model_margin": -2.3,
+     "blend_margin": -3.4146,
+     "proj_total": 53.77865625,
+     "factors": [
+      "injuries: home -1.17, away -0.12",
+      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-16] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-16]",
+      "weather: 52F, Mostly sunny | no severity"
+     ],
+     "total_factor_why": [
+      "injuries -0.2"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Carolina Panthers",
+       "line": 3.5,
+       "price": -106.0,
+       "proj": -2.3,
+       "prob": 0.5028,
+       "edge": 0.2,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Carolina Panthers +3.5 (spread)",
+       "game_id": "rec_08edb95298e640",
+       "game": "Cincinnati Bengals @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 55.5,
+       "price": -107.0,
+       "proj": 53.78,
+       "prob": 0.5786,
+       "edge": 1.72,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Under 55.5",
+       "game_id": "rec_08edb95298e640",
+       "game": "Cincinnati Bengals @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "Cincinnati Bengals",
+       "line": 0.0,
+       "price": -194.0,
+       "price_estimated": false,
+       "proj": -3.41,
+       "prob": 0.6413,
+       "edge": -0.0186,
+       "edge_unit": "prob",
+       "price_source": "Draft Kings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Cincinnati Bengals ML -194",
+       "game_id": "rec_08edb95298e640",
+       "game": "Cincinnati Bengals @ Carolina Panthers",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Carolina Panthers",
+       "base_line": 3.5,
+       "line": 9.5,
+       "price": 0.0,
+       "prob": 0.7114,
+       "push": 0,
+       "crosses": [
+        7
+       ],
+       "selection": "Carolina Panthers +3.5 -> +9.5 (crosses 7)",
+       "game_id": "rec_08edb95298e640",
+       "game": "Cincinnati Bengals @ Carolina Panthers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 55.5,
+       "line": 61.5,
+       "price": 0.0,
+       "prob": 0.78,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 55.5 -> 61.5",
+       "game_id": "rec_08edb95298e640",
+       "game": "Cincinnati Bengals @ Carolina Panthers",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Carolina Panthers",
+       "line": 0.5,
+       "prob": 0.4103
+      },
+      {
+       "team": "Cincinnati Bengals",
+       "line": -6.5,
+       "prob": 0.3825
+      },
+      {
+       "team": "Carolina Panthers",
+       "line": 6.5,
+       "prob": 0.6175
+      },
+      {
+       "team": "Cincinnati Bengals",
+       "line": -0.5,
+       "prob": 0.5897
+      }
+     ]
+    },
+    {
      "game_id": "rec_3c7a3f1e7dfa40",
      "game": "Stanford @ Oregon State",
      "league": "NCAAF",
@@ -7985,7 +8125,7 @@
        "prob": 0.5913,
        "edge": 0.0168,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8124,7 +8264,7 @@
        "prob": 0.5708,
        "edge": -0.016,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8263,7 +8403,7 @@
        "prob": 0.3147,
        "edge": 0.0369,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -8336,146 +8476,6 @@
      ]
     },
     {
-     "game_id": "rec_08edb95298e640",
-     "game": "Cincinnati Bengals @ Carolina Panthers",
-     "league": "NFL",
-     "date": "2026-12-20",
-     "frozen": false,
-     "line": -3.5,
-     "total_line": 55.5,
-     "model_margin": -2.3,
-     "blend_margin": -3.4146,
-     "proj_total": 53.77865625,
-     "factors": [
-      "injuries: home -1.17, away -0.12",
-      "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-16] | AWAY QB PLAYING Joe Burrow [auto espn 2026-12-16]",
-      "weather: 52F, Mostly sunny | no severity"
-     ],
-     "total_factor_why": [
-      "injuries -0.2"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Carolina Panthers",
-       "line": 3.5,
-       "price": -106.0,
-       "proj": -2.3,
-       "prob": 0.5028,
-       "edge": 0.2,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Carolina Panthers +3.5 (spread)",
-       "game_id": "rec_08edb95298e640",
-       "game": "Cincinnati Bengals @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 55.5,
-       "price": -107.0,
-       "proj": 53.78,
-       "prob": 0.5786,
-       "edge": 1.72,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Under 55.5",
-       "game_id": "rec_08edb95298e640",
-       "game": "Cincinnati Bengals @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "Cincinnati Bengals",
-       "line": 0.0,
-       "price": -194.0,
-       "price_estimated": false,
-       "proj": -3.41,
-       "prob": 0.6413,
-       "edge": -0.0186,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Cincinnati Bengals ML -194",
-       "game_id": "rec_08edb95298e640",
-       "game": "Cincinnati Bengals @ Carolina Panthers",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Carolina Panthers",
-       "base_line": 3.5,
-       "line": 9.5,
-       "price": 0.0,
-       "prob": 0.7114,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "Carolina Panthers +3.5 -> +9.5 (crosses 7)",
-       "game_id": "rec_08edb95298e640",
-       "game": "Cincinnati Bengals @ Carolina Panthers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 55.5,
-       "line": 61.5,
-       "price": 0.0,
-       "prob": 0.78,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 55.5 -> 61.5",
-       "game_id": "rec_08edb95298e640",
-       "game": "Cincinnati Bengals @ Carolina Panthers",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Carolina Panthers",
-       "line": 0.5,
-       "prob": 0.4103
-      },
-      {
-       "team": "Cincinnati Bengals",
-       "line": -6.5,
-       "prob": 0.3825
-      },
-      {
-       "team": "Carolina Panthers",
-       "line": 6.5,
-       "prob": 0.6175
-      },
-      {
-       "team": "Cincinnati Bengals",
-       "line": -0.5,
-       "prob": 0.5897
-      }
-     ]
-    },
-    {
      "game_id": "rec_960cf423035946",
      "game": "Liberty @ New Mexico",
      "league": "NCAAF",
@@ -8540,7 +8540,7 @@
        "prob": 0.4404,
        "edge": 0.0056,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8681,7 +8681,7 @@
        "prob": 0.8738,
        "edge": 0.0072,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8821,7 +8821,7 @@
        "prob": 0.6686,
        "edge": 0.0134,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -8896,147 +8896,6 @@
      ]
     },
     {
-     "game_id": "rec_3a9a1edbfb5e47",
-     "game": "UConn @ Florida Atlantic",
-     "league": "NCAAF",
-     "date": "2026-12-18",
-     "frozen": false,
-     "line": -2.5,
-     "total_line": 68.5,
-     "model_margin": 1.5999999999999996,
-     "blend_margin": -1.8115,
-     "proj_total": 64.716,
-     "factors": [
-      "revenge +0.3 to home",
-      "injuries: home -0.02, away -0.15",
-      "weather: 75F, Intermittent clouds | no severity"
-     ],
-     "total_factor_why": [
-      "injuries -0.0"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Florida Atlantic",
-       "line": 2.5,
-       "price": -112.0,
-       "proj": 1.5999999999999996,
-       "prob": 0.5183,
-       "edge": 4.5,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Florida Atlantic +2.5 (spread)",
-       "game_id": "rec_3a9a1edbfb5e47",
-       "game": "UConn @ Florida Atlantic",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 68.5,
-       "price": -112.0,
-       "proj": 64.72,
-       "prob": 0.5458,
-       "edge": 3.78,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Under 68.5",
-       "game_id": "rec_3a9a1edbfb5e47",
-       "game": "UConn @ Florida Atlantic",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "away",
-       "team": "UConn",
-       "line": 0.0,
-       "price": -130.0,
-       "price_estimated": false,
-       "proj": -1.81,
-       "prob": 0.548,
-       "edge": -0.0172,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "UConn ML -130",
-       "game_id": "rec_3a9a1edbfb5e47",
-       "game": "UConn @ Florida Atlantic",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Florida Atlantic",
-       "base_line": 2.5,
-       "line": 8.5,
-       "price": 0.0,
-       "prob": 0.6538,
-       "push": 0,
-       "crosses": [
-        3,
-        7
-       ],
-       "selection": "Florida Atlantic +2.5 -> +8.5 (crosses 3 and 7)",
-       "game_id": "rec_3a9a1edbfb5e47",
-       "game": "UConn @ Florida Atlantic",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 68.5,
-       "line": 74.5,
-       "price": 0.0,
-       "prob": 0.733,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 68.5 -> 74.5",
-       "game_id": "rec_3a9a1edbfb5e47",
-       "game": "UConn @ Florida Atlantic",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Florida Atlantic",
-       "line": -0.5,
-       "prob": 0.4404
-      },
-      {
-       "team": "UConn",
-       "line": -5.5,
-       "prob": 0.4
-      },
-      {
-       "team": "Florida Atlantic",
-       "line": 5.5,
-       "prob": 0.6
-      },
-      {
-       "team": "UConn",
-       "line": 0.5,
-       "prob": 0.5596
-      }
-     ]
-    },
-    {
      "game_id": "rec_f4da93ffb87047",
      "game": "Jacksonville Jaguars @ Houston Texans",
      "league": "NFL",
@@ -9099,18 +8958,18 @@
        "side": "home",
        "team": "Houston Texans",
        "line": 0.0,
-       "price": -149.0,
+       "price": -151.0,
        "price_estimated": false,
        "proj": 2.57,
        "prob": 0.607,
-       "edge": 0.0086,
+       "edge": 0.0054,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Houston Texans ML -149",
+       "selection": "Houston Texans ML -151",
        "game_id": "rec_f4da93ffb87047",
        "game": "Jacksonville Jaguars @ Houston Texans",
        "priority": "primary",
@@ -9188,16 +9047,16 @@
      "line": 4.5,
      "total_line": 44.5,
      "model_margin": 0.8000000000000003,
-     "blend_margin": 3.5606,
-     "proj_total": 43.972562499999995,
+     "blend_margin": 3.7741,
+     "proj_total": 43.9005625,
      "factors": [
       "revenge +0.3 to home",
-      "injuries: home -0.2, away -1.44",
+      "injuries: home -0.2, away -1.92",
       "QB: HOME QB PLAYING Kirk Cousins [auto espn 2026-12-16] | AWAY QB PLAYING Jared Goff [auto espn 2026-12-16]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
-      "injuries -0.2"
+      "injuries -0.3"
      ],
      "picks": [
       {
@@ -9207,8 +9066,8 @@
        "line": 4.5,
        "price": -112.0,
        "proj": 0.8000000000000003,
-       "prob": 0.5302,
-       "edge": 2.2,
+       "prob": 0.5234,
+       "edge": 1.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9223,9 +9082,9 @@
        "side": "under",
        "line": 44.5,
        "price": -105.0,
-       "proj": 43.97,
-       "prob": 0.5242,
-       "edge": 0.53,
+       "proj": 43.9,
+       "prob": 0.5275,
+       "edge": 0.6,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -9242,11 +9101,11 @@
        "line": 0.0,
        "price": 182.0,
        "price_estimated": false,
-       "proj": 3.56,
-       "prob": 0.3529,
-       "edge": -0.0017,
+       "proj": 3.77,
+       "prob": 0.3443,
+       "edge": -0.0103,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9267,7 +9126,7 @@
        "base_line": 4.5,
        "line": 10.5,
        "price": 0.0,
-       "prob": 0.7388,
+       "prob": 0.7333,
        "push": 0,
        "crosses": [
         7
@@ -9286,7 +9145,7 @@
        "base_line": 44.5,
        "line": 50.5,
        "price": 0.0,
-       "prob": 0.743,
+       "prob": 0.7454,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 44.5 -> 50.5",
@@ -9301,22 +9160,163 @@
       {
        "team": "Minnesota Vikings",
        "line": -7.5,
-       "prob": 0.3454
+       "prob": 0.3515
       },
       {
        "team": "Detroit Lions",
        "line": 1.5,
-       "prob": 0.4353
+       "prob": 0.4289
       },
       {
        "team": "Minnesota Vikings",
        "line": -1.5,
-       "prob": 0.5647
+       "prob": 0.5711
       },
       {
        "team": "Detroit Lions",
        "line": 7.5,
-       "prob": 0.6546
+       "prob": 0.6485
+      }
+     ]
+    },
+    {
+     "game_id": "rec_3a9a1edbfb5e47",
+     "game": "UConn @ Florida Atlantic",
+     "league": "NCAAF",
+     "date": "2026-12-18",
+     "frozen": false,
+     "line": -2.5,
+     "total_line": 68.5,
+     "model_margin": 1.5999999999999996,
+     "blend_margin": -1.8115,
+     "proj_total": 64.716,
+     "factors": [
+      "revenge +0.3 to home",
+      "injuries: home -0.02, away -0.15",
+      "weather: 75F, Intermittent clouds | no severity"
+     ],
+     "total_factor_why": [
+      "injuries -0.0"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Florida Atlantic",
+       "line": 2.5,
+       "price": -112.0,
+       "proj": 1.5999999999999996,
+       "prob": 0.5183,
+       "edge": 4.5,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Florida Atlantic +2.5 (spread)",
+       "game_id": "rec_3a9a1edbfb5e47",
+       "game": "UConn @ Florida Atlantic",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 68.5,
+       "price": -112.0,
+       "proj": 64.72,
+       "prob": 0.5458,
+       "edge": 3.78,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Under 68.5",
+       "game_id": "rec_3a9a1edbfb5e47",
+       "game": "UConn @ Florida Atlantic",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "away",
+       "team": "UConn",
+       "line": 0.0,
+       "price": -130.0,
+       "price_estimated": false,
+       "proj": -1.81,
+       "prob": 0.548,
+       "edge": -0.0172,
+       "edge_unit": "prob",
+       "price_source": "Draft Kings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "UConn ML -130",
+       "game_id": "rec_3a9a1edbfb5e47",
+       "game": "UConn @ Florida Atlantic",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Florida Atlantic",
+       "base_line": 2.5,
+       "line": 8.5,
+       "price": 0.0,
+       "prob": 0.6538,
+       "push": 0,
+       "crosses": [
+        3,
+        7
+       ],
+       "selection": "Florida Atlantic +2.5 -> +8.5 (crosses 3 and 7)",
+       "game_id": "rec_3a9a1edbfb5e47",
+       "game": "UConn @ Florida Atlantic",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 68.5,
+       "line": 74.5,
+       "price": 0.0,
+       "prob": 0.733,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 68.5 -> 74.5",
+       "game_id": "rec_3a9a1edbfb5e47",
+       "game": "UConn @ Florida Atlantic",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Florida Atlantic",
+       "line": -0.5,
+       "prob": 0.4404
+      },
+      {
+       "team": "UConn",
+       "line": -5.5,
+       "prob": 0.4
+      },
+      {
+       "team": "Florida Atlantic",
+       "line": 5.5,
+       "prob": 0.6
+      },
+      {
+       "team": "UConn",
+       "line": 0.5,
+       "prob": 0.5596
       }
      ]
     },
@@ -9385,7 +9385,7 @@
        "prob": 0.3575,
        "edge": 0.0066,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9527,7 +9527,7 @@
        "prob": 0.5609,
        "edge": 0.0304,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -9667,7 +9667,7 @@
        "prob": 0.5418,
        "edge": 0.0005,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9809,7 +9809,7 @@
        "prob": 0.2534,
        "edge": 0.0095,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9946,7 +9946,7 @@
        "prob": 0.1093,
        "edge": -0.0157,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10027,17 +10027,17 @@
      "line": -4.5,
      "total_line": 43.5,
      "model_margin": -2.5999999999999996,
-     "blend_margin": -3.2617000000000003,
-     "proj_total": 44.274187500000004,
+     "blend_margin": -3.0482,
+     "proj_total": 44.2021875,
      "factors": [
       "rest +0.5 to home",
       "travel +0.7 to home",
-      "injuries: home -0.41, away -0.24",
+      "injuries: home -0.41, away -0.72",
       "QB: HOME QB PLAYING Kedon Slovis [auto espn 2026-12-16] | AWAY QB PLAYING Geno Smith [auto espn 2026-12-16]",
       "weather: indoor | sev=0.00"
      ],
      "total_factor_why": [
-      "injuries -0.1"
+      "injuries -0.2"
      ],
      "picks": [
       {
@@ -10047,8 +10047,8 @@
        "line": 4.5,
        "price": -110.0,
        "proj": -2.5999999999999996,
-       "prob": 0.5367,
-       "edge": 2.9,
+       "prob": 0.5429,
+       "edge": 3.4,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
@@ -10063,9 +10063,9 @@
        "side": "over",
        "line": 43.5,
        "price": -110.0,
-       "proj": 44.27,
-       "prob": 0.5355,
-       "edge": 0.77,
+       "proj": 44.2,
+       "prob": 0.5322,
+       "edge": 0.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10082,11 +10082,11 @@
        "line": 0.0,
        "price": 178.0,
        "price_estimated": false,
-       "proj": -3.26,
-       "prob": 0.3649,
-       "edge": 0.0052,
+       "proj": -3.05,
+       "prob": 0.3736,
+       "edge": 0.0139,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10107,7 +10107,7 @@
        "base_line": 4.5,
        "line": 10.5,
        "price": 0.0,
-       "prob": 0.7463,
+       "prob": 0.7516,
        "push": 0,
        "crosses": [
         7
@@ -10126,7 +10126,7 @@
        "base_line": 43.5,
        "line": 37.5,
        "price": 0.0,
-       "prob": 0.7509,
+       "prob": 0.7486,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 43.5 -> 37.5",
@@ -10141,22 +10141,22 @@
       {
        "team": "Arizona Cardinals",
        "line": 1.5,
-       "prob": 0.4444
+       "prob": 0.4509
       },
       {
        "team": "New York Jets",
        "line": -7.5,
-       "prob": 0.3369
+       "prob": 0.3309
       },
       {
        "team": "Arizona Cardinals",
        "line": 7.5,
-       "prob": 0.6631
+       "prob": 0.6691
       },
       {
        "team": "New York Jets",
        "line": -1.5,
-       "prob": 0.5556
+       "prob": 0.5491
       }
      ]
     },
@@ -10224,7 +10224,7 @@
        "prob": 0.436,
        "edge": -0.0186,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10365,7 +10365,7 @@
        "prob": 0.8771,
        "edge": 0.0105,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10505,7 +10505,7 @@
        "prob": 0.7612,
        "edge": 0.0527,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -10648,7 +10648,7 @@
        "prob": 0.6405,
        "edge": 0.0625,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
@@ -10790,7 +10790,7 @@
        "prob": 0.6418,
        "edge": 0.0434,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -10931,7 +10931,7 @@
        "prob": 0.2866,
        "edge": 0.02,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11072,7 +11072,7 @@
        "prob": 0.6297,
        "edge": 0.0297,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11213,7 +11213,7 @@
        "prob": 0.7996,
        "edge": -0.0152,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11350,7 +11350,7 @@
        "prob": 0.3837,
        "edge": 0.0134,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11489,7 +11489,7 @@
        "prob": 0.3428,
        "edge": -0.002,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11631,7 +11631,7 @@
        "prob": 0.7949,
        "edge": 0.0313,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -11775,7 +11775,7 @@
        "prob": 0.8899,
        "edge": 0.0288,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11852,7 +11852,7 @@
      "game": "South Alabama @ Fresno State",
      "league": "NCAAF",
      "date": "2026-12-16",
-     "frozen": false,
+     "frozen": true,
      "line": 2.5,
      "total_line": 56.5,
      "model_margin": 7.7,
@@ -11914,7 +11914,7 @@
        "prob": 0.5869,
        "edge": 0.0124,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14917,5 +14917,5 @@
    "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "6ecedd582f41e14a0e1ad7b86eb947f7285124c240d25a62ac70ca91add7b5be"
+ "narrative_sha256": "0260821d4461592773b0981639cead04b749e10ffbf037f718ac2305d3dc9399"
 }

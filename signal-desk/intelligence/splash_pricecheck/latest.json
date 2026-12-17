@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T02:39:08.778364+00:00",
- "snapshot_age_hours": 33.6,
+ "generated_at": "2026-12-17T03:39:07.557229+00:00",
+ "snapshot_age_hours": 34.6,
  "games": [
   {
    "game": "South Alabama @ Fresno State",
@@ -820,35 +820,35 @@
     "pick": "Detroit Lions +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5165,
-    "edge": 0.51,
+    "prob": 0.5096,
+    "edge": 0.3,
     "proj": 0.8000000000000003,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Detroit Lions +9.5 (teased)",
-     "prob": 0.7226
+     "prob": 0.717
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5379,
-    "edge": 0.83,
-    "proj": 44.67,
+    "prob": 0.5412,
+    "edge": 0.9,
+    "proj": 44.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7526
+     "prob": 0.7549
     }
    },
    "moneyline": {
     "pick": "Detroit Lions ML +160",
     "tier": "No Play",
-    "prob": 0.3793,
-    "edge": -0.0053,
+    "prob": 0.3748,
+    "edge": -0.0098,
     "model_ml_side": "home"
    }
   },
@@ -1069,37 +1069,37 @@
    "spread": {
     "pick": "Arizona Cardinals +3.5",
     "side": "home",
-    "tier": "No Play",
-    "prob": 0.5261,
-    "edge": 0.81,
+    "tier": "Lean",
+    "prob": 0.5303,
+    "edge": 1.02,
     "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Arizona Cardinals +9.5 (teased)",
-     "prob": 0.7303
+     "prob": 0.7358
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5355,
-    "edge": 0.77,
-    "proj": 44.27,
+    "prob": 0.5322,
+    "edge": 0.7,
+    "proj": 44.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.7509
+     "prob": 0.7486
     }
    },
    "moneyline": {
     "pick": "Arizona Cardinals ML +156",
     "tier": "No Play",
-    "prob": 0.3858,
-    "edge": -0.0049,
-    "model_ml_side": "away"
+    "prob": 0.3904,
+    "edge": -0.0003,
+    "model_ml_side": "home"
    }
   },
   {
