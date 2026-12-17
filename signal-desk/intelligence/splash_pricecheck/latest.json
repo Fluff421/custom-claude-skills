@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:04:48.088770+00:00",
+ "generated_at": "2026-12-17T18:09:41.066246+00:00",
  "snapshot_age_hours": 0.3,
  "games": [
   {
@@ -170,35 +170,35 @@
     "pick": "Florida Atlantic +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5219,
-    "edge": 0.82,
+    "prob": 0.5214,
+    "edge": 0.81,
     "proj": 1.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Florida Atlantic +8.5 (teased)",
-     "prob": 0.6841
+     "prob": 0.6837
     }
    },
    "total": {
     "pick": "Under 68.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.5458,
-    "edge": 3.78,
-    "proj": 64.72,
+    "tier": "Strong Play",
+    "prob": 0.5698,
+    "edge": 5.88,
+    "proj": 62.62,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 74.5 (teased)",
-     "prob": 0.7742
+     "prob": 0.8197
     }
    },
    "moneyline": {
     "pick": "Florida Atlantic ML +106",
     "tier": "No Play",
-    "prob": 0.4694,
-    "edge": -0.016,
+    "prob": 0.4686,
+    "edge": -0.0168,
     "model_ml_side": "home"
    }
   },
@@ -970,35 +970,35 @@
     "pick": "Tampa Bay Buccaneers -6.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5392,
-    "edge": 1.32,
+    "prob": 0.589,
+    "edge": 3.03,
     "proj": 8.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers -0.5 (teased)",
-     "prob": 0.7148
+     "prob": 0.7581
     }
    },
    "total": {
-    "pick": "Over 42.5",
-    "side": "over",
+    "pick": "Under 42.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.549,
-    "edge": 1.07,
-    "proj": 43.57,
+    "prob": 0.5471,
+    "edge": 1.03,
+    "proj": 41.47,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 36.5 (teased)",
-     "prob": 0.7602
+     "pick": "Under 48.5 (teased)",
+     "prob": 0.7589
     }
    },
    "moneyline": {
-    "pick": "New Orleans Saints ML +245",
+    "pick": "Tampa Bay Buccaneers ML -300",
     "tier": "No Play",
-    "prob": 0.2761,
-    "edge": -0.0137,
+    "prob": 0.755,
+    "edge": 0.005,
     "model_ml_side": "home"
    }
   },
@@ -1119,36 +1119,36 @@
    "spread": {
     "pick": "Western Michigan +13.5",
     "side": "away",
-    "tier": "No Play",
-    "prob": 0.5262,
-    "edge": 0.99,
+    "tier": "Lean",
+    "prob": 0.5253,
+    "edge": 1.08,
     "proj": 8.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Western Michigan +19.5 (teased)",
-     "prob": 0.6914
+     "prob": 0.6935
     }
    },
    "total": {
-    "pick": "Over 55.5",
-    "side": "over",
+    "pick": "Under 55.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5015,
-    "edge": 0.12,
-    "proj": 55.62,
+    "prob": 0.5242,
+    "edge": 1.98,
+    "proj": 53.52,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 49.5 (teased)",
-     "prob": 0.6812
+     "pick": "Under 61.5 (teased)",
+     "prob": 0.7303
     }
    },
    "moneyline": {
     "pick": "Western Michigan ML +385",
     "tier": "No Play",
-    "prob": 0.2142,
-    "edge": 0.008,
+    "prob": 0.2171,
+    "edge": 0.0109,
     "model_ml_side": "away"
    }
   },
