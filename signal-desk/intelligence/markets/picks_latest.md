@@ -80,7 +80,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 52% | +0.4 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -870 | 95% | +5.6% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -860 | 95% | +5.7% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 56% | +1.2 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +3.9% | Lean | 0.5 |
@@ -110,10 +110,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +192 | 35% | +0.8% | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 50.5 | 56% | +1.3 pts | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -610 | 88% | +1.8% | No Play | 0 |
+| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -630 | 88% | +1.4% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 76% | +5.2% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -243 | 76% | +5.3% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | +3.2 pts | Strong Play | 1 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -154 | 64% | +3.5% | Lean | 0.5 |
@@ -122,7 +122,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 64% | +6.8% | Strong Play | 1 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.4 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | +3.3% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 63% | +3.5% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.7 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -323 | 79% | +3.1% | Lean | 0.5 |
@@ -132,10 +132,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -870 + Seattle Seahawks ML -650 + Under 56.5: model 55.6%, needs +155 to break even (reference payout +155), edge +16.4%, Max Play
-- Green Bay Packers ML -870 + Under 56.5: model 61.4%, needs +121 to break even (reference payout +121), edge +16.1%, Max Play
-- Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -324 + Under 56.5: model 49.6%, needs +189 to break even (reference payout +189), edge +15.0%, Max Play
-- Green Bay Packers ML -870 + Washington Commanders ML -244 + Under 56.5: model 46.8%, needs +211 to break even (reference payout +211), edge +14.6%, Max Play
+- Green Bay Packers ML -860 + Seattle Seahawks ML -650 + Under 56.5: model 55.6%, needs +155 to break even (reference payout +155), edge +16.4%, Max Play
+- Green Bay Packers ML -860 + Under 56.5: model 61.4%, needs +121 to break even (reference payout +121), edge +16.2%, Max Play
+- Green Bay Packers ML -860 + Tampa Bay Buccaneers ML -324 + Under 56.5: model 49.6%, needs +189 to break even (reference payout +189), edge +15.0%, Max Play
+- Green Bay Packers ML -860 + Washington Commanders ML -243 + Under 56.5: model 46.8%, needs +212 to break even (reference payout +212), edge +14.7%, Max Play
 - Seattle Seahawks ML -650 + Under 56.5: model 58.4%, needs +129 to break even (reference payout +129), edge +14.6%, Max Play
 
 ### NFL Best 6-point teasers
