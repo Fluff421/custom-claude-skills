@@ -129,9 +129,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -113 | 56% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 76% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -243 | 76% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 64% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -149 | 64% | Lean | 0.5 |

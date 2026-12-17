@@ -95,16 +95,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +178 | 35% | -0.7% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 52% | +0.5 pts | No Play | 0 |
-| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -113 | 56% | +3.0% | Lean | 0.5 |
+| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -115 | 56% | +2.6% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 54% | +2.9 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +179 | 36% | +0.7% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +178 | 36% | +0.5% | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | total | Under 50.5 | 56% | +1.3 pts | No Play | 0 |
 | San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -660 | 88% | +0.9% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 76% | +5.2% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -243 | 76% | +5.3% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 64% | +6.2% | Strong Play | 1 |
@@ -126,7 +126,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Green Bay Packers ML -870 + Seattle Seahawks ML -640 + Under 56.5: model 55.8%, needs +155 to break even (reference payout +155), edge +16.7%, Max Play
 - Green Bay Packers ML -870 + Under 56.5: model 61.7%, needs +121 to break even (reference payout +121), edge +16.4%, Max Play
 - Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -322 + Under 56.5: model 49.4%, needs +189 to break even (reference payout +189), edge +14.9%, Max Play
-- Green Bay Packers ML -870 + Washington Commanders ML -244 + Under 56.5: model 47.0%, needs +211 to break even (reference payout +211), edge +14.8%, Max Play
+- Green Bay Packers ML -870 + Washington Commanders ML -243 + Under 56.5: model 47.0%, needs +212 to break even (reference payout +212), edge +14.9%, Max Play
 - Seattle Seahawks ML -640 + Under 56.5: model 58.4%, needs +129 to break even (reference payout +129), edge +14.7%, Max Play
 
 ### NFL Best 6-point teasers
