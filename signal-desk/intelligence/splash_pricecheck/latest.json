@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T08:40:00.000100+00:00",
- "snapshot_age_hours": 39.6,
+ "generated_at": "2026-12-17T09:39:18.521006+00:00",
+ "snapshot_age_hours": 40.6,
  "games": [
   {
    "game": "San Francisco 49ers @ Los Angeles Chargers",
@@ -620,35 +620,35 @@
     "pick": "New York Giants -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.511,
-    "edge": 0.34,
-    "proj": 3.8000000000000003,
+    "prob": 0.5138,
+    "edge": 0.43,
+    "proj": 4.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New York Giants +3.5 (teased)",
-     "prob": 0.7042
+     "prob": 0.7064
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5121,
-    "edge": 0.26,
-    "proj": 39.76,
+    "prob": 0.5091,
+    "edge": 0.2,
+    "proj": 39.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7345
+     "prob": 0.7323
     }
    },
    "moneyline": {
     "pick": "New York Giants ML -148",
     "tier": "No Play",
-    "prob": 0.5976,
-    "edge": 0.0008,
+    "prob": 0.5995,
+    "edge": 0.0027,
     "model_ml_side": "home"
    }
   },
@@ -1047,8 +1047,8 @@
    "moneyline": {
     "pick": "Arizona Cardinals ML +156",
     "tier": "No Play",
-    "prob": 0.3904,
-    "edge": -0.0003,
+    "prob": 0.369,
+    "edge": -0.0216,
     "model_ml_side": "home"
    }
   },

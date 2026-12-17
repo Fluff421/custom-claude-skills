@@ -10,7 +10,7 @@ Overall graded picks: 210-202 (Brier 0.2539).
 |---|---|---|---|---|---|---|
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.9% | 3.1 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.0% | 2.4 |
-| New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +4.5 (spread) | 0.5 | 54.3% | 3.4 |
+| New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 55.5% | 4.4 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +8.5 (spread) | 0.5 | 52.9% | 8.2 |
 - New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 0.4 pts, away loses 1.02 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-16] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-16] [priced: Spencer Rattler led passing 2026-12-13]; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.73 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 47F, wind 9mph, precip 1% | sev=0.00 | open-meteo
@@ -131,15 +131,16 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | UTSA @ Air Force | moneyline | UTSA ML +260 | 31% | Lean | 0.5 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -113 | 56% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 55% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -243 | 76% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -244 | 76% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 64% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 64% | Strong Play | 1.0 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -153 | 64% | Lean | 0.5 |
 | Texas Tech @ Miami | total | Under 62.5 | 55% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -322 | 79% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -323 | 79% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -870 + Seattle Seahawks ML -650 + Under 56.5 | model 55.8%, needs +155 to break even, edge +16.6%, Max Play
 - NFL parlay: Green Bay Packers ML -870 + Under 56.5 | model 61.7%, needs +121 to break even, edge +16.4%, Max Play
@@ -148,8 +149,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 50.5 -> 56.5 | model 50.6%, needs +160 to break even, edge +12.1%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 38.5 -> 32.5 | model 50.3%, needs +160 to break even, edge +11.8%, Max Play
 - NCAAF parlay: Under 65.5 + Over 36.5 | model 30.4%, needs +278 to break even, edge +4.0%, Lean
-- NCAAF parlay: Over 44.5 + Over 36.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
-- NCAAF parlay: Under 68.5 + Over 36.5 | model 31.0%, needs +261 to break even, edge +3.4%, Lean
+- NCAAF parlay: Over 36.5 + Over 44.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
+- NCAAF parlay: Over 36.5 + Under 68.5 | model 31.0%, needs +261 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 62.5 -> 68.5 + Under 68.5 -> 74.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 62.5 -> 68.5 + Over 43.5 -> 37.5 | model 41.7%, needs +160 to break even, edge +3.2%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Under 68.5 -> 74.5 + Over 43.5 -> 37.5 | model 41.3%, needs +160 to break even, edge +2.8%, Lean
