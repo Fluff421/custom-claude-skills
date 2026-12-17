@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "scorecards": {
   "ALL": {
    "spread": {
-    "n": 345,
-    "wins": 175,
+    "n": 346,
+    "wins": 176,
     "losses": 170,
     "pushes": 6,
-    "win_rate": 0.507,
+    "win_rate": 0.509,
     "units": -4.02,
     "avg_clv": 0.37,
     "clv_unit": "pts",
-    "n_clv": 338,
+    "n_clv": 339,
     "brier": 0.2514,
     "calibration": [
      {
       "bucket": "50%-55%",
-      "n": 316,
+      "n": 317,
       "predicted": 0.51,
-      "actual": 0.503
+      "actual": 0.505
      },
      {
       "bucket": "55%-60%",
@@ -59,74 +59,74 @@
       "enough": true
      },
      "No Play": {
-      "n": 290,
-      "win_rate": 0.517,
+      "n": 291,
+      "win_rate": 0.519,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 343,
-      "win_rate_with": 0.507,
+      "n_with": 344,
+      "win_rate_with": 0.509,
       "win_rate_without": 0.5,
       "enough": true
      },
      "qb": {
       "n_with": 80,
       "win_rate_with": 0.45,
-      "win_rate_without": 0.525,
+      "win_rate_without": 0.526,
       "enough": true
      },
      "injuries": {
-      "n_with": 105,
-      "win_rate_with": 0.505,
+      "n_with": 106,
+      "win_rate_with": 0.509,
       "win_rate_without": 0.508,
       "enough": true
      },
      "rest": {
       "n_with": 25,
       "win_rate_with": 0.36,
-      "win_rate_without": 0.519,
+      "win_rate_without": 0.52,
       "enough": false
      },
      "travel": {
       "n_with": 30,
       "win_rate_with": 0.4,
-      "win_rate_without": 0.517,
+      "win_rate_without": 0.519,
       "enough": true
      },
      "revenge": {
       "n_with": 52,
       "win_rate_with": 0.423,
-      "win_rate_without": 0.522,
+      "win_rate_without": 0.524,
       "enough": true
      },
      "look-ahead": {
       "n_with": 34,
       "win_rate_with": 0.647,
-      "win_rate_without": 0.492,
+      "win_rate_without": 0.494,
       "enough": true
      }
     }
    },
    "total": {
-    "n": 352,
-    "wins": 175,
+    "n": 353,
+    "wins": 176,
     "losses": 177,
     "pushes": 0,
-    "win_rate": 0.497,
+    "win_rate": 0.499,
     "units": 1.9,
     "avg_clv": 0.06,
     "clv_unit": "pts",
-    "n_clv": 334,
+    "n_clv": 335,
     "brier": 0.2513,
     "calibration": [
      {
       "bucket": "50%-55%",
-      "n": 303,
+      "n": 304,
       "predicted": 0.516,
-      "actual": 0.502
+      "actual": 0.503
      },
      {
       "bucket": "55%-60%",
@@ -155,67 +155,67 @@
       "enough": true
      },
      "No Play": {
-      "n": 311,
-      "win_rate": 0.489,
+      "n": 312,
+      "win_rate": 0.49,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 349,
-      "win_rate_with": 0.499,
+      "n_with": 350,
+      "win_rate_with": 0.5,
       "win_rate_without": 0.333,
       "enough": true
      },
      "qb": {
       "n_with": 82,
       "win_rate_with": 0.573,
-      "win_rate_without": 0.474,
+      "win_rate_without": 0.476,
       "enough": true
      },
      "injuries": {
-      "n_with": 105,
-      "win_rate_with": 0.467,
+      "n_with": 106,
+      "win_rate_with": 0.472,
       "win_rate_without": 0.51,
       "enough": true
      },
      "rest": {
       "n_with": 25,
       "win_rate_with": 0.36,
-      "win_rate_without": 0.508,
+      "win_rate_without": 0.509,
       "enough": false
      },
      "travel": {
       "n_with": 30,
       "win_rate_with": 0.6,
-      "win_rate_without": 0.488,
+      "win_rate_without": 0.489,
       "enough": true
      },
      "revenge": {
       "n_with": 52,
       "win_rate_with": 0.442,
-      "win_rate_without": 0.507,
+      "win_rate_without": 0.508,
       "enough": true
      },
      "look-ahead": {
       "n_with": 34,
       "win_rate_with": 0.412,
-      "win_rate_without": 0.506,
+      "win_rate_without": 0.508,
       "enough": true
      }
     }
    },
    "moneyline": {
-    "n": 351,
-    "wins": 134,
+    "n": 352,
+    "wins": 135,
     "losses": 217,
     "pushes": 0,
-    "win_rate": 0.382,
+    "win_rate": 0.384,
     "units": 0.11,
-    "avg_clv": -0.0223,
+    "avg_clv": -0.0201,
     "clv_unit": "prob",
-    "n_clv": 18,
+    "n_clv": 19,
     "brier": 0.187,
     "calibration": [
      {
@@ -238,9 +238,9 @@
      },
      {
       "bucket": "55%-60%",
-      "n": 23,
-      "predicted": 0.572,
-      "actual": 0.522
+      "n": 24,
+      "predicted": 0.573,
+      "actual": 0.542
      },
      {
       "bucket": "60%-70%",
@@ -275,68 +275,68 @@
       "enough": false
      },
      "No Play": {
-      "n": 328,
-      "win_rate": 0.366,
+      "n": 329,
+      "win_rate": 0.368,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 349,
-      "win_rate_with": 0.381,
+      "n_with": 350,
+      "win_rate_with": 0.383,
       "win_rate_without": 0.5,
       "enough": true
      },
      "qb": {
       "n_with": 82,
       "win_rate_with": 0.5,
-      "win_rate_without": 0.346,
+      "win_rate_without": 0.348,
       "enough": true
      },
      "injuries": {
-      "n_with": 105,
-      "win_rate_with": 0.419,
+      "n_with": 106,
+      "win_rate_with": 0.425,
       "win_rate_without": 0.366,
       "enough": true
      },
      "rest": {
       "n_with": 25,
       "win_rate_with": 0.44,
-      "win_rate_without": 0.377,
+      "win_rate_without": 0.379,
       "enough": false
      },
      "travel": {
       "n_with": 30,
       "win_rate_with": 0.5,
-      "win_rate_without": 0.371,
+      "win_rate_without": 0.373,
       "enough": true
      },
      "revenge": {
       "n_with": 52,
       "win_rate_with": 0.423,
-      "win_rate_without": 0.375,
+      "win_rate_without": 0.377,
       "enough": true
      },
      "look-ahead": {
       "n_with": 34,
       "win_rate_with": 0.471,
-      "win_rate_without": 0.372,
+      "win_rate_without": 0.374,
       "enough": true
      }
     }
    },
    "teaser_leg": {
-    "n": 701,
-    "wins": 474,
+    "n": 703,
+    "wins": 476,
     "losses": 227,
     "pushes": 2,
-    "win_rate": 0.676,
+    "win_rate": 0.677,
     "units": null,
-    "avg_clv": -0.01,
+    "avg_clv": 0.01,
     "clv_unit": "pts",
-    "n_clv": 36,
-    "brier": 0.2214,
+    "n_clv": 38,
+    "brier": 0.2211,
     "calibration": [
      {
       "bucket": "55%-60%",
@@ -346,9 +346,9 @@
      },
      {
       "bucket": "60%-70%",
-      "n": 370,
+      "n": 372,
       "predicted": 0.637,
-      "actual": 0.657
+      "actual": 0.659
      },
      {
       "bucket": "70%-100%",
@@ -359,53 +359,53 @@
     ],
     "tiers": {
      "No Play": {
-      "n": 701,
-      "win_rate": 0.676,
+      "n": 703,
+      "win_rate": 0.677,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 696,
-      "win_rate_with": 0.677,
+      "n_with": 698,
+      "win_rate_with": 0.678,
       "win_rate_without": 0.6,
       "enough": true
      },
      "qb": {
       "n_with": 164,
       "win_rate_with": 0.75,
-      "win_rate_without": 0.654,
+      "win_rate_without": 0.655,
       "enough": true
      },
      "injuries": {
-      "n_with": 210,
-      "win_rate_with": 0.662,
+      "n_with": 212,
+      "win_rate_with": 0.665,
       "win_rate_without": 0.682,
       "enough": true
      },
      "rest": {
       "n_with": 50,
       "win_rate_with": 0.56,
-      "win_rate_without": 0.685,
+      "win_rate_without": 0.686,
       "enough": true
      },
      "travel": {
       "n_with": 60,
       "win_rate_with": 0.75,
-      "win_rate_without": 0.669,
+      "win_rate_without": 0.67,
       "enough": true
      },
      "revenge": {
       "n_with": 104,
       "win_rate_with": 0.596,
-      "win_rate_without": 0.69,
+      "win_rate_without": 0.691,
       "enough": true
      },
      "look-ahead": {
       "n_with": 68,
       "win_rate_with": 0.588,
-      "win_rate_without": 0.686,
+      "win_rate_without": 0.687,
       "enough": true
      }
     }
@@ -595,22 +595,22 @@
   },
   "NCAAF": {
    "spread": {
-    "n": 268,
-    "wins": 139,
+    "n": 269,
+    "wins": 140,
     "losses": 129,
     "pushes": 4,
-    "win_rate": 0.519,
+    "win_rate": 0.52,
     "units": -1.52,
     "avg_clv": 0.46,
     "clv_unit": "pts",
-    "n_clv": 264,
-    "brier": 0.2499,
+    "n_clv": 265,
+    "brier": 0.2498,
     "calibration": [
      {
       "bucket": "50%-55%",
-      "n": 268,
+      "n": 269,
       "predicted": 0.508,
-      "actual": 0.519
+      "actual": 0.52
      }
     ],
     "tiers": {
@@ -621,74 +621,74 @@
       "enough": false
      },
      "No Play": {
-      "n": 263,
-      "win_rate": 0.525,
+      "n": 264,
+      "win_rate": 0.527,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 268,
-      "win_rate_with": 0.519,
+      "n_with": 269,
+      "win_rate_with": 0.52,
       "win_rate_without": null,
       "enough": true
      },
      "qb": {
       "n_with": 3,
       "win_rate_with": 0.0,
-      "win_rate_without": 0.525,
+      "win_rate_without": 0.526,
       "enough": false
      },
      "injuries": {
-      "n_with": 72,
-      "win_rate_with": 0.5,
+      "n_with": 73,
+      "win_rate_with": 0.507,
       "win_rate_without": 0.526,
       "enough": true
      },
      "rest": {
       "n_with": 16,
       "win_rate_with": 0.312,
-      "win_rate_without": 0.532,
+      "win_rate_without": 0.534,
       "enough": false
      },
      "travel": {
       "n_with": 19,
       "win_rate_with": 0.474,
-      "win_rate_without": 0.522,
+      "win_rate_without": 0.524,
       "enough": false
      },
      "revenge": {
       "n_with": 44,
       "win_rate_with": 0.455,
-      "win_rate_without": 0.531,
+      "win_rate_without": 0.533,
       "enough": true
      },
      "look-ahead": {
       "n_with": 26,
       "win_rate_with": 0.654,
-      "win_rate_without": 0.504,
+      "win_rate_without": 0.506,
       "enough": false
      }
     }
    },
    "total": {
-    "n": 272,
-    "wins": 130,
+    "n": 273,
+    "wins": 131,
     "losses": 142,
     "pushes": 0,
-    "win_rate": 0.478,
+    "win_rate": 0.48,
     "units": 1.88,
     "avg_clv": 0.07,
     "clv_unit": "pts",
-    "n_clv": 263,
-    "brier": 0.2518,
+    "n_clv": 264,
+    "brier": 0.2517,
     "calibration": [
      {
       "bucket": "50%-55%",
-      "n": 252,
+      "n": 253,
       "predicted": 0.515,
-      "actual": 0.484
+      "actual": 0.486
      },
      {
       "bucket": "55%-60%",
@@ -717,67 +717,67 @@
       "enough": true
      },
      "No Play": {
-      "n": 250,
-      "win_rate": 0.468,
+      "n": 251,
+      "win_rate": 0.47,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 272,
-      "win_rate_with": 0.478,
+      "n_with": 273,
+      "win_rate_with": 0.48,
       "win_rate_without": null,
       "enough": true
      },
      "qb": {
       "n_with": 3,
       "win_rate_with": 0.667,
-      "win_rate_without": 0.476,
+      "win_rate_without": 0.478,
       "enough": false
      },
      "injuries": {
-      "n_with": 72,
-      "win_rate_with": 0.403,
+      "n_with": 73,
+      "win_rate_with": 0.411,
       "win_rate_without": 0.505,
       "enough": true
      },
      "rest": {
       "n_with": 16,
       "win_rate_with": 0.188,
-      "win_rate_without": 0.496,
+      "win_rate_without": 0.498,
       "enough": false
      },
      "travel": {
       "n_with": 19,
       "win_rate_with": 0.526,
-      "win_rate_without": 0.474,
+      "win_rate_without": 0.476,
       "enough": false
      },
      "revenge": {
       "n_with": 44,
       "win_rate_with": 0.364,
-      "win_rate_without": 0.5,
+      "win_rate_without": 0.502,
       "enough": true
      },
      "look-ahead": {
       "n_with": 26,
       "win_rate_with": 0.346,
-      "win_rate_without": 0.492,
+      "win_rate_without": 0.494,
       "enough": false
      }
     }
    },
    "moneyline": {
-    "n": 272,
-    "wins": 95,
+    "n": 273,
+    "wins": 96,
     "losses": 177,
     "pushes": 0,
-    "win_rate": 0.349,
+    "win_rate": 0.352,
     "units": -0.25,
-    "avg_clv": -0.016,
+    "avg_clv": -0.0073,
     "clv_unit": "prob",
-    "n_clv": 3,
+    "n_clv": 4,
     "brier": 0.1889,
     "calibration": [
      {
@@ -800,9 +800,9 @@
      },
      {
       "bucket": "55%-60%",
-      "n": 21,
-      "predicted": 0.571,
-      "actual": 0.524
+      "n": 22,
+      "predicted": 0.572,
+      "actual": 0.545
      },
      {
       "bucket": "60%-70%",
@@ -825,68 +825,68 @@
       "enough": false
      },
      "No Play": {
-      "n": 269,
-      "win_rate": 0.349,
+      "n": 270,
+      "win_rate": 0.352,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 272,
-      "win_rate_with": 0.349,
+      "n_with": 273,
+      "win_rate_with": 0.352,
       "win_rate_without": null,
       "enough": true
      },
      "qb": {
       "n_with": 3,
       "win_rate_with": 0.667,
-      "win_rate_without": 0.346,
+      "win_rate_without": 0.348,
       "enough": false
      },
      "injuries": {
-      "n_with": 72,
-      "win_rate_with": 0.389,
+      "n_with": 73,
+      "win_rate_with": 0.397,
       "win_rate_without": 0.335,
       "enough": true
      },
      "rest": {
       "n_with": 16,
       "win_rate_with": 0.375,
-      "win_rate_without": 0.348,
+      "win_rate_without": 0.35,
       "enough": false
      },
      "travel": {
       "n_with": 19,
       "win_rate_with": 0.579,
-      "win_rate_without": 0.332,
+      "win_rate_without": 0.335,
       "enough": false
      },
      "revenge": {
       "n_with": 44,
       "win_rate_with": 0.409,
-      "win_rate_without": 0.338,
+      "win_rate_without": 0.341,
       "enough": true
      },
      "look-ahead": {
       "n_with": 26,
       "win_rate_with": 0.423,
-      "win_rate_without": 0.341,
+      "win_rate_without": 0.344,
       "enough": false
      }
     }
    },
    "teaser_leg": {
-    "n": 542,
-    "wins": 355,
+    "n": 544,
+    "wins": 357,
     "losses": 187,
     "pushes": 2,
-    "win_rate": 0.655,
+    "win_rate": 0.656,
     "units": null,
-    "avg_clv": -0.08,
+    "avg_clv": 0.06,
     "clv_unit": "pts",
-    "n_clv": 6,
-    "brier": 0.2305,
+    "n_clv": 8,
+    "brier": 0.23,
     "calibration": [
      {
       "bucket": "55%-60%",
@@ -896,9 +896,9 @@
      },
      {
       "bucket": "60%-70%",
-      "n": 358,
+      "n": 360,
       "predicted": 0.635,
-      "actual": 0.656
+      "actual": 0.658
      },
      {
       "bucket": "70%-100%",
@@ -909,53 +909,53 @@
     ],
     "tiers": {
      "No Play": {
-      "n": 542,
-      "win_rate": 0.655,
+      "n": 544,
+      "win_rate": 0.656,
       "units": 0,
       "enough": true
      }
     },
     "factors": {
      "weather": {
-      "n_with": 542,
-      "win_rate_with": 0.655,
+      "n_with": 544,
+      "win_rate_with": 0.656,
       "win_rate_without": null,
       "enough": true
      },
      "qb": {
       "n_with": 6,
       "win_rate_with": 0.833,
-      "win_rate_without": 0.653,
+      "win_rate_without": 0.654,
       "enough": false
      },
      "injuries": {
-      "n_with": 144,
-      "win_rate_with": 0.625,
+      "n_with": 146,
+      "win_rate_with": 0.63,
       "win_rate_without": 0.666,
       "enough": true
      },
      "rest": {
       "n_with": 32,
       "win_rate_with": 0.469,
-      "win_rate_without": 0.667,
+      "win_rate_without": 0.668,
       "enough": true
      },
      "travel": {
       "n_with": 38,
       "win_rate_with": 0.711,
-      "win_rate_without": 0.651,
+      "win_rate_without": 0.652,
       "enough": true
      },
      "revenge": {
       "n_with": 88,
       "win_rate_with": 0.58,
-      "win_rate_without": 0.67,
+      "win_rate_without": 0.671,
       "enough": true
      },
      "look-ahead": {
       "n_with": 52,
       "win_rate_with": 0.538,
-      "win_rate_without": 0.667,
+      "win_rate_without": 0.669,
       "enough": true
      }
     }
@@ -1659,9 +1659,9 @@
   }
  },
  "notes": [
-  "NCAAF moneyline: n=272, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)",
-  "NCAAF total: n=272, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)",
-  "NCAAF teaser_leg: n=542, shrink 0.85 -> 0.85 (no meaningful gain; best 1.05, Brier gain 0.0006)",
+  "NCAAF moneyline: n=273, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)",
+  "NCAAF total: n=273, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)",
+  "NCAAF teaser_leg: n=544, shrink 0.85 -> 0.85 (no meaningful gain; best 1.05, Brier gain 0.0007)",
   "NFL moneyline: n=79, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0009)",
   "NFL total: n=80, shrink 1.15 -> 1.15 (no meaningful gain; best 0.55, Brier gain 0.0009)",
   "NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
