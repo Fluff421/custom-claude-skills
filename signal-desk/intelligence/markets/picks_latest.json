@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:34:42+00:00",
+ "generated_at": "2026-12-17T22:38:58+00:00",
  "date": "2026-12-17",
  "games": [
   {
@@ -2955,145 +2955,6 @@
    ]
   },
   {
-   "game_id": "rec_90e94cf2c55543",
-   "game": "San Francisco 49ers @ Los Angeles Chargers",
-   "league": "NFL",
-   "date": "2026-12-17",
-   "frozen": false,
-   "line": -10.0,
-   "total_line": 50.5,
-   "model_margin": -9.8,
-   "blend_margin": -9.7438,
-   "proj_total": 49.1095,
-   "factors": [
-    "look-ahead +0.5 to home",
-    "injuries: home -0.87, away -0.78",
-    "QB: HOME QB PLAYING Justin Herbert [auto espn 2026-12-17] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-17]",
-    "weather: 59F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Los Angeles Chargers",
-     "line": 10.0,
-     "price": -113.0,
-     "proj": -9.8,
-     "prob": 0.5083,
-     "edge": 0.6,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Los Angeles Chargers +10 (spread)",
-     "game_id": "rec_90e94cf2c55543",
-     "game": "San Francisco 49ers @ Los Angeles Chargers",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 50.5,
-     "price": -102.0,
-     "proj": 49.11,
-     "prob": 0.5636,
-     "edge": 1.39,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 50.5",
-     "game_id": "rec_90e94cf2c55543",
-     "game": "San Francisco 49ers @ Los Angeles Chargers",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "San Francisco 49ers",
-     "line": 0.0,
-     "price": -577.0,
-     "price_estimated": false,
-     "proj": -9.74,
-     "prob": 0.8697,
-     "edge": 0.0174,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "San Francisco 49ers ML -577",
-     "game_id": "rec_90e94cf2c55543",
-     "game": "San Francisco 49ers @ Los Angeles Chargers",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Los Angeles Chargers",
-     "base_line": 10.0,
-     "line": 16.0,
-     "price": 0.0,
-     "prob": 0.7066,
-     "push": 0.0257,
-     "crosses": [],
-     "selection": "Los Angeles Chargers +10 -> +16",
-     "game_id": "rec_90e94cf2c55543",
-     "game": "San Francisco 49ers @ Los Angeles Chargers",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 50.5,
-     "line": 56.5,
-     "price": 0.0,
-     "prob": 0.7701,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 50.5 -> 56.5",
-     "game_id": "rec_90e94cf2c55543",
-     "game": "San Francisco 49ers @ Los Angeles Chargers",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Los Angeles Chargers",
-     "line": 7.0,
-     "prob": 0.4234
-    },
-    {
-     "team": "San Francisco 49ers",
-     "line": -13.0,
-     "prob": 0.3532
-    },
-    {
-     "team": "Los Angeles Chargers",
-     "line": 13.0,
-     "prob": 0.6186
-    },
-    {
-     "team": "San Francisco 49ers",
-     "line": -7.0,
-     "prob": 0.5338
-    }
-   ]
-  },
-  {
    "game_id": "rec_07b3da831dee4e",
    "game": "App State @ Middle Tennessee",
    "league": "NCAAF",
@@ -3229,6 +3090,145 @@
      "team": "App State",
      "line": -3.5,
      "prob": 0.5525
+    }
+   ]
+  },
+  {
+   "game_id": "rec_90e94cf2c55543",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "league": "NFL",
+   "date": "2026-12-17",
+   "frozen": false,
+   "line": -10.0,
+   "total_line": 50.5,
+   "model_margin": -9.8,
+   "blend_margin": -9.7438,
+   "proj_total": 49.1095,
+   "factors": [
+    "look-ahead +0.5 to home",
+    "injuries: home -0.87, away -0.78",
+    "QB: HOME QB PLAYING Justin Herbert [auto espn 2026-12-17] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-17]",
+    "weather: 59F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Los Angeles Chargers",
+     "line": 10.0,
+     "price": -113.0,
+     "proj": -9.8,
+     "prob": 0.5083,
+     "edge": 0.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Los Angeles Chargers +10 (spread)",
+     "game_id": "rec_90e94cf2c55543",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 50.5,
+     "price": -102.0,
+     "proj": 49.11,
+     "prob": 0.5636,
+     "edge": 1.39,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 50.5",
+     "game_id": "rec_90e94cf2c55543",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "San Francisco 49ers",
+     "line": 0.0,
+     "price": -577.0,
+     "price_estimated": false,
+     "proj": -9.74,
+     "prob": 0.8697,
+     "edge": 0.0174,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "San Francisco 49ers ML -577",
+     "game_id": "rec_90e94cf2c55543",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Los Angeles Chargers",
+     "base_line": 10.0,
+     "line": 16.0,
+     "price": 0.0,
+     "prob": 0.7066,
+     "push": 0.0257,
+     "crosses": [],
+     "selection": "Los Angeles Chargers +10 -> +16",
+     "game_id": "rec_90e94cf2c55543",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 50.5,
+     "line": 56.5,
+     "price": 0.0,
+     "prob": 0.7701,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 50.5 -> 56.5",
+     "game_id": "rec_90e94cf2c55543",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Los Angeles Chargers",
+     "line": 7.0,
+     "prob": 0.4234
+    },
+    {
+     "team": "San Francisco 49ers",
+     "line": -13.0,
+     "prob": 0.3532
+    },
+    {
+     "team": "Los Angeles Chargers",
+     "line": 13.0,
+     "prob": 0.6186
+    },
+    {
+     "team": "San Francisco 49ers",
+     "line": -7.0,
+     "prob": 0.5338
     }
    ]
   },
