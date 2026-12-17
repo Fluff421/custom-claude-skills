@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -332 | 81% | +3.9% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +164 | 36% | -2.0% | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 36% | -1.9% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | +1.5 pts | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -189 | 67% | +1.3% | No Play | 0 |
