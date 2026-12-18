@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T22:27:37.650338+00:00",
+  "checked_at": "2026-12-18T22:39:34.796877+00:00",
   "central_date": "2026-12-18",
   "ready": true,
   "policy": {
@@ -14,52 +14,52 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.012,
+      "age_hours": 0.017,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 15.46,
+      "age_hours": 15.66,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.002,
+      "age_hours": 0.003,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 15.502,
+      "age_hours": 15.703,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.012,
+      "age_hours": 0.017,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.037,
+      "age_hours": 0.042,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 0.91
+      "age_hours": 1.109
     },
     "espn-sync.yml": {
-      "age_hours": 1.01,
+      "age_hours": 1.209,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.903,
+      "age_hours": 1.102,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 4.78,
+      "age_hours": 4.979,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 15.46h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 15.50h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 15.66h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 15.70h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
