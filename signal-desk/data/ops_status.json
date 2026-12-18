@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T00:38:29Z",
+ "generated_at_utc": "2026-12-18T01:38:28Z",
  "generated_for_central_date": "2026-12-17",
  "graded_picks_csv_rows": 418,
  "ledger_health": {
@@ -231,6 +231,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 50202623936,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50202623936",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-18T01:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 36,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50193936777,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50193936777",
      "event": "workflow_dispatch",
@@ -273,22 +289,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 36,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50174643736,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50174643736",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-17T22:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 1,
       "leg_patches": 0,
       "calibration_upserts": 36,
       "fpi_missing": 0
@@ -599,7 +599,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-18T00:27:02Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -608,7 +608,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-18T00:33:20Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -616,7 +616,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-18T00:37:02Z",
+   "last_scheduled_run_utc": "2026-12-18T01:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -626,7 +626,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-17T17:53:58Z",
-   "age_h": 6.7,
+   "age_h": 7.7,
    "status": "ok"
   },
   {
@@ -635,7 +635,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-17T18:39:52Z",
-   "age_h": 6.0,
+   "age_h": 7.0,
    "status": "ok"
   },
   {
@@ -644,7 +644,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-17T23:45:39Z",
-   "age_h": 0.9,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -653,7 +653,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-18T00:33:02Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   }
  ],

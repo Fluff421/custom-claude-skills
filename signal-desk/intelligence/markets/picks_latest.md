@@ -101,13 +101,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML +144 | 39% | -1.5% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 44.5 | 52% | +0.5 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +175 | 35% | -1.2% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +172 | 35% | -1.7% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -116 | 56% | +2.2% | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | spread | Los Angeles Chargers +10 (spread) | 51% | +0.6 pts | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | total | Under 50.5 | 56% | +1.4 pts | No Play | 0 |
-| San Francisco 49ers @ Los Angeles Chargers | moneyline | San Francisco 49ers ML -506 | 86% | +2.6% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | +1.5 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -208 | 67% | -0.5% | No Play | 0 |
@@ -122,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | +7.4% | Strong Play | 1 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.3 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 63% | +3.6% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -152 | 63% | +3.2% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -303 | 80% | +4.8% | Lean | 0.5 |
@@ -142,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5: model 51.7%, needs +160 to break even (reference payout +160), edge +13.2%, Max Play
 - Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 51.5 -> 57.5: model 51.2%, needs +160 to break even (reference payout +160), edge +12.7%, Max Play
-- Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 50.5 -> 56.5: model 51.0%, needs +160 to break even (reference payout +160), edge +12.5%, Max Play
 - Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 39.5 -> 33.5: model 50.8%, needs +160 to break even (reference payout +160), edge +12.3%, Max Play
 - Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Arizona Cardinals +5.5 -> +11.5 (crosses 7): model 50.3%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
+- Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 42.5 -> 48.5: model 50.2%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
 
