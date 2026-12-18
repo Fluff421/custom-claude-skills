@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana +1.5 (spread) | 52% | +3.5 pts | No Play | 0 |
-| Indiana @ BYU | total | Over 42.5 | 55% | +4.0 pts | Lean | 0.5 |
+| Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | BYU ML -115 | 52% | -1.2% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
@@ -54,18 +54,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Over 43.5 + Over 36.5: model 31.0%, needs +276 to break even (reference payout +276), edge +4.4%, Lean
 - Under 66.5 + Over 36.5: model 30.6%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
-- Over 42.5 + Over 36.5: model 31.2%, needs +260 to break even (reference payout +260), edge +3.4%, Lean
 - UTSA +9.5 (spread) + Over 36.5: model 30.7%, needs +265 to break even (reference payout +265), edge +3.3%, Lean
 - UTSA ML +270 + Over 36.5: model 17.2%, needs +613 to break even (reference payout +613), edge +3.1%, Lean
 - Western Michigan +13.5 (spread) + Over 36.5: model 29.9%, needs +271 to break even (reference payout +271), edge +2.9%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 36.5 -> 30.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 41.4%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
-- Over 36.5 -> 30.5 + Over 42.5 -> 36.5 + Under 66.5 -> 72.5: model 40.9%, needs +160 to break even (reference payout +160), edge +2.5%, Lean
-- Over 36.5 -> 30.5 + Over 42.5 -> 36.5: model 56.8%, needs -120 to break even (reference payout -120), edge +2.2%, Lean
+- Over 36.5 -> 30.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 41.1%, needs +160 to break even (reference payout +160), edge +2.6%, Lean
+- Over 36.5 -> 30.5 + Over 43.5 -> 37.5 + Under 66.5 -> 72.5: model 40.6%, needs +160 to break even (reference payout +160), edge +2.2%, Lean
 - Over 36.5 -> 30.5 + Over 43.5 -> 37.5 + Under 66.5 -> 72.5: model 40.5%, needs +160 to break even (reference payout +160), edge +2.0%, Lean
+- Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 56.3%, needs -120 to break even (reference payout -120), edge +1.8%, No Play
 - Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 56.1%, needs -120 to break even (reference payout -120), edge +1.6%, No Play
 
 ## NFL
@@ -77,16 +77,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | +3.3% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 52% | +0.3 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -910 | 96% | +5.7% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -920 | 96% | +5.6% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.6 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 54% | +0.9 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 80% | +5.0% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -299 | 80% | +5.1% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Cincinnati Bengals -3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -190 | 65% | -0.5% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -206 | 67% | -0.1% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -205 | 67% | +0.1% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.1 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +192 | 36% | +1.6% | No Play | 0 |
@@ -103,7 +103,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -116 | 55% | +1.0% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 53% | +2.0 pts | No Play | 0 |
-| Buffalo Bills @ Denver Broncos | total | Under 47.5 | 51% | +0.1 pts | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 43% | -0.1% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -4.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 55% | +1.2 pts | No Play | 0 |
@@ -122,7 +122,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | +7.6% | Strong Play | 1 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -152 | 63% | +3.0% | No Play | 0 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 63% | +3.2% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 80% | +4.5% | Lean | 0.5 |
@@ -132,11 +132,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -910 + Under 56.5 + Kansas City Chiefs ML -600: model 56.7%, needs +153 to break even (reference payout +153), edge +17.1%, Max Play
-- Seattle Seahawks ML -720 + Green Bay Packers ML -910 + Under 56.5: model 56.9%, needs +147 to break even (reference payout +147), edge +16.3%, Max Play
-- Green Bay Packers ML -910 + Under 56.5: model 62.4%, needs +117 to break even (reference payout +117), edge +16.2%, Max Play
+- Green Bay Packers ML -920 + Under 56.5 + Kansas City Chiefs ML -600: model 56.7%, needs +153 to break even (reference payout +153), edge +17.1%, Max Play
+- Seattle Seahawks ML -720 + Green Bay Packers ML -920 + Under 56.5: model 56.9%, needs +147 to break even (reference payout +147), edge +16.3%, Max Play
+- Green Bay Packers ML -920 + Under 56.5: model 62.4%, needs +116 to break even (reference payout +116), edge +16.2%, Max Play
 - Seattle Seahawks ML -720 + Under 56.5 + Kansas City Chiefs ML -600: model 53.9%, needs +159 to break even (reference payout +159), edge +15.3%, Max Play
-- Green Bay Packers ML -910 + Tampa Bay Buccaneers ML -300 + Under 56.5: model 49.9%, needs +189 to break even (reference payout +189), edge +15.3%, Max Play
+- Green Bay Packers ML -920 + Tampa Bay Buccaneers ML -299 + Under 56.5: model 49.9%, needs +189 to break even (reference payout +189), edge +15.3%, Max Play
 
 ### NFL Best 6-point teasers
 
