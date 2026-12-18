@@ -19,8 +19,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UConn @ Florida Atlantic | total | Under 69.5 | 57% | +6.2 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
-| Western Michigan @ Texas State | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Texas State ML -440 | 80% | -1.9% | No Play | 0 |
+| Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
+| Western Michigan @ Texas State | moneyline | Western Michigan ML +360 | 20% | -1.3% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
