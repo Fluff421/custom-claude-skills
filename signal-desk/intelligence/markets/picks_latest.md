@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -189 | 65% | -0.6% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +200 | 35% | +1.4% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +203 | 35% | +1.7% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Houston Texans -6.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | +3.5% | Lean | 0.5 |
