@@ -143,14 +143,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -160 | 65% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -251 | 76% | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | Strong Play | 1.0 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 76% | Lean | 0.5 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 65% | Strong Play | 1.0 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | Lean | 0.5 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 64% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -304 | 80% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -598 | 91% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -599 | 91% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -302 + Under 56.5 | model 53.4%, needs +189 to break even, edge +18.9%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -302 + Under 56.5 + Kansas City Chiefs ML -598 | model 51.1%, needs +203 to break even, edge +18.2%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -302 + Under 56.5 + Kansas City Chiefs ML -599 | model 51.1%, needs +203 to break even, edge +18.2%, Max Play
 - NFL parlay: Tampa Bay Buccaneers ML -302 + Under 56.5 | model 56.2%, needs +160 to break even, edge +17.7%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 50.4%, needs +160 to break even, edge +12.0%, Max Play
