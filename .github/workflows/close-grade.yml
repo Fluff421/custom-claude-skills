@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       live:
-        description: "Write to Airtable (true) or dry run (false)"
+        description: "Write to Ledger (true) or dry run (false)"
         type: boolean
         default: false
   pull_request:

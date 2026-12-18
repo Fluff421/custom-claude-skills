@@ -83,6 +83,18 @@ class Weather(unittest.TestCase):
         pos = wx.lookup("San Juan", "PR", lambda _u: (_ for _ in ()).throw(RuntimeError("offline")), {})
         self.assertEqual(pos, (18.45, -66.06))
 
+    def test_bayamon_puerto_rico_bowl_neutral_coords(self):
+        offline = lambda _u: (_ for _ in ()).throw(RuntimeError("offline"))
+        for city, state in [
+            ("Bayamón", "PR"),
+            ("Bayamon", "PR"),
+            ("Bayamón", "Puerto Rico"),
+            ("Bayamon", "Puerto Rico"),
+            ("Bayamón", ""),
+            ("Bayamon", ""),
+        ]:
+            self.assertEqual(wx.lookup(city, state, offline, {}), (18.3934, -66.1509))
+
 
 class NflQb(unittest.TestCase):
     DEPTH = {"depthchart": [{"positions": {"qb": {"athletes": [{"displayName": "Starter One"}, {"displayName": "Backup Two"}]}}}]}

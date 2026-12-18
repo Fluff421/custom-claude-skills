@@ -32,6 +32,7 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping: slot '$FIRED' is not 8:23 AM Central today (offset $offset)."
           fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.run == 'true'

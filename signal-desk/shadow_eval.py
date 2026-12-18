@@ -372,18 +372,78 @@ def _lookup_team_metrics(metrics: dict[str, dict], team_name: str) -> dict:
     return {}
 
 
-def _load_existing_keys(shadow_log: pathlib.Path) -> tuple[list[dict], set[tuple[str, str]]]:
+def _load_existing_rows(shadow_log: pathlib.Path) -> tuple[list[dict], dict[tuple[str, str], int]]:
     if not shadow_log.exists():
-        return [], set()
+        return [], {}
     with open(shadow_log, newline="", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
-    keys = {(r.get("game_id", ""), r.get("date", "")) for r in rows if r.get("game_id")}
-    return rows, keys
+    index: dict[tuple[str, str], int] = {}
+    for idx, r in enumerate(rows):
+        gid = (r.get("game_id") or "").strip()
+        gdate = (r.get("date") or "").strip()
+        if gid:
+            index[(gid, gdate)] = idx
+    return rows, index
 
 
-def _write_shadow_log(shadow_log_path: pathlib.Path, rows: list[dict], existing_header_ok: bool, new_rows: list[dict]) -> None:
+def _load_graded_keys(
+    graded_outcomes: list[dict] | None,
+    picks_log_path: pathlib.Path | None = DEFAULT_PICKS_LOG,
+) -> set[tuple[str, str]]:
+    keys: set[tuple[str, str]] = set()
+    if graded_outcomes is not None:
+        for r in graded_outcomes:
+            gid = str(r.get("game_id") or "").strip()
+            gdate = str(r.get("date") or "").strip()
+            if gid and gdate:
+                keys.add((gid, gdate))
+        return keys
+    if picks_log_path and picks_log_path.exists():
+        try:
+            with open(picks_log_path, newline="", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    gid = str(r.get("game_id") or "").strip()
+                    gdate = str(r.get("date") or "").strip()
+                    res = str(r.get("result") or r.get("outcome") or "").strip().lower()
+                    if gid and gdate and res in ("win", "loss", "push", "w", "l", "p"):
+                        keys.add((gid, gdate))
+        except Exception:
+            pass
+    return keys
+
+
+def _is_zero_or_blank(val) -> bool:
+    s = str(val or "").strip()
+    if not s:
+        return True
+    num = _to_float(s)
+    return num is not None and num == 0.0
+
+
+def _pending_row_needs_refresh(existing: dict, candidate: dict) -> bool:
+    """Return True when an ungraded pending row is missing shadow inputs now available."""
+    if str(existing.get("epa_margin") or "").strip() == "" and str(candidate.get("epa_margin") or "").strip() != "":
+        return True
+    if _is_zero_or_blank(existing.get("pace_delta")) and not _is_zero_or_blank(candidate.get("pace_delta")):
+        return True
+    if _is_zero_or_blank(existing.get("redzone_delta")) and not _is_zero_or_blank(candidate.get("redzone_delta")):
+        return True
+    if str(existing.get("efficiency_source") or "").strip() == "" and str(candidate.get("efficiency_source") or "").strip() not in ("", "none"):
+        return True
+    if str(existing.get("totals_source") or "").strip() == "" and str(candidate.get("totals_source") or "").strip() not in ("", "none"):
+        return True
+    return False
+
+
+def _write_shadow_log(
+    shadow_log_path: pathlib.Path,
+    rows: list[dict],
+    existing_header_ok: bool,
+    new_rows: list[dict],
+    rows_updated: int = 0,
+) -> None:
     shadow_log_path.parent.mkdir(parents=True, exist_ok=True)
-    if existing_header_ok and shadow_log_path.exists():
+    if existing_header_ok and shadow_log_path.exists() and rows_updated == 0:
         with open(shadow_log_path, "a", newline="", encoding="utf-8") as fh:
             writer = csv.DictWriter(fh, fieldnames=SHADOW_FIELDS, extrasaction="ignore")
             writer.writerows(new_rows)
@@ -513,16 +573,23 @@ def run_shadow_eval(
         "teams": len(sp_map),
     }
 
-    existing_rows, seen_keys = _load_existing_keys(shadow_log_path)
+    existing_rows, row_index = _load_existing_rows(shadow_log_path)
     existing_header_ok = _has_existing_full_header(shadow_log_path)
+    graded_keys = _load_graded_keys(graded_outcomes)
     new_rows: list[dict] = []
+    rows_updated = 0
 
     for g in games:
         gid = str(g.get("game_id") or "").strip()
         gdate = str(g.get("date") or "").strip()
         league = str(g.get("league") or "NCAAF").strip()
         game_label = str(g.get("game") or "").strip()
-        if not gid or not gdate or (gid, gdate) in seen_keys:
+        if not gid or not gdate:
+            continue
+        key = (gid, gdate)
+        existing_idx = row_index.get(key)
+        is_frozen_or_graded = bool(g.get("frozen")) or key in graded_keys
+        if existing_idx is not None and is_frozen_or_graded:
             continue
 
         away, home = _split_matchup(game_label)
@@ -589,12 +656,17 @@ def run_shadow_eval(
             "efficiency_source": _efficiency_source_label(fpi_margin, epa_margin, sp_margin),
             "totals_source": _totals_source_label(pace_used, rz_used, wx_used),
         }
-        new_rows.append(row)
-        seen_keys.add((gid, gdate))
+        if existing_idx is not None:
+            if _pending_row_needs_refresh(existing_rows[existing_idx], row):
+                existing_rows[existing_idx] = row
+                rows_updated += 1
+        else:
+            new_rows.append(row)
+            row_index[key] = len(existing_rows) + len(new_rows) - 1
 
     all_rows = existing_rows + new_rows
-    if new_rows or not shadow_log_path.exists() or not existing_header_ok:
-        _write_shadow_log(shadow_log_path, all_rows, existing_header_ok, new_rows)
+    if new_rows or rows_updated or not shadow_log_path.exists() or not existing_header_ok:
+        _write_shadow_log(shadow_log_path, all_rows, existing_header_ok, new_rows, rows_updated=rows_updated)
 
     eval_rows = graded_outcomes if graded_outcomes is not None else all_rows
     eff_gate = es.evaluate_shadow_brier(eval_rows)
@@ -607,6 +679,7 @@ def run_shadow_eval(
         "shadow_only": True,
         "rows_logged_total": len(all_rows),
         "rows_added": len(new_rows),
+        "rows_updated": rows_updated,
         "sources": sources_meta,
         "signal_coverage": _count_signal_coverage(all_rows),
         "efficiency_gate": eff_gate,
@@ -623,6 +696,7 @@ def main() -> int:
         cov = res.get("signal_coverage", {})
         print(
             f"Shadow eval: added={res.get('rows_added', 0)}, "
+            f"updated={res.get('rows_updated', 0)}, "
             f"total={res.get('rows_logged_total', 0)}, "
             f"epa_populated={cov.get('epa_margin_populated', 0)}, "
             f"pace_nonzero={cov.get('pace_delta_nonzero', 0)}, "
