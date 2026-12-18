@@ -32,7 +32,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +124 | 44% | -0.7% | No Play | 0 |
 | App State @ Middle Tennessee | spread | Middle Tennessee +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
-| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +210 | 35% | +2.8% | No Play | 0 |
+| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +210 | 34% | +1.8% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |

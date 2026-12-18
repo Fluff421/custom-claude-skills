@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T18:24:42+00:00",
+ "generated_at": "2026-12-18T18:27:06+00:00",
  "upcoming_best": [
   {
    "game": "Cincinnati @ Alabama",
@@ -8594,7 +8594,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-18T18:24:31+00:00",
+   "generated_at": "2026-12-18T18:26:52+00:00",
    "date": "2026-12-18",
    "games": [
     {
@@ -12124,10 +12124,10 @@
      "league": "NCAAF",
      "date": "2026-12-21",
      "frozen": false,
-     "line": -6.5,
+     "line": -7.0,
      "total_line": 51.5,
      "model_margin": -2.6999999999999993,
-     "blend_margin": -5.768,
+     "blend_margin": -6.1765,
      "proj_total": 52.806000000000004,
      "factors": [
       "injuries: home -0.02, away -0.2",
@@ -12142,7 +12142,7 @@
        "side": "home",
        "team": "Middle Tennessee",
        "line": 6.5,
-       "price": 102.0,
+       "price": -112.0,
        "proj": -2.6999999999999993,
        "prob": 0.5194,
        "edge": 4.0,
@@ -12179,9 +12179,9 @@
        "line": 0.0,
        "price": 210.0,
        "price_estimated": false,
-       "proj": -5.77,
-       "prob": 0.3504,
-       "edge": 0.0278,
+       "proj": -6.18,
+       "prob": 0.3404,
+       "edge": 0.0178,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -12201,15 +12201,13 @@
        "kind": "spread",
        "side": "home",
        "team": "Middle Tennessee",
-       "base_line": 6.5,
-       "line": 12.5,
+       "base_line": 7.0,
+       "line": 13.0,
        "price": 0.0,
-       "prob": 0.6562,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "Middle Tennessee +6.5 -> +12.5 (crosses 7)",
+       "prob": 0.6481,
+       "push": 0.0229,
+       "crosses": [],
+       "selection": "Middle Tennessee +7 -> +13",
        "game_id": "rec_07b3da831dee4e",
        "game": "App State @ Middle Tennessee",
        "priority": "secondary",
@@ -12237,23 +12235,23 @@
      "alt_spreads": [
       {
        "team": "Middle Tennessee",
-       "line": 3.5,
-       "prob": 0.4475
+       "line": 4.0,
+       "prob": 0.4369
       },
       {
        "team": "App State",
-       "line": -9.5,
-       "prob": 0.3914
+       "line": -10.0,
+       "prob": 0.3734
       },
       {
        "team": "Middle Tennessee",
-       "line": 9.5,
-       "prob": 0.6086
+       "line": 10.0,
+       "prob": 0.5983
       },
       {
        "team": "App State",
-       "line": -3.5,
-       "prob": 0.5525
+       "line": -4.0,
+       "prob": 0.538
       }
      ]
     },
