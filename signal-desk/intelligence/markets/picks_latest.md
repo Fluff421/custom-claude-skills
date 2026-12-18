@@ -1,4 +1,4 @@
-# Signal Desk: every bet, every game (2026-12-17)
+# Signal Desk: every bet, every game (2026-12-18)
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
@@ -15,6 +15,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
+| Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
+| Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
+| Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +1.0% | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
+| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
+| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
+| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +360 | 20% | -1.3% | No Play | 0 |
@@ -27,24 +42,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
 | UConn @ Florida Atlantic | total | Under 69.5 | 57% | +6.2 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +1.0% | No Play | 0 |
-| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
-| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
-| Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
-| Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
-| Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
-| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
-| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
@@ -60,11 +60,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Under 69.5 + Over 36.5: model 32.6%, needs +268 to break even (reference payout +268), edge +5.4%, Strong Play
+- Over 36.5 + Under 69.5: model 32.6%, needs +268 to break even (reference payout +268), edge +5.4%, Strong Play
 - Under 69.5 + Under 64.5: model 31.9%, needs +261 to break even (reference payout +261), edge +4.2%, Lean
 - Over 36.5 + Under 64.5: model 31.7%, needs +265 to break even (reference payout +265), edge +4.2%, Lean
-- Under 69.5 + Over 43.5: model 31.2%, needs +264 to break even (reference payout +264), edge +3.8%, Lean
 - Over 43.5 + Over 36.5: model 31.0%, needs +268 to break even (reference payout +268), edge +3.8%, Lean
+- Over 43.5 + Under 69.5: model 31.2%, needs +264 to break even (reference payout +264), edge +3.8%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -93,6 +93,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +196 | 35% | +0.9% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | spread | Green Bay Packers +4.5 (spread) | 50% | +0.2 pts | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | total | Under 49.5 | 52% | +0.4 pts | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -234 | 68% | -1.9% | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 52% | +1.4 pts | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | total | Under 47.5 | 50% | +0.1 pts | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 42% | -1.2% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
+| Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.2 pts | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +192 | 36% | +1.6% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Houston Texans -6.5 (spread) | 53% | +2.0 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | +3.6% | Lean | 0.5 |
