@@ -24,18 +24,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
-| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
-| UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
-| UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
-| UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
 | App State @ Middle Tennessee | spread | Middle Tennessee +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +200 | 35% | +1.7% | No Play | 0 |
 | Boise State @ Texas | spread | Boise State +18.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Texas ML -1000 | 89% | -1.9% | No Play | 0 |
+| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
+| UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
+| UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
+| UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
 | Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
@@ -51,9 +51,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
-| Texas Tech @ Miami | spread | Texas Tech +8.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| Texas Tech @ Miami | total | Under 61.5 | 55% | +3.9 pts | Lean | 0.5 |
-| Texas Tech @ Miami | moneyline | Texas Tech ML +270 | 29% | +1.7% | No Play | 0 |
+| Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +0.7 pts | No Play | 0 |
+| Texas Tech @ Miami | total | Under 63.5 | 55% | +4.5 pts | Lean | 0.5 |
+| Texas Tech @ Miami | moneyline | Texas Tech ML +240 | 31% | +1.1% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +8.5 (spread) | 51% | +2.1 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +245 | 29% | +0.4% | No Play | 0 |
@@ -61,14 +61,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Under 69.5 + Over 36.5: model 32.6%, needs +265 to break even (reference payout +265), edge +5.2%, Strong Play
-- Over 36.5 + Under 61.5: model 31.1%, needs +276 to break even (reference payout +276), edge +4.5%, Lean
-- Under 69.5 + Under 61.5: model 31.3%, needs +270 to break even (reference payout +270), edge +4.3%, Lean
+- Over 36.5 + Under 63.5: model 31.5%, needs +265 to break even (reference payout +265), edge +4.0%, Lean
+- Under 69.5 + Under 63.5: model 31.7%, needs +258 to break even (reference payout +258), edge +3.8%, Lean
 - Over 43.5 + Over 36.5: model 31.0%, needs +268 to break even (reference payout +268), edge +3.8%, Lean
-- Under 69.5 + Over 36.5 + Under 61.5: model 17.8%, needs +612 to break even (reference payout +612), edge +3.8%, Lean
+- Under 66.5 + Over 36.5: model 30.6%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 61.5 -> 67.5: model 43.9%, needs +160 to break even (reference payout +160), edge +5.5%, Strong Play
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 63.5 -> 69.5: model 44.6%, needs +160 to break even (reference payout +160), edge +6.1%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.8%, needs +160 to break even (reference payout +160), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5: model 59.8%, needs -120 to break even (reference payout -120), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.6%, needs +160 to break even (reference payout +160), edge +5.1%, Strong Play
