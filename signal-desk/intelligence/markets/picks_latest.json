@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:28:23+00:00",
+ "generated_at": "2026-12-18T03:33:56+00:00",
  "date": "2026-12-17",
  "games": [
   {
@@ -4077,10 +4077,10 @@
    "league": "NCAAF",
    "date": "2026-12-19",
    "frozen": false,
-   "line": 7.5,
+   "line": 7.0,
    "total_line": 63.5,
    "model_margin": 8.8,
-   "blend_margin": 7.6281,
+   "blend_margin": 7.2196,
    "proj_total": 59.054,
    "factors": [
     "weather -0.5 to home",
@@ -4097,7 +4097,7 @@
      "side": "home",
      "team": "Miami",
      "line": -7.5,
-     "price": -105.0,
+     "price": -118.0,
      "proj": 8.8,
      "prob": 0.5034,
      "edge": 0.7,
@@ -4132,18 +4132,18 @@
      "side": "away",
      "team": "Texas Tech",
      "line": 0.0,
-     "price": 240.0,
+     "price": 235.0,
      "price_estimated": false,
-     "proj": 7.63,
-     "prob": 0.3057,
-     "edge": 0.0115,
+     "proj": 7.22,
+     "prob": 0.3153,
+     "edge": 0.0168,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Texas Tech ML +240",
+     "selection": "Texas Tech ML +235",
      "game_id": "rec_1b5ad7f589d042",
      "game": "Texas Tech @ Miami",
      "priority": "primary",
@@ -4156,13 +4156,13 @@
      "kind": "spread",
      "side": "away",
      "team": "Texas Tech",
-     "base_line": 7.5,
-     "line": 13.5,
+     "base_line": 7.0,
+     "line": 13.0,
      "price": 0.0,
-     "prob": 0.6385,
-     "push": 0,
+     "prob": 0.6267,
+     "push": 0.0236,
      "crosses": [],
-     "selection": "Texas Tech +7.5 -> +13.5",
+     "selection": "Texas Tech +7 -> +13",
      "game_id": "rec_1b5ad7f589d042",
      "game": "Texas Tech @ Miami",
      "priority": "secondary",
@@ -4190,23 +4190,23 @@
    "alt_spreads": [
     {
      "team": "Miami",
-     "line": -10.5,
-     "prob": 0.41
+     "line": -10.0,
+     "prob": 0.3996
     },
     {
      "team": "Texas Tech",
-     "line": 4.5,
-     "prob": 0.4246
+     "line": 4.0,
+     "prob": 0.4102
     },
     {
      "team": "Miami",
-     "line": -4.5,
-     "prob": 0.5754
+     "line": -4.0,
+     "prob": 0.5649
     },
     {
      "team": "Texas Tech",
-     "line": 10.5,
-     "prob": 0.59
+     "line": 10.0,
+     "prob": 0.5716
     }
    ]
   },

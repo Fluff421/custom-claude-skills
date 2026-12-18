@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 63.5 | 55% | +4.5 pts | Lean | 0.5 |
-| Texas Tech @ Miami | moneyline | Texas Tech ML +240 | 31% | +1.1% | No Play | 0 |
+| Texas Tech @ Miami | moneyline | Texas Tech ML +235 | 32% | +1.7% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +8.5 (spread) | 51% | +2.1 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +245 | 29% | +0.4% | No Play | 0 |
