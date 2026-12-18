@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-18 08:40Z
+# Pick-time check at the newest Splash lines, 2026-12-18 09:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -12,7 +12,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Indiana @ BYU | 2026-12-18 | total | Over 43.5 | Lean | 54.5% | 3.71 |  |
 | Texas Tech @ Miami | 2026-12-19 | total | Under 63.5 | Lean | 55.4% | 4.45 |  |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.0% | 1.02 |  |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.5% | 1.2 |  |
+| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.4% | 1.15 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 55.5 | Lean | 58.0% | 1.76 |  |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 58.9% | 3.03 |  |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | spread | Arizona Cardinals +5.5 | Lean | 55.3% | 1.79 |  |
