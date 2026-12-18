@@ -45,12 +45,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
-| San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
-| San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
-| San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.8 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +130 | 44% | +0.4% | No Play | 0 |
+| San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
+| San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.2 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 64.5 | 56% | +4.8 pts | Strong Play | 1 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 32% | +0.8% | No Play | 0 |
