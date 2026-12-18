@@ -83,10 +83,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | +3.3% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.2 pts | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 54% | +0.9 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 79% | +4.3% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 79% | +4.3% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Cincinnati Bengals -3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.8 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -188 | 65% | -0.5% | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -189 | 65% | -0.6% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +200 | 35% | +1.4% | No Play | 0 |
@@ -119,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -160 | 65% | +3.3% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -253 | 76% | +4.5% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -254 | 76% | +4.4% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 56% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -136 | 65% | +7.5% | Strong Play | 1 |
@@ -131,15 +131,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -305 | 80% | +4.6% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -599 | 91% | +5.3% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 91% | +5.2% | Lean | 0.5 |
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -870 + Under 56.5 + Kansas City Chiefs ML -599: model 56.2%, needs +154 to break even (reference payout +154), edge +16.9%, Max Play
+- Green Bay Packers ML -870 + Under 56.5 + Kansas City Chiefs ML -600: model 56.2%, needs +154 to break even (reference payout +154), edge +16.8%, Max Play
 - Green Bay Packers ML -870 + Seattle Seahawks ML -720 + Under 56.5: model 56.3%, needs +148 to break even (reference payout +148), edge +16.0%, Max Play
 - Green Bay Packers ML -870 + Under 56.5: model 61.8%, needs +118 to break even (reference payout +118), edge +15.9%, Max Play
-- Seattle Seahawks ML -720 + Under 56.5 + Kansas City Chiefs ML -599: model 53.9%, needs +159 to break even (reference payout +159), edge +15.4%, Max Play
-- Under 56.5 + Kansas City Chiefs ML -599: model 59.2%, needs +128 to break even (reference payout +128), edge +15.3%, Max Play
+- Seattle Seahawks ML -720 + Under 56.5 + Kansas City Chiefs ML -600: model 53.9%, needs +159 to break even (reference payout +159), edge +15.4%, Max Play
+- Under 56.5 + Kansas City Chiefs ML -600: model 59.2%, needs +128 to break even (reference payout +128), edge +15.3%, Max Play
 
 ### NFL Best 6-point teasers
 
