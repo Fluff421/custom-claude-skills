@@ -50,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +200 | 35% | +1.7% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.8 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
-| Delaware @ Miami (OH) | moneyline | Miami (OH) ML +130 | 44% | +0.4% | No Play | 0 |
+| Delaware @ Miami (OH) | moneyline | Miami (OH) ML +124 | 44% | -0.7% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.7 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 31% | +0.5% | No Play | 0 |
@@ -83,10 +83,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -880 | 95% | +5.2% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 54% | +1.0 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +4.5% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -730 | 91% | +3.2% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 59% | +7.1 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 42.5 | 55% | +1.0 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -328 | 86% | +9.7% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 86% | +11.2% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +193 | 35% | +0.6% | No Play | 0 |
@@ -138,10 +138,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 53.4%, needs +184 to break even (reference payout +184), edge +18.2%, Max Play
-- Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -598: model 51.1%, needs +197 to break even (reference payout +197), edge +17.5%, Max Play
-- Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 51.2%, needs +194 to break even (reference payout +194), edge +17.2%, Max Play
-- Tampa Bay Buccaneers ML -328 + Under 56.5: model 56.2%, needs +155 to break even (reference payout +155), edge +17.0%, Max Play
+- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -302 + Under 56.5: model 53.4%, needs +189 to break even (reference payout +189), edge +18.9%, Max Play
+- Tampa Bay Buccaneers ML -302 + Under 56.5 + Kansas City Chiefs ML -598: model 51.1%, needs +203 to break even (reference payout +203), edge +18.2%, Max Play
+- Tampa Bay Buccaneers ML -302 + Under 56.5: model 56.2%, needs +160 to break even (reference payout +160), edge +17.7%, Max Play
+- Seattle Seahawks ML -730 + Tampa Bay Buccaneers ML -302 + Under 56.5: model 51.2%, needs +195 to break even (reference payout +195), edge +17.4%, Max Play
 - Green Bay Packers ML -880 + Under 56.5 + Kansas City Chiefs ML -598: model 56.3%, needs +154 to break even (reference payout +154), edge +16.9%, Max Play
 
 ### NFL Best 6-point teasers
