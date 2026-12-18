@@ -15,21 +15,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
-| UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| UConn @ Florida Atlantic | total | Under 69.5 | 57% | +6.2 pts | Strong Play | 1 |
-| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +360 | 20% | -1.3% | No Play | 0 |
-| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
 | App State @ Middle Tennessee | spread | Middle Tennessee +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +200 | 35% | +1.7% | No Play | 0 |
 | Boise State @ Texas | spread | Boise State +18.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Boise State @ Texas | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Boise State @ Texas | moneyline | Texas ML -950 | 89% | -1.5% | No Play | 0 |
+| UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| UConn @ Florida Atlantic | total | Under 69.5 | 57% | +6.2 pts | Strong Play | 1 |
+| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +1.0% | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.5 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Wyoming @ Tulane | moneyline | Tulane ML +110 | 46% | -2.1% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 26% | +2.3% | No Play | 0 |
@@ -39,19 +42,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
+| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
+| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.8 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +130 | 44% | +0.4% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +1.0% | No Play | 0 |
-| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
-| Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
-| Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +0.7 pts | No Play | 0 |
+| Texas Tech @ Miami | spread | Miami -7 (spread) | 51% | +1.2 pts | No Play | 0 |
 | Texas Tech @ Miami | total | Under 64.5 | 56% | +4.8 pts | Strong Play | 1 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 32% | +0.8% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +8.5 (spread) | 51% | +2.1 pts | No Play | 0 |
