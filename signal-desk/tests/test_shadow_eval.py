@@ -251,5 +251,160 @@ class ShadowEvalTests(unittest.TestCase):
             self.assertLess(float(nfl_row["weather_delta"]), 0.0)
 
 
+    def test_backfills_pending_rows_and_preserves_graded_and_frozen_rows(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            picks_latest = root / "picks_latest.json"
+            shadow_log = root / "shadow_log.csv"
+            shadow_summary = root / "shadow_summary.json"
+
+            # Seed 3 existing rows: 1 pending unpopulated, 1 graded unpopulated, 1 frozen unpopulated.
+            with open(shadow_log, "w", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=se.SHADOW_FIELDS)
+                w.writeheader()
+                for gid, gdate, label in [
+                    ("rec_pending", "2026-12-20", "Buffalo Bills @ Kansas City Chiefs"),
+                    ("rec_graded", "2026-12-16", "Buffalo Bills @ Kansas City Chiefs"),
+                    ("rec_frozen", "2026-12-19", "Buffalo Bills @ Kansas City Chiefs"),
+                ]:
+                    w.writerow({
+                        "logged_at_utc": "2026-12-15T20:00:00+00:00",
+                        "game_id": gid,
+                        "date": gdate,
+                        "league": "NFL",
+                        "game": label,
+                        "fpi_margin": "4.0",
+                        "epa_margin": "",
+                        "sp_margin": "",
+                        "shadow_margin": "4.0",
+                        "delta_vs_fpi": "0.0",
+                        "home_margin_line": "-3.0",
+                        "base_total": "49.5",
+                        "pace_delta": "0.0",
+                        "redzone_delta": "0.0",
+                        "weather_delta": "0.0",
+                        "shadow_total": "49.5",
+                        "total_delta": "0.0",
+                        "market_total": "48.5",
+                        "shadow_only": "true",
+                        "efficiency_source": "",
+                        "totals_source": "",
+                    })
+
+            picks_latest.write_text(json.dumps({
+                "games": [
+                    {
+                        "game_id": "rec_pending",
+                        "date": "2026-12-20",
+                        "league": "NFL",
+                        "game": "Buffalo Bills @ Kansas City Chiefs",
+                        "frozen": False,
+                        "model_margin": 4.0,
+                        "line": -3.0,
+                        "proj_total": 49.5,
+                        "total_line": 48.5,
+                        "factors": ["weather: 30F, wind 16mph, precip 50% | open-meteo"],
+                    },
+                    {
+                        "game_id": "rec_graded",
+                        "date": "2026-12-16",
+                        "league": "NFL",
+                        "game": "Buffalo Bills @ Kansas City Chiefs",
+                        "frozen": False,
+                        "model_margin": 4.0,
+                        "line": -3.0,
+                        "proj_total": 49.5,
+                        "total_line": 48.5,
+                        "factors": [],
+                    },
+                    {
+                        "game_id": "rec_frozen",
+                        "date": "2026-12-19",
+                        "league": "NFL",
+                        "game": "Buffalo Bills @ Kansas City Chiefs",
+                        "frozen": True,
+                        "model_margin": 4.0,
+                        "line": -3.0,
+                        "proj_total": 49.5,
+                        "total_line": 48.5,
+                        "factors": [],
+                    },
+                ]
+            }), encoding="utf-8")
+
+            nflverse_csv = (
+                "season,week,team,opponent_team,attempts,carries,sacks_suffered,passing_epa,rushing_epa\n"
+                "2026,1,KC,BUF,38,28,2,14.0,4.0\n"
+                "2026,1,BUF,KC,36,26,2,8.0,2.0\n"
+            )
+            espn_teams = {"sports": [{"leagues": [{"teams": [
+                {"team": {"id": "12", "displayName": "Kansas City Chiefs", "abbreviation": "KC"}},
+                {"team": {"id": "2", "displayName": "Buffalo Bills", "abbreviation": "BUF"}},
+            ]}]}]}
+
+            def fake_json(url):
+                if "/teams?" in url:
+                    return espn_teams
+                if "/12/statistics" in url:
+                    return {"results": {"stats": {"categories": [
+                        {"stats": [
+                            {"name": "gamesPlayed", "value": 10.0},
+                            {"name": "totalOffensivePlays", "value": 680.0},
+                            {"name": "redzoneTouchdownPct", "value": 66.0},
+                        ]}
+                    ]}}}
+                return {"results": {"stats": {"categories": [
+                    {"stats": [
+                        {"name": "gamesPlayed", "value": 10.0},
+                        {"name": "totalOffensivePlays", "value": 660.0},
+                        {"name": "redzoneTouchdownPct", "value": 60.0},
+                    ]}
+                ]}}}
+
+            now = dt.datetime(2026, 12, 18, 20, 0, tzinfo=dt.timezone.utc)
+            res = se.run_shadow_eval(
+                picks_latest_path=picks_latest,
+                shadow_log_path=shadow_log,
+                shadow_summary_path=shadow_summary,
+                graded_outcomes=[{"game_id": "rec_graded", "date": "2026-12-16", "actual_home_margin": 3.0}],
+                now_utc=now,
+                fetch_text=lambda _u: nflverse_csv,
+                fetch_json=fake_json,
+            )
+            self.assertEqual(res["rows_added"], 0)
+            self.assertEqual(res["rows_updated"], 1)
+            self.assertEqual(res["rows_logged_total"], 3)
+
+            with open(shadow_log, newline="", encoding="utf-8") as fh:
+                by_id = {r["game_id"]: r for r in csv.DictReader(fh)}
+
+            # Pending row was refreshed with live EPA, pace, red-zone, weather, and source labels.
+            self.assertNotEqual(by_id["rec_pending"]["epa_margin"], "")
+            self.assertEqual(by_id["rec_pending"]["efficiency_source"], "fpi+nflverse_epa")
+            self.assertEqual(by_id["rec_pending"]["totals_source"], "espn_or_nflverse_pace+espn_rz+weather")
+            self.assertNotEqual(float(by_id["rec_pending"]["pace_delta"]), 0.0)
+            self.assertNotEqual(float(by_id["rec_pending"]["redzone_delta"]), 0.0)
+            self.assertLess(float(by_id["rec_pending"]["weather_delta"]), 0.0)
+
+            # Graded and frozen rows stayed immutable.
+            self.assertEqual(by_id["rec_graded"]["epa_margin"], "")
+            self.assertEqual(by_id["rec_graded"]["efficiency_source"], "")
+            self.assertEqual(by_id["rec_frozen"]["epa_margin"], "")
+            self.assertEqual(by_id["rec_frozen"]["efficiency_source"], "")
+
+            # Re-run is idempotent: 0 added, 0 updated.
+            res2 = se.run_shadow_eval(
+                picks_latest_path=picks_latest,
+                shadow_log_path=shadow_log,
+                shadow_summary_path=shadow_summary,
+                graded_outcomes=[{"game_id": "rec_graded", "date": "2026-12-16", "actual_home_margin": 3.0}],
+                now_utc=now,
+                fetch_text=lambda _u: nflverse_csv,
+                fetch_json=fake_json,
+            )
+            self.assertEqual(res2["rows_added"], 0)
+            self.assertEqual(res2["rows_updated"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

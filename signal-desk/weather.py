@@ -20,6 +20,13 @@ KNOWN_NEUTRAL_COORDS = {
     ("san juan", "pr"): (18.45, -66.06),
     ("san juan", "puerto rico"): (18.45, -66.06),
     ("san juan", ""): (18.45, -66.06),
+    # Estadio Juan Ramon Loubriel, Bayamon, Puerto Rico (2026 Puerto Rico Bowl: Delaware @ Miami (OH))
+    ("bayamón", "pr"): (18.3934, -66.1509),
+    ("bayamon", "pr"): (18.3934, -66.1509),
+    ("bayamón", "puerto rico"): (18.3934, -66.1509),
+    ("bayamon", "puerto rico"): (18.3934, -66.1509),
+    ("bayamón", ""): (18.3934, -66.1509),
+    ("bayamon", ""): (18.3934, -66.1509),
     ("nassau", ""): (25.04, -77.35),
     ("london", ""): (51.556, -0.2795),
     ("dublin", ""): (53.3352, -6.2285),
