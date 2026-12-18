@@ -80,7 +80,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -880 | 95% | +5.1% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -870 | 95% | +5.2% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 55% | +1.0 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +4.6% | Lean | 0.5 |
@@ -138,10 +138,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 53.3%, needs +184 to break even (reference payout +184), edge +18.1%, Max Play
+- Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 53.3%, needs +184 to break even (reference payout +184), edge +18.1%, Max Play
 - Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 51.3%, needs +194 to break even (reference payout +194), edge +17.2%, Max Play
 - Tampa Bay Buccaneers ML -328 + Under 56.5: model 56.2%, needs +155 to break even (reference payout +155), edge +16.9%, Max Play
-- Green Bay Packers ML -880 + Seattle Seahawks ML -650 + Under 56.5: model 56.4%, needs +151 to break even (reference payout +151), edge +16.5%, Max Play
+- Green Bay Packers ML -870 + Seattle Seahawks ML -650 + Under 56.5: model 56.4%, needs +151 to break even (reference payout +151), edge +16.6%, Max Play
 - Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -598: model 50.1%, needs +197 to break even (reference payout +197), edge +16.4%, Max Play
 
 ### NFL Best 6-point teasers
