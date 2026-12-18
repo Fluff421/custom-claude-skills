@@ -122,7 +122,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | +7.4% | Strong Play | 1 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.3 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | +3.5% | Lean | 0.5 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -149 | 63% | +3.6% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -303 | 80% | +4.8% | Lean | 0.5 |

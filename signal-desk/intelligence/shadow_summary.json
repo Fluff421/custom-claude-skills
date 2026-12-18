@@ -1,10 +1,39 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-17T23:54:31+00:00",
+  "updated_at_utc": "2026-12-18T00:39:04+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 37,
   "rows_added": 0,
+  "sources": {
+    "nflverse_epa": {
+      "status": "ok",
+      "season": 2026,
+      "teams": 32,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
+    },
+    "espn_team_stats_nfl": {
+      "status": "ok",
+      "teams": 32
+    },
+    "espn_team_stats_ncaaf": {
+      "status": "ok",
+      "teams": 34
+    },
+    "ncaaf_sp_plus": {
+      "status": "unavailable_no_public_no_key_feed",
+      "teams": 0
+    }
+  },
+  "signal_coverage": {
+    "rows_total": 37,
+    "epa_margin_populated": 0,
+    "sp_margin_populated": 0,
+    "delta_vs_fpi_nonzero": 0,
+    "pace_delta_nonzero": 0,
+    "redzone_delta_nonzero": 0,
+    "weather_delta_nonzero": 4
+  },
   "efficiency_gate": {
     "n": 0,
     "min_games": 30,
