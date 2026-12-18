@@ -29,7 +29,7 @@ class ShadowEvalTests(unittest.TestCase):
 
         self.assertEqual(se.fetch_nflverse_team_metrics(2026, fetch_text=failing_fetch), {})
 
-    def test_fetch_nflverse_parses_csv(self):
+    def test_fetch_nflverse_parses_legacy_csv(self):
         csv_text = (
             "team,passing_epa,rushing_epa,def_epa,plays\n"
             "KC,0.22,0.08,-0.05,65\n"
@@ -37,21 +37,133 @@ class ShadowEvalTests(unittest.TestCase):
         )
         metrics = se.fetch_nflverse_team_metrics(2026, fetch_text=lambda _u: csv_text)
         self.assertIn("KC", metrics)
+        self.assertIn("Kansas City Chiefs", metrics)
         self.assertEqual(metrics["KC"]["plays_pg"], 64.0)
         self.assertAlmostEqual(metrics["KC"]["def_epa"], -0.04, places=4)
 
-    def test_run_shadow_eval_append_dedup_and_gates(self):
+    def test_fetch_nflverse_parses_weekly_play_schema_and_maps_rams(self):
+        csv_text = (
+            "season,week,team,opponent_team,attempts,carries,sacks_suffered,passing_epa,rushing_epa\n"
+            "2026,1,LA,KC,30,28,2,10.0,2.0\n"
+            "2026,1,KC,LA,35,24,1,12.0,-3.0\n"
+        )
+        metrics = se.fetch_nflverse_team_metrics(2026, fetch_text=lambda _u: csv_text)
+        # LA: 60 plays, off_epa = 12/60 = +0.20, def_epa allowed (from KC) = 9/60 = +0.15
+        self.assertIn("Los Angeles Rams", metrics)
+        la = metrics["Los Angeles Rams"]
+        self.assertEqual(la["plays_pg"], 60.0)
+        self.assertAlmostEqual(la["off_epa"], 0.20, places=4)
+        self.assertAlmostEqual(la["def_epa"], 0.15, places=4)
+        # KC: 60 plays, off_epa = 9/60 = +0.15, def_epa allowed (from LA) = 12/60 = +0.20
+        kc = metrics["Kansas City Chiefs"]
+        self.assertAlmostEqual(kc["off_epa"], 0.15, places=4)
+        self.assertAlmostEqual(kc["def_epa"], 0.20, places=4)
+
+    def test_parse_espn_team_stats_handles_nfl_and_ncaaf_zero_rz(self):
+        nfl_payload = {
+            "results": {
+                "stats": {
+                    "categories": [
+                        {"name": "general", "stats": [{"name": "gamesPlayed", "value": 10.0}]},
+                        {"name": "rushing", "stats": [{"name": "totalOffensivePlays", "value": 650.0}]},
+                        {"name": "miscellaneous", "stats": [{"name": "redzoneTouchdownPct", "value": 62.5}]},
+                    ]
+                }
+            }
+        }
+        nfl = se.parse_espn_team_stats(nfl_payload)
+        self.assertEqual(nfl["plays_pg"], 65.0)
+        self.assertAlmostEqual(nfl["rz_td_rate"], 0.625, places=4)
+
+        ncaaf_payload = {
+            "results": {
+                "stats": {
+                    "categories": [
+                        {"name": "general", "stats": [{"name": "gamesPlayed", "value": 12.0}]},
+                        {"name": "rushing", "stats": [{"name": "totalOffensivePlays", "value": 792.0}]},
+                        {"name": "miscellaneous", "stats": [{"name": "redzoneTouchdownPct", "value": 0.0}]},
+                    ]
+                }
+            }
+        }
+        ncaaf = se.parse_espn_team_stats(ncaaf_payload)
+        self.assertEqual(ncaaf["plays_pg"], 66.0)
+        # ESPN emits 0.0 when NCAAF RZ TD% is not published; must be treated as unavailable.
+        self.assertIsNone(ncaaf["rz_td_rate"])
+
+    def test_fetch_espn_team_metrics_filters_and_fails_gracefully(self):
+        def failing(_url):
+            raise RuntimeError("offline")
+
+        self.assertEqual(se.fetch_espn_team_metrics("NCAAF", ["Alabama"], fetch_json=failing), {})
+
+        teams_list = {
+            "sports": [{
+                "leagues": [{
+                    "teams": [
+                        {"team": {"id": "333", "displayName": "Alabama Crimson Tide", "location": "Alabama", "abbreviation": "ALA"}},
+                        {"team": {"id": "2132", "displayName": "Cincinnati Bearcats", "location": "Cincinnati", "abbreviation": "CIN"}},
+                    ]
+                }]
+            }]
+        }
+        calls = []
+
+        def fake_json(url):
+            calls.append(url)
+            if "/teams?" in url:
+                return teams_list
+            if "/333/statistics" in url:
+                return {"results": {"stats": {"categories": [
+                    {"stats": [{"name": "gamesPlayed", "value": 12.0}, {"name": "totalOffensivePlays", "value": 816.0}]}
+                ]}}}
+            raise RuntimeError("missing stats")
+
+        res = se.fetch_espn_team_metrics("NCAAF", ["Alabama", "Cincinnati"], fetch_json=fake_json)
+        self.assertIn("Alabama", res)
+        self.assertEqual(res["Alabama"]["plays_pg"], 68.0)
+        self.assertNotIn("Cincinnati", res)
+        self.assertIn("groups=80&limit=1000", calls[0])
+
+    def test_run_shadow_eval_wired_sources_and_legacy_header_migration(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             picks_latest = root / "picks_latest.json"
             shadow_log = root / "shadow_log.csv"
             shadow_summary = root / "shadow_summary.json"
 
+            # Seed an existing legacy 19-column header row to verify clean header migration.
+            legacy_fields = se.SHADOW_FIELDS[:-2]
+            with open(shadow_log, "w", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=legacy_fields)
+                w.writeheader()
+                w.writerow({
+                    "logged_at_utc": "2026-12-15T20:00:00+00:00",
+                    "game_id": "rec_old",
+                    "date": "2026-12-15",
+                    "league": "NCAAF",
+                    "game": "Old Away @ Old Home",
+                    "fpi_margin": "3.0",
+                    "epa_margin": "",
+                    "sp_margin": "",
+                    "shadow_margin": "3.0",
+                    "delta_vs_fpi": "0.0",
+                    "home_margin_line": "2.5",
+                    "base_total": "50.0",
+                    "pace_delta": "0.0",
+                    "redzone_delta": "0.0",
+                    "weather_delta": "0.0",
+                    "shadow_total": "50.0",
+                    "total_delta": "0.0",
+                    "market_total": "49.5",
+                    "shadow_only": "true",
+                })
+
             picks_latest.write_text(json.dumps({
                 "games": [
                     {
-                        "game_id": "rec_g1",
-                        "date": "2026-12-16",
+                        "game_id": "rec_nfl1",
+                        "date": "2026-12-20",
                         "league": "NFL",
                         "game": "Buffalo Bills @ Kansas City Chiefs",
                         "model_margin": 4.0,
@@ -63,44 +175,80 @@ class ShadowEvalTests(unittest.TestCase):
                 ]
             }), encoding="utf-8")
 
-            team_metrics = {
-                "Kansas City Chiefs": {"off_epa": 0.18, "def_epa": -0.04, "plays_pg": 66.0, "rz_td_rate": 0.65},
-                "Buffalo Bills": {"off_epa": 0.14, "def_epa": -0.02, "plays_pg": 65.0, "rz_td_rate": 0.60},
-            }
-            sp_ratings = {"Kansas City Chiefs": 22.0, "Buffalo Bills": 19.5}
-            now = dt.datetime(2026, 12, 15, 21, 0, tzinfo=dt.timezone.utc)
+            nflverse_csv = (
+                "season,week,team,opponent_team,attempts,carries,sacks_suffered,passing_epa,rushing_epa\n"
+                "2026,1,KC,BUF,38,28,2,14.0,4.0\n"
+                "2026,1,BUF,KC,36,26,2,8.0,2.0\n"
+            )
+            espn_teams = {"sports": [{"leagues": [{"teams": [
+                {"team": {"id": "12", "displayName": "Kansas City Chiefs", "abbreviation": "KC"}},
+                {"team": {"id": "2", "displayName": "Buffalo Bills", "abbreviation": "BUF"}},
+            ]}]}]}
 
-            res1 = se.run_shadow_eval(
+            def fake_json(url):
+                if "/teams?" in url:
+                    return espn_teams
+                if "/12/statistics" in url:
+                    return {"results": {"stats": {"categories": [
+                        {"stats": [
+                            {"name": "gamesPlayed", "value": 10.0},
+                            {"name": "totalOffensivePlays", "value": 680.0},
+                            {"name": "redzoneTouchdownPct", "value": 66.0},
+                        ]}
+                    ]}}}
+                return {"results": {"stats": {"categories": [
+                    {"stats": [
+                        {"name": "gamesPlayed", "value": 10.0},
+                        {"name": "totalOffensivePlays", "value": 660.0},
+                        {"name": "redzoneTouchdownPct", "value": 60.0},
+                    ]}
+                ]}}}
+
+            now = dt.datetime(2026, 12, 17, 21, 0, tzinfo=dt.timezone.utc)
+            res = se.run_shadow_eval(
                 picks_latest_path=picks_latest,
                 shadow_log_path=shadow_log,
                 shadow_summary_path=shadow_summary,
-                team_metrics=team_metrics,
-                sp_ratings=sp_ratings,
                 now_utc=now,
+                fetch_text=lambda _u: nflverse_csv,
+                fetch_json=fake_json,
             )
-            self.assertEqual(res1["rows_added"], 1)
-            self.assertEqual(res1["rows_logged_total"], 1)
-            self.assertTrue(res1["paper_picks_only"])
-            self.assertTrue(res1["shadow_only"])
-            self.assertFalse(res1["efficiency_gate"]["gate_met"])
-            self.assertFalse(res1["totals_gate"]["gate_met"])
+            self.assertEqual(res["rows_added"], 1)
+            self.assertEqual(res["rows_logged_total"], 2)
+            self.assertTrue(res["paper_picks_only"])
+            self.assertTrue(res["shadow_only"])
+            self.assertEqual(res["sources"]["nflverse_epa"]["status"], "ok")
+            self.assertEqual(res["sources"]["espn_team_stats_nfl"]["status"], "ok")
+            self.assertEqual(res["sources"]["ncaaf_sp_plus"]["status"], "unavailable_no_public_no_key_feed")
+            self.assertEqual(res["signal_coverage"]["epa_margin_populated"], 1)
+            self.assertEqual(res["signal_coverage"]["delta_vs_fpi_nonzero"], 1)
+            self.assertEqual(res["signal_coverage"]["pace_delta_nonzero"], 1)
+            self.assertEqual(res["signal_coverage"]["redzone_delta_nonzero"], 1)
+            self.assertFalse(res["efficiency_gate"]["gate_met"])
+            self.assertFalse(res["totals_gate"]["gate_met"])
 
+            # Re-run deduplicates cleanly.
             res2 = se.run_shadow_eval(
                 picks_latest_path=picks_latest,
                 shadow_log_path=shadow_log,
                 shadow_summary_path=shadow_summary,
-                team_metrics=team_metrics,
-                sp_ratings=sp_ratings,
                 now_utc=now,
+                fetch_text=lambda _u: nflverse_csv,
+                fetch_json=fake_json,
             )
             self.assertEqual(res2["rows_added"], 0)
-            self.assertEqual(res2["rows_logged_total"], 1)
+            self.assertEqual(res2["rows_logged_total"], 2)
 
             with open(shadow_log, newline="", encoding="utf-8") as fh:
-                rows = list(csv.DictReader(fh))
-            self.assertEqual(len(rows), 1)
-            self.assertEqual(rows[0]["shadow_only"], "true")
-            self.assertLess(float(rows[0]["weather_delta"]), 0.0)
+                reader = csv.DictReader(fh)
+                self.assertEqual(reader.fieldnames, se.SHADOW_FIELDS)
+                rows = list(reader)
+            self.assertEqual(len(rows), 2)
+            nfl_row = rows[1]
+            self.assertEqual(nfl_row["efficiency_source"], "fpi+nflverse_epa")
+            self.assertEqual(nfl_row["totals_source"], "espn_or_nflverse_pace+espn_rz+weather")
+            self.assertNotEqual(nfl_row["epa_margin"], "")
+            self.assertLess(float(nfl_row["weather_delta"]), 0.0)
 
 
 if __name__ == "__main__":
