@@ -130,7 +130,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -880 | 95% | Lean | 0.5 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -730 | 91% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 86% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 60% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
@@ -148,9 +148,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 64% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -304 | 80% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -598 | 91% | Lean | 0.5 |
-- NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +265 to break even, edge +5.0%, Lean
+- NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +271 to break even, edge +5.4%, Strong Play
+- NCAAF parlay: Under 66.5 + Under 68.5 | model 30.7%, needs +271 to break even, edge +3.7%, Lean
 - NCAAF parlay: Under 66.5 + Over 36.5 | model 30.6%, needs +271 to break even, edge +3.7%, Lean
-- NCAAF parlay: Oregon State -2.5 (spread) + Over 36.5 | model 30.0%, needs +276 to break even, edge +3.4%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 | model 59.4%, needs -120 to break even, edge +4.9%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.3%, needs +160 to break even, edge +4.9%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5 | model 43.1%, needs +160 to break even, edge +4.6%, Lean
