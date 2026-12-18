@@ -138,10 +138,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -880 | 95% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -700 | 91% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 80% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -299 | 80% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -310 | 79% | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 72% | Lean | 0.5 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
@@ -151,7 +151,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 65% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 80% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 80% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 91% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -880 + Under 56.5 + Kansas City Chiefs ML -600 | model 56.1%, needs +154 to break even, edge +16.7%, Max Play
 - NFL parlay: Green Bay Packers ML -880 + Seattle Seahawks ML -700 + Under 56.5 | model 56.3%, needs +148 to break even, edge +16.1%, Max Play
