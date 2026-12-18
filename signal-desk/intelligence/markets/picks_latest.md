@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
-| Indiana @ BYU | total | Over 43.5 | 54% | +3.7 pts | Lean | 0.5 |
+| Indiana @ BYU | total | Over 44.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
@@ -60,18 +60,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 36.5 + Under 69.5: model 32.6%, needs +268 to break even (reference payout +268), edge +5.4%, Strong Play
-- Under 69.5 + Under 64.5: model 31.9%, needs +261 to break even (reference payout +261), edge +4.2%, Lean
+- Over 36.5 + Under 69.5: model 32.6%, needs +256 to break even (reference payout +256), edge +4.5%, Lean
 - Over 36.5 + Under 64.5: model 31.7%, needs +265 to break even (reference payout +265), edge +4.2%, Lean
-- Over 43.5 + Over 36.5: model 31.0%, needs +268 to break even (reference payout +268), edge +3.8%, Lean
-- Over 43.5 + Under 69.5: model 31.2%, needs +264 to break even (reference payout +264), edge +3.8%, Lean
+- Under 66.5 + Over 36.5: model 30.6%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
+- Over 45.5 + Over 36.5: model 30.5%, needs +271 to break even (reference payout +271), edge +3.6%, Lean
+- Oregon State -2.5 (spread) + Over 36.5: model 30.0%, needs +276 to break even (reference payout +276), edge +3.4%, Lean
 
 ### NCAAF Best 6-point teasers
 
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5: model 44.9%, needs +160 to break even (reference payout +160), edge +6.5%, Strong Play
-- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.8%, needs +160 to break even (reference payout +160), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5: model 59.8%, needs -120 to break even (reference payout -120), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.6%, needs +160 to break even (reference payout +160), edge +5.1%, Strong Play
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5: model 43.4%, needs +160 to break even (reference payout +160), edge +4.9%, Lean
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 66.5 -> 72.5: model 43.1%, needs +160 to break even (reference payout +160), edge +4.7%, Lean
 
 ## NFL

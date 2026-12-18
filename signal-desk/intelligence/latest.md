@@ -134,7 +134,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 86% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
-| Indiana @ BYU | total | Over 43.5 | 54% | Lean | 0.5 |
+| Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
@@ -153,12 +153,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 51.5 -> 57.5 | model 51.2%, needs +160 to break even, edge +12.7%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 39.5 -> 33.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
-- NCAAF parlay: Over 36.5 + Under 69.5 | model 32.6%, needs +268 to break even, edge +5.4%, Strong Play
-- NCAAF parlay: Under 69.5 + Under 64.5 | model 31.9%, needs +261 to break even, edge +4.2%, Lean
+- NCAAF parlay: Over 36.5 + Under 69.5 | model 32.6%, needs +256 to break even, edge +4.5%, Lean
 - NCAAF parlay: Over 36.5 + Under 64.5 | model 31.7%, needs +265 to break even, edge +4.2%, Lean
+- NCAAF parlay: Under 66.5 + Over 36.5 | model 30.6%, needs +271 to break even, edge +3.7%, Lean
 - NCAAF teaser: Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5 | model 44.9%, needs +160 to break even, edge +6.5%, Strong Play
-- NCAAF teaser: Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.8%, needs +160 to break even, edge +5.3%, Strong Play
 - NCAAF teaser: Under 69.5 -> 75.5 + Over 36.5 -> 30.5 | model 59.8%, needs -120 to break even, edge +5.3%, Strong Play
+- NCAAF teaser: Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.6%, needs +160 to break even, edge +5.1%, Strong Play
 
 ## Results and learning by market
 
