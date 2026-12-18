@@ -30,12 +30,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.4 pts | No Play | 0 |
 | Western Michigan @ Texas State | total | Under 56.5 | 50% | +0.2 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +360 | 20% | -1.5% | No Play | 0 |
-| UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| UConn @ Florida Atlantic | total | Under 68.5 | 57% | +5.9 pts | Strong Play | 1 |
-| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
+| UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| UConn @ Florida Atlantic | total | Under 68.5 | 57% | +5.9 pts | Strong Play | 1 |
+| UConn @ Florida Atlantic | moneyline | Florida Atlantic ML +105 | 48% | -1.1% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +1.0% | No Play | 0 |
@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -328 | 86% | +9.7% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +194 | 35% | +0.7% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +193 | 35% | +0.6% | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 60% | +2.3 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +158 | 37% | -1.3% | No Play | 0 |
