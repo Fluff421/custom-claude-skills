@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | +4.6% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 59% | +7.1 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Under 42.5 | 55% | +1.0 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -327 | 86% | +9.7% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -328 | 86% | +9.7% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | +1.8 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -189 | 64% | -1.1% | No Play | 0 |
@@ -129,11 +129,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -327 + Under 56.5: model 53.3%, needs +184 to break even (reference payout +184), edge +18.2%, Max Play
-- Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -327 + Under 56.5: model 51.3%, needs +194 to break even (reference payout +194), edge +17.3%, Max Play
-- Tampa Bay Buccaneers ML -327 + Under 56.5: model 56.2%, needs +155 to break even (reference payout +155), edge +17.0%, Max Play
+- Green Bay Packers ML -870 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 53.3%, needs +184 to break even (reference payout +184), edge +18.1%, Max Play
+- Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 51.3%, needs +194 to break even (reference payout +194), edge +17.2%, Max Play
+- Tampa Bay Buccaneers ML -328 + Under 56.5: model 56.2%, needs +155 to break even (reference payout +155), edge +16.9%, Max Play
 - Green Bay Packers ML -870 + Seattle Seahawks ML -650 + Under 56.5: model 56.4%, needs +151 to break even (reference payout +151), edge +16.6%, Max Play
-- Tampa Bay Buccaneers ML -327 + Under 56.5 + Kansas City Chiefs ML -597: model 50.1%, needs +198 to break even (reference payout +198), edge +16.5%, Max Play
+- Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -597: model 50.1%, needs +197 to break even (reference payout +197), edge +16.4%, Max Play
 
 ### NFL Best 6-point teasers
 
