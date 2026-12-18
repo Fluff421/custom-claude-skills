@@ -131,15 +131,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -304 | 80% | +4.7% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -598 | 91% | +5.3% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 91% | +5.2% | Lean | 0.5 |
 
 ### NFL Best parlays
 
 - Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -302 + Under 56.5: model 53.4%, needs +189 to break even (reference payout +189), edge +18.9%, Max Play
-- Tampa Bay Buccaneers ML -302 + Under 56.5 + Kansas City Chiefs ML -598: model 51.1%, needs +203 to break even (reference payout +203), edge +18.2%, Max Play
+- Tampa Bay Buccaneers ML -302 + Under 56.5 + Kansas City Chiefs ML -600: model 51.1%, needs +203 to break even (reference payout +203), edge +18.2%, Max Play
 - Tampa Bay Buccaneers ML -302 + Under 56.5: model 56.2%, needs +160 to break even (reference payout +160), edge +17.7%, Max Play
 - Seattle Seahawks ML -720 + Tampa Bay Buccaneers ML -302 + Under 56.5: model 51.2%, needs +196 to break even (reference payout +196), edge +17.4%, Max Play
-- Green Bay Packers ML -880 + Under 56.5 + Kansas City Chiefs ML -598: model 56.3%, needs +154 to break even (reference payout +154), edge +16.9%, Max Play
+- Green Bay Packers ML -880 + Under 56.5 + Kansas City Chiefs ML -600: model 56.3%, needs +154 to break even (reference payout +154), edge +16.9%, Max Play
 
 ### NFL Best 6-point teasers
 
