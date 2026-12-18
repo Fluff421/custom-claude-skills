@@ -52,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
 | Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +0.7 pts | No Play | 0 |
-| Texas Tech @ Miami | total | Under 63.5 | 55% | +4.5 pts | Lean | 0.5 |
+| Texas Tech @ Miami | total | Under 64.5 | 56% | +4.8 pts | Strong Play | 1 |
 | Texas Tech @ Miami | moneyline | Texas Tech ML +225 | 32% | +0.8% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +8.5 (spread) | 51% | +2.1 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
@@ -61,14 +61,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Under 69.5 + Over 36.5: model 32.6%, needs +268 to break even (reference payout +268), edge +5.4%, Strong Play
-- Under 69.5 + Under 63.5: model 31.7%, needs +268 to break even (reference payout +268), edge +4.5%, Lean
-- Over 36.5 + Under 63.5: model 31.5%, needs +271 to break even (reference payout +271), edge +4.5%, Lean
-- Under 69.5 + Over 36.5 + Under 63.5: model 18.0%, needs +608 to break even (reference payout +608), edge +3.9%, Lean
+- Under 69.5 + Under 64.5: model 31.9%, needs +261 to break even (reference payout +261), edge +4.2%, Lean
+- Over 36.5 + Under 64.5: model 31.7%, needs +265 to break even (reference payout +265), edge +4.2%, Lean
 - Under 69.5 + Over 43.5: model 31.2%, needs +264 to break even (reference payout +264), edge +3.8%, Lean
+- Over 43.5 + Over 36.5: model 31.0%, needs +268 to break even (reference payout +268), edge +3.8%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 63.5 -> 69.5: model 44.6%, needs +160 to break even (reference payout +160), edge +6.1%, Strong Play
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5: model 44.9%, needs +160 to break even (reference payout +160), edge +6.5%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.8%, needs +160 to break even (reference payout +160), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5: model 59.8%, needs -120 to break even (reference payout -120), edge +5.3%, Strong Play
 - Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.6%, needs +160 to break even (reference payout +160), edge +5.1%, Strong Play
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -160 | 65% | +3.5% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -249 | 76% | +4.8% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 76% | +4.7% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 54% | +2.8 pts | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 56% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | +7.4% | Strong Play | 1 |
@@ -125,7 +125,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -303 | 80% | +4.8% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | New England Patriots +10.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | +2.5 pts | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -597 | 89% | +3.5% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -598 | 89% | +3.4% | Lean | 0.5 |
 
 ### NFL Best parlays
 
@@ -133,7 +133,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -328 + Under 56.5: model 51.3%, needs +194 to break even (reference payout +194), edge +17.2%, Max Play
 - Tampa Bay Buccaneers ML -328 + Under 56.5: model 56.2%, needs +155 to break even (reference payout +155), edge +16.9%, Max Play
 - Green Bay Packers ML -860 + Seattle Seahawks ML -650 + Under 56.5: model 56.4%, needs +151 to break even (reference payout +151), edge +16.6%, Max Play
-- Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -597: model 50.1%, needs +197 to break even (reference payout +197), edge +16.4%, Max Play
+- Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -598: model 50.1%, needs +197 to break even (reference payout +197), edge +16.4%, Max Play
 
 ### NFL Best 6-point teasers
 
