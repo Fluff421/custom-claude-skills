@@ -37,7 +37,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | +3.1% | Lean | 0.5 |
 | UConn @ Florida Atlantic | spread | Florida Atlantic +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
-| UConn @ Florida Atlantic | total | Under 68.5 | 57% | +5.9 pts | Strong Play | 1 |
+| UConn @ Florida Atlantic | total | Under 69.5 | 57% | +6.2 pts | Strong Play | 1 |
 | UConn @ Florida Atlantic | moneyline | UConn ML -115 | 52% | -1.2% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
@@ -60,19 +60,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Under 68.5 + Over 36.5: model 32.4%, needs +271 to break even (reference payout +271), edge +5.4%, Strong Play
-- Under 66.5 + Under 68.5: model 30.7%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
+- Under 69.5 + Over 36.5: model 32.6%, needs +265 to break even (reference payout +265), edge +5.2%, Strong Play
 - Under 66.5 + Over 36.5: model 30.6%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
-- Oregon State -2.5 (spread) + Under 68.5: model 30.1%, needs +276 to break even (reference payout +276), edge +3.5%, Lean
-- Under 66.5 + Under 68.5 + Over 36.5: model 17.5%, needs +614 to break even (reference payout +614), edge +3.5%, Lean
+- Under 66.5 + Under 69.5: model 30.9%, needs +265 to break even (reference payout +265), edge +3.5%, Lean
+- Oregon State -2.5 (spread) + Over 36.5: model 30.0%, needs +276 to break even (reference payout +276), edge +3.4%, Lean
+- Under 66.5 + Under 69.5 + Over 36.5: model 17.6%, needs +602 to break even (reference payout +602), edge +3.3%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5: model 59.4%, needs -120 to break even (reference payout -120), edge +4.9%, Lean
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.3%, needs +160 to break even (reference payout +160), edge +4.9%, Lean
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5: model 43.1%, needs +160 to break even (reference payout +160), edge +4.6%, Lean
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 66.5 -> 72.5: model 42.9%, needs +160 to break even (reference payout +160), edge +4.4%, Lean
-- Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5: model 42.2%, needs +160 to break even (reference payout +160), edge +3.7%, Lean
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5: model 59.8%, needs -120 to break even (reference payout -120), edge +5.3%, Strong Play
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5: model 43.6%, needs +160 to break even (reference payout +160), edge +5.1%, Strong Play
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5: model 43.4%, needs +160 to break even (reference payout +160), edge +4.9%, Lean
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 66.5 -> 72.5: model 43.1%, needs +160 to break even (reference payout +160), edge +4.7%, Lean
+- Under 69.5 -> 75.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5: model 42.5%, needs +160 to break even (reference payout +160), edge +4.0%, Lean
 
 ## NFL
 
@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | +3.5% | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | spread | Jacksonville Jaguars +3.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | total | Over 41.5 | 52% | +0.4 pts | No Play | 0 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -174 | 62% | -1.8% | No Play | 0 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Jacksonville Jaguars ML +159 | 38% | -0.3% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 44.5 | 52% | +0.5 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +171 | 35% | -1.8% | No Play | 0 |
