@@ -15,12 +15,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | App State @ Middle Tennessee | spread | Middle Tennessee +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +200 | 35% | +1.7% | No Play | 0 |
-| Cincinnati @ Alabama | spread | Alabama -15.5 (spread) | 52% | +5.5 pts | Lean | 0.5 |
-| Cincinnati @ Alabama | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
-| Cincinnati @ Alabama | moneyline | Alabama ML -650 | 87% | -0.1% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -2.5 (spread) | 53% | +6.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -135 | 60% | +2.3% | No Play | 0 |
+| Cincinnati @ Alabama | spread | Alabama -15.5 (spread) | 52% | +5.5 pts | Lean | 0.5 |
+| Cincinnati @ Alabama | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
+| Cincinnati @ Alabama | moneyline | Alabama ML -650 | 87% | -0.1% | No Play | 0 |
 | Indiana @ BYU | spread | Indiana -1.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Indiana @ BYU | total | Over 44.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Indiana @ BYU | moneyline | Indiana ML -118 | 54% | +0.1% | No Play | 0 |

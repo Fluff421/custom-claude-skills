@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T15:39:41.487355+00:00",
- "snapshot_age_hours": 8.7,
+ "generated_at": "2026-12-18T16:39:13.740427+00:00",
+ "snapshot_age_hours": 9.7,
  "games": [
   {
    "game": "Cincinnati @ Alabama",
@@ -12,7 +12,7 @@
    "splash_home_margin": 16.5,
    "splash_total": 54.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 55.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_de808ee2ca9747",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5047,
     "edge": 0.39,
     "proj": 54.89,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 48.5 (teased)",
      "prob": 0.6884
