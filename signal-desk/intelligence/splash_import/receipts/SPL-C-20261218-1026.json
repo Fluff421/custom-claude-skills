@@ -1,0 +1,104 @@
+{
+  "schema": "signal-desk.splash-picks.v1",
+  "kind": "picks",
+  "date_code": "SPL-C-20261218-1026",
+  "expected_rows": 2,
+  "duplicates": [],
+  "matches": [
+    "rec_90e94cf2c55543",
+    "rec_90e94cf2c55543"
+  ],
+  "unposted_games": [],
+  "age_hours": 0.05,
+  "freshness_warning": null,
+  "reference_matches": [
+    {
+      "reference_id": "rec_90e94cf2c55543",
+      "league": "NFL",
+      "date_central": "2026-12-17",
+      "away_team": "San Francisco 49ers",
+      "home_team": "Los Angeles Chargers",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_90e94cf2c55543",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_90e94cf2c55543",
+      "league": "NFL",
+      "date_central": "2026-12-17",
+      "away_team": "San Francisco 49ers",
+      "home_team": "Los Angeles Chargers",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_90e94cf2c55543",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-18T16:29:18.628996+00:00",
+  "input_sha256": "4bb216aebb37fdbda8c36231de11dfd5e61f4c33aa0fdec6bbce4decf815c25a",
+  "owner_review": null,
+  "actual_new_rows": 2,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [
+    {
+      "ticket_id": "67a2c0299f7dbcac8d640ac3446321e1b8ab564eb208a4efdeec0bd46f6f4549",
+      "ticket_id_basis": "derived_sha256(ticket_type,placed_at_central,stake,legs)",
+      "ticket_type": "parlay",
+      "source": "Splash Sports Picks",
+      "date_code": "SPL-C-20261218-1026",
+      "placed_at_central": "2026-12-17 22:33 CST",
+      "locked_at_central": null,
+      "stake": 75,
+      "potential_payout": null,
+      "payout": null,
+      "payout_multiplier": null,
+      "reported_result": "W",
+      "legs": [
+        {
+          "league": "NFL",
+          "away_team": "49ers",
+          "home_team": "Chargers",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-17",
+          "kickoff_central": null,
+          "kickoff_tz": null,
+          "kickoff_as_shown": "Thu, Dec 17, 11:33 PM EST",
+          "market": "spread",
+          "selection": "49ers",
+          "line": -9.5,
+          "price": null,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "W",
+          "final_score": null,
+          "selection_as_shown": "49ers at Chargers — 49ers -9.5"
+        },
+        {
+          "league": "NFL",
+          "away_team": "49ers",
+          "home_team": "Chargers",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-17",
+          "kickoff_central": null,
+          "kickoff_tz": null,
+          "kickoff_as_shown": "Thu, Dec 17, 11:33 PM EST",
+          "market": "total",
+          "selection": "Over",
+          "line": 50.5,
+          "price": null,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "W",
+          "final_score": null,
+          "selection_as_shown": "49ers at Chargers — Over 50.5"
+        }
+      ]
+    }
+  ],
+  "source_tickets": {
+    "67a2c0299f7dbcac8d640ac3446321e1b8ab564eb208a4efdeec0bd46f6f4549": "b1302f40ead62f7b9c58df71cac917443f1af5c5b264df4f3eb39d09d4768b19"
+  },
+  "line_report": null,
+  "pick_report": "signal-desk/intelligence/splash_picks/SPL-C-20261218-1026.md"
+}
