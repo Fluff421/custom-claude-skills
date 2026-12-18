@@ -10,22 +10,20 @@ Overall graded picks: 210-202 (Brier 0.2539).
 |---|---|---|---|---|---|---|
 | Stanford @ Oregon State | 2026-12-23 | Lean | Oregon State -2.5 (spread) | 0.5 | 52.8% | 6.6 |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 58.9% | 7.1 |
-| Western Michigan @ Texas State | 2026-12-21 | Lean | Western Michigan +13.5 (spread) | 0.5 | 52.5% | 5.9 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.0% | 2.4 |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 53.4% | 2.7 |
-| Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 53.2% | 2.5 |
+| Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 53.6% | 2.8 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 55.3% | 4.2 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +9.5 (spread) | 0.5 | 54.0% | 9.3 |
-- Stanford @ Oregon State: injuries: home loses 0.0 pts, away loses 0.23 pts; weather: 62F, Sunny | no severity
-- New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 0.4 pts, away loses 5.02 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-17] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-17]; weather: 63F, wind 8mph, precip 0% | sev=0.00 | open-meteo
-- Western Michigan @ Texas State: injuries: home loses 0.14 pts, away loses 0.0 pts; weather -0.5 pts to home; weather: 33F, wind 16mph, precip 26% | sev=0.60 | open-meteo
-- Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.73 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 46F, wind 8mph, precip 0% | sev=0.00 | open-meteo
-- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 0.66 pts, away loses 0.78 pts; revenge -0.3 pts to home; weather: 42F, wind 9mph, precip 4% | sev=0.00 | open-meteo
-- Los Angeles Rams @ Seattle Seahawks: injuries: home loses 1.16 pts, away loses 0.48 pts
+- Stanford @ Oregon State: injuries: home loses 0.0 pts, away loses 0.23 pts; weather: 61F, Mostly sunny | no severity
+- New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 0.4 pts, away loses 5.02 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-18] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-18]; weather: 65F, wind 5mph, precip 0% | sev=0.00 | open-meteo
+- Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.73 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 48F, wind 9mph, precip 0% | sev=0.00 | open-meteo
+- Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 0.66 pts, away loses 0.78 pts; revenge -0.3 pts to home; weather: 42F, wind 10mph, precip 1% | sev=0.00 | open-meteo
+- Los Angeles Rams @ Seattle Seahawks: injuries: home loses 1.16 pts, away loses 0.48 pts; revenge -0.3 pts to home; weather: 45F, Mostly cloudy | no severity
 - New York Jets @ Arizona Cardinals: injuries: home loses 0.49 pts, away loses 0.6 pts; rest +0.5 pts to home; travel +0.7 pts to home; weather: indoor | sev=0.00
-- UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 48F, wind 14mph, precip 4% | sev=0.25 | open-meteo
+- UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 45F, wind 14mph, precip 2% | sev=0.25 | open-meteo
 
-Tracking picks (paper, 0u): 28. Examples: Cincinnati @ Alabama -> Alabama -16.5 (spread); Boise State @ Texas -> Texas -17.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> New England Patriots +10.5 (spread); Texas Tech @ Miami -> Miami -7 (spread)
+Tracking picks (paper, 0u): 29. Examples: Cincinnati @ Alabama -> Alabama -16.5 (spread); Boise State @ Texas -> Texas -17.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Texas Tech @ Miami -> Miami -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -101,8 +99,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.183, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 330 (4 with factor records); last calibrated 2026-12-17T18:08:09.000Z
-- NFL: sigma 12.38, market k 0.427, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 89 (16 with factor records); last calibrated 2026-12-17T18:08:09.000Z
+- NCAAF: sigma 15.01, market k 0.183, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 330 (4 with factor records); last calibrated 2026-12-18T12:32:08.000Z
+- NFL: sigma 12.38, market k 0.429, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 89 (16 with factor records); last calibrated 2026-12-18T12:32:08.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -116,12 +114,12 @@ By size of base edge:
 | NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 89/30 | daily grid search; picks the sigma with the best Brier score |
 | NFL | Tier win-probability multipliers | {"Lean": 0.92} | >= 20 graded per tier | Lean 41/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 41/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
-| NFL | Market blend k (does the model add to the line) | 0.427 | >= 30 graded with scores | 45/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NFL | Market blend k (does the model add to the line) | 0.429 | >= 30 graded with scores | 45/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 16/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 
 ## Data gaps right now
 
-- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; Cincinnati Bengals @ Carolina Panthers; Cincinnati @ Alabama; Stanford @ Oregon State; New York Jets @ Arizona Cardinals
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; San Diego State @ UNLV; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; New York Jets @ Arizona Cardinals; Cincinnati Bengals @ Carolina Panthers; Cincinnati @ Alabama
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 17 games (comes from the Grok feed only)
 
@@ -134,45 +132,43 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -880 | 95% | Lean | 0.5 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -650 | 91% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -328 | 86% | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 60% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
 | Indiana @ BYU | total | Over 44.5 | 54% | Lean | 0.5 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -308 | 79% | Lean | 0.5 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
-| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
-| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -160 | 65% | Lean | 0.5 |
 | UConn @ Florida Atlantic | total | Under 68.5 | 57% | Strong Play | 1.0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | Lean | 0.5 |
+| Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -160 | 65% | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
+| Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -251 | 76% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -137 | 65% | Strong Play | 1.0 |
-| Texas Tech @ Miami | total | Under 64.5 | 56% | Strong Play | 1.0 |
+| Texas Tech @ Miami | total | Under 64.5 | 53% | Lean | 0.5 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 64% | Lean | 0.5 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -304 | 80% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 61% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -597 | 89% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -328 + Under 56.5 | model 53.4%, needs +184 to break even, edge +18.1%, Max Play
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -598 | 91% | Lean | 0.5 |
+- NFL parlay: Green Bay Packers ML -880 + Tampa Bay Buccaneers ML -328 + Under 56.5 | model 53.4%, needs +184 to break even, edge +18.2%, Max Play
+- NFL parlay: Tampa Bay Buccaneers ML -328 + Under 56.5 + Kansas City Chiefs ML -598 | model 51.1%, needs +197 to break even, edge +17.5%, Max Play
 - NFL parlay: Seattle Seahawks ML -650 + Tampa Bay Buccaneers ML -328 + Under 56.5 | model 51.2%, needs +194 to break even, edge +17.2%, Max Play
-- NFL parlay: Tampa Bay Buccaneers ML -328 + Under 56.5 | model 56.2%, needs +155 to break even, edge +16.9%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 55.5 -> 61.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Under 51.5 -> 57.5 | model 51.2%, needs +160 to break even, edge +12.7%, Max Play
-- NFL teaser: Under 56.5 -> 62.5 + Under 37.5 -> 43.5 + Over 39.5 -> 33.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
-- NCAAF parlay: Over 36.5 + Under 68.5 | model 32.4%, needs +265 to break even, edge +5.0%, Lean
-- NCAAF parlay: Over 36.5 + Under 64.5 | model 31.7%, needs +265 to break even, edge +4.2%, Lean
-- NCAAF parlay: Under 68.5 + Under 64.5 | model 31.7%, needs +258 to break even, edge +3.8%, Lean
-- NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Under 64.5 -> 70.5 | model 44.6%, needs +160 to break even, edge +6.2%, Strong Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 50.4%, needs +160 to break even, edge +12.0%, Max Play
+- NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5 | model 50.1%, needs +160 to break even, edge +11.7%, Max Play
+- NCAAF parlay: Under 68.5 + Over 36.5 | model 32.4%, needs +265 to break even, edge +5.0%, Lean
+- NCAAF parlay: Under 66.5 + Over 36.5 | model 30.6%, needs +271 to break even, edge +3.7%, Lean
+- NCAAF parlay: Oregon State -2.5 (spread) + Over 36.5 | model 30.0%, needs +276 to break even, edge +3.4%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 | model 59.4%, needs -120 to break even, edge +4.9%, Lean
 - NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 43.3%, needs +160 to break even, edge +4.9%, Lean
+- NCAAF teaser: Under 68.5 -> 74.5 + Over 36.5 -> 30.5 + Over 44.5 -> 38.5 | model 43.1%, needs +160 to break even, edge +4.6%, Lean
 
 ## Results and learning by market
 
 | Market | W-L-P | Win rate | Units | Avg CLV | Brier |
 |---|---|---|---|---|---|
-| spread | 176-170-6 | 0.509 | -4.02 | 0.37 | 0.2514 |
-| total | 176-177-0 | 0.499 | 1.9 | 0.06 | 0.2513 |
-| moneyline | 135-217-0 | 0.384 | 0.11 | -2.01% | 0.187 |
-| teaser_leg | 476-227-2 | 0.677 |  | 0.01 | 0.2211 |
+| spread | 176-170-7 | 0.509 | -4.02 | 0.36 | 0.2514 |
+| total | 176-178-0 | 0.497 | 1.9 | 0.06 | 0.2514 |
+| moneyline | 136-217-0 | 0.385 | 0.11 | -1.99% | 0.1865 |
+| teaser_leg | 478-227-2 | 0.678 |  | 0.0 | 0.2206 |
 | teaser | 23-20-0 | 0.535 | 7.0 |  | 0.2685 |
 | parlay_leg | 75-46-0 | 0.62 |  |  | 0.2284 |
 | parlay | 19-33-0 | 0.365 | 1.79 |  | 0.1965 |
@@ -181,9 +177,9 @@ Tuning only starts at 30 graded picks per league and market; tier tables need 20
 - NCAAF moneyline: n=273, shrink 1.0 -> 1.0 (no meaningful gain; best 1.05, Brier gain 0.0001)
 - NCAAF total: n=273, shrink 0.4 -> 0.4 (no meaningful gain; best 0.3, Brier gain 0.0002)
 - NCAAF teaser_leg: n=544, shrink 0.85 -> 0.85 (no meaningful gain; best 1.05, Brier gain 0.0007)
-- NFL moneyline: n=79, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0009)
-- NFL total: n=80, shrink 1.15 -> 1.15 (no meaningful gain; best 0.55, Brier gain 0.0009)
-- NFL teaser_leg: n=159, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)
+- NFL moneyline: n=80, shrink 1.3 -> 1.3 (no meaningful gain; best 1.15, Brier gain 0.0008)
+- NFL total: n=81, shrink 1.15 -> 1.15 (no meaningful gain; best 0.4, Brier gain 0.0015)
+- NFL teaser_leg: n=161, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)
 
 ## Automatic changes (change log)
 
