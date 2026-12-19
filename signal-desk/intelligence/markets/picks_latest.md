@@ -56,7 +56,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Boise State @ Texas | moneyline | Boise State ML +625 | 12% | -1.7% | No Play | 0 |
 | Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
-| Iowa @ Tennessee | moneyline | Iowa ML +150 | 41% | +0.5% | No Play | 0 |
+| Iowa @ Tennessee | moneyline | Iowa ML +154 | 41% | +1.2% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.1 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -130 | 55% | -1.5% | No Play | 0 |
@@ -66,11 +66,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 43.5 + Over 36.5: model 30.9%, needs +275 to break even (reference payout +275), edge +4.2%, Lean
-- Over 41.5 + Over 36.5: model 31.4%, needs +258 to break even (reference payout +258), edge +3.4%, Lean
+- Over 43.5 + Over 36.5: model 30.9%, needs +266 to break even (reference payout +266), edge +3.5%, Lean
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
-- Oregon State -1.5 (spread) + Over 36.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.2%, Lean
-- Under 64.5 + Over 36.5: model 30.2%, needs +270 to break even (reference payout +270), edge +3.2%, Lean
+- Over 43.5 + Oregon State -1.5 (spread): model 28.6%, needs +292 to break even (reference payout +292), edge +3.1%, Lean
+- Over 43.5 + Under 64.5: model 28.9%, needs +287 to break even (reference payout +287), edge +3.0%, Lean
+- Over 41.5 + Over 36.5: model 31.4%, needs +250 to break even (reference payout +250), edge +2.8%, Lean
 
 ### NCAAF Best 6-point teasers
 
