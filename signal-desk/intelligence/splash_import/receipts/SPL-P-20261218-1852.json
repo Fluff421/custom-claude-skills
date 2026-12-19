@@ -1,0 +1,104 @@
+{
+  "schema": "signal-desk.splash-picks.v1",
+  "kind": "picks",
+  "date_code": "SPL-P-20261218-1852",
+  "expected_rows": 2,
+  "duplicates": [],
+  "matches": [
+    "rec_78cb247f7d6248",
+    "rec_78cb247f7d6248"
+  ],
+  "unposted_games": [],
+  "age_hours": 0.55,
+  "freshness_warning": null,
+  "reference_matches": [
+    {
+      "reference_id": "rec_78cb247f7d6248",
+      "league": "NCAAF",
+      "date_central": "2026-12-18",
+      "away_team": "Indiana",
+      "home_team": "BYU",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_78cb247f7d6248",
+      "model_status": "existing-ledger"
+    },
+    {
+      "reference_id": "rec_78cb247f7d6248",
+      "league": "NCAAF",
+      "date_central": "2026-12-18",
+      "away_team": "Indiana",
+      "home_team": "BYU",
+      "reference_origin": "airtable",
+      "ledger_record_id": "rec_78cb247f7d6248",
+      "model_status": "existing-ledger"
+    }
+  ],
+  "status": "accepted",
+  "processed_at_utc": "2026-12-19T01:24:48.407624+00:00",
+  "input_sha256": "b550debb119efe2e78f3249de078a6c49fa682e9005a332f87b9944fa3907480",
+  "owner_review": null,
+  "actual_new_rows": 2,
+  "airtable_writes": 0,
+  "assessment_note": "Processing-time reconstruction, not proof of a saved pregame forecast.",
+  "ticket_metadata": [
+    {
+      "ticket_id": "cf8bb77e81e7519f761b437dbbf742c997d25d95e03614415a1e99ad366e629c",
+      "ticket_id_basis": "derived_sha256(ticket_type,kickoff_central,stake,combined_odds,legs)",
+      "ticket_type": "parlay",
+      "source": "Splash Sports Picks",
+      "date_code": "SPL-P-20261218-1852",
+      "placed_at_central": null,
+      "locked_at_central": null,
+      "stake": 75,
+      "potential_payout": null,
+      "payout": null,
+      "payout_multiplier": null,
+      "reported_result": "Pending",
+      "legs": [
+        {
+          "league": "NCAAF",
+          "away_team": "Indiana",
+          "home_team": "BYU",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-18",
+          "kickoff_central": "2026-12-18 19:00",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "SATURDAY, DEC 19, 8:00 PM EST (7:00 PM CST); Locks in 8:22 at 18:52 CST Fri Dec 18",
+          "market": "spread",
+          "selection": "Indiana",
+          "line": 1.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Indiana at BYU — Indiana +1.5 (+100)"
+        },
+        {
+          "league": "NCAAF",
+          "away_team": "Indiana",
+          "home_team": "BYU",
+          "home_away_certain": true,
+          "game_date_central": "2026-12-18",
+          "kickoff_central": "2026-12-18 19:00",
+          "kickoff_tz": "CST",
+          "kickoff_as_shown": "SATURDAY, DEC 19, 8:00 PM EST (7:00 PM CST); Locks in 8:22 at 18:52 CST Fri Dec 18",
+          "market": "total",
+          "selection": "Over",
+          "line": 43.5,
+          "price": 100,
+          "base_line": null,
+          "teased_line": null,
+          "reported_result": "Pending",
+          "final_score": null,
+          "selection_as_shown": "Indiana at BYU — Over 43.5 (+100)"
+        }
+      ]
+    }
+  ],
+  "source_tickets": {
+    "cf8bb77e81e7519f761b437dbbf742c997d25d95e03614415a1e99ad366e629c": "b05aa47e0b0534bc7dc54a722c64b2c3fc0ebb73d502b5ac49a314ba431090a6"
+  },
+  "line_report": null,
+  "pick_report": "signal-desk/intelligence/splash_picks/SPL-P-20261218-1852.md"
+}
