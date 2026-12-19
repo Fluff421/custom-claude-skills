@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 53% | +0.7 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | +3.3% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -740 | 91% | +3.0% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +14 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Over 42.5 | 52% | +0.4 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -980 | 96% | +5.6% | Lean | 0.5 |
@@ -151,7 +151,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594: model 55.6%, needs +154 to break even (reference payout +154), edge +16.2%, Max Play
-- Seattle Seahawks ML -720 + Green Bay Packers ML -980 + Under 55.5: model 56.0%, needs +147 to break even (reference payout +147), edge +15.6%, Max Play
+- Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5: model 56.0%, needs +147 to break even (reference payout +147), edge +15.4%, Max Play
 - Green Bay Packers ML -980 + Under 55.5: model 61.5%, needs +117 to break even (reference payout +117), edge +15.4%, Max Play
 - Green Bay Packers ML -980 + Under 49.5 + Under 55.5: model 38.9%, needs +315 to break even (reference payout +315), edge +14.8%, Max Play
 - Green Bay Packers ML -980 + Tampa Bay Buccaneers ML -301 + Under 55.5: model 49.2%, needs +189 to break even (reference payout +189), edge +14.6%, Max Play
