@@ -1,10 +1,10 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-19T05:39:03+00:00",
+  "updated_at_utc": "2026-12-19T06:39:41+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
-  "rows_logged_total": 40,
-  "rows_added": 0,
+  "rows_logged_total": 47,
+  "rows_added": 7,
   "rows_updated": 0,
   "sources": {
     "nflverse_epa": {
@@ -19,7 +19,7 @@
     },
     "espn_team_stats_ncaaf": {
       "status": "ok",
-      "teams": 34
+      "teams": 38
     },
     "ncaaf_sp_plus": {
       "status": "unavailable_no_public_no_key_feed",
@@ -27,12 +27,12 @@
     }
   },
   "signal_coverage": {
-    "rows_total": 40,
-    "epa_margin_populated": 19,
+    "rows_total": 47,
+    "epa_margin_populated": 21,
     "sp_margin_populated": 0,
-    "delta_vs_fpi_nonzero": 19,
-    "pace_delta_nonzero": 34,
-    "redzone_delta_nonzero": 19,
+    "delta_vs_fpi_nonzero": 21,
+    "pace_delta_nonzero": 41,
+    "redzone_delta_nonzero": 21,
     "weather_delta_nonzero": 7
   },
   "efficiency_gate": {
