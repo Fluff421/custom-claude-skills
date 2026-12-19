@@ -134,10 +134,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -740 | 91% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -980 | 96% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 80% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 80% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
@@ -154,7 +154,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -594 | 90% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594 | model 55.6%, needs +154 to break even, edge +16.2%, Max Play
-- NFL parlay: Seattle Seahawks ML -720 + Green Bay Packers ML -980 + Under 55.5 | model 56.0%, needs +147 to break even, edge +15.6%, Max Play
+- NFL parlay: Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5 | model 56.0%, needs +147 to break even, edge +15.4%, Max Play
 - NFL parlay: Green Bay Packers ML -980 + Under 55.5 | model 61.5%, needs +117 to break even, edge +15.4%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 53.4%, needs +160 to break even, edge +15.0%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
