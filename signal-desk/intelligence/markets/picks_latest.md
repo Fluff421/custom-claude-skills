@@ -146,14 +146,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | +3.1% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -593 | 90% | +4.9% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -594 | 90% | +4.9% | Lean | 0.5 |
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -990 + Under 55.5 + Kansas City Chiefs ML -593: model 55.4%, needs +154 to break even (reference payout +154), edge +15.9%, Max Play
+- Green Bay Packers ML -990 + Under 55.5 + Kansas City Chiefs ML -594: model 55.4%, needs +154 to break even (reference payout +154), edge +15.9%, Max Play
 - Seattle Seahawks ML -720 + Green Bay Packers ML -990 + Under 55.5: model 55.8%, needs +147 to break even (reference payout +147), edge +15.3%, Max Play
 - Green Bay Packers ML -990 + Under 55.5: model 61.2%, needs +117 to break even (reference payout +117), edge +15.1%, Max Play
-- Seattle Seahawks ML -720 + Under 55.5 + Kansas City Chiefs ML -593: model 52.6%, needs +162 to break even (reference payout +162), edge +14.5%, Max Play
+- Seattle Seahawks ML -720 + Under 55.5 + Kansas City Chiefs ML -594: model 52.6%, needs +162 to break even (reference payout +162), edge +14.4%, Max Play
 - Green Bay Packers ML -990 + Tampa Bay Buccaneers ML -301 + Under 55.5: model 49.0%, needs +189 to break even (reference payout +189), edge +14.4%, Max Play
 
 ### NFL Best 6-point teasers
