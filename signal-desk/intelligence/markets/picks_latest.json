@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:14:48+00:00",
+ "generated_at": "2026-12-19T17:22:20+00:00",
  "date": "2026-12-19",
  "games": [
   {
@@ -710,10 +710,10 @@
    "date": "2026-12-23",
    "frozen": false,
    "line": -3.0,
-   "total_line": 44.5,
+   "total_line": 43.5,
    "model_margin": 2.6,
    "blend_margin": -2.2503,
-   "proj_total": 47.796,
+   "proj_total": 47.096,
    "factors": [
     "injuries: home -0.64, away -0.13",
     "weather: indoor | sev=0.00"
@@ -743,15 +743,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 44.5,
-     "price": -105.0,
-     "proj": 47.8,
-     "prob": 0.54,
-     "edge": 3.3,
+     "line": 43.5,
+     "price": -115.0,
+     "proj": 47.1,
+     "prob": 0.5436,
+     "edge": 3.6,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Over 44.5",
+     "selection": "Over 43.5",
      "game_id": "rec_960cf423035946",
      "game": "Liberty @ New Mexico",
      "priority": "primary",
@@ -805,13 +805,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 44.5,
-     "line": 38.5,
+     "base_line": 43.5,
+     "line": 37.5,
      "price": 0.0,
-     "prob": 0.7233,
+     "prob": 0.7293,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 44.5 -> 38.5",
+     "selection": "Over 43.5 -> 37.5",
      "game_id": "rec_960cf423035946",
      "game": "Liberty @ New Mexico",
      "priority": "secondary",
@@ -1268,10 +1268,10 @@
    "league": "NFL",
    "date": "2026-12-20",
    "frozen": false,
-   "line": 4.5,
+   "line": 3.5,
    "total_line": 39.5,
    "model_margin": 4.5,
-   "blend_margin": 5.787,
+   "blend_margin": 5.216,
    "proj_total": 38.85809375,
    "factors": [
     "travel +0.3 to home",
@@ -1290,7 +1290,7 @@
      "side": "home",
      "team": "Houston Texans",
      "line": -3.5,
-     "price": -102.0,
+     "price": -121.0,
      "proj": 4.5,
      "prob": 0.5507,
      "edge": 4.0,
@@ -1327,9 +1327,9 @@
      "line": 0.0,
      "price": -206.0,
      "price_estimated": false,
-     "proj": 5.79,
-     "prob": 0.7339,
-     "edge": 0.0607,
+     "proj": 5.22,
+     "prob": 0.7122,
+     "edge": 0.039,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -1349,15 +1349,15 @@
      "kind": "spread",
      "side": "home",
      "team": "Houston Texans",
-     "base_line": -4.5,
-     "line": 1.5,
+     "base_line": -3.5,
+     "line": 2.5,
      "price": 0.0,
-     "prob": 0.7109,
+     "prob": 0.7199,
      "push": 0,
      "crosses": [
       3
      ],
-     "selection": "Houston Texans -4.5 -> +1.5 (crosses 3)",
+     "selection": "Houston Texans -3.5 -> +2.5 (crosses 3)",
      "game_id": "rec_f4da93ffb87047",
      "game": "Jacksonville Jaguars @ Houston Texans",
      "priority": "secondary",
@@ -1385,23 +1385,23 @@
    "alt_spreads": [
     {
      "team": "Houston Texans",
-     "line": -7.5,
-     "prob": 0.411
+     "line": -6.5,
+     "prob": 0.4366
     },
     {
      "team": "Jacksonville Jaguars",
-     "line": 1.5,
-     "prob": 0.369
+     "line": 0.5,
+     "prob": 0.3573
     },
     {
      "team": "Houston Texans",
-     "line": -1.5,
-     "prob": 0.631
+     "line": -0.5,
+     "prob": 0.6427
     },
     {
      "team": "Jacksonville Jaguars",
-     "line": 7.5,
-     "prob": 0.589
+     "line": 6.5,
+     "prob": 0.5634
     }
    ]
   },
@@ -6191,45 +6191,6 @@
      "market": "parlay",
      "legs": [
       {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.54,
-       "price": -105.0,
-       "pro_favorite": false,
-       "selection": "Over 44.5",
-       "game": "Liberty @ New Mexico",
-       "line": 44.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_600ba26490544d",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5653,
-       "price": -108.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Iowa @ Tennessee",
-       "line": 37.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3053,
-     "price": 276,
-     "break_even_prob": 0.2659,
-     "break_even_price": 276,
-     "edge": 0.0393,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
        "game_id": "rec_5c9fc26697d94a",
        "market_kind": "total",
        "side": "over",
@@ -6308,6 +6269,45 @@
      "market": "parlay",
      "legs": [
       {
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5317,
+       "price": -105.0,
+       "pro_favorite": false,
+       "selection": "Under 64.5",
+       "game": "Stanford @ Oregon State",
+       "line": 64.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_600ba26490544d",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5653,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Over 37.5",
+       "game": "Iowa @ Tennessee",
+       "line": 37.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3006,
+     "price": 276,
+     "break_even_prob": 0.2659,
+     "break_even_price": 276,
+     "edge": 0.0346,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
        "game_id": "rec_3137fc8a32df43",
        "market_kind": "total",
        "side": "over",
@@ -6320,24 +6320,24 @@
        "grade_market": "total"
       },
       {
-       "game_id": "rec_960cf423035946",
+       "game_id": "rec_5c9fc26697d94a",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.54,
-       "price": -105.0,
+       "prob": 0.5513,
+       "price": -112.0,
        "pro_favorite": false,
-       "selection": "Over 44.5",
-       "game": "Liberty @ New Mexico",
-       "line": 44.5,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
        "grade_market": "total"
       }
      ],
      "n_legs": 2,
-     "prob": 0.2933,
-     "price": 287,
-     "break_even_prob": 0.2586,
-     "break_even_price": 287,
-     "edge": 0.0347,
+     "prob": 0.2995,
+     "price": 275,
+     "break_even_prob": 0.2668,
+     "break_even_price": 275,
+     "edge": 0.0327,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,
@@ -6345,6 +6345,63 @@
     }
    ],
    "teaser": [
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_600ba26490544d",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7646,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 37.5 -> 31.5",
+       "game": "Iowa @ Tennessee",
+       "line": 31.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 37.5
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.4139,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0293,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
     {
      "market": "teaser",
      "legs": [
@@ -6432,63 +6489,6 @@
        "grade_market": "teaser_leg",
        "kind": "total",
        "base_line": 41.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7233,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 44.5 -> 38.5",
-       "game": "Liberty @ New Mexico",
-       "line": 38.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 44.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.4105,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": 0.0258,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_600ba26490544d",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7646,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 37.5 -> 31.5",
-       "game": "Iowa @ Tennessee",
-       "line": 31.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 37.5
-      },
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
       }
      ],
      "n_legs": 2,
@@ -6520,6 +6520,20 @@
        "base_line": 37.5
       },
       {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      },
+      {
        "game_id": "rec_3137fc8a32df43",
        "market_kind": "total",
        "side": "over",
@@ -6532,31 +6546,17 @@
        "grade_market": "teaser_leg",
        "kind": "total",
        "base_line": 43.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7233,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 44.5 -> 38.5",
-       "game": "Liberty @ New Mexico",
-       "line": 38.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 44.5
       }
      ],
      "n_legs": 3,
-     "prob": 0.403,
+     "prob": 0.4063,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.0184,
+     "edge": 0.0217,
      "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
+     "tier": "Lean",
+     "units": 0.25,
      "same_game": false
     },
     {

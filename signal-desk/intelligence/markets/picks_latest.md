@@ -10,7 +10,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -142 | 58% | -0.8% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +136 | 44% | +1.7% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -67,17 +67,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Over 43.5 + Over 37.5: model 30.7%, needs +281 to break even (reference payout +281), edge +4.5%, Lean
-- Over 44.5 + Over 37.5: model 30.5%, needs +276 to break even (reference payout +276), edge +3.9%, Lean
 - Over 41.5 + Over 37.5: model 31.2%, needs +265 to break even (reference payout +265), edge +3.7%, Lean
 - Oregon State -1.5 (spread) + Over 37.5: model 29.7%, needs +281 to break even (reference payout +281), edge +3.5%, Lean
-- Over 43.5 + Over 44.5: model 29.3%, needs +287 to break even (reference payout +287), edge +3.5%, Lean
+- Under 64.5 + Over 37.5: model 30.1%, needs +276 to break even (reference payout +276), edge +3.5%, Lean
+- Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
 
 ### NCAAF Best 6-point teasers
 
+- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.4%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.3%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 44.5 -> 38.5: model 41.0%, needs +160 to break even (reference payout +160), edge +2.6%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5: model 56.8%, needs -120 to break even (reference payout -120), edge +2.2%, Lean
-- Over 37.5 -> 31.5 + Over 43.5 -> 37.5 + Over 44.5 -> 38.5: model 40.3%, needs +160 to break even (reference payout +160), edge +1.8%, No Play
+- Over 37.5 -> 31.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 40.6%, needs +160 to break even (reference payout +160), edge +2.2%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Under 64.5 -> 70.5: model 40.2%, needs +160 to break even (reference payout +160), edge +1.8%, No Play
 
 ## NFL
@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -184 | 65% | +0.2% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Houston Texans -3.5 (spread) | 55% | +4.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 39.5 | 53% | +0.6 pts | No Play | 0 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -206 | 73% | +6.1% | Lean | 0.5 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -206 | 71% | +3.9% | Lean | 0.5 |
 | Houston Texans @ Philadelphia Eagles | spread | Houston Texans -6.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Under 41.5 | 52% | +0.5 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Houston Texans ML -310 | 78% | +2.1% | No Play | 0 |
