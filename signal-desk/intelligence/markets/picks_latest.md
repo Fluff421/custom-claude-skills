@@ -21,15 +21,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 52% | +5.9 pts | No Play | 0 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +380 | 20% | -0.8% | No Play | 0 |
-| Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 53% | +7.7 pts | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
-| Stanford @ Oregon State | moneyline | Oregon State ML -118 | 57% | +2.8% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 25% | +2.0% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.3% | No Play | 0 |
+| Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 53% | +7.7 pts | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -125 | 57% | +1.4% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
 | Illinois @ North Carolina | moneyline | Illinois ML +205 | 35% | +1.8% | No Play | 0 |
@@ -61,9 +61,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
-- Over 43.5 + Under 64.5: model 28.9%, needs +287 to break even (reference payout +287), edge +3.0%, Lean
 - Over 43.5 + Over 47.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
 - Over 43.5 + Over 43.5: model 29.5%, needs +270 to break even (reference payout +270), edge +2.5%, Lean
+- Over 43.5 + Under 64.5: model 28.9%, needs +278 to break even (reference payout +278), edge +2.4%, Lean
 - Over 43.5 + Oregon State -1.5 (spread): model 28.6%, needs +281 to break even (reference payout +281), edge +2.3%, Lean
 
 ### NCAAF Best 6-point teasers
@@ -80,7 +80,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | total | Over 40.5 | 52% | +0.4 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -760 | 91% | +2.7% | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -730 | 91% | +3.2% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Over 43.5 | 51% | +0.1 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -900 | 96% | +5.7% | Lean | 0.5 |
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -298 | 79% | +4.5% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 54% | +3.5 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +196 | 38% | +3.8% | Lean | 0.5 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +188 | 38% | +2.8% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -4.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 63% | +2.9 pts | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -230 | 68% | -1.2% | No Play | 0 |
@@ -122,16 +122,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 25% | +3.2% | Lean | 0.5 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 53% | +2.3 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 54% | +0.8 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 76% | +4.5% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -252 | 76% | +4.4% | Lean | 0.5 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -6.5 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 43.5 | 54% | +0.8 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Minnesota Vikings ML -292 | 77% | +2.2% | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -211 | 67% | -1.1% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 43% | -0.3% | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
+| Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -211 | 67% | -1.1% | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 40.5 | 54% | +0.9 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 65% | +6.1% | Strong Play | 1 |
@@ -146,9 +146,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Green Bay Packers ML -900 + Under 56.5 + Kansas City Chiefs ML -592: model 56.3%, needs +144 to break even (reference payout +144), edge +15.2%, Max Play
 - Green Bay Packers ML -900 + Under 49.5 + Kansas City Chiefs ML -592: model 54.7%, needs +148 to break even (reference payout +148), edge +14.4%, Max Play
+- Seattle Seahawks ML -730 + Green Bay Packers ML -900 + Under 56.5: model 56.5%, needs +137 to break even (reference payout +137), edge +14.3%, Max Play
 - Green Bay Packers ML -900 + Under 55.5 + Kansas City Chiefs ML -592: model 53.4%, needs +156 to break even (reference payout +156), edge +14.3%, Max Play
 - Green Bay Packers ML -900 + Under 56.5: model 62.0%, needs +109 to break even (reference payout +109), edge +14.1%, Max Play
-- Green Bay Packers ML -900 + Under 56.5 + Under 49.5: model 39.1%, needs +298 to break even (reference payout +298), edge +14.0%, Max Play
 
 ### NFL Best 6-point teasers
 
