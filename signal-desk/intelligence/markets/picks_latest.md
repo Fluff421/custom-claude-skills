@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +192 | 36% | +1.6% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
-| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -116 | 54% | +0.8% | No Play | 0 |
+| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -115 | 54% | +1.0% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 43% | -0.3% | No Play | 0 |
