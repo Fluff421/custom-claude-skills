@@ -6,30 +6,30 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 52% | +3.6 pts | No Play | 0 |
+| Virginia @ Northwestern | total | Under 43.5 | 50% | +0.2 pts | No Play | 0 |
+| Virginia @ Northwestern | moneyline | Northwestern ML -135 | 58% | +0.9% | No Play | 0 |
+| James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.8 pts | No Play | 0 |
+| James Madison @ Pittsburgh | total | Under 51.5 | 50% | +0.0 pts | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.1% | No Play | 0 |
+| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 52% | +3.7 pts | No Play | 0 |
+| Illinois @ North Carolina | total | Under 47.5 | 50% | +0.1 pts | No Play | 0 |
+| Illinois @ North Carolina | moneyline | Illinois ML +205 | 35% | +2.1% | No Play | 0 |
+| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 53% | +5.2 pts | No Play | 0 |
+| Marshall @ Central Michigan | total | Under 47.5 | 50% | +0.0 pts | No Play | 0 |
+| Marshall @ Central Michigan | moneyline | Central Michigan ML +140 | 43% | +1.6% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
+| Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.6 pts | No Play | 0 |
+| Minnesota @ UCF | total | Under 41.5 | 50% | +0.1 pts | No Play | 0 |
+| Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.0% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 53% | +7.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -118 | 58% | +3.5% | Lean | 0.5 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.3 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +130 | 43% | -0.3% | No Play | 0 |
-| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 52% | +3.2 pts | No Play | 0 |
-| Virginia @ Northwestern | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
-| Virginia @ Northwestern | moneyline | Northwestern ML -135 | 58% | +0.7% | No Play | 0 |
-| James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.9 pts | No Play | 0 |
-| James Madison @ Pittsburgh | total | Over 51.5 | 50% | +0.0 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.0% | No Play | 0 |
-| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 52% | +4.0 pts | No Play | 0 |
-| Illinois @ North Carolina | total | Over 47.5 | 50% | +0.0 pts | No Play | 0 |
-| Illinois @ North Carolina | moneyline | Illinois ML +205 | 35% | +2.2% | No Play | 0 |
-| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 53% | +5.4 pts | No Play | 0 |
-| Marshall @ Central Michigan | total | Over 47.5 | 50% | +0.0 pts | No Play | 0 |
-| Marshall @ Central Michigan | moneyline | Central Michigan ML +140 | 43% | +1.7% | No Play | 0 |
-| Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.4 pts | No Play | 0 |
-| Minnesota @ UCF | total | Over 41.5 | 50% | +0.0 pts | No Play | 0 |
-| Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.1% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +380 | 20% | -0.4% | No Play | 0 |

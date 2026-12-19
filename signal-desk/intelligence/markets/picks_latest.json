@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:28:37+00:00",
+ "generated_at": "2026-12-19T06:33:50+00:00",
  "date": "2026-12-19",
  "games": [
   {
@@ -70,7 +70,7 @@
      "prob": 0.9111,
      "edge": 0.0331,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -212,7 +212,7 @@
      "prob": 0.9594,
      "edge": 0.0512,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -285,6 +285,144 @@
    ]
   },
   {
+   "game_id": "rec_3137fc8a32df43",
+   "game": "Virginia @ Northwestern",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": 2.5,
+   "total_line": 43.5,
+   "model_margin": 5.699999999999999,
+   "blend_margin": 3.1588,
+   "proj_total": 43.314,
+   "factors": [
+    "injuries: home -0.27, away -0.66"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Northwestern",
+     "line": -2.5,
+     "price": -110.0,
+     "proj": 5.699999999999999,
+     "prob": 0.5175,
+     "edge": 3.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Northwestern -2.5 (spread)",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 43.5,
+     "price": -118.0,
+     "proj": 43.31,
+     "prob": 0.5023,
+     "edge": 0.19,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 43.5",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Northwestern",
+     "line": 0.0,
+     "price": -135.0,
+     "price_estimated": false,
+     "proj": 3.16,
+     "prob": 0.5833,
+     "edge": 0.0089,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Northwestern ML -135",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Northwestern",
+     "base_line": -2.5,
+     "line": 3.5,
+     "price": 0.0,
+     "prob": 0.6476,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Northwestern -2.5 -> +3.5 (crosses 3)",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 43.5,
+     "line": 49.5,
+     "price": 0.0,
+     "prob": 0.6555,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 43.5 -> 49.5",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Northwestern",
+     "line": -5.5,
+     "prob": 0.4343
+    },
+    {
+     "team": "Virginia",
+     "line": -0.5,
+     "prob": 0.406
+    },
+    {
+     "team": "Northwestern",
+     "line": 0.5,
+     "prob": 0.594
+    },
+    {
+     "team": "Virginia",
+     "line": 5.5,
+     "prob": 0.5657
+    }
+   ]
+  },
+  {
    "game_id": "rec_89114433da3c43",
    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
    "league": "NFL",
@@ -351,7 +489,7 @@
      "prob": 0.8,
      "edge": 0.0488,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -426,6 +564,420 @@
    ]
   },
   {
+   "game_id": "rec_aac0c7b85eaf45",
+   "game": "James Madison @ Pittsburgh",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": -5.5,
+   "total_line": 51.5,
+   "model_margin": -2.6,
+   "blend_margin": -4.9876000000000005,
+   "proj_total": 51.476,
+   "factors": [
+    "injuries: home -0.09, away -0.03"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Pittsburgh",
+     "line": 5.5,
+     "price": -112.0,
+     "proj": -2.6,
+     "prob": 0.5136,
+     "edge": 2.8,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Pittsburgh +5.5 (spread)",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 51.5,
+     "price": -112.0,
+     "proj": 51.48,
+     "prob": 0.5003,
+     "edge": 0.02,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 51.5",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Pittsburgh",
+     "line": 0.0,
+     "price": 170.0,
+     "price_estimated": false,
+     "proj": -4.99,
+     "prob": 0.3698,
+     "edge": -0.0005,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Pittsburgh ML +170",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Pittsburgh",
+     "base_line": 5.5,
+     "line": 11.5,
+     "price": 0.0,
+     "prob": 0.6522,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "Pittsburgh +5.5 -> +11.5 (crosses 7)",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 51.5,
+     "line": 57.5,
+     "price": 0.0,
+     "prob": 0.6517,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 51.5 -> 57.5",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Pittsburgh",
+     "line": 2.5,
+     "prob": 0.4337
+    },
+    {
+     "team": "James Madison",
+     "line": -8.5,
+     "prob": 0.3963
+    },
+    {
+     "team": "Pittsburgh",
+     "line": 8.5,
+     "prob": 0.6037
+    },
+    {
+     "team": "James Madison",
+     "line": -2.5,
+     "prob": 0.5663
+    }
+   ]
+  },
+  {
+   "game_id": "rec_4b9e4ed66fbc45",
+   "game": "Illinois @ North Carolina",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": 6.5,
+   "total_line": 47.5,
+   "model_margin": 2.5,
+   "blend_margin": 5.8229,
+   "proj_total": 47.36,
+   "factors": [
+    "injuries: home -0.2, away -0.5"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Illinois",
+     "line": 6.5,
+     "price": -110.0,
+     "proj": 2.5,
+     "prob": 0.518,
+     "edge": 3.7,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Illinois +6.5 (spread)",
+     "game_id": "rec_4b9e4ed66fbc45",
+     "game": "Illinois @ North Carolina",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 47.5,
+     "price": -105.0,
+     "proj": 47.36,
+     "prob": 0.5017,
+     "edge": 0.14,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 47.5",
+     "game_id": "rec_4b9e4ed66fbc45",
+     "game": "Illinois @ North Carolina",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Illinois",
+     "line": 0.0,
+     "price": 205.0,
+     "price_estimated": false,
+     "proj": 5.82,
+     "prob": 0.349,
+     "edge": 0.0212,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Illinois ML +205",
+     "game_id": "rec_4b9e4ed66fbc45",
+     "game": "Illinois @ North Carolina",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Illinois",
+     "base_line": 6.5,
+     "line": 12.5,
+     "price": 0.0,
+     "prob": 0.6551,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "Illinois +6.5 -> +12.5 (crosses 7)",
+     "game_id": "rec_4b9e4ed66fbc45",
+     "game": "Illinois @ North Carolina",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 47.5,
+     "line": 53.5,
+     "price": 0.0,
+     "prob": 0.6544,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 47.5 -> 53.5",
+     "game_id": "rec_4b9e4ed66fbc45",
+     "game": "Illinois @ North Carolina",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "North Carolina",
+     "line": -9.5,
+     "prob": 0.3928
+    },
+    {
+     "team": "Illinois",
+     "line": 3.5,
+     "prob": 0.446
+    },
+    {
+     "team": "North Carolina",
+     "line": -3.5,
+     "prob": 0.554
+    },
+    {
+     "team": "Illinois",
+     "line": 9.5,
+     "prob": 0.6072
+    }
+   ]
+  },
+  {
+   "game_id": "rec_f7029d1410ff43",
+   "game": "Marshall @ Central Michigan",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": -3.5,
+   "total_line": 47.5,
+   "model_margin": 1.9000000000000004,
+   "blend_margin": -2.5484,
+   "proj_total": 47.47,
+   "factors": [
+    "injuries: home -0.15, away -0.0"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Central Michigan",
+     "line": 3.5,
+     "price": -105.0,
+     "proj": 1.9000000000000004,
+     "prob": 0.5253,
+     "edge": 5.2,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Central Michigan +3.5 (spread)",
+     "game_id": "rec_f7029d1410ff43",
+     "game": "Marshall @ Central Michigan",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 47.5,
+     "price": -112.0,
+     "proj": 47.47,
+     "prob": 0.5004,
+     "edge": 0.03,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 47.5",
+     "game_id": "rec_f7029d1410ff43",
+     "game": "Marshall @ Central Michigan",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Central Michigan",
+     "line": 0.0,
+     "price": 140.0,
+     "price_estimated": false,
+     "proj": -2.55,
+     "prob": 0.4326,
+     "edge": 0.0159,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Central Michigan ML +140",
+     "game_id": "rec_f7029d1410ff43",
+     "game": "Marshall @ Central Michigan",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Central Michigan",
+     "base_line": 3.5,
+     "line": 9.5,
+     "price": 0.0,
+     "prob": 0.6587,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "Central Michigan +3.5 -> +9.5 (crosses 7)",
+     "game_id": "rec_f7029d1410ff43",
+     "game": "Marshall @ Central Michigan",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 47.5,
+     "line": 53.5,
+     "price": 0.0,
+     "prob": 0.6518,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 47.5 -> 53.5",
+     "game_id": "rec_f7029d1410ff43",
+     "game": "Marshall @ Central Michigan",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Central Michigan",
+     "line": 0.5,
+     "prob": 0.4465
+    },
+    {
+     "team": "Marshall",
+     "line": -6.5,
+     "prob": 0.3916
+    },
+    {
+     "team": "Central Michigan",
+     "line": 6.5,
+     "prob": 0.6084
+    },
+    {
+     "team": "Marshall",
+     "line": -0.5,
+     "prob": 0.5535
+    }
+   ]
+  },
+  {
    "game_id": "rec_c0e8b9fcb3df45",
    "game": "San Diego State @ UNLV",
    "league": "NCAAF",
@@ -490,7 +1042,7 @@
      "prob": 0.5681,
      "edge": 0.0028,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -632,7 +1184,7 @@
      "prob": 0.6726,
      "edge": -0.0006,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -707,6 +1259,144 @@
    ]
   },
   {
+   "game_id": "rec_5c9fc26697d94a",
+   "game": "Minnesota @ UCF",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": 3.0,
+   "total_line": 41.5,
+   "model_margin": 2.6,
+   "blend_margin": 2.8902,
+   "proj_total": 41.406,
+   "factors": [
+    "injuries: home -0.33, away -0.14"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Minnesota",
+     "line": 3.0,
+     "price": -110.0,
+     "proj": 2.6,
+     "prob": 0.5029,
+     "edge": 0.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Minnesota +3 (spread)",
+     "game_id": "rec_5c9fc26697d94a",
+     "game": "Minnesota @ UCF",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 41.5,
+     "price": -108.0,
+     "proj": 41.41,
+     "prob": 0.5012,
+     "edge": 0.09,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 41.5",
+     "game_id": "rec_5c9fc26697d94a",
+     "game": "Minnesota @ UCF",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Minnesota",
+     "line": 0.0,
+     "price": 136.0,
+     "price_estimated": false,
+     "proj": 2.89,
+     "prob": 0.4237,
+     "edge": -0.0001,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Minnesota ML +136",
+     "game_id": "rec_5c9fc26697d94a",
+     "game": "Minnesota @ UCF",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Minnesota",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.6321,
+     "push": 0.0233,
+     "crosses": [
+      7
+     ],
+     "selection": "Minnesota +3 -> +9 (crosses 7)",
+     "game_id": "rec_5c9fc26697d94a",
+     "game": "Minnesota @ UCF",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 41.5,
+     "line": 47.5,
+     "price": 0.0,
+     "prob": 0.6533,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 41.5 -> 47.5",
+     "game_id": "rec_5c9fc26697d94a",
+     "game": "Minnesota @ UCF",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "UCF",
+     "line": -6.0,
+     "prob": 0.4002
+    },
+    {
+     "team": "Minnesota",
+     "line": 0.0,
+     "prob": 0.4128
+    },
+    {
+     "team": "UCF",
+     "line": 0.0,
+     "prob": 0.5623
+    },
+    {
+     "team": "Minnesota",
+     "line": 6.0,
+     "prob": 0.5726
+    }
+   ]
+  },
+  {
    "game_id": "rec_3c7a3f1e7dfa40",
    "game": "Stanford @ Oregon State",
    "league": "NCAAF",
@@ -771,7 +1461,7 @@
      "prob": 0.5764,
      "edge": 0.0351,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -911,7 +1601,7 @@
      "prob": 0.6499,
      "edge": -0.0041,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1053,7 +1743,7 @@
      "prob": 0.3508,
      "edge": 0.0208,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1196,7 +1886,7 @@
      "prob": 0.7122,
      "edge": 0.039,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1338,7 +2028,7 @@
      "prob": 0.7819,
      "edge": 0.0258,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1479,7 +2169,7 @@
      "prob": 0.3582,
      "edge": 0.0158,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1621,7 +2311,7 @@
      "prob": 0.5448,
      "edge": 0.0014,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1764,7 +2454,7 @@
      "prob": 0.7935,
      "edge": 0.0404,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1900,7 +2590,7 @@
      "prob": 0.2392,
      "edge": 0.026,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2037,7 +2727,7 @@
      "prob": 0.4318,
      "edge": -0.003,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2175,7 +2865,7 @@
      "prob": 0.7743,
      "edge": 0.0294,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2250,274 +2940,6 @@
    ]
   },
   {
-   "game_id": "rec_3137fc8a32df43",
-   "game": "Virginia @ Northwestern",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": 2.5,
-   "total_line": 43.5,
-   "model_margin": 5.699999999999999,
-   "blend_margin": 3.0856,
-   "proj_total": 43.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Northwestern",
-     "line": -2.5,
-     "price": -110.0,
-     "proj": 5.699999999999999,
-     "prob": 0.5156,
-     "edge": 3.2,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Northwestern -2.5 (spread)",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 43.5,
-     "price": -102.0,
-     "proj": 43.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 43.5",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Northwestern",
-     "line": 0.0,
-     "price": -135.0,
-     "price_estimated": false,
-     "proj": 3.09,
-     "prob": 0.5814,
-     "edge": 0.007,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Northwestern ML -135",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Northwestern",
-     "base_line": -2.5,
-     "line": 3.5,
-     "price": 0.0,
-     "prob": 0.6462,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Northwestern -2.5 -> +3.5 (crosses 3)",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 43.5,
-     "line": 37.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 43.5 -> 37.5",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Northwestern",
-     "line": -5.5,
-     "prob": 0.4325
-    },
-    {
-     "team": "Virginia",
-     "line": -0.5,
-     "prob": 0.4078
-    },
-    {
-     "team": "Northwestern",
-     "line": 0.5,
-     "prob": 0.5922
-    },
-    {
-     "team": "Virginia",
-     "line": 5.5,
-     "prob": 0.5675
-    }
-   ]
-  },
-  {
-   "game_id": "rec_aac0c7b85eaf45",
-   "game": "James Madison @ Pittsburgh",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": -5.5,
-   "total_line": 51.5,
-   "model_margin": -2.6,
-   "blend_margin": -4.9693000000000005,
-   "proj_total": 51.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Pittsburgh",
-     "line": 5.5,
-     "price": -112.0,
-     "proj": -2.6,
-     "prob": 0.5141,
-     "edge": 2.9,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Pittsburgh +5.5 (spread)",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 51.5,
-     "price": -108.0,
-     "proj": 51.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 51.5",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Pittsburgh",
-     "line": 0.0,
-     "price": 170.0,
-     "price_estimated": false,
-     "proj": -4.97,
-     "prob": 0.3703,
-     "edge": -0.0001,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Pittsburgh ML +170",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Pittsburgh",
-     "base_line": 5.5,
-     "line": 11.5,
-     "price": 0.0,
-     "prob": 0.6526,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Pittsburgh +5.5 -> +11.5 (crosses 7)",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 51.5,
-     "line": 45.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 51.5 -> 45.5",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Pittsburgh",
-     "line": 2.5,
-     "prob": 0.4342
-    },
-    {
-     "team": "James Madison",
-     "line": -8.5,
-     "prob": 0.3959
-    },
-    {
-     "team": "Pittsburgh",
-     "line": 8.5,
-     "prob": 0.6041
-    },
-    {
-     "team": "James Madison",
-     "line": -2.5,
-     "prob": 0.5658
-    }
-   ]
-  },
-  {
    "game_id": "rec_49c6667b37804f",
    "game": "Green Bay Packers @ Chicago Bears",
    "league": "NFL",
@@ -2584,7 +3006,7 @@
      "prob": 0.6811,
      "edge": -0.0159,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2659,408 +3081,6 @@
    ]
   },
   {
-   "game_id": "rec_4b9e4ed66fbc45",
-   "game": "Illinois @ North Carolina",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": 6.5,
-   "total_line": 47.5,
-   "model_margin": 2.5,
-   "blend_margin": 5.768,
-   "proj_total": 47.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Illinois",
-     "line": 6.5,
-     "price": -110.0,
-     "proj": 2.5,
-     "prob": 0.5194,
-     "edge": 4.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Illinois +6.5 (spread)",
-     "game_id": "rec_4b9e4ed66fbc45",
-     "game": "Illinois @ North Carolina",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 47.5,
-     "price": -115.0,
-     "proj": 47.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 47.5",
-     "game_id": "rec_4b9e4ed66fbc45",
-     "game": "Illinois @ North Carolina",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Illinois",
-     "line": 0.0,
-     "price": 205.0,
-     "price_estimated": false,
-     "proj": 5.77,
-     "prob": 0.3504,
-     "edge": 0.0225,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Illinois ML +205",
-     "game_id": "rec_4b9e4ed66fbc45",
-     "game": "Illinois @ North Carolina",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Illinois",
-     "base_line": 6.5,
-     "line": 12.5,
-     "price": 0.0,
-     "prob": 0.6562,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Illinois +6.5 -> +12.5 (crosses 7)",
-     "game_id": "rec_4b9e4ed66fbc45",
-     "game": "Illinois @ North Carolina",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 47.5,
-     "line": 41.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 47.5 -> 41.5",
-     "game_id": "rec_4b9e4ed66fbc45",
-     "game": "Illinois @ North Carolina",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "North Carolina",
-     "line": -9.5,
-     "prob": 0.3914
-    },
-    {
-     "team": "Illinois",
-     "line": 3.5,
-     "prob": 0.4475
-    },
-    {
-     "team": "North Carolina",
-     "line": -3.5,
-     "prob": 0.5525
-    },
-    {
-     "team": "Illinois",
-     "line": 9.5,
-     "prob": 0.6086
-    }
-   ]
-  },
-  {
-   "game_id": "rec_f7029d1410ff43",
-   "game": "Marshall @ Central Michigan",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": -3.5,
-   "total_line": 47.5,
-   "model_margin": 1.9000000000000004,
-   "blend_margin": -2.5118,
-   "proj_total": 47.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Central Michigan",
-     "line": 3.5,
-     "price": -105.0,
-     "proj": 1.9000000000000004,
-     "prob": 0.5262,
-     "edge": 5.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Central Michigan +3.5 (spread)",
-     "game_id": "rec_f7029d1410ff43",
-     "game": "Marshall @ Central Michigan",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 47.5,
-     "price": -108.0,
-     "proj": 47.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 47.5",
-     "game_id": "rec_f7029d1410ff43",
-     "game": "Marshall @ Central Michigan",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Central Michigan",
-     "line": 0.0,
-     "price": 140.0,
-     "price_estimated": false,
-     "proj": -2.51,
-     "prob": 0.4336,
-     "edge": 0.0169,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Central Michigan ML +140",
-     "game_id": "rec_f7029d1410ff43",
-     "game": "Marshall @ Central Michigan",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Central Michigan",
-     "base_line": 3.5,
-     "line": 9.5,
-     "price": 0.0,
-     "prob": 0.6594,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Central Michigan +3.5 -> +9.5 (crosses 7)",
-     "game_id": "rec_f7029d1410ff43",
-     "game": "Marshall @ Central Michigan",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 47.5,
-     "line": 41.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 47.5 -> 41.5",
-     "game_id": "rec_f7029d1410ff43",
-     "game": "Marshall @ Central Michigan",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Central Michigan",
-     "line": 0.5,
-     "prob": 0.4474
-    },
-    {
-     "team": "Marshall",
-     "line": -6.5,
-     "prob": 0.3907
-    },
-    {
-     "team": "Central Michigan",
-     "line": 6.5,
-     "prob": 0.6093
-    },
-    {
-     "team": "Marshall",
-     "line": -0.5,
-     "prob": 0.5526
-    }
-   ]
-  },
-  {
-   "game_id": "rec_5c9fc26697d94a",
-   "game": "Minnesota @ UCF",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": 3.0,
-   "total_line": 41.5,
-   "model_margin": 2.6,
-   "blend_margin": 2.9268,
-   "proj_total": 41.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Minnesota",
-     "line": 3.0,
-     "price": -110.0,
-     "proj": 2.6,
-     "prob": 0.5019,
-     "edge": 0.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Minnesota +3 (spread)",
-     "game_id": "rec_5c9fc26697d94a",
-     "game": "Minnesota @ UCF",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 41.5,
-     "price": -112.0,
-     "proj": 41.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 41.5",
-     "game_id": "rec_5c9fc26697d94a",
-     "game": "Minnesota @ UCF",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Minnesota",
-     "line": 0.0,
-     "price": 136.0,
-     "price_estimated": false,
-     "proj": 2.93,
-     "prob": 0.4227,
-     "edge": -0.001,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Minnesota ML +136",
-     "game_id": "rec_5c9fc26697d94a",
-     "game": "Minnesota @ UCF",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Minnesota",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.6314,
-     "push": 0.0233,
-     "crosses": [
-      7
-     ],
-     "selection": "Minnesota +3 -> +9 (crosses 7)",
-     "game_id": "rec_5c9fc26697d94a",
-     "game": "Minnesota @ UCF",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 41.5,
-     "line": 35.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 41.5 -> 35.5",
-     "game_id": "rec_5c9fc26697d94a",
-     "game": "Minnesota @ UCF",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "UCF",
-     "line": -6.0,
-     "prob": 0.4011
-    },
-    {
-     "team": "Minnesota",
-     "line": 0.0,
-     "prob": 0.4119
-    },
-    {
-     "team": "UCF",
-     "line": 0.0,
-     "prob": 0.5633
-    },
-    {
-     "team": "Minnesota",
-     "line": 6.0,
-     "prob": 0.5716
-    }
-   ]
-  },
-  {
    "game_id": "rec_11fb48ecc11f4b",
    "game": "Buffalo Bills @ Denver Broncos",
    "league": "NFL",
@@ -3127,7 +3147,7 @@
      "prob": 0.4296,
      "edge": -0.0033,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3269,7 +3289,7 @@
      "prob": 0.204,
      "edge": -0.0043,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3408,7 +3428,7 @@
      "prob": 0.3017,
      "edge": 0.0314,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3550,7 +3570,7 @@
      "prob": 0.6636,
      "edge": -0.0096,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3692,7 +3712,7 @@
      "prob": 0.6487,
      "edge": 0.015,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3834,7 +3854,7 @@
      "prob": 0.7519,
      "edge": 0.0344,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3972,7 +3992,7 @@
      "prob": 0.439,
      "edge": -0.0074,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4113,7 +4133,7 @@
      "prob": 0.6545,
      "edge": 0.0712,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -4252,7 +4272,7 @@
      "prob": 0.3404,
      "edge": 0.0279,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4389,7 +4409,7 @@
      "prob": 0.2552,
      "edge": 0.0227,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4526,7 +4546,7 @@
      "prob": 0.3035,
      "edge": 0.0137,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4667,7 +4687,7 @@
      "prob": 0.6314,
      "edge": 0.0314,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -4806,7 +4826,7 @@
      "prob": 0.1206,
      "edge": -0.0173,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4943,7 +4963,7 @@
      "prob": 0.4448,
      "edge": 0.01,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -5084,7 +5104,7 @@
      "prob": 0.4762,
      "edge": -0.0116,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -5224,7 +5244,7 @@
      "prob": 0.3945,
      "edge": 0.0157,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -5365,7 +5385,7 @@
      "prob": 0.2763,
      "edge": -0.0015,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -5508,7 +5528,7 @@
      "prob": 0.9047,
      "edge": 0.0503,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
