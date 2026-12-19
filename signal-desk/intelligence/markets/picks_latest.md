@@ -6,12 +6,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 53% | +5.9 pts | Lean | 0.5 |
+| Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 52% | +5.9 pts | No Play | 0 |
 | Western Michigan @ Texas State | total | Under 56.5 | 53% | +2.3 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +380 | 20% | -0.8% | No Play | 0 |
-| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 52% | +3.6 pts | No Play | 0 |
+| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -135 | 58% | +0.5% | No Play | 0 |
+| Texas Tech @ Miami | spread | Miami -7.5 (spread) | 50% | +1.2 pts | No Play | 0 |
+| Texas Tech @ Miami | total | Under 63.5 | 53% | +2.4 pts | No Play | 0 |
+| Texas Tech @ Miami | moneyline | Texas Tech ML +245 | 30% | +1.5% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.6 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.1% | No Play | 0 |
@@ -21,10 +24,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.3% | No Play | 0 |
-| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 52% | +3.7 pts | No Play | 0 |
+| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.7 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
 | Illinois @ North Carolina | moneyline | Illinois ML +205 | 35% | +1.8% | No Play | 0 |
-| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 53% | +5.2 pts | No Play | 0 |
+| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 52% | +5.2 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | +2.5 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +140 | 43% | +1.1% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.4 pts | No Play | 0 |
@@ -33,19 +36,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.3 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +130 | 43% | -0.5% | No Play | 0 |
-| UTSA @ Air Force | spread | UTSA +9.5 (spread) | 54% | +9.3 pts | Lean | 0.5 |
+| UTSA @ Air Force | spread | UTSA +9.5 (spread) | 53% | +9.3 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Over 54.5 | 50% | +0.4 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 29% | +2.4% | No Play | 0 |
-| Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 52% | +3.8 pts | No Play | 0 |
+| Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 51% | +3.8 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +124 | 44% | -1.1% | No Play | 0 |
 | App State @ Middle Tennessee | spread | Middle Tennessee +7 (spread) | 52% | +4.5 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +220 | 34% | +2.4% | No Play | 0 |
-| Texas Tech @ Miami | spread | Miami -7.5 (spread) | 51% | +1.2 pts | No Play | 0 |
-| Texas Tech @ Miami | total | Under 63.5 | 53% | +2.4 pts | No Play | 0 |
-| Texas Tech @ Miami | moneyline | Texas Tech ML +245 | 30% | +1.5% | No Play | 0 |
-| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 25% | +2.0% | No Play | 0 |
 | Boise State @ Texas | spread | Texas -17.5 (spread) | 50% | +0.0 pts | No Play | 0 |
@@ -54,21 +54,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.0 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +130 | 44% | +0.5% | No Play | 0 |
-| Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 52% | +3.4 pts | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Tulane ML +105 | 47% | -1.4% | No Play | 0 |
 | Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | +5.8 pts | Strong Play | 1 |
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 39% | +1.6% | No Play | 0 |
-| Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 52% | +3.2 pts | No Play | 0 |
+| Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 50% | +0.4 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +260 | 27% | -0.4% | No Play | 0 |
 
 ### NCAAF Best parlays
 
 - Over 43.5 + Over 36.5: model 30.9%, needs +275 to break even (reference payout +275), edge +4.2%, Lean
-- Oregon State -1.5 (spread) + Over 36.5: model 30.3%, needs +282 to break even (reference payout +282), edge +4.1%, Lean
-- Over 43.5 + Oregon State -1.5 (spread): model 28.9%, needs +300 to break even (reference payout +300), edge +3.9%, Lean
+- Oregon State -1.5 (spread) + Over 36.5: model 29.9%, needs +282 to break even (reference payout +282), edge +3.7%, Lean
+- Over 43.5 + Oregon State -1.5 (spread): model 28.5%, needs +300 to break even (reference payout +300), edge +3.5%, Lean
 - Over 41.5 + Over 36.5: model 31.4%, needs +258 to break even (reference payout +258), edge +3.4%, Lean
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
 
@@ -93,6 +93,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.6 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 54% | +0.9 pts | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 80% | +4.9% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 53% | +2.3 pts | No Play | 0 |
+| Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | +1.6 pts | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 24% | +2.6% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 44.5 | 53% | +0.7 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -206 | 67% | -0.1% | No Play | 0 |
@@ -135,9 +138,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -256 | 75% | +3.3% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 53% | +2.3 pts | No Play | 0 |
-| Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | +1.6 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 24% | +2.6% | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 54% | +2.9 pts | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -140 | 65% | +7.1% | Strong Play | 1 |
