@@ -14,7 +14,7 @@ Overall graded picks: 210-205 (Brier 0.254).
 | Jacksonville Jaguars @ Houston Texans | 2026-12-20 | Lean | Houston Texans -3.5 (spread) | 0.5 | 55.1% | 4.0 |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 53.4% | 2.7 |
 | Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 53.2% | 2.5 |
-| New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 55.6% | 4.4 |
+| New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +4.5 (spread) | 0.5 | 54.3% | 3.4 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +9.5 (spread) | 0.5 | 53.0% | 9.0 |
 - Stanford @ Oregon State: injuries: home loses 0.0 pts, away loses 0.23 pts; weather: 59F, wind 8mph, precip 0% | sev=0.00 | open-meteo
 - New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 1.2 pts, away loses 1.32 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-19] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-19] [priced: Spencer Rattler led passing 2026-12-13]; weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo
@@ -25,7 +25,7 @@ Overall graded picks: 210-205 (Brier 0.254).
 - New York Jets @ Arizona Cardinals: injuries: home loses 0.16 pts, away loses 0.48 pts; rest +0.5 pts to home; travel +0.7 pts to home; weather: indoor | sev=0.00
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather: 49F, wind 9mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 32. Examples: Boise State @ Texas -> Boise State +17.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +14 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Texas Tech @ Miami -> Miami -7.5 (spread); Denver Broncos @ Las Vegas Raiders -> Denver Broncos -7 (spread)
+Tracking picks (paper, 0u): 32. Examples: Boise State @ Texas -> Boise State +17.5 (spread); Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); Seattle Seahawks @ Philadelphia Eagles -> Philadelphia Eagles +11.5 (spread); New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Texas Tech @ Miami -> Miami -7.5 (spread); Denver Broncos @ Las Vegas Raiders -> Denver Broncos -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -136,27 +136,28 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -970 | 96% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 80% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -910 | 96% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 80% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 61% | Lean | 0.5 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -206 | 71% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -202 | 73% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | Lean | 0.5 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +195 | 37% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 63% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 25% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -256 | 75% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -257 | 75% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 65% | Strong Play | 1.0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 63% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -595 | 90% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -970 + Under 56.5 + Kansas City Chiefs ML -595 | model 56.8%, needs +142 to break even, edge +15.4%, Max Play
-- NFL parlay: Green Bay Packers ML -970 + Under 49.5 + Kansas City Chiefs ML -595 | model 55.2%, needs +146 to break even, edge +14.5%, Max Play
-- NFL parlay: Green Bay Packers ML -970 + Under 56.5 | model 62.7%, needs +107 to break even, edge +14.4%, Max Play
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -594 | 91% | Lean | 0.5 |
+- NFL parlay: Green Bay Packers ML -910 + Under 56.5 + Kansas City Chiefs ML -594 | model 56.6%, needs +143 to break even, edge +15.6%, Max Play
+- NFL parlay: Green Bay Packers ML -910 + Under 49.5 + Kansas City Chiefs ML -594 | model 55.1%, needs +148 to break even, edge +14.7%, Max Play
+- NFL parlay: Green Bay Packers ML -910 + Under 55.5 + Kansas City Chiefs ML -594 | model 53.5%, needs +156 to break even, edge +14.4%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 54.0%, needs +160 to break even, edge +15.5%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 52.1%, needs +160 to break even, edge +13.6%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 48.5 -> 54.5 | model 51.6%, needs +160 to break even, edge +13.1%, Max Play

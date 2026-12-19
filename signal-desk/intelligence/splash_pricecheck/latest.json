@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:58:00.527961+00:00",
- "snapshot_age_hours": 35.0,
+ "generated_at": "2026-12-19T18:39:12.671085+00:00",
+ "snapshot_age_hours": 35.7,
  "games": [
   {
    "game": "Boise State @ Texas",
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "Boise State ML +680",
     "tier": "No Play",
-    "prob": 0.1221,
-    "edge": -0.0061,
+    "prob": 0.1129,
+    "edge": -0.0153,
     "model_ml_side": "away"
    }
   },
@@ -747,8 +747,8 @@
    "moneyline": {
     "pick": "Miami Dolphins ML +730",
     "tier": "No Play",
-    "prob": 0.1413,
-    "edge": 0.0208,
+    "prob": 0.1477,
+    "edge": 0.0272,
     "model_ml_side": "home"
    }
   },
@@ -847,8 +847,8 @@
    "moneyline": {
     "pick": "Arizona Cardinals ML +215",
     "tier": "No Play",
-    "prob": 0.369,
-    "edge": 0.0516,
+    "prob": 0.3904,
+    "edge": 0.0729,
     "model_ml_side": "home"
    }
   },
@@ -970,35 +970,35 @@
     "pick": "Kansas City Chiefs -10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5138,
-    "edge": 0.43,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": 11.1,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs -4.5 (teased)",
-     "prob": 0.6727
+     "prob": 0.6776
     }
    },
    "total": {
     "pick": "Under 37.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5362,
-    "edge": 0.79,
-    "proj": 36.71,
+    "prob": 0.5386,
+    "edge": 0.84,
+    "proj": 36.66,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 43.5 (teased)",
-     "prob": 0.7514
+     "prob": 0.7531
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +500",
     "tier": "No Play",
-    "prob": 0.1938,
-    "edge": 0.0271,
+    "prob": 0.1912,
+    "edge": 0.0245,
     "model_ml_side": "home"
    }
   }
