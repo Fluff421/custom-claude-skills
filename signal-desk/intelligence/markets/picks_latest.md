@@ -54,9 +54,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 43.5 + Over 36.5: model 31.0%, needs +268 to break even (reference payout +268), edge +3.8%, Lean
 - Under 66.5 + Over 36.5: model 30.6%, needs +271 to break even (reference payout +271), edge +3.7%, Lean
 - UTSA +9.5 (spread) + Over 36.5: model 30.7%, needs +265 to break even (reference payout +265), edge +3.3%, Lean
+- Over 43.5 + Over 36.5: model 31.0%, needs +260 to break even (reference payout +260), edge +3.2%, Lean
 - UTSA ML +270 + Over 36.5: model 17.2%, needs +613 to break even (reference payout +613), edge +3.1%, Lean
 - Western Michigan +13.5 (spread) + Over 36.5: model 29.9%, needs +271 to break even (reference payout +271), edge +2.9%, Lean
 
@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +192 | 36% | +1.6% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
-| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -115 | 54% | +1.0% | No Play | 0 |
+| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -116 | 54% | +0.8% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 43% | -0.3% | No Play | 0 |
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -212 | 66% | -1.6% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.4 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -165 | 65% | +2.6% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -178 | 66% | +2.0% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -250 | 75% | +3.8% | Lean | 0.5 |
