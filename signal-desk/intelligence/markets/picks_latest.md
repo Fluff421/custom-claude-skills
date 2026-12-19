@@ -85,7 +85,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 53% | +0.7 pts | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 54% | +1.0 pts | No Play | 0 |
 | Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | +3.3% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +14 (spread) | 53% | +2.3 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
@@ -134,7 +134,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -206 | 66% | -1.0% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.4 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -173 | 65% | +1.5% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -172 | 65% | +1.6% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -254 | 75% | +3.4% | Lean | 0.5 |
@@ -162,5 +162,5 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5: model 49.3%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.7%, Max Play
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Arizona Cardinals +5.5 -> +11.5 (crosses 7): model 49.1%, needs +160 to break even (reference payout +160), edge +10.7%, Max Play
-- Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 40.5 -> 46.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
+- Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5: model 48.9%, needs +160 to break even (reference payout +160), edge +10.4%, Max Play
 
