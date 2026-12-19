@@ -59,7 +59,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Tennessee | moneyline | Iowa ML +164 | 41% | +2.7% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
-| Wyoming @ Tulane | moneyline | Tulane ML +105 | 47% | -1.4% | No Play | 0 |
+| Wyoming @ Tulane | moneyline | Wyoming ML -130 | 55% | -1.6% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 50% | +0.4 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +260 | 27% | -0.4% | No Play | 0 |
@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -206 | 67% | -0.6% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.4 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -171 | 65% | +1.8% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -174 | 65% | +1.4% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 56% | +4.4 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +203 | 35% | +2.1% | No Play | 0 |
@@ -150,11 +150,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -980 + Under 56.5 + Kansas City Chiefs ML -594: model 56.8%, needs +150 to break even (reference payout +150), edge +16.8%, Max Play
-- Green Bay Packers ML -980 + Under 56.5: model 62.7%, needs +114 to break even (reference payout +114), edge +16.0%, Max Play
-- Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 56.5: model 57.1%, needs +143 to break even (reference payout +143), edge +16.0%, Max Play
-- Green Bay Packers ML -980 + Under 49.5 + Under 56.5: model 39.7%, needs +309 to break even (reference payout +309), edge +15.2%, Max Play
-- Green Bay Packers ML -980 + Tampa Bay Buccaneers ML -302 + Under 56.5: model 50.2%, needs +185 to break even (reference payout +185), edge +15.1%, Max Play
+- Green Bay Packers ML -980 + Under 56.5 + Kansas City Chiefs ML -594: model 56.8%, needs +142 to break even (reference payout +142), edge +15.4%, Max Play
+- Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 56.5: model 57.1%, needs +135 to break even (reference payout +135), edge +14.6%, Max Play
+- Green Bay Packers ML -980 + Under 49.5 + Kansas City Chiefs ML -594: model 55.2%, needs +146 to break even (reference payout +146), edge +14.5%, Max Play
+- Green Bay Packers ML -980 + Under 56.5: model 62.7%, needs +107 to break even (reference payout +107), edge +14.4%, Max Play
+- Green Bay Packers ML -980 + Under 49.5 + Under 56.5: model 39.7%, needs +295 to break even (reference payout +295), edge +14.4%, Max Play
 
 ### NFL Best 6-point teasers
 
