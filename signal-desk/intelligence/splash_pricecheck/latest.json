@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:39:56.967487+00:00",
- "snapshot_age_hours": 31.7,
+ "generated_at": "2026-12-19T15:39:19.554118+00:00",
+ "snapshot_age_hours": 32.7,
  "games": [
   {
    "game": "Boise State @ Texas",
@@ -20,14 +20,14 @@
     "pick": "Boise State +17.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
-    "proj": 17.7,
+    "prob": 0.5004,
+    "edge": 0.01,
+    "proj": 17.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Boise State +23.5 (teased)",
-     "prob": 0.6657
+     "prob": 0.6661
     }
    },
    "total": {
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "Boise State ML +680",
     "tier": "No Play",
-    "prob": 0.1217,
-    "edge": -0.0065,
+    "prob": 0.1221,
+    "edge": -0.0061,
     "model_ml_side": "away"
    }
   },
@@ -72,7 +72,7 @@
     "tier": "No Play",
     "prob": 0.5023,
     "edge": 0.09,
-    "proj": 4.099999999999998,
+    "proj": 4.100000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
@@ -97,9 +97,9 @@
    "moneyline": {
     "pick": "Iowa ML +162",
     "tier": "No Play",
-    "prob": 0.3941,
-    "edge": 0.0124,
-    "model_ml_side": "away"
+    "prob": 0.4031,
+    "edge": 0.0214,
+    "model_ml_side": "home"
    }
   },
   {
@@ -120,14 +120,14 @@
     "pick": "Miami -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5047,
-    "edge": 0.18,
-    "proj": 8.8,
+    "prob": 0.5039,
+    "edge": 0.15,
+    "proj": 8.600000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami -1.5 (teased)",
-     "prob": 0.6577
+     "prob": 0.657
     }
    },
    "total": {
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "Texas Tech ML +220",
     "tier": "No Play",
-    "prob": 0.3001,
-    "edge": -0.0124,
+    "prob": 0.3015,
+    "edge": -0.011,
     "model_ml_side": "home"
    }
   },
@@ -870,14 +870,14 @@
     "pick": "Middle Tennessee +6.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5156,
-    "edge": 0.59,
-    "proj": -2.6999999999999993,
+    "prob": 0.516,
+    "edge": 0.6,
+    "proj": -2.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Middle Tennessee +12.5 (teased)",
-     "prob": 0.6804
+     "prob": 0.6808
     }
    },
    "total": {
@@ -897,8 +897,8 @@
    "moneyline": {
     "pick": "Middle Tennessee ML +210",
     "tier": "No Play",
-    "prob": 0.3532,
-    "edge": 0.0306,
+    "prob": 0.354,
+    "edge": 0.0314,
     "model_ml_side": "home"
    }
   },
