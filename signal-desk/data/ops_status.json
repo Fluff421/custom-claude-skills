@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T21:38:32Z",
+ "generated_at_utc": "2026-12-19T21:42:00Z",
  "generated_for_central_date": "2026-12-19",
  "graded_picks_csv_rows": 423,
  "ledger_health": {
@@ -231,6 +231,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 50543113111,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50543113111",
+     "event": "schedule",
+     "created_at": "2026-12-19T21:40:04Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50542823906,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50542823906",
      "event": "workflow_dispatch",
@@ -273,22 +289,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 1,
-      "leg_patches": 0,
-      "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50524603196,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50524603196",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-19T18:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
       "leg_patches": 0,
       "calibration_upserts": 38,
       "fpi_missing": 0
@@ -613,7 +613,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T21:32:41Z",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -630,7 +630,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-19T21:37:02Z",
+   "last_scheduled_run_utc": "2026-12-19T21:40:04Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-19T17:55:52Z",
-   "age_h": 3.7,
+   "age_h": 3.8,
    "status": "ok"
   },
   {

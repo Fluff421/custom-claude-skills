@@ -138,7 +138,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -730 | 91% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -900 | 96% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 80% | Lean | 0.5 |
@@ -156,10 +156,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 65% | Strong Play | 1.0 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -148 | 63% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -592 | 91% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -900 + Under 56.5 + Kansas City Chiefs ML -592 | model 56.3%, needs +144 to break even, edge +15.2%, Max Play
+- NFL parlay: Seattle Seahawks ML -720 + Green Bay Packers ML -900 + Under 56.5 | model 56.5%, needs +138 to break even, edge +14.4%, Max Play
 - NFL parlay: Green Bay Packers ML -900 + Under 49.5 + Kansas City Chiefs ML -592 | model 54.7%, needs +148 to break even, edge +14.4%, Max Play
-- NFL parlay: Seattle Seahawks ML -730 + Green Bay Packers ML -900 + Under 56.5 | model 56.5%, needs +137 to break even, edge +14.3%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 53.8%, needs +160 to break even, edge +15.3%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 51.9%, needs +160 to break even, edge +13.4%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 51.3%, needs +160 to break even, edge +12.8%, Max Play
