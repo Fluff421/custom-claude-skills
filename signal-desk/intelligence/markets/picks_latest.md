@@ -54,9 +54,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | App State @ Middle Tennessee | spread | Middle Tennessee +7 (spread) | 52% | +4.6 pts | No Play | 0 |
 | App State @ Middle Tennessee | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +220 | 34% | +2.4% | No Play | 0 |
-| Iowa @ Tennessee | spread | Tennessee -4 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Iowa @ Tennessee | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
-| Iowa @ Tennessee | moneyline | Iowa ML +145 | 41% | -0.3% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +2.5 (spread) | 52% | +4.1 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -130 | 55% | -1.5% | No Play | 0 |
@@ -66,19 +63,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 43.5 + Over 37.5: model 30.7%, needs +281 to break even (reference payout +281), edge +4.5%, Lean
-- Over 41.5 + Over 37.5: model 31.2%, needs +265 to break even (reference payout +265), edge +3.7%, Lean
-- Oregon State -1.5 (spread) + Over 37.5: model 29.7%, needs +281 to break even (reference payout +281), edge +3.5%, Lean
-- Under 64.5 + Over 37.5: model 30.1%, needs +276 to break even (reference payout +276), edge +3.5%, Lean
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
+- Over 43.5 + Oregon State -1.5 (spread): model 28.6%, needs +292 to break even (reference payout +292), edge +3.1%, Lean
+- Over 43.5 + Under 64.5: model 28.9%, needs +287 to break even (reference payout +287), edge +3.0%, Lean
+- Over 43.5 + Over 47.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Over 43.5 + Over 43.5: model 29.5%, needs +270 to break even (reference payout +270), edge +2.5%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.4%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.3%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5: model 56.8%, needs -120 to break even (reference payout -120), edge +2.2%, Lean
-- Over 37.5 -> 31.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 40.6%, needs +160 to break even (reference payout +160), edge +2.2%, Lean
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Under 64.5 -> 70.5: model 40.2%, needs +160 to break even (reference payout +160), edge +1.8%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 39.4%, needs +160 to break even (reference payout +160), edge +1.0%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
 
 ## NFL
 
@@ -119,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -174 | 65% | +1.4% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -308 | 79% | +3.9% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | +3.9% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 56% | +4.4 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +198 | 35% | +1.5% | No Play | 0 |
