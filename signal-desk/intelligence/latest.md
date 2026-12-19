@@ -147,7 +147,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 63% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 64% | Strong Play | 1.0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -254 | 75% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -256 | 75% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -140 | 65% | Strong Play | 1.0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
