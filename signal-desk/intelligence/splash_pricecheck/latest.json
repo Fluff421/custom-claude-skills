@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T21:43:29.493823+00:00",
- "snapshot_age_hours": 38.7,
+ "generated_at": "2026-12-19T22:39:22.530604+00:00",
+ "snapshot_age_hours": 39.7,
  "games": [
   {
    "game": "Boise State @ Texas",
@@ -112,7 +112,7 @@
    "splash_home_margin": 3.0,
    "splash_total": 56.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 56.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_281c361a78f449",
    "model_status": "",
@@ -137,8 +137,8 @@
     "prob": 0.6483,
     "edge": 3.29,
     "proj": 53.21,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "Strong Play",
     "teaser_leg": {
      "pick": "Under 62.5 (teased)",
      "prob": 0.8236
