@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-19 02:39Z
+# Pick-time check at the newest Splash lines, 2026-12-19 03:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 20 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 21 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 10 Lean-or-better plays at the current Splash lines (21 games checked).
 
@@ -14,7 +14,7 @@ Warning: the newest Splash snapshot is 20 hours old. Paste a fresh File 1 dump b
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.7% | 1.24 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 55.5 | Lean | 58.1% | 1.78 |  |
 | Dallas Cowboys @ Los Angeles Rams | 2026-12-20 | total | Under 51.5 | Lean | 56.9% | 1.51 |  |
-| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | spread | Houston Texans -3.5 | Lean | 54.9% | 1.67 |  |
+| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | spread | Houston Texans -3.5 | Lean | 55.1% | 1.72 |  |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 53.3% | 1.12 |  |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | spread | Arizona Cardinals +5.5 | Lean | 55.6% | 1.89 |  |
 | Western Michigan @ Texas State | 2026-12-21 | spread | Western Michigan +13.5 | Lean | 52.5% | 1.08 |  |

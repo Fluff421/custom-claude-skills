@@ -8,11 +8,11 @@ Overall graded picks: 210-204 (Brier 0.2539).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Stanford @ Oregon State | 2026-12-23 | Lean | Oregon State -2.5 (spread) | 0.5 | 52.8% | 6.6 |
+| Stanford @ Oregon State | 2026-12-23 | Lean | Oregon State -1.5 (spread) | 0.5 | 53.3% | 7.6 |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.3% | 2.6 |
 | Western Michigan @ Texas State | 2026-12-21 | Lean | Western Michigan +13.5 (spread) | 0.5 | 52.5% | 5.9 |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 53.7% | 2.9 |
-| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | Lean | Houston Texans -3.5 (spread) | 0.5 | 54.9% | 3.9 |
+| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | Lean | Houston Texans -3.5 (spread) | 0.5 | 55.1% | 4.0 |
 | Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 53.2% | 2.5 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 55.6% | 4.4 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +9.5 (spread) | 0.5 | 54.0% | 9.3 |
@@ -125,7 +125,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; New Orleans Saints @ Tampa Bay Buccaneers; Louisiana @ Jacksonville State; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers
+- 34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers
 - 1 games inside the forecast window have no weather note
 - NCAAF quarterback checks cover 0 of 15 games (comes from the Grok feed only)
 
@@ -135,13 +135,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -710 | 91% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -890 | 96% | Strong Play | 1.0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 80% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -118 | 58% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -206 | 71% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -305 | 79% | Lean | 0.5 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 71% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 79% | Lean | 0.5 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
@@ -151,14 +152,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 90% | Lean | 0.5 |
 - NFL parlay: Green Bay Packers ML -890 + Under 56.5 + Kansas City Chiefs ML -600 | model 56.5%, needs +152 to break even, edge +16.9%, Max Play
-- NFL parlay: Seattle Seahawks ML -720 + Green Bay Packers ML -890 + Under 56.5 | model 56.9%, needs +146 to break even, edge +16.3%, Max Play
+- NFL parlay: Seattle Seahawks ML -710 + Green Bay Packers ML -890 + Under 56.5 | model 56.9%, needs +147 to break even, edge +16.4%, Max Play
 - NFL parlay: Green Bay Packers ML -890 + Under 56.5 | model 62.5%, needs +116 to break even, edge +16.2%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 49.9%, needs +160 to break even, edge +11.4%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 49.3%, needs +160 to break even, edge +10.8%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5 | model 49.2%, needs +160 to break even, edge +10.7%, Max Play
-- NCAAF parlay: Oregon State -2.5 (spread) + Over 36.5 | model 30.0%, needs +289 to break even, edge +4.3%, Lean
-- NCAAF parlay: Under 64.5 + Over 36.5 | model 30.2%, needs +276 to break even, edge +3.6%, Lean
-- NCAAF parlay: UTSA +9.5 (spread) + Over 36.5 | model 30.7%, needs +265 to break even, edge +3.3%, Lean
+- NCAAF parlay: Oregon State -1.5 (spread) + Over 36.5 | model 30.3%, needs +273 to break even, edge +3.5%, Lean
+- NCAAF parlay: Oregon State ML -118 + Over 36.5 | model 32.8%, needs +241 to break even, edge +3.5%, Lean
+- NCAAF parlay: Oregon State ML -118 + UTSA ML +270 | model 17.4%, needs +584 to break even, edge +2.8%, Lean
 - NCAAF teaser: Over 36.5 -> 30.5 + Over 43.5 -> 37.5 | model 56.1%, needs -120 to break even, edge +1.6%, No Play
 - NCAAF teaser: Over 36.5 -> 30.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5 | model 39.8%, needs +160 to break even, edge +1.3%, No Play
 - NCAAF teaser: Over 36.5 -> 30.5 + Over 43.5 -> 37.5 + Under 63.5 -> 69.5 | model 39.5%, needs +160 to break even, edge +1.0%, No Play

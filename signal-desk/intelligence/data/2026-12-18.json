@@ -1,16 +1,16 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-19T02:39:09+00:00",
+ "generated_at": "2026-12-19T03:39:03+00:00",
  "upcoming_best": [
   {
    "game": "Stanford @ Oregon State",
    "date": "2026-12-23",
    "league": "NCAAF",
    "tier": "Lean",
-   "pick": "Oregon State -2.5 (spread)",
+   "pick": "Oregon State -1.5 (spread)",
    "units": 0.5,
-   "prob": 0.5283,
-   "adj_edge": 6.6,
+   "prob": 0.5326,
+   "adj_edge": 7.6,
    "why": [
     "injuries: home loses 0.0 pts, away loses 0.23 pts",
     "weather: 57F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
@@ -69,8 +69,8 @@
    "tier": "Lean",
    "pick": "Houston Texans -3.5 (spread)",
    "units": 0.5,
-   "prob": 0.5495,
-   "adj_edge": 3.9,
+   "prob": 0.5507,
+   "adj_edge": 4.0,
    "why": [
     "injuries: home loses 1.38 pts, away loses 4.33 pts",
     "travel +0.3 pts to home",
@@ -277,8 +277,8 @@
   },
   {
    "game": "Chicago Bears @ Buffalo Bills",
-   "pick": "Buffalo Bills -3.5 (spread)",
-   "prob": 0.5124,
+   "pick": "Buffalo Bills -3 (spread)",
+   "prob": 0.5193,
    "why": [
     "injuries: home loses 0.36 pts, away loses 1.62 pts",
     "weather -0.1 pts to home",
@@ -1312,7 +1312,7 @@
   }
  ],
  "data_gaps": [
-  "34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; New Orleans Saints @ Tampa Bay Buccaneers; Louisiana @ Jacksonville State; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers",
+  "34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers",
   "1 games inside the forecast window have no weather note",
   "NCAAF quarterback checks cover 0 of 15 games (comes from the Grok feed only)"
  ],
@@ -8707,7 +8707,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-19T02:38:58+00:00",
+   "generated_at": "2026-12-19T03:38:54+00:00",
    "date": "2026-12-18",
    "games": [
     {
@@ -8772,18 +8772,18 @@
        "side": "away",
        "team": "Seattle Seahawks",
        "line": 0.0,
-       "price": -720.0,
+       "price": -710.0,
        "price_estimated": false,
        "proj": -11.16,
        "prob": 0.9111,
-       "edge": 0.0331,
+       "edge": 0.0346,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Seattle Seahawks ML -720",
+       "selection": "Seattle Seahawks ML -710",
        "game_id": "rec_903e9314827d46",
        "game": "Seattle Seahawks @ Philadelphia Eagles",
        "priority": "primary",
@@ -8993,6 +8993,145 @@
      ]
     },
     {
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "league": "NCAAF",
+     "date": "2026-12-23",
+     "frozen": false,
+     "line": -3.0,
+     "total_line": 49.5,
+     "model_margin": -0.3999999999999999,
+     "blend_margin": -2.5791,
+     "proj_total": 51.362,
+     "factors": [
+      "injuries: home -0.37, away -0.07",
+      "weather: indoor | sev=0.00"
+     ],
+     "total_factor_why": [
+      "injuries -0.1"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Jacksonville State",
+       "line": 3.0,
+       "price": -112.0,
+       "proj": -0.3999999999999999,
+       "prob": 0.5112,
+       "edge": 2.3,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Jacksonville State +3 (spread)",
+       "game_id": "rec_1c17b728291b4f",
+       "game": "Louisiana @ Jacksonville State",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 49.5,
+       "price": -105.0,
+       "proj": 51.36,
+       "prob": 0.5228,
+       "edge": 1.86,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 49.5",
+       "game_id": "rec_1c17b728291b4f",
+       "game": "Louisiana @ Jacksonville State",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Jacksonville State",
+       "line": 0.0,
+       "price": 130.0,
+       "price_estimated": false,
+       "proj": -2.58,
+       "prob": 0.4318,
+       "edge": -0.003,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Jacksonville State ML +130",
+       "game_id": "rec_1c17b728291b4f",
+       "game": "Louisiana @ Jacksonville State",
+       "priority": "primary",
+       "pro_favorite": false
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Jacksonville State",
+       "base_line": 3.0,
+       "line": 9.0,
+       "price": 0.0,
+       "prob": 0.6384,
+       "push": 0.0231,
+       "crosses": [
+        7
+       ],
+       "selection": "Jacksonville State +3 -> +9 (crosses 7)",
+       "game_id": "rec_1c17b728291b4f",
+       "game": "Louisiana @ Jacksonville State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 49.5,
+       "line": 43.5,
+       "price": 0.0,
+       "prob": 0.6932,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 49.5 -> 43.5",
+       "game_id": "rec_1c17b728291b4f",
+       "game": "Louisiana @ Jacksonville State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Jacksonville State",
+       "line": 0.0,
+       "prob": 0.4207
+      },
+      {
+       "team": "Louisiana",
+       "line": -6.0,
+       "prob": 0.3924
+      },
+      {
+       "team": "Jacksonville State",
+       "line": 6.0,
+       "prob": 0.5805
+      },
+      {
+       "team": "Louisiana",
+       "line": 0.0,
+       "prob": 0.5543
+      }
+     ]
+    },
+    {
      "game_id": "rec_89114433da3c43",
      "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "league": "NFL",
@@ -9130,145 +9269,6 @@
        "team": "New Orleans Saints",
        "line": 9.5,
        "prob": 0.5905
-      }
-     ]
-    },
-    {
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "league": "NCAAF",
-     "date": "2026-12-23",
-     "frozen": false,
-     "line": -3.0,
-     "total_line": 49.5,
-     "model_margin": -0.3999999999999999,
-     "blend_margin": -2.5791,
-     "proj_total": 51.362,
-     "factors": [
-      "injuries: home -0.37, away -0.07",
-      "weather: indoor | sev=0.00"
-     ],
-     "total_factor_why": [
-      "injuries -0.1"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Jacksonville State",
-       "line": 3.0,
-       "price": -112.0,
-       "proj": -0.3999999999999999,
-       "prob": 0.5112,
-       "edge": 2.3,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Jacksonville State +3 (spread)",
-       "game_id": "rec_1c17b728291b4f",
-       "game": "Louisiana @ Jacksonville State",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 49.5,
-       "price": -105.0,
-       "proj": 51.36,
-       "prob": 0.5228,
-       "edge": 1.86,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 49.5",
-       "game_id": "rec_1c17b728291b4f",
-       "game": "Louisiana @ Jacksonville State",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Jacksonville State",
-       "line": 0.0,
-       "price": 130.0,
-       "price_estimated": false,
-       "proj": -2.58,
-       "prob": 0.4318,
-       "edge": -0.003,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Jacksonville State ML +130",
-       "game_id": "rec_1c17b728291b4f",
-       "game": "Louisiana @ Jacksonville State",
-       "priority": "primary",
-       "pro_favorite": false
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Jacksonville State",
-       "base_line": 3.0,
-       "line": 9.0,
-       "price": 0.0,
-       "prob": 0.6384,
-       "push": 0.0231,
-       "crosses": [
-        7
-       ],
-       "selection": "Jacksonville State +3 -> +9 (crosses 7)",
-       "game_id": "rec_1c17b728291b4f",
-       "game": "Louisiana @ Jacksonville State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 49.5,
-       "line": 43.5,
-       "price": 0.0,
-       "prob": 0.6932,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 49.5 -> 43.5",
-       "game_id": "rec_1c17b728291b4f",
-       "game": "Louisiana @ Jacksonville State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Jacksonville State",
-       "line": 0.0,
-       "prob": 0.4207
-      },
-      {
-       "team": "Louisiana",
-       "line": -6.0,
-       "prob": 0.3924
-      },
-      {
-       "team": "Jacksonville State",
-       "line": 6.0,
-       "prob": 0.5805
-      },
-      {
-       "team": "Louisiana",
-       "line": 0.0,
-       "prob": 0.5543
       }
      ]
     },
@@ -9554,145 +9554,6 @@
      ]
     },
     {
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "league": "NCAAF",
-     "date": "2026-12-23",
-     "frozen": false,
-     "line": 1.5,
-     "total_line": 64.5,
-     "model_margin": 8.899999999999999,
-     "blend_margin": 2.8907999999999996,
-     "proj_total": 61.904,
-     "factors": [
-      "injuries: home -0.0, away -0.23",
-      "weather: 57F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
-     ],
-     "total_factor_why": [
-      "injuries -0.0"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Oregon State",
-       "line": -2.5,
-       "price": 102.0,
-       "proj": 8.899999999999999,
-       "prob": 0.5283,
-       "edge": 6.6,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Oregon State -2.5 (spread)",
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "game": "Stanford @ Oregon State",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 64.5,
-       "price": -105.0,
-       "proj": 61.9,
-       "prob": 0.5317,
-       "edge": 2.6,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Under 64.5",
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "game": "Stanford @ Oregon State",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Oregon State",
-       "line": 0.0,
-       "price": -122.0,
-       "price_estimated": false,
-       "proj": 2.89,
-       "prob": 0.5764,
-       "edge": 0.0268,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Oregon State ML -122",
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "game": "Stanford @ Oregon State",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Oregon State",
-       "base_line": -1.5,
-       "line": 4.5,
-       "price": 0.0,
-       "prob": 0.6616,
-       "push": 0,
-       "crosses": [
-        3
-       ],
-       "selection": "Oregon State -1.5 -> +4.5 (crosses 3)",
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "game": "Stanford @ Oregon State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 64.5,
-       "line": 70.5,
-       "price": 0.0,
-       "prob": 0.7089,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 64.5 -> 70.5",
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "game": "Stanford @ Oregon State",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Oregon State",
-       "line": -4.5,
-       "prob": 0.4525
-      },
-      {
-       "team": "Stanford",
-       "line": -1.5,
-       "prob": 0.3883
-      },
-      {
-       "team": "Oregon State",
-       "line": 1.5,
-       "prob": 0.6117
-      },
-      {
-       "team": "Stanford",
-       "line": 4.5,
-       "prob": 0.5475
-      }
-     ]
-    },
-    {
      "game_id": "rec_de808ee2ca9747",
      "game": "Cincinnati @ Alabama",
      "league": "NCAAF",
@@ -9826,6 +9687,145 @@
        "team": "Cincinnati",
        "line": 17.0,
        "prob": 0.5467
+      }
+     ]
+    },
+    {
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "league": "NCAAF",
+     "date": "2026-12-23",
+     "frozen": false,
+     "line": 1.5,
+     "total_line": 64.5,
+     "model_margin": 8.899999999999999,
+     "blend_margin": 2.8907999999999996,
+     "proj_total": 61.904,
+     "factors": [
+      "injuries: home -0.0, away -0.23",
+      "weather: 57F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
+     ],
+     "total_factor_why": [
+      "injuries -0.0"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Oregon State",
+       "line": -1.5,
+       "price": 102.0,
+       "proj": 8.899999999999999,
+       "prob": 0.5326,
+       "edge": 7.6,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Oregon State -1.5 (spread)",
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "game": "Stanford @ Oregon State",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 64.5,
+       "price": -105.0,
+       "proj": 61.9,
+       "prob": 0.5317,
+       "edge": 2.6,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Under 64.5",
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "game": "Stanford @ Oregon State",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Oregon State",
+       "line": 0.0,
+       "price": -118.0,
+       "price_estimated": false,
+       "proj": 2.89,
+       "prob": 0.5764,
+       "edge": 0.0351,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Oregon State ML -118",
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "game": "Stanford @ Oregon State",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Oregon State",
+       "base_line": -1.5,
+       "line": 4.5,
+       "price": 0.0,
+       "prob": 0.6616,
+       "push": 0,
+       "crosses": [
+        3
+       ],
+       "selection": "Oregon State -1.5 -> +4.5 (crosses 3)",
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "game": "Stanford @ Oregon State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 64.5,
+       "line": 70.5,
+       "price": 0.0,
+       "prob": 0.7089,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 64.5 -> 70.5",
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "game": "Stanford @ Oregon State",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Oregon State",
+       "line": -4.5,
+       "prob": 0.4525
+      },
+      {
+       "team": "Stanford",
+       "line": -1.5,
+       "prob": 0.3883
+      },
+      {
+       "team": "Oregon State",
+       "line": 1.5,
+       "prob": 0.6117
+      },
+      {
+       "team": "Stanford",
+       "line": 4.5,
+       "prob": 0.5475
       }
      ]
     },
@@ -10171,18 +10171,18 @@
        "side": "home",
        "team": "Arizona Cardinals",
        "line": 0.0,
-       "price": 199.0,
+       "price": 204.0,
        "price_estimated": false,
        "proj": -3.61,
        "prob": 0.3508,
-       "edge": 0.0163,
+       "edge": 0.0218,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Arizona Cardinals ML +199",
+       "selection": "Arizona Cardinals ML +204",
        "game_id": "rec_7788be69b67b46",
        "game": "New York Jets @ Arizona Cardinals",
        "priority": "primary",
@@ -10248,6 +10248,149 @@
        "team": "New York Jets",
        "line": -2.5,
        "prob": 0.5378
+      }
+     ]
+    },
+    {
+     "game_id": "rec_f4da93ffb87047",
+     "game": "Jacksonville Jaguars @ Houston Texans",
+     "league": "NFL",
+     "date": "2026-12-20",
+     "frozen": false,
+     "line": 3.5,
+     "total_line": 40.5,
+     "model_margin": 4.5,
+     "blend_margin": 5.216,
+     "proj_total": 39.558093750000005,
+     "factors": [
+      "travel +0.3 to home",
+      "revenge -0.3 to home",
+      "injuries: home -1.38, away -4.33",
+      "QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-18] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-18]",
+      "weather: indoor | sev=0.00"
+     ],
+     "total_factor_why": [
+      "away QB out -1.5",
+      "injuries -0.9"
+     ],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Houston Texans",
+       "line": -3.5,
+       "price": -119.0,
+       "proj": 4.5,
+       "prob": 0.5507,
+       "edge": 4.0,
+       "edge_unit": "pts",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Houston Texans -3.5 (spread)",
+       "game_id": "rec_f4da93ffb87047",
+       "game": "Jacksonville Jaguars @ Houston Texans",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "line": 40.5,
+       "price": -115.0,
+       "proj": 39.56,
+       "prob": 0.5431,
+       "edge": 0.94,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Under 40.5",
+       "game_id": "rec_f4da93ffb87047",
+       "game": "Jacksonville Jaguars @ Houston Texans",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Houston Texans",
+       "line": 0.0,
+       "price": -205.0,
+       "price_estimated": false,
+       "proj": 5.22,
+       "prob": 0.7122,
+       "edge": 0.0401,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Houston Texans ML -205",
+       "game_id": "rec_f4da93ffb87047",
+       "game": "Jacksonville Jaguars @ Houston Texans",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Houston Texans",
+       "base_line": -3.5,
+       "line": 2.5,
+       "price": 0.0,
+       "prob": 0.7199,
+       "push": 0,
+       "crosses": [
+        3
+       ],
+       "selection": "Houston Texans -3.5 -> +2.5 (crosses 3)",
+       "game_id": "rec_f4da93ffb87047",
+       "game": "Jacksonville Jaguars @ Houston Texans",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "under",
+       "base_line": 40.5,
+       "line": 46.5,
+       "price": 0.0,
+       "prob": 0.7562,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Under 40.5 -> 46.5",
+       "game_id": "rec_f4da93ffb87047",
+       "game": "Jacksonville Jaguars @ Houston Texans",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Houston Texans",
+       "line": -6.5,
+       "prob": 0.4366
+      },
+      {
+       "team": "Jacksonville Jaguars",
+       "line": 0.5,
+       "prob": 0.3573
+      },
+      {
+       "team": "Houston Texans",
+       "line": -0.5,
+       "prob": 0.6427
+      },
+      {
+       "team": "Jacksonville Jaguars",
+       "line": 6.5,
+       "prob": 0.5634
       }
      ]
     },
@@ -10390,149 +10533,6 @@
        "team": "Houston Texans",
        "line": -3.5,
        "prob": 0.59
-      }
-     ]
-    },
-    {
-     "game_id": "rec_f4da93ffb87047",
-     "game": "Jacksonville Jaguars @ Houston Texans",
-     "league": "NFL",
-     "date": "2026-12-20",
-     "frozen": false,
-     "line": 3.5,
-     "total_line": 40.5,
-     "model_margin": 4.5,
-     "blend_margin": 5.1731,
-     "proj_total": 39.558093750000005,
-     "factors": [
-      "travel +0.3 to home",
-      "revenge -0.3 to home",
-      "injuries: home -1.38, away -4.33",
-      "QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-18] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-18]",
-      "weather: indoor | sev=0.00"
-     ],
-     "total_factor_why": [
-      "away QB out -1.5",
-      "injuries -0.9"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "home",
-       "team": "Houston Texans",
-       "line": -3.5,
-       "price": -119.0,
-       "proj": 4.5,
-       "prob": 0.5495,
-       "edge": 3.9,
-       "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Houston Texans -3.5 (spread)",
-       "game_id": "rec_f4da93ffb87047",
-       "game": "Jacksonville Jaguars @ Houston Texans",
-       "priority": "primary",
-       "pro_favorite": true
-      },
-      {
-       "market": "total",
-       "side": "under",
-       "line": 40.5,
-       "price": -115.0,
-       "proj": 39.56,
-       "prob": 0.5431,
-       "edge": 0.94,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Under 40.5",
-       "game_id": "rec_f4da93ffb87047",
-       "game": "Jacksonville Jaguars @ Houston Texans",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "Houston Texans",
-       "line": 0.0,
-       "price": -206.0,
-       "price_estimated": false,
-       "proj": 5.17,
-       "prob": 0.7106,
-       "edge": 0.0374,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Houston Texans ML -206",
-       "game_id": "rec_f4da93ffb87047",
-       "game": "Jacksonville Jaguars @ Houston Texans",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "home",
-       "team": "Houston Texans",
-       "base_line": -3.5,
-       "line": 2.5,
-       "price": 0.0,
-       "prob": 0.7188,
-       "push": 0,
-       "crosses": [
-        3
-       ],
-       "selection": "Houston Texans -3.5 -> +2.5 (crosses 3)",
-       "game_id": "rec_f4da93ffb87047",
-       "game": "Jacksonville Jaguars @ Houston Texans",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "under",
-       "base_line": 40.5,
-       "line": 46.5,
-       "price": 0.0,
-       "prob": 0.7562,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Under 40.5 -> 46.5",
-       "game_id": "rec_f4da93ffb87047",
-       "game": "Jacksonville Jaguars @ Houston Texans",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "Houston Texans",
-       "line": -6.5,
-       "prob": 0.4352
-      },
-      {
-       "team": "Jacksonville Jaguars",
-       "line": 0.5,
-       "prob": 0.3585
-      },
-      {
-       "team": "Houston Texans",
-       "line": -0.5,
-       "prob": 0.6415
-      },
-      {
-       "team": "Jacksonville Jaguars",
-       "line": 6.5,
-       "prob": 0.5648
       }
      ]
     },
@@ -10882,18 +10882,18 @@
        "side": "away",
        "team": "Denver Broncos",
        "line": 0.0,
-       "price": -305.0,
+       "price": -306.0,
        "price_estimated": false,
        "proj": -7.43,
        "prob": 0.7935,
-       "edge": 0.0404,
+       "edge": 0.0398,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Denver Broncos ML -305",
+       "selection": "Denver Broncos ML -306",
        "game_id": "rec_a48ca2b741d64d",
        "game": "Denver Broncos @ Las Vegas Raiders",
        "priority": "primary",
@@ -11834,15 +11834,15 @@
        "market": "spread",
        "side": "home",
        "team": "Buffalo Bills",
-       "line": -3.5,
+       "line": -3.0,
        "price": -115.0,
        "proj": 3.2,
-       "prob": 0.5124,
-       "edge": 0.9,
+       "prob": 0.5193,
+       "edge": 1.4,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Buffalo Bills -3.5 (spread)",
+       "selection": "Buffalo Bills -3 (spread)",
        "game_id": "rec_281c361a78f449",
        "game": "Chicago Bears @ Buffalo Bills",
        "priority": "primary",
@@ -13384,7 +13384,7 @@
        "market": "total",
        "side": "over",
        "line": 36.5,
-       "price": -108.0,
+       "price": -118.0,
        "proj": 42.28,
        "prob": 0.5686,
        "edge": 5.78,
@@ -13827,9 +13827,9 @@
          "market_kind": "moneyline",
          "side": "away",
          "prob": 0.9111,
-         "price": -720.0,
+         "price": -710.0,
          "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -720",
+         "selection": "Seattle Seahawks ML -710",
          "game": "Seattle Seahawks @ Philadelphia Eagles",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -13861,10 +13861,10 @@
        ],
        "n_legs": 3,
        "prob": 0.569,
-       "price": 146,
-       "break_even_prob": 0.4062,
-       "break_even_price": 146,
-       "edge": 0.1629,
+       "price": 147,
+       "break_even_prob": 0.4055,
+       "break_even_price": 147,
+       "edge": 0.1636,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -13968,9 +13968,9 @@
          "market_kind": "moneyline",
          "side": "away",
          "prob": 0.9111,
-         "price": -720.0,
+         "price": -710.0,
          "pro_favorite": true,
-         "selection": "Seattle Seahawks ML -720",
+         "selection": "Seattle Seahawks ML -710",
          "game": "Seattle Seahawks @ Philadelphia Eagles",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -14002,10 +14002,10 @@
        ],
        "n_legs": 3,
        "prob": 0.5366,
-       "price": 158,
-       "break_even_prob": 0.3873,
-       "break_even_price": 158,
-       "edge": 0.1493,
+       "price": 159,
+       "break_even_prob": 0.3866,
+       "break_even_price": 159,
+       "edge": 0.15,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -14309,12 +14309,12 @@
          "game_id": "rec_3c7a3f1e7dfa40",
          "market_kind": "spread",
          "side": "home",
-         "prob": 0.5283,
+         "prob": 0.5326,
          "price": 102.0,
          "pro_favorite": true,
-         "selection": "Oregon State -2.5 (spread)",
+         "selection": "Oregon State -1.5 (spread)",
          "game": "Stanford @ Oregon State",
-         "line": -2.5,
+         "line": -1.5,
          "grade_market": "spread"
         },
         {
@@ -14322,7 +14322,7 @@
          "market_kind": "total",
          "side": "over",
          "prob": 0.5686,
-         "price": -108.0,
+         "price": -118.0,
          "pro_favorite": false,
          "selection": "Over 36.5",
          "game": "Iowa @ Tennessee",
@@ -14331,11 +14331,11 @@
         }
        ],
        "n_legs": 2,
-       "prob": 0.3004,
-       "price": 289,
-       "break_even_prob": 0.257,
-       "break_even_price": 289,
-       "edge": 0.0433,
+       "prob": 0.3028,
+       "price": 273,
+       "break_even_prob": 0.268,
+       "break_even_price": 273,
+       "edge": 0.0349,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14346,22 +14346,22 @@
        "legs": [
         {
          "game_id": "rec_3c7a3f1e7dfa40",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.5317,
-         "price": -105.0,
-         "pro_favorite": false,
-         "selection": "Under 64.5",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.5764,
+         "price": -118.0,
+         "pro_favorite": true,
+         "selection": "Oregon State ML -118",
          "game": "Stanford @ Oregon State",
-         "line": 64.5,
-         "grade_market": "total"
+         "line": 0.0,
+         "grade_market": "moneyline"
         },
         {
          "game_id": "rec_600ba26490544d",
          "market_kind": "total",
          "side": "over",
          "prob": 0.5686,
-         "price": -108.0,
+         "price": -118.0,
          "pro_favorite": false,
          "selection": "Over 36.5",
          "game": "Iowa @ Tennessee",
@@ -14370,11 +14370,11 @@
         }
        ],
        "n_legs": 2,
-       "prob": 0.3023,
-       "price": 276,
-       "break_even_prob": 0.2659,
-       "break_even_price": 276,
-       "edge": 0.0364,
+       "prob": 0.3277,
+       "price": 241,
+       "break_even_prob": 0.293,
+       "break_even_price": 241,
+       "edge": 0.0348,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14384,44 +14384,17 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_8b940253d76e4e",
-         "market_kind": "spread",
-         "side": "away",
-         "prob": 0.5399,
-         "price": -112.0,
-         "pro_favorite": false,
-         "selection": "UTSA +9.5 (spread)",
-         "game": "UTSA @ Air Force",
-         "line": 9.5,
-         "grade_market": "spread"
+         "game_id": "rec_3c7a3f1e7dfa40",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.5764,
+         "price": -118.0,
+         "pro_favorite": true,
+         "selection": "Oregon State ML -118",
+         "game": "Stanford @ Oregon State",
+         "line": 0.0,
+         "grade_market": "moneyline"
         },
-        {
-         "game_id": "rec_600ba26490544d",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5686,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Over 36.5",
-         "game": "Iowa @ Tennessee",
-         "line": 36.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.307,
-       "price": 265,
-       "break_even_prob": 0.2743,
-       "break_even_price": 265,
-       "edge": 0.0327,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
         {
          "game_id": "rec_8b940253d76e4e",
          "market_kind": "moneyline",
@@ -14433,26 +14406,14 @@
          "game": "UTSA @ Air Force",
          "line": 0.0,
          "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_600ba26490544d",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5686,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Over 36.5",
-         "game": "Iowa @ Tennessee",
-         "line": 36.5,
-         "grade_market": "total"
         }
        ],
        "n_legs": 2,
-       "prob": 0.1715,
-       "price": 613,
-       "break_even_prob": 0.1403,
-       "break_even_price": 613,
-       "edge": 0.0312,
+       "prob": 0.1739,
+       "price": 584,
+       "break_even_prob": 0.1463,
+       "break_even_price": 584,
+       "edge": 0.0276,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14462,36 +14423,75 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_8e694a46878042",
+         "game_id": "rec_3c7a3f1e7dfa40",
          "market_kind": "spread",
-         "side": "away",
-         "prob": 0.5253,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Western Michigan +13.5 (spread)",
-         "game": "Western Michigan @ Texas State",
-         "line": 13.5,
+         "side": "home",
+         "prob": 0.5326,
+         "price": 102.0,
+         "pro_favorite": true,
+         "selection": "Oregon State -1.5 (spread)",
+         "game": "Stanford @ Oregon State",
+         "line": -1.5,
          "grade_market": "spread"
         },
         {
-         "game_id": "rec_600ba26490544d",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5686,
-         "price": -108.0,
+         "game_id": "rec_8b940253d76e4e",
+         "market_kind": "moneyline",
+         "side": "away",
+         "prob": 0.3017,
+         "price": 270.0,
          "pro_favorite": false,
-         "selection": "Over 36.5",
-         "game": "Iowa @ Tennessee",
-         "line": 36.5,
-         "grade_market": "total"
+         "selection": "UTSA ML +270",
+         "game": "UTSA @ Air Force",
+         "line": 0.0,
+         "grade_market": "moneyline"
         }
        ],
        "n_legs": 2,
-       "prob": 0.2987,
-       "price": 271,
-       "break_even_prob": 0.2696,
-       "break_even_price": 271,
-       "edge": 0.0291,
+       "prob": 0.1607,
+       "price": 647,
+       "break_even_prob": 0.1338,
+       "break_even_price": 647,
+       "edge": 0.0269,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_3c7a3f1e7dfa40",
+         "market_kind": "spread",
+         "side": "home",
+         "prob": 0.5326,
+         "price": 102.0,
+         "pro_favorite": true,
+         "selection": "Oregon State -1.5 (spread)",
+         "game": "Stanford @ Oregon State",
+         "line": -1.5,
+         "grade_market": "spread"
+        },
+        {
+         "game_id": "rec_8b940253d76e4e",
+         "market_kind": "spread",
+         "side": "away",
+         "prob": 0.5399,
+         "price": -112.0,
+         "pro_favorite": false,
+         "selection": "UTSA +9.5 (spread)",
+         "game": "UTSA @ Air Force",
+         "line": 9.5,
+         "grade_market": "spread"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2876,
+       "price": 282,
+       "break_even_prob": 0.2615,
+       "break_even_price": 282,
+       "edge": 0.026,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -16705,5 +16705,5 @@
    "NFL teaser_leg: n=161, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "24535645b134466a9ead2bdad03ea7bb429c4bcb995748ce641d4cb8ed181e77"
+ "narrative_sha256": "5516d52e650ab8c399508bc501a27f2baad5a94bc967d50d058b707121487ad0"
 }
