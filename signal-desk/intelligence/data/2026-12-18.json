@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-19T03:39:03+00:00",
+ "generated_at": "2026-12-19T04:39:32+00:00",
  "upcoming_best": [
   {
    "game": "Stanford @ Oregon State",
@@ -322,15 +322,6 @@
    ]
   },
   {
-   "game": "Indiana @ BYU",
-   "pick": "Indiana +1.5 (spread)",
-   "prob": 0.517,
-   "why": [
-    "injuries: home loses 0.2 pts, away loses 0.02 pts",
-    "weather: 38F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
-   ]
-  },
-  {
    "game": "Wyoming @ Tulane",
    "pick": "Tulane +2.5 (spread)",
    "prob": 0.5209,
@@ -416,6 +407,33 @@
    ],
    "factors_hurt": [],
    "cover_margin": -5.5
+  },
+  {
+   "game": "Indiana @ BYU",
+   "date": "2026-12-18",
+   "league": "NCAAF",
+   "tier": "No Play",
+   "pick": "Indiana +1.5 (spread)",
+   "grade": "Loss",
+   "units": 0.0,
+   "prob": 0.517,
+   "clv": 0.0,
+   "actual_home_margin": 10.0,
+   "model_margin": -1.8,
+   "line_margin": null,
+   "closing_spread_home": -1.5,
+   "notes": [
+    "adjusted margin -2.0 (farther than base model)",
+    "factors that pointed the wrong way: injuries -0.2",
+    "pick covered by -8.5 points"
+   ],
+   "model_error": 11.8,
+   "adjusted_margin": -2.0,
+   "factors_helped": [],
+   "factors_hurt": [
+    "injuries -0.2"
+   ],
+   "cover_margin": -8.5
   },
   {
    "game": "UConn @ Florida Atlantic",
@@ -1045,12 +1063,12 @@
    "league": "NCAAF",
    "tier": "No Play",
    "wins": 141,
-   "losses": 126,
+   "losses": 127,
    "pushes": 4,
-   "hit": 0.528,
-   "brier": 0.2498,
-   "avg_clv": 0.43,
-   "n": 271
+   "hit": 0.526,
+   "brier": 0.2499,
+   "avg_clv": 0.42,
+   "n": 272
   },
   {
    "league": "NFL",
@@ -1133,12 +1151,12 @@
    "league": "ALL",
    "tier": "No Play",
    "wins": 156,
-   "losses": 140,
+   "losses": 141,
    "pushes": 6,
-   "hit": 0.527,
+   "hit": 0.525,
    "brier": 0.2497,
    "avg_clv": 0.39,
-   "n": 302
+   "n": 303
   }
  ],
  "edge_buckets": [
@@ -1157,8 +1175,8 @@
   {
    "edge": "2.5-4",
    "wins": 14,
-   "losses": 20,
-   "hit": 0.412
+   "losses": 21,
+   "hit": 0.4
   },
   {
    "edge": "4-6",
@@ -1188,8 +1206,8 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 332,
-   "graded_with_factor_record": 6,
+   "graded": 333,
+   "graded_with_factor_record": 7,
    "brier": 0.2539,
    "last_calibrated": "2026-12-18T17:59:32.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-18 (shadow; picks unchanged)\nmarket blend: k=0.183 (raw -0.161 +/- 0.514, n=113); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 4\nmargin RMSE base 11.93 vs adjusted 11.94 vs line 14.31 (n=4); ATS base 1.0 vs adjusted 1.0 (n=4)"
@@ -1221,7 +1239,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "332/30",
+   "progress": "333/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1245,7 +1263,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.183,
    "gate": ">= 30 graded with scores",
-   "progress": "115/30",
+   "progress": "116/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1260,7 +1278,7 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "6/30",
+   "progress": "7/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   },
   {
@@ -1312,15 +1330,15 @@
   }
  ],
  "data_gaps": [
-  "34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers",
+  "33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; Louisiana @ Jacksonville State; New Orleans Saints @ Tampa Bay Buccaneers; San Diego State @ UNLV; Detroit Lions @ Minnesota Vikings; Stanford @ Oregon State; Cincinnati Bengals @ Carolina Panthers",
   "1 games inside the forecast window have no weather note",
-  "NCAAF quarterback checks cover 0 of 15 games (comes from the Grok feed only)"
+  "NCAAF quarterback checks cover 0 of 14 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 421,
+  "graded": 422,
   "wins": 210,
-  "losses": 204,
-  "brier": 0.2539
+  "losses": 205,
+  "brier": 0.254
  },
  "splash_vs_model": [
   {
@@ -8599,9 +8617,9 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_78cb247f7d6248",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Loss",
+   "ticket_result": "Loss",
+   "model_result": "Loss"
   },
   {
    "logged_at": "2026-12-19 01:24Z",
@@ -8639,27 +8657,27 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_78cb247f7d6248",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Win",
+   "ticket_result": "Loss",
+   "model_result": "Win"
   }
  ],
  "splash_by_market": [
   {
    "market": "spread",
-   "n": 41,
+   "n": 42,
    "you_w": 17,
-   "you_l": 24,
+   "you_l": 25,
    "model_w": 27,
-   "model_l": 14,
+   "model_l": 15,
    "against": 20
   },
   {
    "market": "total",
-   "n": 17,
-   "you_w": 9,
+   "n": 18,
+   "you_w": 10,
    "you_l": 8,
-   "model_w": 8,
+   "model_w": 9,
    "model_l": 9,
    "against": 7
   },
@@ -8707,7 +8725,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-19T03:38:54+00:00",
+   "generated_at": "2026-12-19T04:39:18+00:00",
    "date": "2026-12-18",
    "games": [
     {
@@ -8879,7 +8897,7 @@
        "side": "away",
        "team": "Miami Dolphins",
        "line": 14.0,
-       "price": -114.0,
+       "price": -113.0,
        "proj": 13.0,
        "prob": 0.5318,
        "edge": 2.3,
@@ -8914,18 +8932,18 @@
        "side": "home",
        "team": "Green Bay Packers",
        "line": 0.0,
-       "price": -890.0,
+       "price": -980.0,
        "price_estimated": false,
        "proj": 13.01,
        "prob": 0.9594,
-       "edge": 0.0604,
+       "edge": 0.052,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
-       "tier": "Strong Play",
-       "units": 1.0,
-       "selection": "Green Bay Packers ML -890",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Green Bay Packers ML -980",
        "game_id": "rec_38046bae97ff4d",
        "game": "Miami Dolphins @ Green Bay Packers",
        "priority": "primary",
@@ -9889,18 +9907,18 @@
        "side": "away",
        "team": "Cincinnati Bengals",
        "line": 0.0,
-       "price": -190.0,
+       "price": -189.0,
        "price_estimated": false,
        "proj": -3.63,
        "prob": 0.6499,
-       "edge": -0.0053,
+       "edge": -0.0041,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Cincinnati Bengals ML -190",
+       "selection": "Cincinnati Bengals ML -189",
        "game_id": "rec_08edb95298e640",
        "game": "Cincinnati Bengals @ Carolina Panthers",
        "priority": "primary",
@@ -9993,7 +10011,7 @@
        "side": "away",
        "team": "Indiana",
        "line": 1.5,
-       "price": -112.0,
+       "price": -110.0,
        "proj": -1.8000000000000007,
        "prob": 0.517,
        "edge": 3.5,
@@ -10010,7 +10028,7 @@
        "market": "total",
        "side": "over",
        "line": 43.5,
-       "price": -115.0,
+       "price": -110.0,
        "proj": 47.21,
        "prob": 0.5449,
        "edge": 3.71,
@@ -10025,25 +10043,25 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "BYU",
+       "side": "away",
+       "team": "Indiana",
        "line": 0.0,
-       "price": -115.0,
-       "price_estimated": false,
+       "price": 113,
+       "price_estimated": true,
        "proj": 0.86,
-       "prob": 0.5228,
-       "edge": -0.0121,
+       "prob": 0.4772,
+       "edge": 0.0077,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "BYU ML -115",
+       "selection": "Indiana ML +113 (price estimated from the line)",
        "game_id": "rec_78cb247f7d6248",
        "game": "Indiana @ BYU",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
@@ -10739,18 +10757,18 @@
        "side": "away",
        "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": -119.0,
+       "price": -117.0,
        "price_estimated": false,
        "proj": -1.07,
        "prob": 0.5448,
-       "edge": 0.0014,
+       "edge": 0.0056,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Indianapolis Colts ML -119",
+       "selection": "Indianapolis Colts ML -117",
        "game_id": "rec_b82b8ca70ed04a",
        "game": "Indianapolis Colts @ Tennessee Titans",
        "priority": "primary",
@@ -12291,18 +12309,18 @@
        "side": "home",
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "price": -137.0,
+       "price": -138.0,
        "price_estimated": false,
        "proj": 3.74,
        "prob": 0.6545,
-       "edge": 0.0764,
+       "edge": 0.0747,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
        "units": 1.0,
-       "selection": "Pittsburgh Steelers ML -137",
+       "selection": "Pittsburgh Steelers ML -138",
        "game_id": "rec_4e023d8d25cd48",
        "game": "Baltimore Ravens @ Pittsburgh Steelers",
        "priority": "primary",
@@ -13776,9 +13794,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.9594,
-         "price": -890.0,
+         "price": -980.0,
          "pro_favorite": true,
-         "selection": "Green Bay Packers ML -890",
+         "selection": "Green Bay Packers ML -980",
          "game": "Miami Dolphins @ Green Bay Packers",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -13810,10 +13828,10 @@
        ],
        "n_legs": 3,
        "prob": 0.565,
-       "price": 152,
-       "break_even_prob": 0.3965,
-       "break_even_price": 152,
-       "edge": 0.1685,
+       "price": 150,
+       "break_even_prob": 0.4002,
+       "break_even_price": 150,
+       "edge": 0.1648,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -13839,9 +13857,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.9594,
-         "price": -890.0,
+         "price": -980.0,
          "pro_favorite": true,
-         "selection": "Green Bay Packers ML -890",
+         "selection": "Green Bay Packers ML -980",
          "game": "Miami Dolphins @ Green Bay Packers",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -13861,10 +13879,10 @@
        ],
        "n_legs": 3,
        "prob": 0.569,
-       "price": 147,
-       "break_even_prob": 0.4055,
-       "break_even_price": 147,
-       "edge": 0.1636,
+       "price": 144,
+       "break_even_prob": 0.4093,
+       "break_even_price": 144,
+       "edge": 0.1598,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -13878,9 +13896,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.9594,
-         "price": -890.0,
+         "price": -980.0,
          "pro_favorite": true,
-         "selection": "Green Bay Packers ML -890",
+         "selection": "Green Bay Packers ML -980",
          "game": "Miami Dolphins @ Green Bay Packers",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -13900,61 +13918,10 @@
        ],
        "n_legs": 2,
        "prob": 0.6246,
-       "price": 116,
-       "break_even_prob": 0.4626,
-       "break_even_price": 116,
-       "edge": 0.162,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_38046bae97ff4d",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.9594,
-         "price": -890.0,
-         "pro_favorite": true,
-         "selection": "Green Bay Packers ML -890",
-         "game": "Miami Dolphins @ Green Bay Packers",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_89114433da3c43",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.8,
-         "price": -301.0,
-         "pro_favorite": true,
-         "selection": "Tampa Bay Buccaneers ML -301",
-         "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        },
-        {
-         "game_id": "rec_281c361a78f449",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.651,
-         "price": -106.0,
-         "pro_favorite": false,
-         "selection": "Under 56.5",
-         "game": "Chicago Bears @ Buffalo Bills",
-         "line": 56.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4997,
-       "price": 188,
-       "break_even_prob": 0.3472,
-       "break_even_price": 188,
-       "edge": 0.1524,
+       "price": 114,
+       "break_even_prob": 0.4669,
+       "break_even_price": 114,
+       "edge": 0.1577,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -14006,6 +13973,57 @@
        "break_even_prob": 0.3866,
        "break_even_price": 159,
        "edge": 0.15,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_38046bae97ff4d",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.9594,
+         "price": -980.0,
+         "pro_favorite": true,
+         "selection": "Green Bay Packers ML -980",
+         "game": "Miami Dolphins @ Green Bay Packers",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_89114433da3c43",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.8,
+         "price": -301.0,
+         "pro_favorite": true,
+         "selection": "Tampa Bay Buccaneers ML -301",
+         "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        },
+        {
+         "game_id": "rec_281c361a78f449",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.651,
+         "price": -106.0,
+         "pro_favorite": false,
+         "selection": "Under 56.5",
+         "game": "Chicago Bears @ Buffalo Bills",
+         "line": 56.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.4997,
+       "price": 185,
+       "break_even_prob": 0.3505,
+       "break_even_price": 185,
+       "edge": 0.1492,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -16705,5 +16723,5 @@
    "NFL teaser_leg: n=161, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "5516d52e650ab8c399508bc501a27f2baad5a94bc967d50d058b707121487ad0"
+ "narrative_sha256": "80b797b8a6090b5b2965960c6659c934f1ec03dae4c077b1c2efb15ccb3b11d0"
 }
