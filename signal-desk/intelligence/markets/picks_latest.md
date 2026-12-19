@@ -102,6 +102,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | total | Under 48.5 | 53% | +0.6 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -116 | 54% | +0.8% | No Play | 0 |
+| Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 51% | +1.0 pts | No Play | 0 |
+| Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | +3.9% | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +2.5 (spread) | 53% | +1.9 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 48.5 | 52% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +131 | 43% | -0.3% | No Play | 0 |
@@ -111,7 +114,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | +1.5 pts | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -212 | 66% | -1.6% | No Play | 0 |
-| Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.4 pts | Strong Play | 1 |
 | Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -178 | 66% | +2.0% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 52% | +1.8 pts | No Play | 0 |
@@ -123,9 +126,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | spread | New York Giants -3 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Under 41.5 | 52% | +0.4 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | +3.1% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 51% | +1.0 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | +3.9% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 90% | +4.8% | Lean | 0.5 |
