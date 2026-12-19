@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -206 | 67% | -0.6% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 64% | +3.0 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -172 | 65% | +1.6% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -181 | 66% | +1.6% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 56% | +4.4 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +203 | 35% | +2.1% | No Play | 0 |
@@ -150,11 +150,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594: model 55.6%, needs +154 to break even (reference payout +154), edge +16.2%, Max Play
-- Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5: model 56.0%, needs +147 to break even (reference payout +147), edge +15.4%, Max Play
-- Green Bay Packers ML -980 + Under 55.5: model 61.5%, needs +117 to break even (reference payout +117), edge +15.4%, Max Play
-- Green Bay Packers ML -980 + Under 49.5 + Under 55.5: model 38.9%, needs +315 to break even (reference payout +315), edge +14.8%, Max Play
-- Green Bay Packers ML -980 + Tampa Bay Buccaneers ML -302 + Under 55.5: model 49.2%, needs +189 to break even (reference payout +189), edge +14.6%, Max Play
+- Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594: model 55.6%, needs +153 to break even (reference payout +153), edge +16.0%, Max Play
+- Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5: model 56.0%, needs +145 to break even (reference payout +145), edge +15.2%, Max Play
+- Green Bay Packers ML -980 + Under 55.5: model 61.5%, needs +116 to break even (reference payout +116), edge +15.2%, Max Play
+- Green Bay Packers ML -980 + Under 49.5 + Under 55.5: model 38.9%, needs +313 to break even (reference payout +313), edge +14.7%, Max Play
+- Green Bay Packers ML -980 + Under 49.5 + Kansas City Chiefs ML -594: model 55.2%, needs +146 to break even (reference payout +146), edge +14.5%, Max Play
 
 ### NFL Best 6-point teasers
 

@@ -153,9 +153,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Iowa @ Tennessee | total | Over 36.5 | 57% | Strong Play | 1.0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -594 | 90% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594 | model 55.6%, needs +154 to break even, edge +16.2%, Max Play
-- NFL parlay: Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5 | model 56.0%, needs +147 to break even, edge +15.4%, Max Play
-- NFL parlay: Green Bay Packers ML -980 + Under 55.5 | model 61.5%, needs +117 to break even, edge +15.4%, Max Play
+- NFL parlay: Green Bay Packers ML -980 + Under 55.5 + Kansas City Chiefs ML -594 | model 55.6%, needs +153 to break even, edge +16.0%, Max Play
+- NFL parlay: Seattle Seahawks ML -740 + Green Bay Packers ML -980 + Under 55.5 | model 56.0%, needs +145 to break even, edge +15.2%, Max Play
+- NFL parlay: Green Bay Packers ML -980 + Under 55.5 | model 61.5%, needs +116 to break even, edge +15.2%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 53.4%, needs +160 to break even, edge +15.0%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 49.5 -> 55.5 + Under 48.5 -> 54.5 | model 51.2%, needs +160 to break even, edge +12.8%, Max Play
