@@ -144,7 +144,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Stanford @ Oregon State | moneyline | Oregon State ML -118 | 58% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 58% | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -206 | 71% | Lean | 0.5 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -306 | 79% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | Lean | 0.5 |
 | UTSA @ Air Force | moneyline | UTSA ML +270 | 30% | Lean | 0.5 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 57% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 55.5 | 64% | Strong Play | 1.0 |
