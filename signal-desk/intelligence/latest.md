@@ -127,7 +127,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 40 of 40 upcoming games have no Splash line (tracking picks use the ESPN line): Seattle Seahawks @ Philadelphia Eagles; Miami Dolphins @ Green Bay Packers; New Orleans Saints @ Tampa Bay Buccaneers; Virginia @ Northwestern; Detroit Lions @ Minnesota Vikings; Liberty @ New Mexico; Minnesota @ UCF; Cincinnati Bengals @ Carolina Panthers
+- 40 of 40 upcoming games have no Splash line (tracking picks use the ESPN line): Miami Dolphins @ Green Bay Packers; Seattle Seahawks @ Philadelphia Eagles; New Orleans Saints @ Tampa Bay Buccaneers; Virginia @ Northwestern; Detroit Lions @ Minnesota Vikings; Liberty @ New Mexico; Minnesota @ UCF; Cincinnati Bengals @ Carolina Panthers
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -136,28 +136,28 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -910 | 96% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -302 | 80% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -870 | 96% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -301 | 80% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 61% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -202 | 73% | Lean | 0.5 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -203 | 73% | Lean | 0.5 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | Strong Play | 1.0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -307 | 79% | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +195 | 37% | Lean | 0.5 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -298 | 79% | Lean | 0.5 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +196 | 37% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 63% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 25% | Lean | 0.5 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -257 | 75% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -254 | 75% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 65% | Strong Play | 1.0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -150 | 63% | Lean | 0.5 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -594 | 91% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -910 + Under 56.5 + Kansas City Chiefs ML -594 | model 56.6%, needs +143 to break even, edge +15.6%, Max Play
-- NFL parlay: Green Bay Packers ML -910 + Under 49.5 + Kansas City Chiefs ML -594 | model 55.1%, needs +148 to break even, edge +14.7%, Max Play
-- NFL parlay: Green Bay Packers ML -910 + Under 55.5 + Kansas City Chiefs ML -594 | model 53.5%, needs +156 to break even, edge +14.4%, Max Play
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -595 | 91% | Lean | 0.5 |
+- NFL parlay: Green Bay Packers ML -870 + Under 56.5 + Kansas City Chiefs ML -595 | model 56.6%, needs +144 to break even, edge +15.8%, Max Play
+- NFL parlay: Green Bay Packers ML -870 + Under 49.5 + Kansas City Chiefs ML -595 | model 55.1%, needs +149 to break even, edge +14.8%, Max Play
+- NFL parlay: Green Bay Packers ML -870 + Under 55.5 + Kansas City Chiefs ML -595 | model 53.5%, needs +157 to break even, edge +14.5%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 54.0%, needs +160 to break even, edge +15.5%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 52.1%, needs +160 to break even, edge +13.6%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 48.5 -> 54.5 | model 51.6%, needs +160 to break even, edge +13.1%, Max Play
