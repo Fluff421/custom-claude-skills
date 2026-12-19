@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T01:41:19Z",
+ "generated_at_utc": "2026-12-19T02:38:31Z",
  "generated_for_central_date": "2026-12-18",
  "graded_picks_csv_rows": 421,
  "ledger_health": {
@@ -59,9 +59,9 @@
    "upcoming_espn_data_stale": {
     "count": 3,
     "games": [
-     "Cincinnati @ Alabama (NCAAF, 2026-12-18) (4 h)",
-     "Indiana @ BYU (NCAAF, 2026-12-18) (4 h)",
-     "UConn @ Florida Atlantic (NCAAF, 2026-12-18) (4 h)"
+     "Cincinnati @ Alabama (NCAAF, 2026-12-18) (5 h)",
+     "Indiana @ BYU (NCAAF, 2026-12-18) (5 h)",
+     "UConn @ Florida Atlantic (NCAAF, 2026-12-18) (5 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -241,6 +241,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 50432684170,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50432684170",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-19T02:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50426695723,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50426695723",
      "event": "schedule",
@@ -285,22 +301,6 @@
       "ledger_patches": 0,
       "leg_patches": 0,
       "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50411671221,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50411671221",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-18T23:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 1,
-      "leg_patches": 0,
-      "calibration_upserts": 37,
       "fpi_missing": 0
      }
     }
@@ -622,7 +622,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T00:45:58Z",
-   "age_h": 0.9,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -631,7 +631,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T00:47:00Z",
-   "age_h": 0.9,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -639,7 +639,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-19T01:39:56Z",
+   "last_scheduled_run_utc": "2026-12-19T02:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-18T17:40:49Z",
-   "age_h": 8.0,
+   "age_h": 9.0,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-18T21:22:09Z",
-   "age_h": 4.3,
+   "age_h": 5.3,
    "status": "ok"
   },
   {
@@ -667,7 +667,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-18T23:48:56Z",
-   "age_h": 1.9,
+   "age_h": 2.8,
    "status": "ok"
   },
   {
@@ -676,7 +676,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T00:33:02Z",
-   "age_h": 1.1,
+   "age_h": 2.1,
    "status": "ok"
   }
  ],
