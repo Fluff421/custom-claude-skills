@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T04:38:47Z",
+ "generated_at_utc": "2026-12-19T05:38:33Z",
  "generated_for_central_date": "2026-12-18",
  "graded_picks_csv_rows": 422,
  "ledger_health": {
@@ -59,9 +59,9 @@
    "upcoming_espn_data_stale": {
     "count": 3,
     "games": [
-     "Cincinnati @ Alabama (NCAAF, 2026-12-18) (7 h)",
-     "Indiana @ BYU (NCAAF, 2026-12-18) (7 h)",
-     "UConn @ Florida Atlantic (NCAAF, 2026-12-18) (7 h)"
+     "Cincinnati @ Alabama (NCAAF, 2026-12-18) (8 h)",
+     "Indiana @ BYU (NCAAF, 2026-12-18) (8 h)",
+     "UConn @ Florida Atlantic (NCAAF, 2026-12-18) (8 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -241,6 +241,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 50449802758,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50449802758",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-19T05:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50444250800,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50444250800",
      "event": "workflow_dispatch",
@@ -277,22 +293,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50432684170",
      "event": "workflow_dispatch",
      "created_at": "2026-12-19T02:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50426695723,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50426695723",
-     "event": "schedule",
-     "created_at": "2026-12-19T01:39:56Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -467,11 +467,6 @@
      "run_id": 50341318949,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50341318949",
      "created_at": "2026-12-18T16:44:08Z"
-    },
-    {
-     "run_id": 50110447267,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50110447267",
-     "created_at": "2026-12-17T17:11:08Z"
     }
    ],
    "latest_health": "ok"
@@ -529,6 +524,26 @@
    "workflow": "BIM Grader",
    "file": "grade-bim-board.yml",
    "runs": [
+    {
+     "run_id": 50449693217,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50449693217",
+     "event": "schedule",
+     "created_at": "2026-12-19T05:35:47Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "http_errors": {
+       "429 api.airtable.com": 1
+      },
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
+     ]
+    },
     {
      "run_id": 50413244819,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50413244819",
@@ -588,26 +603,6 @@
      "error_lines": [
       "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
      ]
-    },
-    {
-     "run_id": 50234545333,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50234545333",
-     "event": "schedule",
-     "created_at": "2026-12-18T05:44:39Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -622,7 +617,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T03:27:02Z",
-   "age_h": 1.2,
+   "age_h": 2.2,
    "status": "ok"
   },
   {
@@ -631,7 +626,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T03:33:33Z",
-   "age_h": 1.1,
+   "age_h": 2.1,
    "status": "ok"
   },
   {
@@ -639,7 +634,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-19T04:37:02Z",
+   "last_scheduled_run_utc": "2026-12-19T05:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -649,7 +644,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-18T17:40:49Z",
-   "age_h": 11.0,
+   "age_h": 12.0,
    "status": "ok"
   },
   {
@@ -658,7 +653,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-18T21:22:09Z",
-   "age_h": 7.3,
+   "age_h": 8.3,
    "status": "ok"
   },
   {
@@ -666,8 +661,8 @@
    "file": "grade-bim-board.yml",
    "expected_every_h": 2,
    "max_gap_h": 6,
-   "last_scheduled_run_utc": "2026-12-18T23:48:56Z",
-   "age_h": 4.8,
+   "last_scheduled_run_utc": "2026-12-19T05:35:47Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -676,7 +671,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-19T03:33:02Z",
-   "age_h": 1.1,
+   "age_h": 2.1,
    "status": "ok"
   }
  ],

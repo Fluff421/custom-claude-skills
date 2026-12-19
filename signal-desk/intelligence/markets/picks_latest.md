@@ -70,8 +70,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | total | Over 38.5 | 54% | +1.0 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -710 | 91% | +3.5% | Lean | 0.5 |
+| Seattle Seahawks @ Philadelphia Eagles | total | Over 39.5 | 53% | +0.7 pts | No Play | 0 |
+| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -720 | 91% | +3.3% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +14 (spread) | 53% | +2.3 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -980 | 96% | +5.2% | Lean | 0.5 |
@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -189 | 65% | -0.4% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +5.5 (spread) | 56% | +4.4 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 54% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +204 | 35% | +2.2% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +203 | 35% | +2.1% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Houston Texans -3.5 (spread) | 55% | +4.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 71% | +4.0% | Lean | 0.5 |
@@ -113,10 +113,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Los Angeles Rams ML -211 | 66% | -1.5% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.4 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -172 | 65% | +1.6% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -173 | 65% | +1.5% | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | spread | Washington Commanders -5.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Atlanta Falcons @ Washington Commanders | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
-| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -249 | 75% | +3.9% | Lean | 0.5 |
+| Atlanta Falcons @ Washington Commanders | moneyline | Washington Commanders ML -257 | 75% | +3.2% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 54% | +2.9 pts | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 55% | +1.2 pts | No Play | 0 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 65% | +7.5% | Strong Play | 1 |
@@ -125,15 +125,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -151 | 63% | +3.0% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -600 | 90% | +4.8% | Lean | 0.5 |
+| New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -610 | 90% | +4.6% | Lean | 0.5 |
 
 ### NFL Best parlays
 
-- Green Bay Packers ML -980 + Under 56.5 + Kansas City Chiefs ML -600: model 56.5%, needs +150 to break even (reference payout +150), edge +16.5%, Max Play
-- Seattle Seahawks ML -710 + Green Bay Packers ML -980 + Under 56.5: model 56.9%, needs +144 to break even (reference payout +144), edge +16.0%, Max Play
+- Green Bay Packers ML -980 + Under 56.5 + Kansas City Chiefs ML -610: model 56.5%, needs +149 to break even (reference payout +149), edge +16.4%, Max Play
+- Seattle Seahawks ML -720 + Green Bay Packers ML -980 + Under 56.5: model 56.9%, needs +144 to break even (reference payout +144), edge +15.9%, Max Play
 - Green Bay Packers ML -980 + Under 56.5: model 62.5%, needs +114 to break even (reference payout +114), edge +15.8%, Max Play
-- Seattle Seahawks ML -710 + Under 56.5 + Kansas City Chiefs ML -600: model 53.7%, needs +159 to break even (reference payout +159), edge +15.0%, Max Play
 - Green Bay Packers ML -980 + Tampa Bay Buccaneers ML -301 + Under 56.5: model 50.0%, needs +185 to break even (reference payout +185), edge +14.9%, Max Play
+- Seattle Seahawks ML -720 + Under 56.5 + Kansas City Chiefs ML -610: model 53.7%, needs +158 to break even (reference payout +158), edge +14.8%, Max Play
 
 ### NFL Best 6-point teasers
 
@@ -141,5 +141,5 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5: model 49.3%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 49.5 -> 55.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.7%, Max Play
 - Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Arizona Cardinals +5.5 -> +11.5 (crosses 7): model 49.1%, needs +160 to break even (reference payout +160), edge +10.7%, Max Play
-- Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Over 38.5 -> 32.5: model 48.9%, needs +160 to break even (reference payout +160), edge +10.4%, Max Play
+- Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 40.5 -> 46.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
 
