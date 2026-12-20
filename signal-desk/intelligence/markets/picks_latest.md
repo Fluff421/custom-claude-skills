@@ -77,7 +77,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Miami Dolphins ML +620 | 15% | +0.7% | No Play | 0 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Miami Dolphins ML +630 | 15% | +0.9% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 54% | +3.5 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.8 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +181 | 40% | +4.8% | Lean | 0.5 |
@@ -158,7 +158,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -147 | 59% | -0.2% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +444 | 19% | +0.3% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +445 | 19% | +0.3% | No Play | 0 |
 
 ### NFL Best parlays
 
