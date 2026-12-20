@@ -75,6 +75,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | total | Over 43.5 | 52% | +0.6 pts | No Play | 0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | New Orleans Saints ML +249 | 27% | -1.7% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3.5 (spread) | 55% | +4.1 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Under 43.5 | 51% | +0.3 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -167 (price estimated from the line) | 67% | +4.0% | No Play | 0 |
@@ -132,9 +135,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 67% | +13.6 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 62% | +3.6 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 (price estimated from the line) | 58% | +18.1% | No Play | 0 |
-| Cleveland Browns @ New York Giants | spread | New York Giants -2.5 (spread) | 52% | +1.1 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | total | Under 41.5 | 51% | +0.4 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -139 | 60% | +1.4% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 36.5 | 50% | +0.0 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +480 | 20% | +2.4% | No Play | 0 |

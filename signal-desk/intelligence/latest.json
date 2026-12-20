@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T19:39:01+00:00",
+ "generated_at": "2026-12-20T20:19:12+00:00",
  "upcoming_best": [
   {
    "game": "Stanford @ Oregon State",
@@ -9513,7 +9513,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-20T19:38:49+00:00",
+   "generated_at": "2026-12-20T20:18:59+00:00",
    "date": "2026-12-20",
    "games": [
     {
@@ -9944,7 +9944,7 @@
      "game": "New Orleans Saints @ Tampa Bay Buccaneers",
      "league": "NFL",
      "date": "2026-12-20",
-     "frozen": true,
+     "frozen": false,
      "line": 6.5,
      "total_line": 43.5,
      "model_margin": 8.7,
@@ -14748,7 +14748,7 @@
      "game": "Cleveland Browns @ New York Giants",
      "league": "NFL",
      "date": "2026-12-20",
-     "frozen": false,
+     "frozen": true,
      "line": 2.5,
      "total_line": 41.5,
      "model_margin": 4.199999999999999,
