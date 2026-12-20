@@ -1,6 +1,8 @@
 {
   "producer": "markets",
-  "checked_at": "2026-12-20T23:39:29.443171+00:00",
-  "status": "ok",
-  "errors": []
+  "checked_at": "2026-12-20T23:51:39.821899+00:00",
+  "status": "degraded",
+  "errors": [
+    "Denver Broncos @ Las Vegas Raiders: odds feed has no usable market"
+  ]
 }
