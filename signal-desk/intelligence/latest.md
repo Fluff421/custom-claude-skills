@@ -163,13 +163,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +190 | 38% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -129 | 59% | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +180 | 40% | Lean | 0.5 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +198 | 40% | Strong Play | 1.0 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 61% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 | 49% | Max Play | 1.0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | Max Play | 1.0 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-- NFL parlay: Under 49.5 + Under 55.5 | model 38.8%, needs +287 to break even, edge +12.9%, Max Play
+- NFL parlay: Under 49.5 + Under 55.5 | model 38.8%, needs +290 to break even, edge +13.2%, Max Play
 - NFL parlay: Under 49.5 + Dallas Cowboys ML +152 | model 31.2%, needs +394 to break even, edge +10.9%, Max Play
 - NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) | model 37.7%, needs +267 to break even, edge +10.4%, Max Play
 - NFL teaser: Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Dallas Cowboys +3.5 -> +9.5 (crosses 7) | model 51.5%, needs +160 to break even, edge +13.1%, Max Play
