@@ -75,9 +75,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | total | Over 43.5 | 52% | +0.6 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | New Orleans Saints ML +249 | 27% | -1.7% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3.5 (spread) | 55% | +3.6 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -167 (price estimated from the line) | 66% | +3.3% | No Play | 0 |
