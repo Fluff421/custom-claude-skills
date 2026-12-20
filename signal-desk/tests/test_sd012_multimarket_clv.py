@@ -176,6 +176,69 @@ class TestSD012MultiMarketCLV(unittest.TestCase):
         rendered = "\n".join(ir.render_markets({"scorecards": {"ALL": cards}}))
         self.assertIn("+1.24%", rendered)
         self.assertIn("1.25", rendered)
+    def test_regrade_clv_backfills_legacy_combos_preserving_result_and_units(self):
+        """Legacy graded parlay/teaser rows with blank close_line/clv are backfilled without mutating result or units_won."""
+        parlay_legs = [
+            {"game_id": "rec1", "market_kind": "spread", "grade_market": "spread",
+             "side": "home", "line": -6.5, "price": -110.0, "prob": 0.54},
+            {"game_id": "rec2", "market_kind": "spread", "grade_market": "spread",
+             "side": "home", "line": -3.0, "price": -110.0, "prob": 0.53},
+        ]
+        teaser_legs = [
+            {"game_id": "rec1", "kind": "spread", "grade_market": "teaser_leg",
+             "side": "home", "line": -0.5, "base_line": -6.5},
+            {"game_id": "rec2", "kind": "spread", "grade_market": "teaser_leg",
+             "side": "home", "line": 3.0, "base_line": -3.0},
+        ]
+        picks_rows = {
+            "legacy_parlay": {
+                "pick_id": "legacy_parlay", "market": "parlay", "league": "NCAAF",
+                "game": "Parlay 2-leg", "game_ids": "rec1+rec2", "side": "",
+                "line": "", "price": "264", "result": "Win", "units_won": "1.32",
+                "close_line": "", "clv": "", "legs_json": json.dumps(parlay_legs),
+            },
+            "legacy_teaser": {
+                "pick_id": "legacy_teaser", "market": "teaser", "league": "NCAAF",
+                "game": "Teaser 2-leg", "game_ids": "rec1+rec2", "side": "",
+                "line": "", "price": "-120", "result": "Loss", "units_won": "-0.5",
+                "close_line": "", "clv": "", "legs_json": json.dumps(teaser_legs),
+            },
+        }
+        changes = mk.regrade_clv([self.g1, self.g2], picks_rows, self.lines)
+        changed_ids = {c["pick_id"] for c in changes}
+        self.assertEqual(changed_ids, {"legacy_parlay", "legacy_teaser"})
+
+        p_row = picks_rows["legacy_parlay"]
+        self.assertEqual(p_row["result"], "Win")
+        self.assertEqual(p_row["units_won"], "1.32")
+        self.assertNotEqual(p_row["close_line"], "")
+        self.assertNotEqual(p_row["clv"], "")
+
+        t_row = picks_rows["legacy_teaser"]
+        self.assertEqual(t_row["result"], "Loss")
+        self.assertEqual(t_row["units_won"], "-0.5")
+        self.assertNotEqual(t_row["close_line"], "")
+        self.assertEqual(t_row["clv"], 0.5)
+
+    def test_market_learning_shrink_bounds_capped_at_one(self):
+        """tune_shrink and BOUNDS must enforce shrink <= 1.0 so probabilities are never amplified."""
+        self.assertEqual(ml.BOUNDS, (0.3, 1.0))
+        # Strongly underconfident sample where an uncapped grid would push shrink > 1.0
+        rows = [{"prob": 0.65, "result": "Win"} for _ in range(40)] + [
+            {"prob": 0.35, "result": "Loss"} for _ in range(40)
+        ]
+        new_val, ev = ml.tune_shrink(rows, 1.0)
+        self.assertLessEqual(new_val, 1.0)
+        self.assertLessEqual(ev["best"], 1.0)
+        # Even if a legacy saved value above 1.0 is passed in with calibrated outcomes, it clamps <= 1.0
+        calibrated = [{"prob": 0.70, "result": "Win"} for _ in range(21)] + [
+            {"prob": 0.70, "result": "Loss"} for _ in range(9)
+        ] + [{"prob": 0.30, "result": "Loss"} for _ in range(21)] + [
+            {"prob": 0.30, "result": "Win"} for _ in range(9)
+        ]
+        stepped, ev_high = ml.tune_shrink(calibrated, 1.3)
+        self.assertLessEqual(stepped, 1.0)
+        self.assertLessEqual(ev_high["best"], 1.0)
 
 
 if __name__ == "__main__":
