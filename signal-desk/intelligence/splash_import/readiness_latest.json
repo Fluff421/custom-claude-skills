@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T17:18:34.191030+00:00",
+  "checked_at": "2026-12-20T18:21:20.125875+00:00",
   "central_date": "2026-12-20",
   "ready": true,
   "policy": {
@@ -10,49 +10,49 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.659,
+      "age_hours": 0.39,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.669,
+      "age_hours": 0.403,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 0.109,
+      "age_hours": 1.156,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.0,
+      "age_hours": 0.381,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 0.11,
+      "age_hours": 1.181,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.669,
+      "age_hours": 0.403,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.692,
+      "age_hours": 0.738,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 4.759
+      "age_hours": 0.897
     },
     "espn-sync.yml": {
-      "age_hours": 1.859,
+      "age_hours": 2.905,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.235,
+      "age_hours": 0.821,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.092,
+      "age_hours": 1.085,
       "max_age_hours": 26
     }
   },
@@ -64,18 +64,18 @@
     "injury_data"
   ],
   "paper_picks_only": true,
-  "source_revision": "265587a51539d2fbcee13b9fafce6cf0df892919",
+  "source_revision": "2658ce57affe15d84081a2a1fcb5c1b444c8dbd6",
   "input_git_blobs": {
     "validate_artifacts.py": "c7ce614262f44c867f00634afa7f01c91b4e8b77",
-    "intelligence/latest.json": "6d5c21c8cb949d46d1469e275ded83f3f66eba97",
-    "intelligence/latest.md": "68af61147605140eaaaf229137e56c891755f5c9",
-    "intelligence/data/2026-12-20.json": "6d5c21c8cb949d46d1469e275ded83f3f66eba97",
-    "data/snapshot.json": "061cbd4ac7eb815c7abff4c80b0f886a1f154eee",
-    "data/ops_status.json": "25db3b9e5b9e08c382895ef4d452d9d2bcbdb8bf",
-    "data/producer_health/markets.json": "861025d0a8262a01d31fced46a5bf55979ef9e6a",
+    "intelligence/latest.json": "4d505ab47ede2af45c4aa7c45bc4529d708fa69b",
+    "intelligence/latest.md": "992626a0e42995c05b734883a7dfad1331c933eb",
+    "intelligence/data/2026-12-20.json": "4d505ab47ede2af45c4aa7c45bc4529d708fa69b",
+    "data/snapshot.json": "d527b704519e38234cf71772b3b6a31b1d2e5731",
+    "data/ops_status.json": "7be93382342a65f30c081fa055a7f23b5eb4feab",
+    "data/producer_health/markets.json": "f4152010e0606e6c9c6f17588ab9846e8fc8ac5a",
     "intelligence/splash_lines/latest.md": "15dc7de866c0507c73f607199979882f18b2ec20",
-    "intelligence/splash_pricecheck/latest.json": "123fd6e85938e9f1ac4df3608525d275d90f0258",
-    "intelligence/splash_pricecheck/latest.md": "91dd1a1a202f6c43672659b3a1d0dffeb627d987"
+    "intelligence/splash_pricecheck/latest.json": "c6dfea3442acd6a9f1781b9ed055b0fded4a2219",
+    "intelligence/splash_pricecheck/latest.md": "6b91854731351f77e7fdce534c392ed2868f977e"
   },
   "note": "Repository-executed readiness; import acceptance is a separate decision."
 }
