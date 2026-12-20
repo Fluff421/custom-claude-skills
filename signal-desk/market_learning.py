@@ -27,7 +27,7 @@ OUT = os.path.join(HERE, "intelligence")
 PARAMS_PATH = os.path.join(OUT, "market_params.json")
 SCORE_PATH = os.path.join(OUT, "markets", "scorecards.json")
 MIN_MARKET, MIN_TIER = 30, 20
-MIN_GAIN, MAX_STEP, BOUNDS = 0.002, 0.15, (0.3, 1.3)
+MIN_GAIN, MAX_STEP, BOUNDS = 0.002, 0.15, (0.3, 1.0)  # cap at 1.0 so shrink cannot amplify overconfidence
 TUNABLE = ("moneyline", "total", "teaser_leg")
 CLV_UNIT = {"spread": "pts", "total": "pts", "teaser_leg": "pts", "teaser": "pts",
             "moneyline": "prob", "parlay": "prob", "parlay_leg": "prob"}
