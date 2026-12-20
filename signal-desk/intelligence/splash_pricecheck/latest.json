@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T08:39:27.287805+00:00",
- "snapshot_age_hours": 11.1,
+ "generated_at": "2026-12-20T09:39:22.180959+00:00",
+ "snapshot_age_hours": 12.1,
  "games": [
   {
    "game": "Atlanta Falcons @ Washington Commanders",
@@ -170,14 +170,14 @@
     "pick": "New York Giants -3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5069,
-    "edge": 0.21,
-    "proj": 4.1,
+    "prob": 0.5083,
+    "edge": 0.26,
+    "proj": 4.199999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New York Giants +3 (teased)",
-     "prob": 0.666
+     "prob": 0.6672
     }
    },
    "total": {
@@ -197,8 +197,8 @@
    "moneyline": {
     "pick": "New York Giants ML -154",
     "tier": "No Play",
-    "prob": 0.5886,
-    "edge": -0.0177,
+    "prob": 0.5896,
+    "edge": -0.0167,
     "model_ml_side": "home"
    }
   },
@@ -470,14 +470,14 @@
     "pick": "Miami Dolphins +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5138,
-    "edge": 0.43,
-    "proj": 13.0,
+    "prob": 0.5152,
+    "edge": 0.47,
+    "proj": 12.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +19.5 (teased)",
-     "prob": 0.7222
+     "prob": 0.7234
     }
    },
    "total": {
@@ -497,8 +497,8 @@
    "moneyline": {
     "pick": "Miami Dolphins ML +810",
     "tier": "No Play",
-    "prob": 0.1455,
-    "edge": 0.0356,
+    "prob": 0.146,
+    "edge": 0.0361,
     "model_ml_side": "away"
    }
   },
@@ -547,8 +547,8 @@
    "moneyline": {
     "pick": "New Orleans Saints ML +265",
     "tier": "No Play",
-    "prob": 0.2716,
-    "edge": -0.0024,
+    "prob": 0.281,
+    "edge": 0.007,
     "model_ml_side": "home"
    }
   },
@@ -670,14 +670,14 @@
     "pick": "Western Michigan +13.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.523,
-    "edge": 0.87,
-    "proj": 8.2,
+    "prob": 0.5234,
+    "edge": 0.88,
+    "proj": 8.1,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Western Michigan +19.5 (teased)",
-     "prob": 0.6885
+     "prob": 0.6889
     }
    },
    "total": {
@@ -697,8 +697,8 @@
    "moneyline": {
     "pick": "Western Michigan ML +385",
     "tier": "No Play",
-    "prob": 0.2171,
-    "edge": 0.0109,
+    "prob": 0.2177,
+    "edge": 0.0115,
     "model_ml_side": "away"
    }
   },
