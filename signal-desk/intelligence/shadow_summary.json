@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-20T17:33:54+00:00",
+  "updated_at_utc": "2026-12-20T17:39:34+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 56,
@@ -8,9 +8,9 @@
   "rows_updated": 0,
   "sources": {
     "nflverse_epa": {
-      "status": "unavailable",
+      "status": "ok",
       "season": 2026,
-      "teams": 0,
+      "teams": 32,
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
     },
     "espn_team_stats_nfl": {
