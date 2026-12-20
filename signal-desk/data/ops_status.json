@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T05:38:49Z",
+ "generated_at_utc": "2026-12-20T05:40:03Z",
  "generated_for_central_date": "2026-12-19",
  "graded_picks_csv_rows": 427,
  "ledger_health": {
@@ -243,6 +243,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 50586871163,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50586871163",
+     "event": "schedule",
+     "created_at": "2026-12-20T05:37:30Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50586830210,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50586830210",
      "event": "workflow_dispatch",
@@ -279,22 +295,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50576522487",
      "event": "workflow_dispatch",
      "created_at": "2026-12-20T03:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50571284004,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50571284004",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-20T02:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -626,7 +626,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-20T05:37:02Z",
+   "last_scheduled_run_utc": "2026-12-20T05:37:30Z",
    "age_h": 0.0,
    "status": "ok"
   },
