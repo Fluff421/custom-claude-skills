@@ -47,7 +47,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | App State @ Middle Tennessee | moneyline | Middle Tennessee ML +235 | 35% | +4.8% | Lean | 0.5 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +2.5 (spread) | 51% | +3.5 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
-| Delaware @ Miami (OH) | moneyline | Miami (OH) ML +120 | 45% | -0.8% | No Play | 0 |
+| Delaware @ Miami (OH) | moneyline | Miami (OH) ML +114 | 45% | -2.1% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
@@ -75,9 +75,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | total | Over 43.5 | 52% | +0.6 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | New Orleans Saints ML +249 | 27% | -1.7% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3.5 (spread) | 55% | +4.1 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Under 43.5 | 51% | +0.3 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -167 (price estimated from the line) | 67% | +4.0% | No Play | 0 |
