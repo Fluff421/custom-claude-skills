@@ -112,7 +112,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -129 | 59% | +2.9% | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 51% | +0.5 pts | No Play | 0 |
-| Indianapolis Colts @ Tennessee Titans | total | Under 47.5 | 55% | +1.0 pts | No Play | 0 |
+| Indianapolis Colts @ Tennessee Titans | total | Under 46.5 | 53% | +0.7 pts | No Play | 0 |
 | Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML -107 | 54% | +2.4% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 54% | +3.0 pts | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 41.5 | 51% | +0.3 pts | No Play | 0 |
@@ -155,7 +155,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 61% | +2.7% | No Play | 0 |
 | Cleveland Browns @ New York Giants | spread | New York Giants -2.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
-| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -147 | 59% | -0.2% | No Play | 0 |
+| Cleveland Browns @ New York Giants | moneyline | New York Giants ML -146 | 59% | +0.0% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +445 | 19% | +0.3% | No Play | 0 |
@@ -174,5 +174,5 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5: model 50.6%, needs +160 to break even (reference payout +160), edge +12.2%, Max Play
 - Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5: model 50.0%, needs +160 to break even (reference payout +160), edge +11.6%, Max Play
 - Under 49.5 -> 55.5 + Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 51.5 -> 57.5: model 49.8%, needs +160 to break even (reference payout +160), edge +11.4%, Max Play
-- Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Under 47.5 -> 53.5: model 49.6%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
+- Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Under 40.5 -> 46.5: model 49.4%, needs +160 to break even (reference payout +160), edge +10.9%, Max Play
 
