@@ -2,47 +2,48 @@
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
-Overall graded picks: 212-208 (Brier 0.2539).
+Overall graded picks: 213-214 (Brier 0.2542).
 
 ## Upcoming best bets (Lean and above)
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Stanford @ Oregon State | 2026-12-23 | Lean | Oregon State -1.5 (spread) | 0.5 | 52.4% | 7.6 |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.2% | 2.5 |
-| Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.0% | 2.3 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3.5 (spread) | 0.5 | 55.3% | 4.1 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3.5 (spread) | 0.5 | 54.9% | 3.8 |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 53.1% | 2.4 |
-| Jacksonville Jaguars @ Houston Texans | 2026-12-20 | Lean | Houston Texans -3.5 (spread) | 0.5 | 55.1% | 4.0 |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.0% | 3.9 |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 66.9% | 13.6 |
-| Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 54.8% | 3.7 |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.3% | 4.1 |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 64.2% | 11.3 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +4.5 (spread) | 0.5 | 54.6% | 3.6 |
-| Buffalo Bills @ Denver Broncos | 2026-12-25 | Lean | Denver Broncos +3 (spread) | 0.5 | 55.9% | 4.6 |
-| Indianapolis Colts @ Tennessee Titans | 2026-12-20 | Lean | Indianapolis Colts +1.5 (spread) | 0.5 | 53.2% | 2.5 |
+| Buffalo Bills @ Denver Broncos | 2026-12-25 | Lean | Denver Broncos +3 (spread) | 0.5 | 53.9% | 3.0 |
+| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +2.5 (spread) | 0.5 | 53.1% | 2.4 |
 | San Francisco 49ers @ Kansas City Chiefs | 2026-12-27 | Lean | Kansas City Chiefs +2.5 (spread) | 0.5 | 55.0% | 3.9 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +10 (spread) | 0.5 | 53.1% | 9.6 |
+| Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.3% | 2.6 |
 - Stanford @ Oregon State: injuries: home loses 0.0 pts, away loses 0.23 pts; weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo
-- New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 1.2 pts, away loses 1.2 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-20] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-20] [priced: Spencer Rattler led passing 2026-12-13]; weather: 63F, wind 6mph, precip 0% | sev=0.00 | open-meteo
-- Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.63 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 44F, wind 7mph, precip 1% | sev=0.00 | open-meteo
-- Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 2.55 pts, away loses 1.62 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
+- Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 2.18 pts, away loses 1.62 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 0.99 pts, away loses 0.78 pts; revenge -0.3 pts to home; weather: 44F, wind 10mph, precip 3% | sev=0.25 | open-meteo
-- Jacksonville Jaguars @ Houston Texans: injuries: home loses 1.38 pts, away loses 4.33 pts; travel +0.3 pts to home; revenge -0.3 pts to home; QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
-- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 1.89 pts, away loses 2.34 pts; weather: indoor | sev=0.00
-- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.2 pts, away loses 6.47 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
-- Los Angeles Rams @ Seattle Seahawks: injuries: home loses 2.07 pts, away loses 0.72 pts; rest -0.5 pts to home; revenge -0.3 pts to home; weather: 40F, wind 4mph, precip 10% | sev=0.00 | open-meteo
+- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 1.89 pts, away loses 2.5 pts; weather: indoor | sev=0.00
+- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 2.34 pts, away loses 6.35 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
 - New York Jets @ Arizona Cardinals: injuries: home loses 0.16 pts, away loses 0.66 pts; rest +0.5 pts to home; travel +0.7 pts to home; weather: indoor | sev=0.00
-- Buffalo Bills @ Denver Broncos: injuries: home loses 0.24 pts, away loses 2.46 pts; rest +0.5 pts to home; travel +0.5 pts to home; weather: 45F, Intermittent clouds | no severity
-- Indianapolis Colts @ Tennessee Titans: injuries: home loses 0.72 pts, away loses 0.87 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather +0.0 pts to home; weather: 53F, wind 10mph, precip 0% | sev=0.00 | open-meteo
+- Buffalo Bills @ Denver Broncos: injuries: home loses 1.86 pts, away loses 2.46 pts; rest +0.5 pts to home; travel +0.5 pts to home; weather: 45F, Intermittent clouds | no severity
+- New England Patriots @ New York Jets: injuries: home loses 2.22 pts, away loses 0.84 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-20] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-20] [priced: Drake Maye led passing 2026-10-22]; weather: 44F, Cloudy | no severity
 - San Francisco 49ers @ Kansas City Chiefs: injuries: home loses 0.42 pts, away loses 2.04 pts; rest +0.5 pts to home; travel +0.5 pts to home; weather: 45F, Partly sunny | no severity
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 46F, wind 16mph, precip 0% | sev=0.60 | open-meteo
+- Tennessee Titans @ Las Vegas Raiders: injuries: home loses 2.46 pts, away loses 2.28 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 30. Examples: Miami Dolphins @ Green Bay Packers -> Miami Dolphins +13.5 (spread); New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Denver Broncos @ Las Vegas Raiders -> Denver Broncos -6.5 (spread); Western Michigan @ Texas State -> Western Michigan +13.5 (spread); Houston Texans @ Philadelphia Eagles -> Philadelphia Eagles +8.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread)
+Tracking picks (paper, 0u): 26. Examples: New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Denver Broncos @ Las Vegas Raiders -> Denver Broncos -6.5 (spread); Western Michigan @ Texas State -> Western Michigan +13.5 (spread); Houston Texans @ Philadelphia Eagles -> Philadelphia Eagles +8.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -6.5 (spread)
 
 ## Recently closed (last 7 days)
 
 | Game | Tier | Pick | Result | Final home margin | Model | Line | CLV |
 |---|---|---|---|---|---|---|---|
+| Miami Dolphins @ Green Bay Packers | No Play | Miami Dolphins +13.5 (spread) | Loss | 21.0 | 12.9 |  | 0.0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | Lean | Tampa Bay Buccaneers -6.5 (spread) | Loss | -12.0 | 8.7 |  | 0.0 |
+| Cincinnati Bengals @ Carolina Panthers | No Play | Cincinnati Bengals -3 (spread) | Loss | 25.0 | -2.3 |  | 0.0 |
+| Jacksonville Jaguars @ Houston Texans | Lean | Houston Texans -3.5 (spread) | Loss | -6.0 | 4.5 |  | 0.0 |
+| Indianapolis Colts @ Tennessee Titans | Lean | Indianapolis Colts +1.5 (spread) | Loss | 6.0 | -1.4 |  | 0.0 |
+| Atlanta Falcons @ Washington Commanders | Lean | Washington Commanders -5.5 (spread) | Loss | -1.0 | 8.1 |  | 0.0 |
+| Cleveland Browns @ New York Giants | No Play | New York Giants -2.5 (spread) | Win | 8.0 | 4.2 |  | 0.0 |
 | Seattle Seahawks @ Philadelphia Eagles | No Play | Philadelphia Eagles +11.5 (spread) | Win | -8.0 | -11.3 |  | 0.0 |
 | Chicago Bears @ Buffalo Bills | No Play | Buffalo Bills -3 (spread) | Win | 6.0 | 3.2 |  | 0.0 |
 | Boise State @ Texas | No Play | Boise State +17.5 (spread) | Loss | 26.0 | 17.6 |  | 0.0 |
@@ -66,11 +67,15 @@ Tracking picks (paper, 0u): 30. Examples: Miami Dolphins @ Green Bay Packers -> 
 | Atlanta Falcons @ Cleveland Browns | No Play | Cleveland Browns -3 (spread) | Win | 14.0 | 3.4 |  | 0.0 |
 | Los Angeles Rams @ San Francisco 49ers | No Play | Los Angeles Rams +5.5 (spread) | Loss | 15.0 | 5.0 |  | 1.0 |
 | Kansas City Chiefs @ Cincinnati Bengals | No Play | Cincinnati Bengals +2.5 (spread) | Win | 10.0 | -0.6 |  | 0.0 |
-| Buffalo Bills @ Green Bay Packers | No Play | Buffalo Bills -2.5 (spread) | Win | -3.0 | -2.0 |  | 0.0 |
-| Tampa Bay Buccaneers @ Baltimore Ravens | Lean | Tampa Bay Buccaneers +2.5 (spread) | Win | -1.0 | -4.7 |  | 0.0 |
-| Denver Broncos @ New York Jets | No Play | Denver Broncos -3 (spread) | Loss | -2.0 | -4.8 |  | 0.0 |
 
 ### Why each result happened
+- Miami Dolphins @ Green Bay Packers (Loss): adjusted margin +12.1 (farther than base model); factors that pointed the right way: travel +0.3; factors that pointed the wrong way: injuries -0.3, lookahead -0.5, weather -0.3; pick covered by -7.5 points
+- New Orleans Saints @ Tampa Bay Buccaneers (Loss): adjusted margin +9.0 (farther than base model); factors that pointed the wrong way: revenge +0.3; pick covered by -18.5 points
+- Cincinnati Bengals @ Carolina Panthers (Loss): adjusted margin -3.5 (farther than base model); factors that pointed the wrong way: injuries -1.2; pick covered by -28.0 points
+- Jacksonville Jaguars @ Houston Texans (Loss): adjusted margin +7.5 (farther than base model); factors that pointed the right way: revenge -0.3; factors that pointed the wrong way: injuries +3.0, travel +0.3; pick covered by -9.5 points
+- Indianapolis Colts @ Tennessee Titans (Loss): adjusted margin -1.0 (closer than base model); factors that pointed the right way: injuries +0.2, lookahead +0.5; factors that pointed the wrong way: revenge -0.3; pick covered by -4.5 points
+- Atlanta Falcons @ Washington Commanders (Loss): adjusted margin +7.8 (closer than base model); factors that pointed the right way: injuries -0.1, lookahead -0.5; factors that pointed the wrong way: revenge +0.3; pick covered by -6.5 points
+- Cleveland Browns @ New York Giants (Win): adjusted margin +3.6 (farther than base model); factors that pointed the wrong way: injuries -0.1, lookahead -0.5; pick covered by +5.5 points
 - Seattle Seahawks @ Philadelphia Eagles (Win): adjusted margin -10.7 (closer than base model); factors that pointed the right way: lookahead +0.5, travel +0.7; factors that pointed the wrong way: injuries -0.6; pick covered by +3.5 points
 - Chicago Bears @ Buffalo Bills (Win): adjusted margin +4.0 (closer than base model); factors that pointed the right way: injuries +0.8; factors that pointed the wrong way: weather -0.1; pick covered by +3.0 points
 - Boise State @ Texas (Loss): adjusted margin +17.4 (farther than base model); factors that pointed the wrong way: injuries -0.2; pick covered by -8.5 points
@@ -94,9 +99,6 @@ Tracking picks (paper, 0u): 30. Examples: Miami Dolphins @ Green Bay Packers -> 
 - Atlanta Falcons @ Cleveland Browns (Win): adjusted margin +4.7 (closer than base model); factors that pointed the right way: injuries +1.4; factors that pointed the wrong way: weather -0.1; pick covered by +11.0 points
 - Los Angeles Rams @ San Francisco 49ers (Loss): adjusted margin +4.9 (farther than base model); factors that pointed the right way: injuries +0.2; factors that pointed the wrong way: revenge -0.3; pick covered by -9.5 points
 - Kansas City Chiefs @ Cincinnati Bengals (Win): adjusted margin -0.1 (closer than base model); factors that pointed the right way: injuries +0.5; pick covered by +12.5 points
-- Buffalo Bills @ Green Bay Packers (Win): adjusted margin -2.8 (closer than base model); factors that pointed the right way: injuries -0.8; pick covered by +0.5 points
-- Tampa Bay Buccaneers @ Baltimore Ravens (Win): adjusted margin -3.8 (closer than base model); factors that pointed the right way: injuries +0.4, rest +0.5; pick covered by +3.5 points
-- Denver Broncos @ New York Jets (Loss): adjusted margin -3.9 (closer than base model); factors that pointed the right way: rest +0.5, travel +0.5, revenge +0.3; factors that pointed the wrong way: injuries -0.4; pick covered by -1.0 points
 
 ## How accurate the system has been
 
@@ -108,27 +110,27 @@ Tracking picks (paper, 0u): 30. Examples: Miami Dolphins @ Green Bay Packers -> 
 | NCAAF | No Play | 141 | 130 | 0.52 | 0.2499 | 0.42 | 275 |
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 7 | 0.462 | 0.2601 | -0.5 | 13 |
-| NFL | Lean | 21 | 20 | 0.512 | 0.2569 | 0.14 | 42 |
-| NFL | No Play | 17 | 14 | 0.548 | 0.2475 | 0.09 | 33 |
+| NFL | Lean | 21 | 24 | 0.467 | 0.2596 | 0.13 | 46 |
+| NFL | No Play | 18 | 16 | 0.529 | 0.248 | 0.08 | 36 |
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 15 | 0.375 | 0.2809 | 0.35 | 24 |
-| ALL | Lean | 39 | 41 | 0.487 | 0.2535 | 0.06 | 81 |
-| ALL | No Play | 158 | 144 | 0.523 | 0.2497 | 0.38 | 308 |
+| ALL | Lean | 39 | 45 | 0.464 | 0.2551 | 0.06 | 85 |
+| ALL | No Play | 159 | 146 | 0.521 | 0.2497 | 0.38 | 311 |
 
 By size of base edge:
 
 | Edge | W | L | Hit |
 |---|---|---|---|
-| 0-1 | 24 | 19 | 0.558 |
-| 1-2.5 | 33 | 28 | 0.541 |
-| 2.5-4 | 14 | 21 | 0.4 |
+| 0-1 | 24 | 21 | 0.533 |
+| 1-2.5 | 34 | 30 | 0.531 |
+| 2.5-4 | 14 | 23 | 0.378 |
 | 4-6 | 10 | 7 | 0.588 |
 | 6-+ | 3 | 6 | 0.333 |
 
 ## What the learner currently believes
 
 - NCAAF: sigma 15.01, market k 0.141, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 336 (10 with factor records); last calibrated 2026-12-20T17:31:56.000Z
-- NFL: sigma 12.38, market k 0.435, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 91 (18 with factor records); last calibrated 2026-12-20T17:31:56.000Z
+- NFL: sigma 12.38, market k 0.435, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 98 (25 with factor records); last calibrated 2026-12-20T17:31:56.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -139,15 +141,15 @@ By size of base edge:
 | NCAAF | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 39/20, Strong Play 11/20, Max Play 11/20 | stays capped; Strong and Max remain paper picks regardless |
 | NCAAF | Market blend k (does the model add to the line) | 0.141 | >= 30 graded with scores | 119/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
 | NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 10/30 | joint ridge regression toward 1.0; 0 switches the factor off |
-| NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 91/30 | daily grid search; picks the sigma with the best Brier score |
-| NFL | Tier win-probability multipliers | {"Lean": 0.92} | >= 20 graded per tier | Lean 41/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
-| NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 41/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
-| NFL | Market blend k (does the model add to the line) | 0.435 | >= 30 graded with scores | 47/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
-| NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 18/30 | joint ridge regression toward 1.0; 0 switches the factor off |
+| NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 98/30 | daily grid search; picks the sigma with the best Brier score |
+| NFL | Tier win-probability multipliers | {"Lean": 0.92} | >= 20 graded per tier | Lean 45/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
+| NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 45/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
+| NFL | Market blend k (does the model add to the line) | 0.435 | >= 30 graded with scores | 54/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NFL | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': None, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': None} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 25/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 
 ## Data gaps right now
 
-- 44 of 44 upcoming games have no Splash line (tracking picks use the ESPN line): James Madison @ Pittsburgh; Miami Dolphins @ Green Bay Packers; Virginia @ Northwestern; New Orleans Saints @ Tampa Bay Buccaneers; Tampa Bay Buccaneers @ Atlanta Falcons; Detroit Lions @ Minnesota Vikings; Cincinnati Bengals @ Carolina Panthers; Wyoming @ Tulane
+- 37 of 37 upcoming games have no Splash line (tracking picks use the ESPN line): James Madison @ Pittsburgh; Virginia @ Northwestern; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; Detroit Lions @ Minnesota Vikings; Wyoming @ Tulane; Cincinnati Bengals @ Indianapolis Colts; Houston Texans @ Philadelphia Eagles
 - NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -157,28 +159,27 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Virginia @ Northwestern | total | Over 43.5 | 53% | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +194 | 41% | Strong Play | 1.0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 60% | Strong Play | 1.0 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
+| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 61% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 62% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 63% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
-| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +235 | 35% | Lean | 0.5 |
-- NCAAF parlay: Over 44.5 + Middle Tennessee ML +235 | model 18.7%, needs +563 to break even, edge +3.6%, Lean
-- NCAAF parlay: Over 43.5 + Middle Tennessee ML +235 | model 18.5%, needs +563 to break even, edge +3.4%, Lean
-- NCAAF parlay: Over 41.5 + Middle Tennessee ML +235 | model 19.1%, needs +534 to break even, edge +3.3%, Lean
+- NCAAF parlay: Over 43.5 + Over 44.5 | model 28.8%, needs +292 to break even, edge +3.3%, Lean
+- NCAAF parlay: Over 44.5 + Over 41.5 | model 29.8%, needs +275 to break even, edge +3.1%, Lean
+- NCAAF parlay: Over 45.5 + Over 44.5 | model 29.0%, needs +281 to break even, edge +2.8%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 43.5 -> 37.5 | model 38.2%, needs +160 to break even, edge -0.3%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5 | model 38.1%, needs +160 to break even, edge -0.4%, No Play
-- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 54.5 | model 41.2%, needs +264 to break even, edge +13.7%, Max Play
-- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) | model 40.2%, needs +264 to break even, edge +12.8%, Max Play
-- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) + Under 54.5 | model 25.1%, needs +596 to break even, edge +10.8%, Max Play
-- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 54.4%, needs +160 to break even, edge +15.9%, Max Play
-- NFL teaser: Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 53.6%, needs +160 to break even, edge +15.2%, Max Play
-- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 | model 68.9%, needs -120 to break even, edge +14.3%, Max Play
+- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 54.5 | model 40.1%, needs +264 to break even, edge +12.7%, Max Play
+- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) | model 38.6%, needs +264 to break even, edge +11.2%, Max Play
+- NFL parlay: Under 49.5 + Under 54.5 | model 37.9%, needs +264 to break even, edge +10.4%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 54.2%, needs +160 to break even, edge +15.7%, Max Play
+- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 53.2%, needs +160 to break even, edge +14.8%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 49.5 -> 55.5 | model 68.6%, needs -120 to break even, edge +14.0%, Max Play
 
 ## Results and learning by market
 
@@ -403,28 +404,28 @@ Each pick is graded against the line you locked, not the early-week import. A ga
 | 2026-12-19 01:24Z | Indiana @ BYU | parlay/spread | Indiana 1.5 |  |  | away No Play | Loss | Loss |
 | 2026-12-19 01:24Z | Indiana @ BYU | parlay/total | Indiana / BYU 43.5 | 43.5 | 0.0 | over Lean | Win | Win |
 | 2026-12-20 18:21Z | Baltimore Ravens @ Pittsburgh Steelers | parlay/total | Baltimore Ravens / Pittsburgh Steelers 39.5 | 39.5 | 0.0 | over No Play | pending | pending |
-| 2026-12-20 18:21Z | Cleveland Browns @ New York Giants | parlay/total | Cleveland Browns / New York Giants 40.5 | 41.5 | 1.0 | under No Play | pending | pending |
-| 2026-12-20 18:21Z | Jacksonville Jaguars @ Houston Texans | parlay/total | Jacksonville Jaguars / Houston Texans 40.5 | 40.5 | 0.0 | under No Play | pending | pending |
-| 2026-12-20 18:21Z | New Orleans Saints @ Tampa Bay Buccaneers | parlay/total | New Orleans Saints / Tampa Bay Buccaneers 43.5 | 43.5 | 0.0 | over No Play | pending | pending |
-| 2026-12-20 18:21Z | Miami Dolphins @ Green Bay Packers | parlay/spread | Miami Dolphins 13.5 |  |  | away No Play | pending | pending |
-| 2026-12-20 18:21Z | Miami Dolphins @ Green Bay Packers | parlay/total | Miami Dolphins / Green Bay Packers 44.5 | 44.5 | 0.0 | under No Play | pending | pending |
-| 2026-12-20 18:21Z | Cleveland Browns @ New York Giants | teaser/teaser_leg | New York Giants 3.5 |  |  |  | pending | pending |
-| 2026-12-20 18:21Z | Atlanta Falcons @ Washington Commanders | teaser/teaser_leg | Washington Commanders 0.5 |  |  |  | pending | pending |
-| 2026-12-20 18:21Z | New Orleans Saints @ Tampa Bay Buccaneers | teaser/teaser_leg | Tampa Bay Buccaneers -0.5 |  |  |  | pending | pending |
+| 2026-12-20 18:21Z | Cleveland Browns @ New York Giants | parlay/total | Cleveland Browns / New York Giants 40.5 | 41.5 | 1.0 | under No Play | Loss | Win |
+| 2026-12-20 18:21Z | Jacksonville Jaguars @ Houston Texans | parlay/total | Jacksonville Jaguars / Houston Texans 40.5 | 40.5 | 0.0 | under No Play | Win | Win |
+| 2026-12-20 18:21Z | New Orleans Saints @ Tampa Bay Buccaneers | parlay/total | New Orleans Saints / Tampa Bay Buccaneers 43.5 | 43.5 | 0.0 | over No Play | Win | Win |
+| 2026-12-20 18:21Z | Miami Dolphins @ Green Bay Packers | parlay/spread | Miami Dolphins 13.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-20 18:21Z | Miami Dolphins @ Green Bay Packers | parlay/total | Miami Dolphins / Green Bay Packers 44.5 | 44.5 | 0.0 | under No Play | Loss | Win |
+| 2026-12-20 18:21Z | Cleveland Browns @ New York Giants | teaser/teaser_leg | New York Giants 3.5 |  |  |  | Win | pending |
+| 2026-12-20 18:21Z | Atlanta Falcons @ Washington Commanders | teaser/teaser_leg | Washington Commanders 0.5 |  |  |  | Loss | pending |
+| 2026-12-20 18:21Z | New Orleans Saints @ Tampa Bay Buccaneers | teaser/teaser_leg | Tampa Bay Buccaneers -0.5 |  |  |  | Loss | pending |
 | 2026-12-20 18:21Z | Baltimore Ravens @ Pittsburgh Steelers | parlay/spread | Pittsburgh Steelers -2.5 |  |  | home Lean | pending | pending |
-| 2026-12-20 18:21Z | Cincinnati Bengals @ Carolina Panthers | parlay/spread | Cincinnati Bengals -3.5 |  |  | away No Play | pending | pending |
-| 2026-12-20 18:21Z | Jacksonville Jaguars @ Houston Texans | parlay/spread | Jacksonville Jaguars 4.5 |  |  | home Lean | pending | pending |
-| 2026-12-20 18:21Z | Indianapolis Colts @ Tennessee Titans | parlay/spread | Indianapolis Colts 1.5 |  |  | away Lean | pending | pending |
+| 2026-12-20 18:21Z | Cincinnati Bengals @ Carolina Panthers | parlay/spread | Cincinnati Bengals -3.5 |  |  | away No Play | Loss | Loss |
+| 2026-12-20 18:21Z | Jacksonville Jaguars @ Houston Texans | parlay/spread | Jacksonville Jaguars 4.5 |  |  | home Lean | Win | Loss |
+| 2026-12-20 18:21Z | Indianapolis Colts @ Tennessee Titans | parlay/spread | Indianapolis Colts 1.5 |  |  | away Lean | Loss | Loss |
 
-Your teasers and parlays: parlay 2026-11-05 02:53Z -> pending (model 0.081 vs break-even 0.0753); parlay 2026-11-08 17:36Z -> pending (model 0.0756 vs break-even 0.0753); teaser 2026-11-08 17:36Z -> pending (model 0.3155 vs break-even 0.3846); teaser 2026-11-08 17:36Z -> pending (model 0.3197 vs break-even 0.3846); parlay 2026-11-08 17:36Z -> pending (model 0.1528 vs break-even 0.1437); parlay 2026-11-09 00:07Z -> pending (model 0.1008 vs break-even 0.1437); teaser 2026-11-09 00:07Z -> pending (model 0.2928 vs break-even 0.3846); parlay 2026-11-09 00:07Z -> pending (model 0.3918 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.2634 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.1288 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.1396 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.1361 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.2613 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.2539 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.0646 vs break-even 0.0753); parlay 2026-11-09 01:23Z -> pending (model 0.2415 vs break-even 0.2744); parlay 2026-11-13 23:00Z -> Loss (model 0.132 vs break-even 0.125); parlay 2026-12-01 19:41Z -> pending (model 0.2621 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.1486 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1171 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1289 vs break-even 0.1437); teaser 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.0637 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> pending (model 0.0639 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.1311 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1292 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.2019 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> pending (model 0.2459 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> pending (model 0.2492 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Win (model 0.2221 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Loss (model 0.1535 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0894 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.2479 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> Loss (model n/a vs break-even n/a); teaser 2026-12-01 19:41Z -> Win (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Loss (model 0.1398 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1284 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1277 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0635 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.1273 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Win (model 0.1287 vs break-even 0.1437); parlay 2026-12-11 01:00Z -> Win (model 0.2572 vs break-even 0.25); parlay 2026-12-15 22:30Z -> Loss (model 0.1654 vs break-even 0.2); parlay 2026-12-16 01:53Z -> Loss (model 0.2566 vs break-even 0.25); parlay 2026-12-17 17:24Z -> Loss (model 0.2725 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.2376 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.1366 vs break-even 0.1437); parlay 2026-12-17 17:24Z -> Loss (model 0.1476 vs break-even 0.1437); parlay 2026-12-17 17:24Z -> Loss (model 0.2759 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.0879 vs break-even 0.0753); teaser 2026-12-17 17:24Z -> Win (model n/a vs break-even n/a); parlay 2026-12-17 17:24Z -> Loss (model 0.2682 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> pending (model n/a vs break-even n/a); parlay 2026-12-18 16:29Z -> Win (model 0.2099 vs break-even 0.2744); parlay 2026-12-19 01:24Z -> Loss (model 0.2683 vs break-even 0.25); parlay 2026-12-20 18:21Z -> pending (model 0.071 vs break-even 0.0625); parlay 2026-12-20 18:21Z -> pending (model 0.243 vs break-even 0.25); teaser 2026-12-20 18:21Z -> pending (model n/a vs break-even n/a); parlay 2026-12-20 18:21Z -> pending (model 0.0761 vs break-even 0.0625)
+Your teasers and parlays: parlay 2026-11-05 02:53Z -> pending (model 0.081 vs break-even 0.0753); parlay 2026-11-08 17:36Z -> pending (model 0.0756 vs break-even 0.0753); teaser 2026-11-08 17:36Z -> pending (model 0.3155 vs break-even 0.3846); teaser 2026-11-08 17:36Z -> pending (model 0.3197 vs break-even 0.3846); parlay 2026-11-08 17:36Z -> pending (model 0.1528 vs break-even 0.1437); parlay 2026-11-09 00:07Z -> pending (model 0.1008 vs break-even 0.1437); teaser 2026-11-09 00:07Z -> pending (model 0.2928 vs break-even 0.3846); parlay 2026-11-09 00:07Z -> pending (model 0.3918 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.2634 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.1288 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.1396 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.1361 vs break-even 0.1437); parlay 2026-11-09 00:24Z -> pending (model 0.2613 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.2539 vs break-even 0.2744); parlay 2026-11-09 00:24Z -> pending (model 0.0646 vs break-even 0.0753); parlay 2026-11-09 01:23Z -> pending (model 0.2415 vs break-even 0.2744); parlay 2026-11-13 23:00Z -> Loss (model 0.132 vs break-even 0.125); parlay 2026-12-01 19:41Z -> pending (model 0.2621 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.1486 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1171 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1289 vs break-even 0.1437); teaser 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.0637 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> pending (model 0.0639 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> pending (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> pending (model 0.1311 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.1292 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> pending (model 0.2019 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> pending (model 0.2459 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> pending (model 0.2492 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Win (model 0.2221 vs break-even 0.2744); parlay 2026-12-01 19:41Z -> Loss (model 0.1535 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0894 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.2479 vs break-even 0.2744); teaser 2026-12-01 19:41Z -> Loss (model n/a vs break-even n/a); teaser 2026-12-01 19:41Z -> Win (model n/a vs break-even n/a); parlay 2026-12-01 19:41Z -> Loss (model 0.1398 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1284 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.1277 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Loss (model 0.0635 vs break-even 0.0753); parlay 2026-12-01 19:41Z -> Loss (model 0.1273 vs break-even 0.1437); parlay 2026-12-01 19:41Z -> Win (model 0.1287 vs break-even 0.1437); parlay 2026-12-11 01:00Z -> Win (model 0.2572 vs break-even 0.25); parlay 2026-12-15 22:30Z -> Loss (model 0.1654 vs break-even 0.2); parlay 2026-12-16 01:53Z -> Loss (model 0.2566 vs break-even 0.25); parlay 2026-12-17 17:24Z -> Loss (model 0.2725 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.2376 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.1366 vs break-even 0.1437); parlay 2026-12-17 17:24Z -> Loss (model 0.1476 vs break-even 0.1437); parlay 2026-12-17 17:24Z -> Loss (model 0.2759 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> Loss (model 0.0879 vs break-even 0.0753); teaser 2026-12-17 17:24Z -> Win (model n/a vs break-even n/a); parlay 2026-12-17 17:24Z -> Loss (model 0.2682 vs break-even 0.2744); parlay 2026-12-17 17:24Z -> pending (model n/a vs break-even n/a); parlay 2026-12-18 16:29Z -> Win (model 0.2099 vs break-even 0.2744); parlay 2026-12-19 01:24Z -> Loss (model 0.2683 vs break-even 0.25); parlay 2026-12-20 18:21Z -> pending (model 0.071 vs break-even 0.0625); parlay 2026-12-20 18:21Z -> Loss (model 0.243 vs break-even 0.25); teaser 2026-12-20 18:21Z -> Loss (model n/a vs break-even n/a); parlay 2026-12-20 18:21Z -> pending (model 0.0761 vs break-even 0.0625)
 
 By market:
 
 | Market | Graded | You W-L | Model W-L at your line | Went against model |
 |---|---|---|---|---|
-| spread | 42 | 17-25 | 27-15 | 20 |
-| total | 18 | 10-8 | 9-9 | 7 |
-| teaser_leg | 9 | 8-1 | 0-0 | 0 |
+| spread | 46 | 18-28 | 27-19 | 21 |
+| total | 22 | 12-10 | 13-9 | 9 |
+| teaser_leg | 12 | 9-3 | 0-0 | 0 |
 | moneyline | 1 | 0-1 | 1-0 | 1 |
 
 Timing (when in the week you locked), small samples are noise until about 30 graded:
@@ -433,7 +434,7 @@ Timing (when in the week you locked), small samples are noise until about 30 gra
 |---|---|---|---|---|
 | 5+ days before | 0 |  | 0 |  |
 | 3-4 days before | 0 |  | 0 |  |
-| 0-2 days before | 37 | 1.34 | 4 | 0.25 |
+| 0-2 days before | 37 | 1.34 | 8 | 0.375 |
 
 ## Data points to consider adding
 
