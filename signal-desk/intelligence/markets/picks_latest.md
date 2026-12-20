@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -146 | 59% | +0.0% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 52% | +1.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 54% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +444 | 19% | +0.3% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +445 | 19% | +0.3% | No Play | 0 |
 
 ### NFL Best parlays
 
