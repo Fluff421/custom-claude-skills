@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T20:19:12+00:00",
+ "generated_at": "2026-12-20T20:39:11+00:00",
  "upcoming_best": [
   {
    "game": "Stanford @ Oregon State",
@@ -9513,7 +9513,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-20T20:18:59+00:00",
+   "generated_at": "2026-12-20T20:38:54+00:00",
    "date": "2026-12-20",
    "games": [
     {
@@ -13759,10 +13759,10 @@
      "league": "NFL",
      "date": "2026-12-20",
      "frozen": false,
-     "line": 3.5,
+     "line": 4.5,
      "total_line": 51.5,
      "model_margin": 5.3,
-     "blend_margin": 4.0655,
+     "blend_margin": 4.6305,
      "proj_total": 50.74409375,
      "factors": [
       "rest -0.5 to home",
@@ -13780,7 +13780,7 @@
        "side": "home",
        "team": "Los Angeles Rams",
        "line": -3.5,
-       "price": -113.0,
+       "price": -102.0,
        "proj": 5.3,
        "prob": 0.5182,
        "edge": 1.3,
@@ -13839,15 +13839,15 @@
        "kind": "spread",
        "side": "away",
        "team": "Dallas Cowboys",
-       "base_line": 3.5,
-       "line": 9.5,
+       "base_line": 4.5,
+       "line": 10.5,
        "price": 0.0,
-       "prob": 0.6938,
+       "prob": 0.7109,
        "push": 0,
        "crosses": [
         7
        ],
-       "selection": "Dallas Cowboys +3.5 -> +9.5 (crosses 7)",
+       "selection": "Dallas Cowboys +4.5 -> +10.5 (crosses 7)",
        "game_id": "rec_c3abf11672bd4e",
        "game": "Dallas Cowboys @ Los Angeles Rams",
        "priority": "secondary",
@@ -13875,23 +13875,23 @@
      "alt_spreads": [
       {
        "team": "Los Angeles Rams",
-       "line": -6.5,
-       "prob": 0.4018
+       "line": -7.5,
+       "prob": 0.3765
       },
       {
        "team": "Dallas Cowboys",
-       "line": 0.5,
-       "prob": 0.3909
+       "line": 1.5,
+       "prob": 0.4031
       },
       {
        "team": "Los Angeles Rams",
-       "line": -0.5,
-       "prob": 0.6091
+       "line": -1.5,
+       "prob": 0.5969
       },
       {
        "team": "Dallas Cowboys",
-       "line": 6.5,
-       "prob": 0.5982
+       "line": 7.5,
+       "prob": 0.6235
       }
      ]
     },
@@ -15185,7 +15185,7 @@
        "side": "home",
        "team": "Miami (OH)",
        "line": 2.5,
-       "price": -102.0,
+       "price": -108.0,
        "proj": 1.3999999999999995,
        "prob": 0.5131,
        "edge": 3.5,
@@ -15220,18 +15220,18 @@
        "side": "home",
        "team": "Miami (OH)",
        "line": 0.0,
-       "price": 120.0,
+       "price": 114.0,
        "price_estimated": false,
        "proj": -2.01,
        "prob": 0.4468,
-       "edge": -0.0077,
+       "edge": -0.0205,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Miami (OH) ML +120",
+       "selection": "Miami (OH) ML +114",
        "game_id": "rec_a218437e13684d",
        "game": "Delaware @ Miami (OH)",
        "priority": "primary",

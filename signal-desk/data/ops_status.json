@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T20:18:37Z",
+ "generated_at_utc": "2026-12-20T20:38:29Z",
  "generated_for_central_date": "2026-12-20",
  "graded_picks_csv_rows": 427,
  "ledger_health": {
@@ -162,6 +162,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 50675200635,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50675200635",
+     "event": "schedule",
+     "created_at": "2026-12-20T20:21:05Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50669562530,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50669562530",
      "event": "workflow_run",
@@ -205,21 +220,6 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 50656759701,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50656759701",
-     "event": "workflow_run",
-     "created_at": "2026-12-20T17:27:54Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [
@@ -236,6 +236,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 50676868573,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50676868573",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-20T20:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 50674771681,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50674771681",
@@ -279,22 +295,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 3,
-      "leg_patches": 0,
-      "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50657737362,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50657737362",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-20T17:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
       "leg_patches": 0,
       "calibration_upserts": 38,
       "fpi_missing": 0
@@ -622,7 +622,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-20T19:26:09Z",
-   "age_h": 0.9,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -630,8 +630,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-20T19:27:12Z",
-   "age_h": 0.9,
+   "last_scheduled_run_utc": "2026-12-20T20:21:05Z",
+   "age_h": 0.3,
    "status": "ok"
   },
   {
@@ -639,7 +639,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-20T20:17:06Z",
+   "last_scheduled_run_utc": "2026-12-20T20:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-20T17:16:14Z",
-   "age_h": 3.0,
+   "age_h": 3.4,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-20T17:56:53Z",
-   "age_h": 2.4,
+   "age_h": 2.7,
    "status": "ok"
   },
   {
@@ -667,7 +667,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-20T18:42:47Z",
-   "age_h": 1.6,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -677,7 +677,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-20T17:27:32Z",
-   "age_h": 2.9,
+   "age_h": 3.2,
    "status": "ok"
   }
  ],
