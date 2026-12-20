@@ -11,11 +11,11 @@ Overall graded picks: 212-208 (Brier 0.2539).
 | Stanford @ Oregon State | 2026-12-23 | Lean | Oregon State -1.5 (spread) | 0.5 | 52.4% | 7.6 |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | Lean | Tampa Bay Buccaneers -6.5 (spread) | 0.5 | 53.2% | 2.5 |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20 | Lean | Washington Commanders -5.5 (spread) | 0.5 | 53.0% | 2.3 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3.5 (spread) | 0.5 | 54.6% | 3.6 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3.5 (spread) | 0.5 | 55.3% | 4.1 |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | Lean | Pittsburgh Steelers -2.5 (spread) | 0.5 | 53.1% | 2.4 |
 | Jacksonville Jaguars @ Houston Texans | 2026-12-20 | Lean | Houston Texans -3.5 (spread) | 0.5 | 55.1% | 4.0 |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 54.1% | 3.2 |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 66.8% | 13.5 |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.0% | 3.9 |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 66.9% | 13.6 |
 | Los Angeles Rams @ Seattle Seahawks | 2026-12-25 | Lean | Los Angeles Rams +4.5 (spread) | 0.5 | 54.8% | 3.7 |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | Lean | Arizona Cardinals +4.5 (spread) | 0.5 | 54.6% | 3.6 |
 | Buffalo Bills @ Denver Broncos | 2026-12-25 | Lean | Denver Broncos +3 (spread) | 0.5 | 55.9% | 4.6 |
@@ -25,11 +25,11 @@ Overall graded picks: 212-208 (Brier 0.2539).
 - Stanford @ Oregon State: injuries: home loses 0.0 pts, away loses 0.23 pts; weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New Orleans Saints @ Tampa Bay Buccaneers: injuries: home loses 1.2 pts, away loses 1.2 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Baker Mayfield [auto espn 2026-12-20] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-20] [priced: Spencer Rattler led passing 2026-12-13]; weather: 63F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - Atlanta Falcons @ Washington Commanders: injuries: home loses 0.72 pts, away loses 0.63 pts; revenge +0.3 pts to home; look-ahead -0.5 pts to home; weather: 44F, wind 7mph, precip 1% | sev=0.00 | open-meteo
-- Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 1.98 pts, away loses 1.62 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
+- Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 2.55 pts, away loses 1.62 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Baltimore Ravens @ Pittsburgh Steelers: injuries: home loses 0.99 pts, away loses 0.78 pts; revenge -0.3 pts to home; weather: 44F, wind 10mph, precip 3% | sev=0.25 | open-meteo
 - Jacksonville Jaguars @ Houston Texans: injuries: home loses 1.38 pts, away loses 4.33 pts; travel +0.3 pts to home; revenge -0.3 pts to home; QB: HOME QB PLAYING C.J. Stroud [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
-- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 2.58 pts, away loses 2.28 pts; weather: indoor | sev=0.00
-- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.2 pts, away loses 6.4 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
+- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 1.89 pts, away loses 2.34 pts; weather: indoor | sev=0.00
+- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.2 pts, away loses 6.47 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-20] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-20]; weather: indoor | sev=0.00
 - Los Angeles Rams @ Seattle Seahawks: injuries: home loses 2.07 pts, away loses 0.72 pts; rest -0.5 pts to home; revenge -0.3 pts to home; weather: 40F, wind 4mph, precip 10% | sev=0.00 | open-meteo
 - New York Jets @ Arizona Cardinals: injuries: home loses 0.16 pts, away loses 0.66 pts; rest +0.5 pts to home; travel +0.7 pts to home; weather: indoor | sev=0.00
 - Buffalo Bills @ Denver Broncos: injuries: home loses 0.24 pts, away loses 2.46 pts; rest +0.5 pts to home; travel +0.5 pts to home; weather: 45F, Intermittent clouds | no severity
@@ -173,12 +173,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 43.5 -> 37.5 | model 38.2%, needs +160 to break even, edge -0.3%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5 | model 38.1%, needs +160 to break even, edge -0.4%, No Play
-- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 54.5 | model 41.1%, needs +264 to break even, edge +13.7%, Max Play
-- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) | model 40.2%, needs +264 to break even, edge +12.7%, Max Play
-- NFL parlay: Under 51.5 + Dallas Cowboys +3.5 (spread) | model 38.2%, needs +264 to break even, edge +10.8%, Max Play
-- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 54.5%, needs +160 to break even, edge +16.1%, Max Play
-- NFL teaser: Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 53.8%, needs +160 to break even, edge +15.4%, Max Play
-- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 | model 68.8%, needs -120 to break even, edge +14.3%, Max Play
+- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 54.5 | model 41.2%, needs +264 to break even, edge +13.7%, Max Play
+- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) | model 40.2%, needs +264 to break even, edge +12.8%, Max Play
+- NFL parlay: Under 49.5 + Dallas Cowboys +3.5 (spread) + Under 54.5 | model 25.1%, needs +596 to break even, edge +10.8%, Max Play
+- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 54.4%, needs +160 to break even, edge +15.9%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 53.6%, needs +160 to break even, edge +15.2%, Max Play
+- NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 | model 68.9%, needs -120 to break even, edge +14.3%, Max Play
 
 ## Results and learning by market
 

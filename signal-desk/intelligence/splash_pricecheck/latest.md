@@ -1,16 +1,17 @@
-# Pick-time check at the newest Splash lines, 2026-12-20 18:39Z
+# Pick-time check at the newest Splash lines, 2026-12-20 19:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-6 Lean-or-better plays at the current Splash lines (15 games checked).
+7 Lean-or-better plays at the current Splash lines (15 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.0% | 1.0 |  |
+| Atlanta Falcons @ Washington Commanders | 2026-12-20 | spread | Washington Commanders -5.5 | Lean | 53.7% | 1.26 |  |
 | Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20 | spread | Pittsburgh Steelers -2.5 | Lean | 53.7% | 1.26 |  |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20 | total | Under 55.5 | Lean | 55.9% | 1.73 |  |
+| Indianapolis Colts @ Tennessee Titans | 2026-12-20 | spread | Indianapolis Colts +1.5 | Lean | 53.9% | 1.3 |  |
 | Jacksonville Jaguars @ Houston Texans | 2026-12-20 | spread | Houston Texans -3.5 | Lean | 56.3% | 2.13 |  |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 54.4% | 1.48 |  |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20 | spread | Tampa Bay Buccaneers -6.5 | Lean | 54.5% | 1.52 |  |
 | New York Jets @ Arizona Cardinals | 2026-12-20 | spread | Arizona Cardinals +4.5 | Lean | 54.6% | 1.57 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):

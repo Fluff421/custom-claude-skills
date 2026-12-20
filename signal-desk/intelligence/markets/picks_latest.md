@@ -81,9 +81,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Minnesota Vikings | spread | Minnesota Vikings -3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +168 | 38% | +0.8% | No Play | 0 |
-| Cincinnati Bengals @ Carolina Panthers | spread | Cincinnati Bengals -3 (spread) | 51% | +0.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 56.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +158 | 39% | +0.1% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 55% | +3.9 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | +2.0 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +259 (price estimated from the line) | 32% | +4.1% | No Play | 0 |
@@ -148,13 +145,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 49.5 + Dallas Cowboys +3.5 (spread): model 40.2%, needs +264 to break even (reference payout +264), edge +12.8%, Max Play
 - Under 49.5 + Dallas Cowboys +3.5 (spread) + Under 54.5: model 25.1%, needs +596 to break even (reference payout +596), edge +10.8%, Max Play
 - Under 51.5 + Dallas Cowboys +3.5 (spread): model 38.1%, needs +264 to break even (reference payout +264), edge +10.6%, Max Play
-- Under 56.5 + Dallas Cowboys +3.5 (spread): model 38.0%, needs +263 to break even (reference payout +263), edge +10.5%, Max Play
+- Denver Broncos +3 (spread) + Dallas Cowboys +3.5 (spread): model 37.4%, needs +264 to break even (reference payout +264), edge +10.0%, Max Play
 
 ### NFL Best 6-point teasers
 
 - Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 54.4%, needs +160 to break even (reference payout +160), edge +15.9%, Max Play
-- Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 56.5 -> 62.5: model 54.4%, needs +160 to break even (reference payout +160), edge +15.9%, Max Play
 - Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 53.6%, needs +160 to break even (reference payout +160), edge +15.2%, Max Play
-- Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 56.5 -> 62.5: model 53.6%, needs +160 to break even (reference payout +160), edge +15.2%, Max Play
 - Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5: model 68.9%, needs -120 to break even (reference payout -120), edge +14.3%, Max Play
+- Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 48.5 -> 54.5: model 52.7%, needs +160 to break even (reference payout +160), edge +14.2%, Max Play
+- Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 45.5 -> 51.5: model 52.3%, needs +160 to break even (reference payout +160), edge +13.9%, Max Play
 
