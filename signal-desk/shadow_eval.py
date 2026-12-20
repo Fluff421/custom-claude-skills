@@ -34,6 +34,7 @@ except Exception:
 HERE = pathlib.Path(__file__).resolve().parent
 DEFAULT_PICKS_LATEST = HERE / "intelligence" / "markets" / "picks_latest.json"
 DEFAULT_PICKS_LOG = HERE / "intelligence" / "markets" / "picks_log.csv"
+DEFAULT_GRADED_PICKS = HERE / "data" / "graded_picks.csv"
 DEFAULT_SHADOW_LOG = HERE / "intelligence" / "shadow_log.csv"
 DEFAULT_SHADOW_SUMMARY = HERE / "intelligence" / "shadow_summary.json"
 
@@ -402,11 +403,14 @@ def _load_graded_keys(
         try:
             with open(picks_log_path, newline="", encoding="utf-8") as fh:
                 for r in csv.DictReader(fh):
-                    gid = str(r.get("game_id") or "").strip()
+                    raw_gids = str(r.get("game_ids") or r.get("game_id") or "").strip()
                     gdate = str(r.get("date") or "").strip()
                     res = str(r.get("result") or r.get("outcome") or "").strip().lower()
-                    if gid and gdate and res in ("win", "loss", "push", "w", "l", "p"):
-                        keys.add((gid, gdate))
+                    if raw_gids and gdate and res in ("win", "loss", "push", "w", "l", "p"):
+                        for gid in raw_gids.split("+"):
+                            gid = gid.strip()
+                            if gid:
+                                keys.add((gid, gdate))
         except Exception:
             pass
     return keys
@@ -508,6 +512,46 @@ def _totals_source_label(pace_used: bool, rz_used: bool, wx_used: bool) -> str:
     return "+".join(parts) if parts else "none"
 
 
+def _attach_graded_outcomes(
+    rows: list[dict],
+    graded_picks_path: pathlib.Path | None = DEFAULT_GRADED_PICKS,
+) -> list[dict]:
+    """Return evaluation copies enriched with final scores from graded_picks.csv."""
+    if not graded_picks_path or not graded_picks_path.exists():
+        return rows
+    scores: dict[tuple[str, str, str], tuple[float, float]] = {}
+    try:
+        with open(graded_picks_path, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                gdate = str(r.get("Date") or "").strip()
+                league = str(r.get("League") or "").strip().upper()
+                game = str(r.get("Game") or "").strip()
+                hs = _to_float(r.get("Home Score"))
+                as_ = _to_float(r.get("Away Score"))
+                if gdate and league and game and hs is not None and as_ is not None:
+                    scores[(gdate, league, game)] = (hs, as_)
+    except Exception:
+        return rows
+    if not scores:
+        return rows
+    out: list[dict] = []
+    for r in rows:
+        key = (
+            str(r.get("date") or "").strip(),
+            str(r.get("league") or "").strip().upper(),
+            str(r.get("game") or "").strip(),
+        )
+        if key in scores:
+            hs, as_ = scores[key]
+            copy = dict(r)
+            copy["actual_home_margin"] = hs - as_
+            copy["actual_total"] = hs + as_
+            out.append(copy)
+        else:
+            out.append(r)
+    return out
+
+
 def run_shadow_eval(
     picks_latest_path: pathlib.Path = DEFAULT_PICKS_LATEST,
     shadow_log_path: pathlib.Path = DEFAULT_SHADOW_LOG,
@@ -518,6 +562,7 @@ def run_shadow_eval(
     now_utc: dt.datetime | None = None,
     fetch_text: Callable[[str], str] | None = None,
     fetch_json: Callable[[str], dict] | None = None,
+    graded_picks_path: pathlib.Path | None = DEFAULT_GRADED_PICKS,
 ) -> dict:
     """Evaluate active games in shadow mode, append new rows, and compute promotion gates."""
     now = now_utc or dt.datetime.now(dt.timezone.utc)
@@ -668,7 +713,7 @@ def run_shadow_eval(
     if new_rows or rows_updated or not shadow_log_path.exists() or not existing_header_ok:
         _write_shadow_log(shadow_log_path, all_rows, existing_header_ok, new_rows, rows_updated=rows_updated)
 
-    eval_rows = graded_outcomes if graded_outcomes is not None else all_rows
+    eval_rows = graded_outcomes if graded_outcomes is not None else _attach_graded_outcomes(all_rows, graded_picks_path=graded_picks_path)
     eff_gate = es.evaluate_shadow_brier(eval_rows)
     tot_gate = td.evaluate_totals_shadow(eval_rows)
 
