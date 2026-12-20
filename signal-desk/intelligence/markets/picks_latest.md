@@ -79,8 +79,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -167 (price estimated from the line) | 66% | +3.6% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Minnesota Vikings -3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +150 | 38% | -1.9% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | total | Under 46.5 | 55% | +1.4 pts | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -177 | 62% | -2.0% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 55% | +4.1 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 57% | +2.1 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +259 (price estimated from the line) | 32% | +4.4% | No Play | 0 |
@@ -111,9 +111,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 55% | +3.9 pts | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 48.5 | 54% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +133 (price estimated from the line) | 47% | +4.5% | No Play | 0 |
-| Baltimore Ravens @ Pittsburgh Steelers | spread | Pittsburgh Steelers -2.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
-| Baltimore Ravens @ Pittsburgh Steelers | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
-| Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -138 | 61% | +3.3% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +3.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 42.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +152 (price estimated from the line) | 41% | +1.1% | No Play | 0 |
@@ -142,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 54.2%, needs +160 to break even (reference payout +160), edge +15.7%, Max Play
 - Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 53.2%, needs +160 to break even (reference payout +160), edge +14.8%, Max Play
+- Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 46.5 -> 52.5: model 52.7%, needs +160 to break even (reference payout +160), edge +14.3%, Max Play
 - Under 54.5 -> 60.5 + Under 49.5 -> 55.5: model 68.6%, needs -120 to break even (reference payout -120), edge +14.0%, Max Play
 - Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 48.5 -> 54.5: model 52.4%, needs +160 to break even (reference payout +160), edge +14.0%, Max Play
-- Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 45.5 -> 51.5: model 52.1%, needs +160 to break even (reference payout +160), edge +13.6%, Max Play
 

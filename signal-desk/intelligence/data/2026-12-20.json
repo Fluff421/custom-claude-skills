@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T21:39:24+00:00",
+ "generated_at": "2026-12-20T22:39:27+00:00",
  "upcoming_best": [
   {
    "game": "Stanford @ Oregon State",
@@ -30,21 +30,6 @@
     "revenge +0.3 pts to home",
     "look-ahead +0.5 pts to home",
     "weather: indoor | sev=0.00"
-   ]
-  },
-  {
-   "game": "Baltimore Ravens @ Pittsburgh Steelers",
-   "date": "2026-12-20",
-   "league": "NFL",
-   "tier": "Lean",
-   "pick": "Pittsburgh Steelers -2.5 (spread)",
-   "units": 0.5,
-   "prob": 0.5309,
-   "adj_edge": 2.4,
-   "why": [
-    "injuries: home loses 0.99 pts, away loses 0.78 pts",
-    "revenge -0.3 pts to home",
-    "weather: 44F, wind 10mph, precip 3% | sev=0.25 | open-meteo"
    ]
   },
   {
@@ -624,6 +609,34 @@
     "revenge +0.3"
    ],
    "cover_margin": -6.5
+  },
+  {
+   "game": "Baltimore Ravens @ Pittsburgh Steelers",
+   "date": "2026-12-20",
+   "league": "NFL",
+   "tier": "Lean",
+   "pick": "Pittsburgh Steelers -2.5 (spread)",
+   "grade": "Loss",
+   "units": 0.5,
+   "prob": 0.5309,
+   "clv": 0.0,
+   "actual_home_margin": 0.0,
+   "model_margin": 5.4,
+   "line_margin": null,
+   "closing_spread_home": -2.5,
+   "notes": [
+    "adjusted margin +4.9 (closer than base model)",
+    "factors that pointed the right way: injuries -0.2, revenge -0.3",
+    "pick covered by -2.5 points"
+   ],
+   "model_error": -5.4,
+   "adjusted_margin": 4.9,
+   "factors_helped": [
+    "injuries -0.2",
+    "revenge -0.3"
+   ],
+   "factors_hurt": [],
+   "cover_margin": -2.5
   },
   {
    "game": "Cleveland Browns @ New York Giants",
@@ -1480,12 +1493,12 @@
    "league": "NFL",
    "tier": "Lean",
    "wins": 21,
-   "losses": 24,
+   "losses": 25,
    "pushes": 1,
-   "hit": 0.467,
-   "brier": 0.2596,
+   "hit": 0.457,
+   "brier": 0.2601,
    "avg_clv": 0.13,
-   "n": 46
+   "n": 47
   },
   {
    "league": "NFL",
@@ -1524,12 +1537,12 @@
    "league": "ALL",
    "tier": "Lean",
    "wins": 39,
-   "losses": 45,
+   "losses": 46,
    "pushes": 1,
-   "hit": 0.464,
-   "brier": 0.2551,
+   "hit": 0.459,
+   "brier": 0.2554,
    "avg_clv": 0.06,
-   "n": 85
+   "n": 86
   },
   {
    "league": "ALL",
@@ -1559,8 +1572,8 @@
   {
    "edge": "2.5-4",
    "wins": 14,
-   "losses": 23,
-   "hit": 0.378
+   "losses": 24,
+   "hit": 0.368
   },
   {
    "edge": "4-6",
@@ -1610,9 +1623,9 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 98,
-   "graded_with_factor_record": 25,
-   "brier": 0.2552,
+   "graded": 99,
+   "graded_with_factor_record": 26,
+   "brier": 0.2555,
    "last_calibrated": "2026-12-20T17:31:56.000Z",
    "scorecard": "NFL factor scorecard 2026-12-20 (shadow; picks unchanged)\nmarket blend: k=0.435 (raw 1.404 +/- 0.804, n=47); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 18\nmargin RMSE base 11.51 vs adjusted 11.25 vs line 12.43 (n=18); ATS base 0.706 vs adjusted 0.765 (n=17)"
   }
@@ -1670,7 +1683,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 12.38,
    "gate": ">= 30 graded",
-   "progress": "98/30",
+   "progress": "99/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1678,7 +1691,7 @@
    "setting": "Tier win-probability multipliers",
    "now": "{\"Lean\": 0.92}",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 45/20, Strong Play 13/20, Max Play 3/20",
+   "progress": "Lean 46/20, Strong Play 13/20, Max Play 3/20",
    "rule": "actual hit rate divided by predicted, clipped 0.7 to 1.3"
   },
   {
@@ -1686,7 +1699,7 @@
    "setting": "Unit cap (1.0u) on Strong/Max",
    "now": "capped",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 45/20, Strong Play 13/20, Max Play 3/20",
+   "progress": "Lean 46/20, Strong Play 13/20, Max Play 3/20",
    "rule": "stays capped; Strong and Max remain paper picks regardless"
   },
   {
@@ -1694,7 +1707,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.435,
    "gate": ">= 30 graded with scores",
-   "progress": "54/30",
+   "progress": "55/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1709,19 +1722,19 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "25/30",
+   "progress": "26/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   }
  ],
  "data_gaps": [
-  "37 of 37 upcoming games have no Splash line (tracking picks use the ESPN line): James Madison @ Pittsburgh; Virginia @ Northwestern; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; Detroit Lions @ Minnesota Vikings; Wyoming @ Tulane; Cincinnati Bengals @ Indianapolis Colts; Houston Texans @ Philadelphia Eagles",
+  "36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): James Madison @ Pittsburgh; Virginia @ Northwestern; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; Detroit Lions @ Minnesota Vikings; Wyoming @ Tulane; Cincinnati Bengals @ Indianapolis Colts; Houston Texans @ Philadelphia Eagles",
   "NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 434,
+  "graded": 435,
   "wins": 213,
-  "losses": 214,
-  "brier": 0.2542
+  "losses": 215,
+  "brier": 0.2543
  },
  "splash_vs_model": [
   {
@@ -9080,9 +9093,9 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_4e023d8d25cd48",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Loss",
+   "ticket_result": "Loss",
+   "model_result": "Loss"
   },
   {
    "logged_at": "2026-12-20 18:21Z",
@@ -9121,7 +9134,7 @@
    "ledger_record_id": "rec_49973c7dd01d4a",
    "model_status": "",
    "leg_result": "Loss",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Win"
   },
   {
@@ -9161,7 +9174,7 @@
    "ledger_record_id": "rec_f4da93ffb87047",
    "model_status": "",
    "leg_result": "Win",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Win"
   },
   {
@@ -9201,7 +9214,7 @@
    "ledger_record_id": "rec_89114433da3c43",
    "model_status": "",
    "leg_result": "Win",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Win"
   },
   {
@@ -9440,9 +9453,9 @@
    "reference_origin": "airtable",
    "ledger_record_id": "rec_4e023d8d25cd48",
    "model_status": "",
-   "leg_result": "pending",
-   "ticket_result": "pending",
-   "model_result": "pending"
+   "leg_result": "Loss",
+   "ticket_result": "Loss",
+   "model_result": "Loss"
   },
   {
    "logged_at": "2026-12-20 18:21Z",
@@ -9481,7 +9494,7 @@
    "ledger_record_id": "rec_08edb95298e640",
    "model_status": "",
    "leg_result": "Loss",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Loss"
   },
   {
@@ -9521,7 +9534,7 @@
    "ledger_record_id": "rec_f4da93ffb87047",
    "model_status": "",
    "leg_result": "Win",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Loss"
   },
   {
@@ -9561,27 +9574,27 @@
    "ledger_record_id": "rec_b82b8ca70ed04a",
    "model_status": "",
    "leg_result": "Loss",
-   "ticket_result": "pending",
+   "ticket_result": "Loss",
    "model_result": "Loss"
   }
  ],
  "splash_by_market": [
   {
    "market": "spread",
-   "n": 46,
+   "n": 47,
    "you_w": 18,
-   "you_l": 28,
+   "you_l": 29,
    "model_w": 27,
-   "model_l": 19,
+   "model_l": 20,
    "against": 21
   },
   {
    "market": "total",
-   "n": 22,
+   "n": 23,
    "you_w": 12,
-   "you_l": 10,
+   "you_l": 11,
    "model_w": 13,
-   "model_l": 9,
+   "model_l": 10,
    "against": 9
   },
   {
@@ -9622,13 +9635,13 @@
    "bucket": "0-2 days before",
    "n": 37,
    "avg_move_for_you": 1.34,
-   "graded": 8,
-   "win_rate": 0.375
+   "graded": 9,
+   "win_rate": 0.333
   }
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-20T21:39:10+00:00",
+   "generated_at": "2026-12-20T22:39:13+00:00",
    "date": "2026-12-20",
    "games": [
     {
@@ -9698,7 +9711,7 @@
        "prob": 0.3672,
        "edge": -0.0031,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9980,7 +9993,7 @@
        "prob": 0.5783,
        "edge": -0.0085,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10119,7 +10132,7 @@
        "prob": 0.568,
        "edge": 0.0125,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10483,10 +10496,10 @@
      "date": "2026-12-20",
      "frozen": false,
      "line": 3.5,
-     "total_line": 45.5,
+     "total_line": 46.5,
      "model_margin": 0.8000000000000003,
      "blend_margin": 3.7609999999999997,
-     "proj_total": 44.4445625,
+     "proj_total": 45.144562500000006,
      "factors": [
       "revenge +0.3 to home",
       "injuries: home -0.07, away -3.09",
@@ -10518,15 +10531,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 45.5,
-       "price": -102.0,
-       "proj": 44.44,
-       "prob": 0.5357,
-       "edge": 1.06,
+       "line": 46.5,
+       "price": -110.0,
+       "proj": 45.14,
+       "prob": 0.5458,
+       "edge": 1.36,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 45.5",
+       "selection": "Under 46.5",
        "game_id": "rec_6468640547584f",
        "game": "Detroit Lions @ Minnesota Vikings",
        "priority": "primary",
@@ -10534,25 +10547,25 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Detroit Lions",
+       "side": "home",
+       "team": "Minnesota Vikings",
        "line": 0.0,
-       "price": 150.0,
+       "price": -177.0,
        "price_estimated": false,
        "proj": 3.76,
-       "prob": 0.3806,
-       "edge": -0.0194,
+       "prob": 0.6194,
+       "edge": -0.0196,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Detroit Lions ML +150",
+       "selection": "Minnesota Vikings ML -177",
        "game_id": "rec_6468640547584f",
        "game": "Detroit Lions @ Minnesota Vikings",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -10580,13 +10593,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 45.5,
-       "line": 51.5,
+       "base_line": 46.5,
+       "line": 52.5,
        "price": 0.0,
-       "prob": 0.7598,
+       "prob": 0.769,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 45.5 -> 51.5",
+       "selection": "Under 46.5 -> 52.5",
        "game_id": "rec_6468640547584f",
        "game": "Detroit Lions @ Minnesota Vikings",
        "priority": "secondary",
@@ -10822,7 +10835,7 @@
        "prob": 0.5502,
        "edge": -0.015,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11530,7 +11543,7 @@
        "prob": 0.4063,
        "edge": 0.0517,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -11955,7 +11968,7 @@
        "prob": 0.4289,
        "edge": -0.0059,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12238,7 +12251,7 @@
        "prob": 0.2823,
        "edge": 0.0191,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12949,7 +12962,7 @@
        "prob": 0.1988,
        "edge": -0.0012,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13371,7 +13384,7 @@
        "prob": 0.4396,
        "edge": 0.0159,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13450,7 +13463,7 @@
      "game": "Baltimore Ravens @ Pittsburgh Steelers",
      "league": "NFL",
      "date": "2026-12-20",
-     "frozen": false,
+     "frozen": true,
      "line": 2.5,
      "total_line": 39.5,
      "model_margin": 5.4,
@@ -13472,7 +13485,7 @@
        "side": "home",
        "team": "Pittsburgh Steelers",
        "line": -2.5,
-       "price": -115.0,
+       "price": -110.0,
        "proj": 5.4,
        "prob": 0.5309,
        "edge": 2.4,
@@ -13489,7 +13502,7 @@
        "market": "total",
        "side": "over",
        "line": 39.5,
-       "price": -115.0,
+       "price": -110.0,
        "proj": 40.0,
        "prob": 0.517,
        "edge": 0.5,
@@ -13507,18 +13520,18 @@
        "side": "home",
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "price": -138.0,
-       "price_estimated": false,
+       "price": -146,
+       "price_estimated": true,
        "proj": 3.54,
        "prob": 0.6127,
-       "edge": 0.0328,
+       "edge": 0.0192,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
-       "tier": "Lean",
-       "units": 0.5,
-       "selection": "Pittsburgh Steelers ML -138",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Pittsburgh Steelers ML -146 (price estimated from the line)",
        "game_id": "rec_4e023d8d25cd48",
        "game": "Baltimore Ravens @ Pittsburgh Steelers",
        "priority": "primary",
@@ -13655,7 +13668,7 @@
        "prob": 0.2805,
        "edge": -0.0153,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13794,7 +13807,7 @@
        "prob": 0.4223,
        "edge": -0.0015,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13936,7 +13949,7 @@
        "prob": 0.3713,
        "edge": 0.0154,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14075,7 +14088,7 @@
        "prob": 0.3449,
        "edge": 0.017,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14786,7 +14799,7 @@
        "prob": 0.2525,
        "edge": 0.0199,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15065,7 +15078,7 @@
        "prob": 0.4269,
        "edge": 0.0102,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15204,7 +15217,7 @@
        "prob": 0.3361,
        "edge": 0.0236,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15341,7 +15354,7 @@
        "prob": 0.4468,
        "edge": -0.0205,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15483,7 +15496,7 @@
        "prob": 0.568,
        "edge": 0.0028,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15625,7 +15638,7 @@
        "prob": 0.2933,
        "edge": 0.0155,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15767,7 +15780,7 @@
        "prob": 0.1962,
        "edge": 0.0114,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -16682,6 +16695,63 @@
          "grade_market": "teaser_leg",
          "kind": "total",
          "base_line": 49.5
+        },
+        {
+         "game_id": "rec_6468640547584f",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.769,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 46.5 -> 52.5",
+         "game": "Detroit Lions @ Minnesota Vikings",
+         "line": 52.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 46.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.5272,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.1426,
+       "edge_unit": "prob",
+       "tier": "Max Play",
+       "units": 0.5,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "rec_d227b62e83bf4c",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8394,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 54.5 -> 60.5",
+         "game": "Jacksonville Jaguars @ Dallas Cowboys",
+         "line": 60.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 54.5
+        },
+        {
+         "game_id": "rec_49c6667b37804f",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.8168,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 49.5 -> 55.5",
+         "game": "Green Bay Packers @ Chicago Bears",
+         "line": 55.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 49.5
         }
        ],
        "n_legs": 2,
@@ -16747,63 +16817,6 @@
        "break_even_prob": 0.3846,
        "break_even_price": 160,
        "edge": 0.1399,
-       "edge_unit": "prob",
-       "tier": "Max Play",
-       "units": 0.5,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "rec_d227b62e83bf4c",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8394,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 54.5 -> 60.5",
-         "game": "Jacksonville Jaguars @ Dallas Cowboys",
-         "line": 60.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 54.5
-        },
-        {
-         "game_id": "rec_49c6667b37804f",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.8168,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 49.5 -> 55.5",
-         "game": "Green Bay Packers @ Chicago Bears",
-         "line": 55.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 49.5
-        },
-        {
-         "game_id": "rec_6468640547584f",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7598,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 45.5 -> 51.5",
-         "game": "Detroit Lions @ Minnesota Vikings",
-         "line": 51.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 45.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.5209,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.1363,
        "edge_unit": "prob",
        "tier": "Max Play",
        "units": 0.5,
@@ -18764,5 +18777,5 @@
    "NFL teaser_leg: n=165, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "ba34c1c14a625f66fdc8a769107df9efbaf2ebed96a258213fa065e1b9ed99c3"
+ "narrative_sha256": "d75e861fe5d289169d743bd91477e790ef4bf41d6586cb21e22eebaf61de1e4b"
 }
