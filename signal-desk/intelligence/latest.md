@@ -171,7 +171,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Dallas Cowboys +3.5 (spread) + Under 49.5 | model 37.7%, needs +267 to break even, edge +10.4%, Max Play
 - NFL teaser: Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Dallas Cowboys +3.5 -> +9.5 (crosses 7) | model 51.5%, needs +160 to break even, edge +13.1%, Max Play
 - NFL teaser: Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 50.6%, needs +160 to break even, edge +12.2%, Max Play
-- NFL teaser: Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Under 48.5 -> 54.5 | model 50.2%, needs +160 to break even, edge +11.7%, Max Play
+- NFL teaser: Under 49.5 -> 55.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 50.0%, needs +160 to break even, edge +11.6%, Max Play
 - NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
 - NCAAF parlay: Over 43.5 + Over 47.5 | model 28.8%, needs +281 to break even, edge +2.6%, Lean
 - NCAAF parlay: Over 43.5 + UTSA +9.5 (spread) | model 28.8%, needs +281 to break even, edge +2.6%, Lean
