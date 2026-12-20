@@ -161,15 +161,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Virginia @ Northwestern | total | Over 43.5 | 53% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 57% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 56% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | Max Play | 1.0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +205 | 40% | Strong Play | 1.0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 41% | Strong Play | 1.0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 61% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +190 | 38% | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +132 | 47% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 56% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | Max Play | 1.0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +159 | 43% | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +205 | 40% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 63% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 | 55% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
