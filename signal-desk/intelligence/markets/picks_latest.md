@@ -81,9 +81,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Seattle Seahawks @ Philadelphia Eagles | spread | Philadelphia Eagles +11.5 (spread) | 51% | +0.8 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | total | Over 40.5 | 52% | +0.4 pts | No Play | 0 |
-| Seattle Seahawks @ Philadelphia Eagles | moneyline | Seattle Seahawks ML -680 | 91% | +3.9% | Lean | 0.5 |
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Over 43.5 | 51% | +0.1 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -910 | 96% | +5.6% | Lean | 0.5 |
@@ -110,13 +107,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +173 (price estimated from the line) | 38% | +1.5% | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | spread | Buffalo Bills -3 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Chicago Bears @ Buffalo Bills | total | Under 56.5 | 65% | +3.3 pts | Strong Play | 1 |
-| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -177 | 64% | +0.3% | No Play | 0 |
+| Chicago Bears @ Buffalo Bills | moneyline | Buffalo Bills ML -176 | 64% | +0.4% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -7 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 45.5 | 53% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | moneyline | Denver Broncos ML -296 | 79% | +4.6% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 54% | +3.5 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 42.5 | 55% | +1.1 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +183 | 38% | +2.2% | No Play | 0 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +184 | 38% | +2.4% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -4.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 63% | +2.9 pts | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -230 | 68% | -1.2% | No Play | 0 |
@@ -148,10 +145,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Green Bay Packers ML -910 + Under 56.5 + Kansas City Chiefs ML -597: model 56.3%, needs +143 to break even (reference payout +143), edge +15.2%, Max Play
-- Seattle Seahawks ML -680 + Green Bay Packers ML -910 + Under 56.5: model 56.5%, needs +139 to break even (reference payout +139), edge +14.7%, Max Play
 - Green Bay Packers ML -910 + Under 49.5 + Kansas City Chiefs ML -597: model 54.7%, needs +147 to break even (reference payout +147), edge +14.3%, Max Play
 - Green Bay Packers ML -910 + Under 55.5 + Kansas City Chiefs ML -597: model 53.4%, needs +155 to break even (reference payout +155), edge +14.2%, Max Play
 - Green Bay Packers ML -910 + Under 56.5: model 62.0%, needs +108 to break even (reference payout +108), edge +14.0%, Max Play
+- Green Bay Packers ML -910 + Under 56.5 + Under 49.5: model 39.1%, needs +298 to break even (reference payout +298), edge +14.0%, Max Play
 
 ### NFL Best 6-point teasers
 

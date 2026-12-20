@@ -138,9 +138,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -900 | 96% | Lean | 0.5 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Green Bay Packers ML -910 | 96% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -300 | 80% | Lean | 0.5 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML -299 | 80% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 61% | Lean | 0.5 |
@@ -155,15 +155,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -141 | 65% | Strong Play | 1.0 |
 | New England Patriots @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -597 | 91% | Lean | 0.5 |
-- NFL parlay: Green Bay Packers ML -900 + Under 56.5 + Kansas City Chiefs ML -597 | model 56.3%, needs +144 to break even, edge +15.2%, Max Play
-- NFL parlay: Green Bay Packers ML -900 + Under 49.5 + Kansas City Chiefs ML -597 | model 54.7%, needs +148 to break even, edge +14.3%, Max Play
-- NFL parlay: Green Bay Packers ML -900 + Under 55.5 + Kansas City Chiefs ML -597 | model 53.4%, needs +156 to break even, edge +14.2%, Max Play
+- NFL parlay: Green Bay Packers ML -910 + Under 56.5 + Kansas City Chiefs ML -597 | model 56.3%, needs +143 to break even, edge +15.2%, Max Play
+- NFL parlay: Green Bay Packers ML -910 + Under 49.5 + Kansas City Chiefs ML -597 | model 54.7%, needs +147 to break even, edge +14.3%, Max Play
+- NFL parlay: Green Bay Packers ML -910 + Under 55.5 + Kansas City Chiefs ML -597 | model 53.4%, needs +155 to break even, edge +14.2%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5 | model 53.8%, needs +160 to break even, edge +15.3%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 51.9%, needs +160 to break even, edge +13.4%, Max Play
 - NFL teaser: Under 56.5 -> 62.5 + Under 55.5 -> 61.5 + Under 51.5 -> 57.5 | model 51.3%, needs +160 to break even, edge +12.8%, Max Play
 - NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
 - NCAAF parlay: Over 43.5 + Over 47.5 | model 28.8%, needs +281 to break even, edge +2.6%, Lean
-- NCAAF parlay: Over 43.5 + Over 43.5 | model 29.5%, needs +270 to break even, edge +2.5%, Lean
+- NCAAF parlay: Over 43.5 + UTSA +9.5 (spread) | model 28.8%, needs +281 to break even, edge +2.6%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5 | model 39.4%, needs +160 to break even, edge +1.0%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5 | model 38.4%, needs +160 to break even, edge -0.1%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5 | model 38.3%, needs +160 to break even, edge -0.1%, No Play
