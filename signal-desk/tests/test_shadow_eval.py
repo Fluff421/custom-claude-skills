@@ -405,6 +405,88 @@ class ShadowEvalTests(unittest.TestCase):
             self.assertEqual(res2["rows_added"], 0)
             self.assertEqual(res2["rows_updated"], 0)
 
+    def test_load_graded_keys_reads_plural_game_ids_and_splits_combos(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            picks_log = pathlib.Path(tmp) / "picks_log.csv"
+            with open(picks_log, "w", newline="", encoding="utf-8") as fh:
+                writer = csv.DictWriter(fh, fieldnames=["game_ids", "date", "result"])
+                writer.writeheader()
+                writer.writerow({"game_ids": "g1", "date": "2026-12-20", "result": "win"})
+                writer.writerow({"game_ids": "g2+g3", "date": "2026-12-20", "result": "loss"})
+                writer.writerow({"game_ids": "g4", "date": "2026-12-20", "result": ""})
+            keys = se._load_graded_keys(None, picks_log_path=picks_log)
+            self.assertEqual(
+                keys,
+                {
+                    ("g1", "2026-12-20"),
+                    ("g2", "2026-12-20"),
+                    ("g3", "2026-12-20"),
+                },
+            )
+
+    def test_attach_graded_outcomes_populates_shadow_gates_without_mutating_log(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = pathlib.Path(tmp)
+            picks_latest = base / "picks_latest.json"
+            shadow_log = base / "shadow_log.csv"
+            shadow_summary = base / "shadow_summary.json"
+            graded_picks = base / "graded_picks.csv"
+
+            picks_latest.write_text(json.dumps({"games": []}), encoding="utf-8")
+
+            row = {f: "" for f in se.SHADOW_FIELDS}
+            row.update({
+                "logged_at_utc": "2026-12-19T12:00:00+00:00",
+                "game_id": "g100",
+                "date": "2026-12-19",
+                "league": "NFL",
+                "game": "Away @ Home",
+                "fpi_margin": "3.0",
+                "shadow_margin": "4.5",
+                "home_margin_line": "2.5",
+                "base_total": "45.0",
+                "shadow_total": "47.0",
+                "market_total": "44.5",
+                "shadow_only": "true",
+            })
+            with open(shadow_log, "w", newline="", encoding="utf-8") as fh:
+                writer = csv.DictWriter(fh, fieldnames=se.SHADOW_FIELDS)
+                writer.writeheader()
+                writer.writerow(row)
+
+            with open(graded_picks, "w", newline="", encoding="utf-8") as fh:
+                writer = csv.DictWriter(
+                    fh,
+                    fieldnames=["Date", "League", "Game", "Home Score", "Away Score"],
+                )
+                writer.writeheader()
+                writer.writerow({
+                    "Date": "2026-12-19",
+                    "League": "NFL",
+                    "Game": "Away @ Home",
+                    "Home Score": "27",
+                    "Away Score": "20",
+                })
+
+            res = se.run_shadow_eval(
+                picks_latest_path=picks_latest,
+                shadow_log_path=shadow_log,
+                shadow_summary_path=shadow_summary,
+                graded_picks_path=graded_picks,
+                team_metrics={},
+                sp_ratings={},
+            )
+            self.assertEqual(res["efficiency_gate"]["n"], 1)
+            self.assertEqual(res["totals_gate"]["n"], 1)
+
+            with open(shadow_log, newline="", encoding="utf-8") as fh:
+                reader = csv.DictReader(fh)
+                self.assertEqual(reader.fieldnames, se.SHADOW_FIELDS)
+                logged_rows = list(reader)
+            self.assertEqual(len(logged_rows), 1)
+            self.assertNotIn("actual_home_margin", logged_rows[0])
+            self.assertNotIn("actual_total", logged_rows[0])
+
 
 if __name__ == "__main__":
     unittest.main()
