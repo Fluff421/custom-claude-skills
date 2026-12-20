@@ -86,31 +86,31 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -192 | 65% | -1.2% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Minnesota Vikings ML -189 | 64% | -1.7% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +157 | 38% | -0.9% | No Play | 0 |
 | Cincinnati Bengals @ Carolina Panthers | spread | Cincinnati Bengals -3 (spread) | 51% | +0.5 pts | No Play | 0 |
-| Cincinnati Bengals @ Carolina Panthers | total | Under 55.5 | 57% | +1.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Carolina Panthers | moneyline | Cincinnati Bengals ML -156 (price estimated from the line) | 60% | -0.7% | No Play | 0 |
+| Cincinnati Bengals @ Carolina Panthers | total | Under 56.5 | 58% | +2.0 pts | Lean | 0.5 |
+| Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +141 | 40% | -1.8% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 56% | +1.6 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | +9.2% | Max Play | 1 |
-| Jacksonville Jaguars @ Houston Texans | spread | Houston Texans -3.5 (spread) | 55% | +4.0 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Houston Texans | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 66% | -0.8% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +8.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 39.5 | 50% | +0.0 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +326 | 25% | +1.4% | No Play | 0 |
+| Jacksonville Jaguars @ Houston Texans | spread | Houston Texans -3.5 (spread) | 55% | +4.0 pts | Lean | 0.5 |
+| Jacksonville Jaguars @ Houston Texans | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 66% | -0.8% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers -1.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 43.5 | 52% | +0.6 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -131 | 57% | +0.3% | No Play | 0 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 55% | +3.5 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 42.5 | 54% | +1.1 pts | No Play | 0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +194 | 40% | +6.5% | Strong Play | 1 |
-| Indianapolis Colts @ Tennessee Titans | spread | Indianapolis Colts +1.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
-| Indianapolis Colts @ Tennessee Titans | total | Under 46.5 | 53% | +0.7 pts | No Play | 0 |
-| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML +106 | 49% | +0.1% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 55% | +3.7 pts | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 41.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 41% | +6.3% | Strong Play | 1 |
+| Indianapolis Colts @ Tennessee Titans | spread | Indianapolis Colts +1.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
+| Indianapolis Colts @ Tennessee Titans | total | Under 46.5 | 53% | +0.7 pts | No Play | 0 |
+| Indianapolis Colts @ Tennessee Titans | moneyline | Indianapolis Colts ML +106 | 49% | +0.1% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.7 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New York Jets ML -137 | 57% | -0.9% | No Play | 0 |
@@ -137,7 +137,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -144 | 61% | +2.2% | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | spread | Denver Broncos -6.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Denver Broncos @ Las Vegas Raiders | total | Over 44.5 | 54% | +0.9 pts | No Play | 0 |
-| Denver Broncos @ Las Vegas Raiders | moneyline | Las Vegas Raiders ML +238 | 28% | -1.5% | No Play | 0 |
+| Denver Broncos @ Las Vegas Raiders | moneyline | Las Vegas Raiders ML +239 | 28% | -1.5% | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Dallas Cowboys @ Los Angeles Rams | moneyline | Dallas Cowboys ML +181 | 37% | +1.5% | No Play | 0 |
@@ -157,8 +157,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ New York Giants | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
 | Cleveland Browns @ New York Giants | moneyline | New York Giants ML -147 | 60% | -0.0% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.2 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 51% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +449 | 20% | +1.4% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | total | Over 36.5 | 50% | +0.0 pts | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +435 | 20% | +0.9% | No Play | 0 |
 
 ### NFL Best parlays
 
@@ -170,8 +170,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best 6-point teasers
 
-- Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 55.5 -> 61.5: model 52.1%, needs +160 to break even (reference payout +160), edge +13.7%, Max Play
-- Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 55.5 -> 61.5: model 52.1%, needs +160 to break even (reference payout +160), edge +13.6%, Max Play
+- Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 56.5 -> 62.5: model 52.7%, needs +160 to break even (reference payout +160), edge +14.3%, Max Play
+- Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 56.5 -> 62.5: model 52.6%, needs +160 to break even (reference payout +160), edge +14.2%, Max Play
 - Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 51.8%, needs +160 to break even (reference payout +160), edge +13.3%, Max Play
 - Under 54.5 -> 60.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5: model 51.7%, needs +160 to break even (reference payout +160), edge +13.2%, Max Play
 - Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 49.5 -> 55.5 + Over 39.5 -> 33.5: model 51.2%, needs +160 to break even (reference payout +160), edge +12.7%, Max Play
