@@ -162,7 +162,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Cincinnati Bengals @ Carolina Panthers | total | Under 56.5 | 57% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 55% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +368 | 30% | Max Play | 1.0 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | Max Play | 1.0 |
 | New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +194 | 40% | Strong Play | 1.0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 41% | Strong Play | 1.0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 59% | Lean | 0.5 |

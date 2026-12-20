@@ -76,7 +76,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.4 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | total | Under 45.5 | 51% | +0.4 pts | No Play | 0 |
+| Miami Dolphins @ Green Bay Packers | total | Under 44.5 | 50% | +0.1 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | moneyline | Miami Dolphins ML +700 | 15% | +2.4% | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 43.5 | 52% | +0.6 pts | No Play | 0 |
@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Carolina Panthers | moneyline | Carolina Panthers ML +150 | 39% | -1.1% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 51.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +368 | 30% | +9.1% | Max Play | 1 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +369 | 30% | +9.2% | Max Play | 1 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +8.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 39.5 | 50% | +0.0 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +336 | 25% | +1.9% | No Play | 0 |
@@ -166,7 +166,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 49.5 + Dallas Cowboys ML +152: model 32.4%, needs +394 to break even (reference payout +394), edge +12.2%, Max Play
 - Dallas Cowboys +3.5 (spread) + Under 54.5: model 39.0%, needs +257 to break even (reference payout +257), edge +11.0%, Max Play
 - Under 49.5 + Dallas Cowboys +3.5 (spread): model 38.1%, needs +267 to break even (reference payout +267), edge +10.9%, Max Play
-- Under 56.5 + Dallas Cowboys ML +152: model 31.1%, needs +385 to break even (reference payout +385), edge +10.5%, Max Play
+- Under 56.5 + Dallas Cowboys ML +152: model 31.1%, needs +394 to break even (reference payout +394), edge +10.9%, Max Play
 
 ### NFL Best 6-point teasers
 
