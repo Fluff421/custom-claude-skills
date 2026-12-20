@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-20T21:39:18.177716+00:00",
+  "generated_at_utc": "2026-12-20T22:39:25.711135+00:00",
   "note": "Ledger-derived outcomes at recorded Splash lines. Not a new owner result dump.",
   "sample_size_legs": 196,
   "leg_results": {
-    "pending": 115,
-    "Loss": 42,
+    "pending": 113,
+    "Loss": 44,
     "Win": 39
   },
-  "stale_capture_status_count": 22,
+  "stale_capture_status_count": 24,
   "legs": [
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -7182,8 +7182,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec_4e023d8d25cd48",
       "model_status": "",
-      "leg_result": "pending",
-      "ticket_result": "pending"
+      "leg_result": "Loss",
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7222,7 +7222,7 @@
       "ledger_record_id": "rec_49973c7dd01d4a",
       "model_status": "",
       "leg_result": "Loss",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7261,7 +7261,7 @@
       "ledger_record_id": "rec_f4da93ffb87047",
       "model_status": "",
       "leg_result": "Win",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7300,7 +7300,7 @@
       "ledger_record_id": "rec_89114433da3c43",
       "model_status": "",
       "leg_result": "Win",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7533,8 +7533,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec_4e023d8d25cd48",
       "model_status": "",
-      "leg_result": "pending",
-      "ticket_result": "pending"
+      "leg_result": "Loss",
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7573,7 +7573,7 @@
       "ledger_record_id": "rec_08edb95298e640",
       "model_status": "",
       "leg_result": "Loss",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7612,7 +7612,7 @@
       "ledger_record_id": "rec_f4da93ffb87047",
       "model_status": "",
       "leg_result": "Win",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     },
     {
       "logged_at": "2026-12-20 18:21Z",
@@ -7651,7 +7651,7 @@
       "ledger_record_id": "rec_b82b8ca70ed04a",
       "model_status": "",
       "leg_result": "Loss",
-      "ticket_result": "pending"
+      "ticket_result": "Loss"
     }
   ]
 }
