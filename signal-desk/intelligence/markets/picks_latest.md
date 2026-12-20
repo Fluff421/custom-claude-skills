@@ -77,13 +77,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Miami Dolphins @ Green Bay Packers | spread | Miami Dolphins +13.5 (spread) | 52% | +1.1 pts | No Play | 0 |
 | Miami Dolphins @ Green Bay Packers | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Miami Dolphins @ Green Bay Packers | moneyline | Miami Dolphins ML +630 | 15% | +0.9% | No Play | 0 |
+| Miami Dolphins @ Green Bay Packers | moneyline | Miami Dolphins ML +620 | 15% | +0.7% | No Play | 0 |
 | New Orleans Saints @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers -6.5 (spread) | 53% | +2.5 pts | Lean | 0.5 |
 | New Orleans Saints @ Tampa Bay Buccaneers | total | Over 42.5 | 54% | +0.9 pts | No Play | 0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | New Orleans Saints ML +264 | 27% | -0.4% | No Play | 0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | moneyline | New Orleans Saints ML +263 | 27% | -0.5% | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | spread | Detroit Lions +4.5 (spread) | 51% | +0.4 pts | No Play | 0 |
 | Detroit Lions @ Minnesota Vikings | total | Under 44.5 | 53% | +0.8 pts | No Play | 0 |
-| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +174 | 36% | -0.2% | No Play | 0 |
+| Detroit Lions @ Minnesota Vikings | moneyline | Detroit Lions ML +168 | 36% | -1.0% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3.5 (spread) | 54% | +3.4 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Under 43.5 | 51% | +0.3 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -192 | 66% | -0.2% | No Play | 0 |
@@ -95,7 +95,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +152 | 38% | -1.5% | No Play | 0 |
 | Jacksonville Jaguars @ Houston Texans | spread | Houston Texans -4.5 (spread) | 54% | +3.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Houston Texans | total | Under 40.5 | 54% | +0.9 pts | No Play | 0 |
-| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -213 | 68% | -0.1% | No Play | 0 |
+| Jacksonville Jaguars @ Houston Texans | moneyline | Houston Texans ML -205 | 66% | -0.9% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +8.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 39.5 | 51% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +326 | 27% | +3.5% | Lean | 0.5 |
@@ -119,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -129 | 59% | +3.0% | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 54% | +3.5 pts | Lean | 0.5 |
 | New York Jets @ Arizona Cardinals | total | Over 43.5 | 53% | +0.8 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +198 | 40% | +6.9% | Strong Play | 1 |
+| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +205 | 40% | +7.6% | Strong Play | 1 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers -1.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 43.5 | 52% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML -131 | 57% | +0.3% | No Play | 0 |
