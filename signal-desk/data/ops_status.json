@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T01:38:31Z",
+ "generated_at_utc": "2026-12-20T02:38:23Z",
  "generated_for_central_date": "2026-12-19",
  "graded_picks_csv_rows": 425,
  "ledger_health": {
@@ -59,11 +59,11 @@
    "upcoming_espn_data_stale": {
     "count": 5,
     "games": [
-     "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19) (4 h)",
-     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19) (4 h)",
-     "Boise State @ Texas (NCAAF, 2026-12-19) (4 h)",
-     "Texas Tech @ Miami (NCAAF, 2026-12-19) (4 h)",
-     "Iowa @ Tennessee (NCAAF, 2026-12-19) (4 h)"
+     "Seattle Seahawks @ Philadelphia Eagles (NFL, 2026-12-19) (5 h)",
+     "Chicago Bears @ Buffalo Bills (NFL, 2026-12-19) (5 h)",
+     "Boise State @ Texas (NCAAF, 2026-12-19) (5 h)",
+     "Texas Tech @ Miami (NCAAF, 2026-12-19) (5 h)",
+     "Iowa @ Tennessee (NCAAF, 2026-12-19) (5 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -228,7 +228,13 @@
      }
     }
    ],
-   "skipped_chains": [],
+   "skipped_chains": [
+    {
+     "run_id": 50566246086,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50566246086",
+     "created_at": "2026-12-20T01:41:22Z"
+    }
+   ],
    "gate_skipped": [],
    "latest_health": "ok"
   },
@@ -236,6 +242,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 50571284004,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50571284004",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-20T02:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 38,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 50565847412,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50565847412",
@@ -273,22 +295,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50556954892",
      "event": "schedule",
      "created_at": "2026-12-20T00:01:43Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 38,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50554656339,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50554656339",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-19T23:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -608,7 +614,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-20T00:27:02Z",
-   "age_h": 1.2,
+   "age_h": 2.2,
    "status": "ok"
   },
   {
@@ -617,7 +623,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-20T01:28:46Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -625,7 +631,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-20T01:37:02Z",
+   "last_scheduled_run_utc": "2026-12-20T02:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -635,7 +641,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-19T16:58:01Z",
-   "age_h": 8.7,
+   "age_h": 9.7,
    "status": "ok"
   },
   {
@@ -644,7 +650,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-19T17:55:52Z",
-   "age_h": 7.7,
+   "age_h": 8.7,
    "status": "ok"
   },
   {
@@ -653,7 +659,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-19T23:16:32Z",
-   "age_h": 2.4,
+   "age_h": 3.4,
    "status": "ok"
   },
   {
@@ -663,7 +669,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-20T00:33:02Z",
-   "age_h": 1.1,
+   "age_h": 2.1,
    "status": "ok"
   }
  ],
