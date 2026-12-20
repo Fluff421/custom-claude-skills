@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:33:32+00:00",
+ "generated_at": "2026-12-20T00:39:10+00:00",
  "date": "2026-12-19",
  "games": [
   {
@@ -2685,11 +2685,11 @@
    "game": "Boise State @ Texas",
    "league": "NCAAF",
    "date": "2026-12-19",
-   "frozen": false,
-   "line": 19.5,
+   "frozen": true,
+   "line": 18.5,
    "total_line": 51.5,
    "model_margin": 17.6,
-   "blend_margin": 19.1913,
+   "blend_margin": 18.3383,
    "proj_total": 52.79,
    "factors": [
     "injuries: home -0.25, away -0.05",
@@ -2704,7 +2704,7 @@
      "side": "away",
      "team": "Boise State",
      "line": 17.5,
-     "price": -115.0,
+     "price": -110.0,
      "proj": 17.6,
      "prob": 0.5004,
      "edge": 0.1,
@@ -2721,7 +2721,7 @@
      "market": "total",
      "side": "over",
      "line": 51.5,
-     "price": -108.0,
+     "price": -110.0,
      "proj": 52.79,
      "prob": 0.5158,
      "edge": 1.29,
@@ -2736,25 +2736,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "Texas",
+     "side": "away",
+     "team": "Boise State",
      "line": 0.0,
-     "price": -1000.0,
-     "price_estimated": false,
-     "proj": 19.19,
-     "prob": 0.9006,
-     "edge": -0.0085,
+     "price": 808,
+     "price_estimated": true,
+     "proj": 18.34,
+     "prob": 0.1097,
+     "edge": -0.0004,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "estimated",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Texas ML -1000",
+     "selection": "Boise State ML +808 (price estimated from the line)",
      "game_id": "rec_1bf2f7e772744f",
      "game": "Boise State @ Texas",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -2763,13 +2763,13 @@
      "kind": "spread",
      "side": "away",
      "team": "Boise State",
-     "base_line": 19.5,
-     "line": 25.5,
+     "base_line": 18.5,
+     "line": 24.5,
      "price": 0.0,
-     "prob": 0.647,
+     "prob": 0.6444,
      "push": 0,
      "crosses": [],
-     "selection": "Boise State +19.5 -> +25.5",
+     "selection": "Boise State +18.5 -> +24.5",
      "game_id": "rec_1bf2f7e772744f",
      "game": "Boise State @ Texas",
      "priority": "secondary",
@@ -2797,23 +2797,23 @@
    "alt_spreads": [
     {
      "team": "Texas",
-     "line": -22.5,
-     "prob": 0.4011
+     "line": -21.5,
+     "prob": 0.4042
     },
     {
      "team": "Boise State",
-     "line": 16.5,
-     "prob": 0.4427
+     "line": 15.5,
+     "prob": 0.4397
     },
     {
      "team": "Texas",
-     "line": -16.5,
-     "prob": 0.5573
+     "line": -15.5,
+     "prob": 0.5603
     },
     {
      "team": "Boise State",
-     "line": 22.5,
-     "prob": 0.5989
+     "line": 21.5,
+     "prob": 0.5958
     }
    ]
   },
