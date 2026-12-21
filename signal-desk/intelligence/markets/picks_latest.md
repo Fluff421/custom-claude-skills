@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 50% | +0.4 pts | No Play | 0 |
-| Arizona State @ Washington | moneyline | Arizona State ML +260 | 29% | +1.6% | No Play | 0 |
+| Arizona State @ Washington | moneyline | Arizona State ML +260 | 27% | -0.4% | No Play | 0 |
 
 ### NCAAF Best parlays
 
