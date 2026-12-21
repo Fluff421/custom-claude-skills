@@ -133,8 +133,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Duke @ Arizona; Stanford @ Oregon State; Army @ Virginia Tech; James Madison @ Pittsburgh; Cincinnati Bengals @ Indianapolis Colts
-- 2 upcoming games have no injury notes
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Stanford @ Oregon State; Duke @ Arizona; Army @ Virginia Tech; James Madison @ Pittsburgh; Cincinnati Bengals @ Indianapolis Colts
 - NCAAF quarterback checks cover 0 of 18 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
