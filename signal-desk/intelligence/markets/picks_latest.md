@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +112 | 45% | -2.2% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +14 (spread) | 52% | +6.2 pts | No Play | 0 |
-| Western Michigan @ Texas State | total | Under 58.5 | 52% | +1.6 pts | No Play | 0 |
+| Western Michigan @ Texas State | total | Under 59.5 | 52% | +1.9 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +390 | 20% | -0.5% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
@@ -52,7 +52,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | +2.5 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +136 | 43% | +0.3% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.5 pts | No Play | 0 |
-| San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -130 | 57% | +0.3% | No Play | 0 |
 | Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 50% | +0.4 pts | No Play | 0 |
