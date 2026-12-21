@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:52:46.358349+00:00",
- "snapshot_age_hours": 4.9,
+ "generated_at": "2026-12-21T22:39:21.562141+00:00",
+ "snapshot_age_hours": 5.6,
  "games": [
   {
    "game": "Western Michigan @ Texas State",
@@ -62,7 +62,7 @@
    "splash_home_margin": 10.5,
    "splash_total": 36.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 36.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_df1bb579917b49",
    "model_status": "",
@@ -87,8 +87,8 @@
     "prob": 0.5378,
     "edge": 1.12,
     "proj": 37.62,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 30.5 (teased)",
      "prob": 0.7616
