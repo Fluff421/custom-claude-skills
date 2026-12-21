@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:29:11+00:00",
+ "generated_at": "2026-12-21T06:39:00+00:00",
  "date": "2026-12-21",
  "games": [
   {
@@ -3516,10 +3516,10 @@
    "league": "NFL",
    "date": "2026-12-27",
    "frozen": false,
-   "line": -3.5,
+   "line": -4.5,
    "total_line": 41.5,
    "model_margin": -3.9000000000000004,
-   "blend_margin": -2.891,
+   "blend_margin": -3.456,
    "proj_total": 41.50571323529412,
    "factors": [
     "rest +0.5 to home",
@@ -3538,7 +3538,7 @@
      "side": "home",
      "team": "Miami Dolphins",
      "line": 4.5,
-     "price": -107.0,
+     "price": -114.0,
      "proj": -3.9000000000000004,
      "prob": 0.5309,
      "edge": 2.4,
@@ -3573,18 +3573,18 @@
      "side": "home",
      "team": "Miami Dolphins",
      "line": 0.0,
-     "price": 162.0,
+     "price": 175.0,
      "price_estimated": false,
-     "proj": -2.89,
-     "prob": 0.4077,
-     "edge": 0.026,
+     "proj": -3.46,
+     "prob": 0.3901,
+     "edge": 0.0264,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Miami Dolphins ML +162",
+     "selection": "Miami Dolphins ML +175",
      "game_id": "rec_e9d4d229145646",
      "game": "Los Angeles Chargers @ Miami Dolphins",
      "priority": "primary",
@@ -3597,15 +3597,15 @@
      "kind": "spread",
      "side": "home",
      "team": "Miami Dolphins",
-     "base_line": 3.5,
-     "line": 9.5,
+     "base_line": 4.5,
+     "line": 10.5,
      "price": 0.0,
-     "prob": 0.7251,
+     "prob": 0.7414,
      "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Miami Dolphins +3.5 -> +9.5 (crosses 7)",
+     "selection": "Miami Dolphins +4.5 -> +10.5 (crosses 7)",
      "game_id": "rec_e9d4d229145646",
      "game": "Los Angeles Chargers @ Miami Dolphins",
      "priority": "secondary",
@@ -3633,23 +3633,23 @@
    "alt_spreads": [
     {
      "team": "Miami Dolphins",
-     "line": 0.5,
-     "prob": 0.426
+     "line": 1.5,
+     "prob": 0.4385
     },
     {
      "team": "Los Angeles Chargers",
-     "line": -6.5,
-     "prob": 0.3671
+     "line": -7.5,
+     "prob": 0.3424
     },
     {
      "team": "Miami Dolphins",
-     "line": 6.5,
-     "prob": 0.6329
+     "line": 7.5,
+     "prob": 0.6576
     },
     {
      "team": "Los Angeles Chargers",
-     "line": -0.5,
-     "prob": 0.574
+     "line": -1.5,
+     "prob": 0.5615
     }
    ]
   },

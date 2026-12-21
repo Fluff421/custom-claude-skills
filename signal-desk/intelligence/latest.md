@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-20
+# Signal Desk intelligence report, 2026-12-21
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -31,7 +31,7 @@ Overall graded picks: 214-218 (Brier 0.2544).
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 46F, wind 16mph, precip 0% | sev=0.60 | open-meteo
 - Tennessee Titans @ Las Vegas Raiders: injuries: home loses 2.7 pts, away loses 2.28 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 21. Examples: New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Western Michigan @ Texas State -> Western Michigan +13.5 (spread); Houston Texans @ Philadelphia Eagles -> Philadelphia Eagles +8.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); Washington Commanders @ Minnesota Vikings -> Washington Commanders +7 (spread); Arizona State @ Washington -> Arizona State +9.5 (spread)
+Tracking picks (paper, 0u): 24. Examples: New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Western Michigan @ Texas State -> Western Michigan +13.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6.5 (spread); Houston Texans @ Philadelphia Eagles -> Houston Texans -6.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -6.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -62,11 +62,6 @@ Tracking picks (paper, 0u): 21. Examples: New England Patriots @ Kansas City Chi
 | Kennesaw State @ Tulsa | No Play | Tulsa -4 (spread) | Win | 6.0 | 10.1 |  | 0.0 |
 | Buffalo @ North Texas | No Play | Buffalo +13.5 (spread) | Win | 9.0 | 11.5 |  | 0.0 |
 | Pittsburgh Steelers @ Jacksonville Jaguars | No Play | Pittsburgh Steelers +6 (spread) | Loss | 18.0 | 5.3 |  | 0.5 |
-| New York Giants @ Seattle Seahawks | No Play | New York Giants +9.5 (spread) | Loss | 28.0 | 8.6 |  | 0.0 |
-| Houston Texans @ Washington Commanders | No Play | Washington Commanders +3 (spread) | Win | 3.0 | -2.6 |  | 0.0 |
-| Los Angeles Chargers @ Las Vegas Raiders | Lean | Los Angeles Chargers +3 (spread) | Win | -23.0 | -1.9 |  | 0.0 |
-| Chicago Bears @ Miami Dolphins | No Play | Miami Dolphins +16.5 (spread) | Win | -6.0 | -15.9 |  | 0.0 |
-| New Orleans Saints @ Carolina Panthers | No Play | Carolina Panthers -5.5 (spread) | Win | 17.0 | 6.7 |  | 0.0 |
 
 ### Why each result happened
 - Miami Dolphins @ Green Bay Packers (Loss): adjusted margin +12.1 (farther than base model); factors that pointed the right way: travel +0.3; factors that pointed the wrong way: injuries -0.3, lookahead -0.5, weather -0.3; pick covered by -7.5 points
@@ -94,11 +89,6 @@ Tracking picks (paper, 0u): 21. Examples: New England Patriots @ Kansas City Chi
 - Kennesaw State @ Tulsa (Win): adjusted margin +9.8 (closer than base model); factors that pointed the right way: weather -0.2; pick covered by +2.0 points
 - Buffalo @ North Texas (Win): adjusted margin +12.3 (farther than base model); factors that pointed the wrong way: injuries +0.5, travel +0.3; pick covered by +4.5 points
 - Pittsburgh Steelers @ Jacksonville Jaguars (Loss): adjusted margin +5.6 (closer than base model); factors that pointed the right way: injuries +0.5; factors that pointed the wrong way: weather -0.2; pick covered by -12.0 points
-- New York Giants @ Seattle Seahawks (Loss): adjusted margin +7.7 (farther than base model); factors that pointed the right way: travel +0.7; factors that pointed the wrong way: injuries -1.3, weather -0.3; pick covered by -18.5 points
-- Houston Texans @ Washington Commanders (Win): adjusted margin -1.5 (closer than base model); factors that pointed the right way: injuries +0.8, travel +0.3; pick covered by +6.0 points
-- Los Angeles Chargers @ Las Vegas Raiders (Win): adjusted margin -1.3 (farther than base model); factors that pointed the right way: injuries -0.1, revenge -0.3; factors that pointed the wrong way: lookahead +0.5, rest +0.5; pick covered by +26.0 points
-- Chicago Bears @ Miami Dolphins (Win): adjusted margin -15.2 (closer than base model); factors that pointed the right way: lookahead +0.5, weather +0.9; factors that pointed the wrong way: injuries -0.8; pick covered by +10.5 points
-- New Orleans Saints @ Carolina Panthers (Win): adjusted margin +6.0 (farther than base model); factors that pointed the right way: injuries +0.1; factors that pointed the wrong way: lookahead -0.5, revenge -0.3; pick covered by +11.5 points
 
 ## How accurate the system has been
 
@@ -149,8 +139,9 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; James Madison @ Pittsburgh; Stanford @ Oregon State; Wyoming @ Tulane; Cincinnati Bengals @ Indianapolis Colts; Houston Texans @ Philadelphia Eagles; Carolina Panthers @ Pittsburgh Steelers
-- NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Duke @ Arizona; Army @ Virginia Tech; Virginia @ Northwestern; James Madison @ Pittsburgh; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; Wyoming @ Tulane
+- 2 upcoming games have no injury notes
+- NCAAF quarterback checks cover 0 of 18 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -159,33 +150,33 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Virginia @ Northwestern | total | Over 43.5 | 53% | Lean | 0.5 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -153 | 65% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -153 | 65% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 32% | Strong Play | 1.0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 39% | Lean | 0.5 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +187 | 39% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 59% | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | total | Under 50.5 | 55% | Lean | 0.5 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +150 | 44% | Lean | 0.5 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +151 | 44% | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +127 | 47% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 62% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +160 | 54% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
-- NCAAF parlay: Over 43.5 + Over 44.5 | model 28.8%, needs +292 to break even, edge +3.3%, Lean
-- NCAAF parlay: Over 44.5 + Over 41.5 | model 29.8%, needs +275 to break even, edge +3.1%, Lean
-- NCAAF parlay: Over 45.5 + Over 44.5 | model 29.0%, needs +281 to break even, edge +2.8%, Lean
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 43.5 -> 37.5 | model 38.2%, needs +160 to break even, edge -0.3%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5 | model 38.1%, needs +160 to break even, edge -0.4%, No Play
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +160 | model 33.8%, needs +412 to break even, edge +14.3%, Max Play
 - NFL parlay: Dallas Cowboys +3.5 (spread) + Under 53.5 | model 39.6%, needs +276 to break even, edge +13.0%, Max Play
 - NFL parlay: Under 48.5 + Dallas Cowboys ML +160 | model 32.3%, needs +396 to break even, edge +12.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 54.4%, needs +160 to break even, edge +16.0%, Max Play
 - NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 53.9%, needs +160 to break even, edge +15.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 52.2%, needs +160 to break even, edge +13.7%, Max Play
+- NCAAF parlay: Over 43.5 + Over 44.5 | model 28.8%, needs +292 to break even, edge +3.3%, Lean
+- NCAAF parlay: Over 44.5 + Over 41.5 | model 29.8%, needs +275 to break even, edge +3.1%, Lean
+- NCAAF parlay: Over 45.5 + Over 44.5 | model 29.0%, needs +281 to break even, edge +2.8%, Lean
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 43.5 -> 37.5 | model 38.2%, needs +160 to break even, edge -0.3%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5 | model 38.1%, needs +160 to break even, edge -0.4%, No Play
 
 ## Results and learning by market
 
