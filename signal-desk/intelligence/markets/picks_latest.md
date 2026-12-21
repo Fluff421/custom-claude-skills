@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +160 | 54% | +16.0% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 51% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +453 | 20% | +1.5% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +450 | 20% | +1.4% | No Play | 0 |
 
 ### NFL Best parlays
 
