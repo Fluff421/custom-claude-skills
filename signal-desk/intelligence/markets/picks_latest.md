@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +112 | 45% | -2.2% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +132 | 43% | -0.3% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -57,19 +57,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 44.5 + Over 41.5: model 29.8%, needs +275 to break even (reference payout +275), edge +3.1%, Lean
-- Over 44.5 + Over 46.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
-- Over 46.5 + Over 44.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
-- Under 64.5 + Over 44.5: model 28.7%, needs +278 to break even (reference payout +278), edge +2.3%, Lean
-- Over 44.5 + Over 41.5 + Over 46.5: model 15.9%, needs +622 to break even (reference payout +622), edge +2.1%, Lean
+- Over 41.5 + Over 46.5: model 29.5%, needs +265 to break even (reference payout +265), edge +2.0%, Lean
+- Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
+- Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
+- Over 46.5 + Over 46.5: model 28.5%, needs +271 to break even (reference payout +271), edge +1.5%, No Play
+- Over 46.5 + Over 41.5 + Over 46.5: model 15.7%, needs +602 to break even (reference payout +602), edge +1.5%, No Play
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 42.5 -> 36.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.0%, No Play
-- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
-- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
-- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5: model 38.1%, needs +160 to break even (reference payout +160), edge -0.4%, No Play
-- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 46.5 -> 40.5: model 38.0%, needs +160 to break even (reference payout +160), edge -0.5%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.3%, No Play
 
 ## NFL
 
@@ -130,10 +130,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Dallas Cowboys ML +164: model 29.8%, needs +420 to break even (reference payout +420), edge +10.6%, Max Play
+- Under 49.5 + Under 53.5: model 34.5%, needs +292 to break even (reference payout +292), edge +9.0%, Max Play
 - Dallas Cowboys +4.5 (spread) + Under 53.5: model 35.8%, needs +270 to break even (reference payout +270), edge +8.8%, Max Play
-- Under 49.5 + Under 53.5: model 34.5%, needs +285 to break even (reference payout +285), edge +8.5%, Max Play
 - Under 53.5 + Under 53.5: model 35.0%, needs +276 to break even (reference payout +276), edge +8.5%, Max Play
-- Under 49.5 + Dallas Cowboys ML +164: model 27.4%, needs +415 to break even (reference payout +415), edge +8.0%, Strong Play
+- Under 49.5 + Dallas Cowboys ML +164: model 27.4%, needs +425 to break even (reference payout +425), edge +8.4%, Max Play
 
 ### NFL Best 6-point teasers
 

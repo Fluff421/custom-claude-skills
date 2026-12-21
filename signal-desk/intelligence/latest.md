@@ -161,14 +161,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +530 | 19% | Lean | 0.5 |
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +164 | model 29.8%, needs +420 to break even, edge +10.6%, Max Play
+- NFL parlay: Under 49.5 + Under 53.5 | model 34.5%, needs +292 to break even, edge +9.0%, Max Play
 - NFL parlay: Dallas Cowboys +4.5 (spread) + Under 53.5 | model 35.8%, needs +270 to break even, edge +8.8%, Max Play
-- NFL parlay: Under 49.5 + Under 53.5 | model 34.5%, needs +285 to break even, edge +8.5%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 51.4%, needs +160 to break even, edge +12.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5 | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 50.5%, needs +160 to break even, edge +12.0%, Max Play
+- NCAAF parlay: Over 41.5 + Over 46.5 | model 29.5%, needs +265 to break even, edge +2.0%, Lean
 - NCAAF parlay: Over 46.5 + Over 41.5 | model 29.4%, needs +265 to break even, edge +2.0%, No Play
 - NCAAF parlay: Under 64.5 + Over 41.5 | model 29.3%, needs +261 to break even, edge +1.6%, No Play
-- NCAAF parlay: Over 43.5 + Over 41.5 | model 30.0%, needs +250 to break even, edge +1.4%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.2%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
