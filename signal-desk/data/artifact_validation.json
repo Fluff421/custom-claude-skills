@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T21:39:28.108098+00:00",
+  "checked_at": "2026-12-21T21:52:24.687679+00:00",
   "central_date": "2026-12-21",
   "ready": true,
   "policy": {
@@ -10,7 +10,7 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.002,
+      "age_hours": 0.003,
       "max_age_hours": 4
     },
     "snapshot": {
@@ -18,7 +18,7 @@
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 4.641,
+      "age_hours": 4.857,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,7 +26,7 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 4.603,
+      "age_hours": 4.903,
       "max_age_hours": 168
     },
     "ops_export": {
@@ -34,32 +34,32 @@
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.041,
+      "age_hours": 0.256,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 0.41
+      "age_hours": 0.626
     },
     "espn-sync.yml": {
-      "age_hours": 0.207,
+      "age_hours": 0.423,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.186,
+      "age_hours": 0.402,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 0.644,
+      "age_hours": 0.859,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 4.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 4.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 4.86h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 4.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
