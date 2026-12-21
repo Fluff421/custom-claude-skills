@@ -166,8 +166,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 32% | Strong Play | 1.0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 39% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 59% | Lean | 0.5 |
+| Buffalo Bills @ Denver Broncos | total | Under 50.5 | 55% | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +150 | 44% | Lean | 0.5 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +132 | 47% | Lean | 0.5 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +127 | 47% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 62% | Lean | 0.5 |
@@ -184,7 +185,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 48.5 + Dallas Cowboys ML +160 | model 32.3%, needs +396 to break even, edge +12.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 54.4%, needs +160 to break even, edge +16.0%, Max Play
 - NFL teaser: Dallas Cowboys +3.5 -> +9.5 (crosses 7) + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 53.9%, needs +160 to break even, edge +15.4%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Pittsburgh Steelers +2.5 -> +8.5 (crosses 3 and 7) | model 52.0%, needs +160 to break even, edge +13.5%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 52.2%, needs +160 to break even, edge +13.7%, Max Play
 
 ## Results and learning by market
 
