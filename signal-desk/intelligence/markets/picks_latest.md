@@ -33,11 +33,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +112 | 45% | -2.2% | No Play | 0 |
-| Western Michigan @ Texas State | spread | Western Michigan +14 (spread) | 52% | +6.2 pts | No Play | 0 |
-| Western Michigan @ Texas State | total | Under 59.5 | 52% | +1.9 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Western Michigan ML +490 | 15% | -1.6% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +132 | 43% | -0.3% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -60,19 +57,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
-- Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
-- Over 43.5 + Over 41.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
-- UTSA +10 (spread) + Over 41.5: model 29.3%, needs +258 to break even (reference payout +258), edge +1.4%, No Play
-- Over 42.5 + Over 41.5: model 29.6%, needs +254 to break even (reference payout +254), edge +1.3%, No Play
+- Over 44.5 + Over 41.5: model 29.8%, needs +275 to break even (reference payout +275), edge +3.1%, Lean
+- Over 44.5 + Over 46.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Over 46.5 + Over 44.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Under 64.5 + Over 44.5: model 28.7%, needs +278 to break even (reference payout +278), edge +2.3%, Lean
+- Over 44.5 + Over 41.5 + Over 46.5: model 15.9%, needs +622 to break even (reference payout +622), edge +2.1%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.3%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 42.5 -> 36.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.0%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5: model 38.1%, needs +160 to break even (reference payout +160), edge -0.4%, No Play
+- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 46.5 -> 40.5: model 38.0%, needs +160 to break even (reference payout +160), edge -0.5%, No Play
 
 ## NFL
 
