@@ -2,9 +2,9 @@
 
 Auto-generated from the Signal Desk Ledger by signal-desk/snapshot.py (2026-12-21). Do not edit by hand.
 
-438 graded picks as of 2026-12-21.
+439 graded picks as of 2026-12-21.
 
-ATS: 213-215-7 (n=435)
+ATS: 213-216-7 (n=436)
 ML: 0-0-0 (n=0)
 Totals: 1-2-0 (n=3)
 
@@ -17,4 +17,4 @@ Flag: n < 30 for ml, totals.
 | Max Play | 6-8-0 | 42.9% | -0.11 | 14 |
 | Strong Play | 9-15-0 | 37.5% | +0.35 | 24 |
 | Lean | 39-47-1 | 45.3% | +0.06 | 87 |
-| No Play | 160-147-6 | 52.1% | +0.38 | 313 |
+| No Play | 160-148-6 | 51.9% | +0.38 | 314 |
