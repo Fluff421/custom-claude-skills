@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T01:13:53.822164+00:00",
-  "central_date": "2026-12-20",
+  "checked_at": "2026-12-21T16:55:27.763995+00:00",
+  "central_date": "2026-12-21",
   "ready": true,
   "policy": {
     "narrative_hours": 4,
@@ -10,74 +10,72 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.575,
+      "age_hours": 0.264,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.588,
+      "age_hours": 0.28,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 8.032,
+      "age_hours": 0.058,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.565,
+      "age_hours": 0.0,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 8.065,
+      "age_hours": 0.06,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.588,
+      "age_hours": 0.28,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.614,
+      "age_hours": 0.307,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 7.773
+      "age_hours": 4.374
     },
     "espn-sync.yml": {
-      "age_hours": 0.671,
+      "age_hours": 1.474,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.653,
+      "age_hours": 0.595,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 7.961,
+      "age_hours": 4.707,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 8.03h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 8.07h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
     "injury_data"
   ],
   "paper_picks_only": true,
-  "source_revision": "ef30f0ad11d116dd5194648361e52352a66772f3",
+  "source_revision": "a764b9d171b2822a74aae2ef2cdef07ec40d1e5e",
   "input_git_blobs": {
     "validate_artifacts.py": "c7ce614262f44c867f00634afa7f01c91b4e8b77",
-    "intelligence/latest.json": "c64996949a90e44b2b6c6b965848fb342ded1af0",
-    "intelligence/latest.md": "b739255c2d3add66c70a016dc8b63ee2fa95ec79",
-    "intelligence/data/2026-12-20.json": "c64996949a90e44b2b6c6b965848fb342ded1af0",
-    "data/snapshot.json": "3500efa8bbbc8d975d3eff9a7596834ae5abee25",
-    "data/ops_status.json": "b9243001f2f013e050c4326502d7350dd3af963a",
-    "data/producer_health/markets.json": "f4dac65732b723a53519892bbe7a86edcc7ee81c",
-    "intelligence/splash_lines/latest.md": "15dc7de866c0507c73f607199979882f18b2ec20",
-    "intelligence/splash_pricecheck/latest.json": "dc0b55ed94fe3e743438db84e2eba5a151e05521",
-    "intelligence/splash_pricecheck/latest.md": "69e35e5f47f730a80251455deccbd346abdcd29f"
+    "intelligence/latest.json": "9fff2802344e5793680e050ccfd3affae04221ee",
+    "intelligence/latest.md": "a039e975f9252cbdddd1b20ca1286fa7f6acc04d",
+    "intelligence/data/2026-12-21.json": "9fff2802344e5793680e050ccfd3affae04221ee",
+    "data/snapshot.json": "445a19bd58ae99afd698607997c8f13c50c30a9c",
+    "data/ops_status.json": "564e9817a56db1665cf93f5c284b25b86062e009",
+    "data/producer_health/markets.json": "1afabd375cfb3cbad0f7c10bdfed1c0ef1c653b2",
+    "intelligence/splash_lines/latest.md": "aec7b9e9109bd05445f1e5fd8b7700017aef965f",
+    "intelligence/splash_pricecheck/latest.json": "f7b60af606b16db09e5a17f06f85a8dc0af719ac",
+    "intelligence/splash_pricecheck/latest.md": "e18eb8227620c4c7db894c7512dc5437b4b4cc4e"
   },
   "note": "Repository-executed readiness; import acceptance is a separate decision."
 }
