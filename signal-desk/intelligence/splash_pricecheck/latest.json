@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:18:51.618810+00:00",
- "snapshot_age_hours": 4.3,
+ "generated_at": "2026-12-21T21:39:18.971993+00:00",
+ "snapshot_age_hours": 4.6,
  "games": [
   {
    "game": "Western Michigan @ Texas State",
@@ -70,35 +70,35 @@
     "pick": "Kansas City Chiefs -10.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5049,
-    "edge": 0.15,
+    "prob": 0.5036,
+    "edge": 0.11,
     "proj": 10.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs -4.5 (teased)",
-     "prob": 0.6648
+     "prob": 0.6638
     }
    },
    "total": {
     "pick": "Over 36.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5382,
-    "edge": 1.13,
-    "proj": 37.63,
+    "prob": 0.5378,
+    "edge": 1.12,
+    "proj": 37.62,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 30.5 (teased)",
-     "prob": 0.7621
+     "prob": 0.7616
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +530",
     "tier": "No Play",
-    "prob": 0.1978,
-    "edge": 0.039,
+    "prob": 0.1984,
+    "edge": 0.0397,
     "model_ml_side": "away"
    }
   },
@@ -1297,8 +1297,8 @@
    "moneyline": {
     "pick": "Dallas Cowboys ML +164",
     "tier": "No Play",
-    "prob": 0.4437,
-    "edge": 0.0649,
+    "prob": 0.4659,
+    "edge": 0.0871,
     "model_ml_side": "home"
    }
   },
@@ -1420,35 +1420,35 @@
     "pick": "Kansas City Chiefs +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5291,
-    "edge": 0.9,
+    "prob": 0.5279,
+    "edge": 0.87,
     "proj": -1.299999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +8.5 (teased)",
-     "prob": 0.7337
+     "prob": 0.7328
     }
    },
    "total": {
     "pick": "Under 48.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5342,
-    "edge": 1.01,
-    "proj": 47.49,
+    "prob": 0.5346,
+    "edge": 1.02,
+    "proj": 47.48,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 54.5 (teased)",
-     "prob": 0.7583
+     "prob": 0.7588
     }
    },
    "moneyline": {
     "pick": "Kansas City Chiefs ML +122",
     "tier": "No Play",
-    "prob": 0.4323,
-    "edge": -0.0181,
+    "prob": 0.4314,
+    "edge": -0.019,
     "model_ml_side": "home"
    }
   },
