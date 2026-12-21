@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T11:39:33.761419+00:00",
- "snapshot_age_hours": 18.5,
+ "generated_at": "2026-12-21T12:30:28.572246+00:00",
+ "snapshot_age_hours": 19.3,
  "games": [
   {
    "game": "App State @ Middle Tennessee",
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Western Michigan ML +385",
     "tier": "No Play",
-    "prob": 0.2159,
-    "edge": 0.0097,
+    "prob": 0.2092,
+    "edge": 0.003,
     "model_ml_side": "away"
    }
   },
@@ -117,17 +117,17 @@
    "ledger_record_id": "rec_df1bb579917b49",
    "model_status": "",
    "spread": {
-    "pick": "New England Patriots +10.5",
-    "side": "away",
+    "pick": "Kansas City Chiefs -10.5",
+    "side": "home",
     "tier": "No Play",
-    "prob": 0.5,
-    "edge": 0.0,
+    "prob": 0.5049,
+    "edge": 0.15,
     "proj": 10.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "New England Patriots +16.5 (teased)",
-     "prob": 0.7119
+     "pick": "Kansas City Chiefs -4.5 (teased)",
+     "prob": 0.6648
     }
    },
    "total": {
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "New England Patriots ML +480",
     "tier": "No Play",
-    "prob": 0.2005,
-    "edge": 0.028,
+    "prob": 0.1978,
+    "edge": 0.0254,
     "model_ml_side": "away"
    }
   }
