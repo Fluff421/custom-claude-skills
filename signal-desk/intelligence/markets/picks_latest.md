@@ -9,15 +9,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -142 | 58% | -0.9% | No Play | 0 |
-| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +2.8 pts | No Play | 0 |
-| Duke @ Arizona | total | Over 51.5 | 52% | +1.4 pts | No Play | 0 |
-| Duke @ Arizona | moneyline | Duke ML +180 | 37% | +1.0% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -125 | 57% | +1.2% | No Play | 0 |
-| Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +1.1 pts | No Play | 0 |
-| Army @ Virginia Tech | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.5% | No Play | 0 |
+| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.0 pts | No Play | 0 |
+| Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
+| Duke @ Arizona | moneyline | Duke ML +180 | 37% | +1.0% | No Play | 0 |
+| Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +0.8 pts | No Play | 0 |
+| Army @ Virginia Tech | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.4% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.9 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.3% | No Play | 0 |
@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +109 | 47% | -1.3% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.2 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +188 | 37% | +2.0% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +190 | 37% | +2.2% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +134 | 44% | +1.4% | No Play | 0 |
