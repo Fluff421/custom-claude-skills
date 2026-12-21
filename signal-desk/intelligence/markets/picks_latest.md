@@ -77,7 +77,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -2.5 (spread) | 56% | +4.6 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 50% | +0.1 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -141 | 64% | +5.7% | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -145 | 64% | +5.0% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 55% | +3.6 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 32% | +8.0% | Strong Play | 1 |
@@ -101,13 +101,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +120 | 46% | +0.4% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3.5 (spread) | 54% | +3.3 pts | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | total | Under 49.5 | 54% | +1.2 pts | No Play | 0 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +150 | 44% | +4.3% | Lean | 0.5 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +158 | 43% | +4.6% | Lean | 0.5 |
 | Washington Commanders @ Minnesota Vikings | spread | Washington Commanders +7 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 53% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +242 (price estimated from the line) | 29% | -0.5% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 55% | +3.9 pts | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 48.5 | 54% | +1.2 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +122 | 47% | +2.4% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +132 | 47% | +4.3% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Over 41.5 | 50% | +0.0 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.6% | No Play | 0 |
@@ -128,7 +128,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 + Dallas Cowboys ML +160: model 33.8%, needs +412 to break even (reference payout +412), edge +14.3%, Max Play
 - Dallas Cowboys +3.5 (spread) + Under 53.5: model 39.6%, needs +276 to break even (reference payout +276), edge +13.0%, Max Play
-- Tampa Bay Buccaneers ML -141 + Dallas Cowboys ML +160: model 34.9%, needs +344 to break even (reference payout +344), edge +12.4%, Max Play
+- Tampa Bay Buccaneers ML -145 + Dallas Cowboys ML +160: model 34.9%, needs +339 to break even (reference payout +339), edge +12.2%, Max Play
 - Under 48.5 + Dallas Cowboys ML +160: model 32.3%, needs +396 to break even (reference payout +396), edge +12.2%, Max Play
 - Under 53.5 + Dallas Cowboys ML +160: model 32.1%, needs +396 to break even (reference payout +396), edge +11.9%, Max Play
 
