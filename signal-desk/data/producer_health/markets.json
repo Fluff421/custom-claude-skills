@@ -1,10 +1,6 @@
 {
   "producer": "markets",
-  "checked_at": "2026-12-21T06:18:34.273268+00:00",
-  "status": "degraded",
-  "errors": [
-    "New York Giants @ Detroit Lions: missing ESPN Event ID for market coverage",
-    "Army @ Virginia Tech: missing ESPN Event ID for market coverage",
-    "Duke @ Arizona: missing ESPN Event ID for market coverage"
-  ]
+  "checked_at": "2026-12-21T06:28:52.043898+00:00",
+  "status": "ok",
+  "errors": []
 }

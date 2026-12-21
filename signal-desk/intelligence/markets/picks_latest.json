@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:18:18+00:00",
+ "generated_at": "2026-12-21T06:28:37+00:00",
  "date": "2026-12-21",
  "games": [
   {
@@ -8,33 +8,137 @@
    "league": "NFL",
    "date": "2026-12-28",
    "frozen": false,
-   "line": null,
-   "total_line": null,
-   "model_margin": null,
-   "blend_margin": null,
-   "proj_total": null,
-   "factors": [],
-   "total_factor_why": null,
-   "picks": [],
-   "teaser_legs": [],
-   "alt_spreads": []
-  },
-  {
-   "game_id": "rec_e422231038834e",
-   "game": "Army @ Virginia Tech",
-   "league": "NCAAF",
-   "date": "2026-12-28",
-   "frozen": false,
-   "line": null,
-   "total_line": null,
-   "model_margin": null,
-   "blend_margin": null,
-   "proj_total": null,
-   "factors": [],
-   "total_factor_why": null,
-   "picks": [],
-   "teaser_legs": [],
-   "alt_spreads": []
+   "line": 6.5,
+   "total_line": 49.5,
+   "model_margin": 7.9,
+   "blend_margin": 6.935,
+   "proj_total": 48.771,
+   "factors": [
+    "injuries: home -2.61, away -2.25"
+   ],
+   "total_factor_why": [
+    "injuries -0.7"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Detroit Lions",
+     "line": -6.5,
+     "price": -112.0,
+     "proj": 7.9,
+     "prob": 0.514,
+     "edge": 1.0,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Detroit Lions -6.5 (spread)",
+     "game_id": "rec_cf082d514c4344",
+     "game": "New York Giants @ Detroit Lions",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 49.5,
+     "price": -111.0,
+     "proj": 48.77,
+     "prob": 0.5247,
+     "edge": 0.73,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 49.5",
+     "game_id": "rec_cf082d514c4344",
+     "game": "New York Giants @ Detroit Lions",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "New York Giants",
+     "line": 0.0,
+     "price": 246.0,
+     "price_estimated": false,
+     "proj": 6.93,
+     "prob": 0.2877,
+     "edge": -0.0013,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New York Giants ML +246",
+     "game_id": "rec_cf082d514c4344",
+     "game": "New York Giants @ Detroit Lions",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "New York Giants",
+     "base_line": 6.5,
+     "line": 12.5,
+     "price": 0.0,
+     "prob": 0.7002,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "New York Giants +6.5 -> +12.5 (crosses 7)",
+     "game_id": "rec_cf082d514c4344",
+     "game": "New York Giants @ Detroit Lions",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 49.5,
+     "line": 55.5,
+     "price": 0.0,
+     "prob": 0.7495,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 49.5 -> 55.5",
+     "game_id": "rec_cf082d514c4344",
+     "game": "New York Giants @ Detroit Lions",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Detroit Lions",
+     "line": -9.5,
+     "prob": 0.3889
+    },
+    {
+     "team": "New York Giants",
+     "line": 3.5,
+     "prob": 0.415
+    },
+    {
+     "team": "Detroit Lions",
+     "line": -3.5,
+     "prob": 0.585
+    },
+    {
+     "team": "New York Giants",
+     "line": 9.5,
+     "prob": 0.6111
+    }
+   ]
   },
   {
    "game_id": "rec_7dda3eb708524b",
@@ -42,16 +146,267 @@
    "league": "NCAAF",
    "date": "2026-12-28",
    "frozen": false,
-   "line": null,
-   "total_line": null,
-   "model_margin": null,
-   "blend_margin": null,
-   "proj_total": null,
+   "line": 5.5,
+   "total_line": 51.5,
+   "model_margin": 2.700000000000001,
+   "blend_margin": 5.1052,
+   "proj_total": 51.5,
    "factors": [],
-   "total_factor_why": null,
-   "picks": [],
-   "teaser_legs": [],
-   "alt_spreads": []
+   "total_factor_why": [],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Duke",
+     "line": 5.5,
+     "price": -115.0,
+     "proj": 2.700000000000001,
+     "prob": 0.5105,
+     "edge": 2.8,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Duke +5.5 (spread)",
+     "game_id": "rec_7dda3eb708524b",
+     "game": "Duke @ Arizona",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 51.5,
+     "price": -108.0,
+     "proj": 51.5,
+     "prob": 0.5,
+     "edge": 0.0,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 51.5",
+     "game_id": "rec_7dda3eb708524b",
+     "game": "Duke @ Arizona",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Duke",
+     "line": 0.0,
+     "price": 180.0,
+     "price_estimated": false,
+     "proj": 5.11,
+     "prob": 0.3669,
+     "edge": 0.0097,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Duke ML +180",
+     "game_id": "rec_7dda3eb708524b",
+     "game": "Duke @ Arizona",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Duke",
+     "base_line": 5.5,
+     "line": 11.5,
+     "price": 0.0,
+     "prob": 0.6499,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "Duke +5.5 -> +11.5 (crosses 7)",
+     "game_id": "rec_7dda3eb708524b",
+     "game": "Duke @ Arizona",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 51.5,
+     "line": 45.5,
+     "price": 0.0,
+     "prob": 0.6511,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 51.5 -> 45.5",
+     "game_id": "rec_7dda3eb708524b",
+     "game": "Duke @ Arizona",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Arizona",
+     "line": -8.5,
+     "prob": 0.3993
+    },
+    {
+     "team": "Duke",
+     "line": 2.5,
+     "prob": 0.4307
+    },
+    {
+     "team": "Arizona",
+     "line": -2.5,
+     "prob": 0.5693
+    },
+    {
+     "team": "Duke",
+     "line": 8.5,
+     "prob": 0.6007
+    }
+   ]
+  },
+  {
+   "game_id": "rec_e422231038834e",
+   "game": "Army @ Virginia Tech",
+   "league": "NCAAF",
+   "date": "2026-12-28",
+   "frozen": false,
+   "line": 2.5,
+   "total_line": 49.5,
+   "model_margin": 3.6,
+   "blend_margin": 2.6551,
+   "proj_total": 49.5,
+   "factors": [],
+   "total_factor_why": [],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Virginia Tech",
+     "line": -2.5,
+     "price": -110.0,
+     "proj": 3.6,
+     "prob": 0.5041,
+     "edge": 1.1,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Virginia Tech -2.5 (spread)",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 49.5,
+     "price": -110.0,
+     "proj": 49.5,
+     "prob": 0.5,
+     "edge": 0.0,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 49.5",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Virginia Tech",
+     "line": 0.0,
+     "price": -130.0,
+     "price_estimated": false,
+     "proj": 2.66,
+     "prob": 0.5702,
+     "edge": 0.005,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Virginia Tech ML -130",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Virginia Tech",
+     "base_line": -2.5,
+     "line": 3.5,
+     "price": 0.0,
+     "prob": 0.6375,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Virginia Tech -2.5 -> +3.5 (crosses 3)",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 49.5,
+     "line": 43.5,
+     "price": 0.0,
+     "prob": 0.6511,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 49.5 -> 43.5",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Virginia Tech",
+     "line": -5.5,
+     "prob": 0.4214
+    },
+    {
+     "team": "Army",
+     "line": -0.5,
+     "prob": 0.4188
+    },
+    {
+     "team": "Virginia Tech",
+     "line": 0.5,
+     "prob": 0.5812
+    },
+    {
+     "team": "Army",
+     "line": 5.5,
+     "prob": 0.5786
+    }
+   ]
   },
   {
    "game_id": "rec_3137fc8a32df43",
@@ -120,7 +475,7 @@
      "prob": 0.5783,
      "edge": -0.0085,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -195,148 +550,6 @@
    ]
   },
   {
-   "game_id": "rec_d03101cbf62f4b",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "frozen": false,
-   "line": -3.0,
-   "total_line": 42.5,
-   "model_margin": -7.5,
-   "blend_margin": -4.7835,
-   "proj_total": 42.56815625,
-   "factors": [
-    "revenge +0.3 to home",
-    "look-ahead +0.5 to home",
-    "injuries: home -2.18, away -1.74",
-    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-20] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-20]",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.6"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": -3.0,
-     "price": -107.0,
-     "proj": -7.5,
-     "prob": 0.5527,
-     "edge": 4.1,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers -3 (spread)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -110.0,
-     "proj": 42.57,
-     "prob": 0.5023,
-     "edge": 0.07,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 42.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "price": -153.0,
-     "price_estimated": false,
-     "proj": -4.78,
-     "prob": 0.6504,
-     "edge": 0.0457,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers ML -153",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "base_line": -3.0,
-     "line": 3.0,
-     "price": 0.0,
-     "prob": 0.7086,
-     "push": 0.0448,
-     "crosses": [
-      3
-     ],
-     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.728,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Atlanta Falcons",
-     "line": 0.0,
-     "prob": 0.3431
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": -6.0,
-     "prob": 0.4234
-    },
-    {
-     "team": "Atlanta Falcons",
-     "line": 6.0,
-     "prob": 0.5409
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "prob": 0.6302
-    }
-   ]
-  },
-  {
    "game_id": "rec_aac0c7b85eaf45",
    "game": "James Madison @ Pittsburgh",
    "league": "NCAAF",
@@ -403,7 +616,7 @@
      "prob": 0.3672,
      "edge": -0.0031,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -542,7 +755,7 @@
      "prob": 0.568,
      "edge": 0.0125,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -617,6 +830,148 @@
    ]
   },
   {
+   "game_id": "rec_d03101cbf62f4b",
+   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "league": "NFL",
+   "date": "2026-12-27",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 42.5,
+   "model_margin": -7.5,
+   "blend_margin": -4.7835,
+   "proj_total": 42.56815625,
+   "factors": [
+    "revenge +0.3 to home",
+    "look-ahead +0.5 to home",
+    "injuries: home -2.18, away -1.74",
+    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-20] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-20]",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.6"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": -3.0,
+     "price": -107.0,
+     "proj": -7.5,
+     "prob": 0.5527,
+     "edge": 4.1,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Tampa Bay Buccaneers -3 (spread)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 42.5,
+     "price": -110.0,
+     "proj": 42.57,
+     "prob": 0.5023,
+     "edge": 0.07,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 42.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "price": -153.0,
+     "price_estimated": false,
+     "proj": -4.78,
+     "prob": 0.6504,
+     "edge": 0.0457,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Tampa Bay Buccaneers ML -153",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "base_line": -3.0,
+     "line": 3.0,
+     "price": 0.0,
+     "prob": 0.7086,
+     "push": 0.0448,
+     "crosses": [
+      3
+     ],
+     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 42.5,
+     "line": 36.5,
+     "price": 0.0,
+     "prob": 0.728,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 42.5 -> 36.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Atlanta Falcons",
+     "line": 0.0,
+     "prob": 0.3431
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": -6.0,
+     "prob": 0.4234
+    },
+    {
+     "team": "Atlanta Falcons",
+     "line": 6.0,
+     "prob": 0.5409
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "prob": 0.6302
+    }
+   ]
+  },
+  {
    "game_id": "rec_e84d479e99fe49",
    "game": "Wyoming @ Tulane",
    "league": "NCAAF",
@@ -681,7 +1036,7 @@
      "prob": 0.4725,
      "edge": -0.0153,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -822,7 +1177,7 @@
      "prob": 0.3221,
      "edge": 0.08,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -922,21 +1277,21 @@
    "picks": [
     {
      "market": "spread",
-     "side": "home",
-     "team": "Philadelphia Eagles",
-     "line": 8.5,
-     "price": -104.0,
+     "side": "away",
+     "team": "Houston Texans",
+     "line": -6.5,
+     "price": -115.0,
      "proj": -7.699999999999999,
-     "prob": 0.521,
-     "edge": 1.5,
+     "prob": 0.507,
+     "edge": 0.5,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Philadelphia Eagles +8.5 (spread)",
+     "selection": "Houston Texans -6.5 (spread)",
      "game_id": "rec_f26652006a2340",
      "game": "Houston Texans @ Philadelphia Eagles",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     },
     {
      "market": "total",
@@ -966,7 +1321,7 @@
      "prob": 0.2937,
      "edge": 0.0022,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1106,7 +1461,7 @@
      "prob": 0.4965,
      "edge": 0.0226,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1249,7 +1604,7 @@
      "prob": 0.386,
      "edge": 0.0376,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1388,7 +1743,7 @@
      "prob": 0.4289,
      "edge": -0.0059,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1463,6 +1818,145 @@
    ]
   },
   {
+   "game_id": "rec_8b940253d76e4e",
+   "game": "UTSA @ Air Force",
+   "league": "NCAAF",
+   "date": "2026-12-23",
+   "frozen": false,
+   "line": 10.0,
+   "total_line": 54.5,
+   "model_margin": 0.6000000000000001,
+   "blend_margin": 8.6464,
+   "proj_total": 52.79600000000001,
+   "factors": [
+    "weather -0.0 to home",
+    "injuries: home -0.2, away -0.07",
+    "weather: 46F, wind 16mph, precip 0% | sev=0.60 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -2.1",
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "UTSA",
+     "line": 10.0,
+     "price": -112.0,
+     "proj": 0.6000000000000001,
+     "prob": 0.5309,
+     "edge": 9.6,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "UTSA +10 (spread)",
+     "game_id": "rec_8b940253d76e4e",
+     "game": "UTSA @ Air Force",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 54.5,
+     "price": -108.0,
+     "proj": 52.8,
+     "prob": 0.5209,
+     "edge": 1.7,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 54.5",
+     "game_id": "rec_8b940253d76e4e",
+     "game": "UTSA @ Air Force",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "UTSA",
+     "line": 0.0,
+     "price": 280.0,
+     "price_estimated": false,
+     "proj": 8.65,
+     "prob": 0.2823,
+     "edge": 0.0191,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "UTSA ML +280",
+     "game_id": "rec_8b940253d76e4e",
+     "game": "UTSA @ Air Force",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "UTSA",
+     "base_line": 10.0,
+     "line": 16.0,
+     "price": 0.0,
+     "prob": 0.6605,
+     "push": 0.0226,
+     "crosses": [],
+     "selection": "UTSA +10 -> +16",
+     "game_id": "rec_8b940253d76e4e",
+     "game": "UTSA @ Air Force",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 54.5,
+     "line": 60.5,
+     "price": 0.0,
+     "prob": 0.6898,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 54.5 -> 60.5",
+     "game_id": "rec_8b940253d76e4e",
+     "game": "UTSA @ Air Force",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Air Force",
+     "line": -13.0,
+     "prob": 0.3619
+    },
+    {
+     "team": "UTSA",
+     "line": 7.0,
+     "prob": 0.4509
+    },
+    {
+     "team": "Air Force",
+     "line": -7.0,
+     "prob": 0.5162
+    },
+    {
+     "team": "UTSA",
+     "line": 13.0,
+     "prob": 0.6137
+    }
+   ]
+  },
+  {
    "game_id": "rec_407d3f2205e741",
    "game": "New England Patriots @ New York Jets",
    "league": "NFL",
@@ -1529,7 +2023,7 @@
      "prob": 0.4455,
      "edge": 0.02,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1604,145 +2098,6 @@
    ]
   },
   {
-   "game_id": "rec_8b940253d76e4e",
-   "game": "UTSA @ Air Force",
-   "league": "NCAAF",
-   "date": "2026-12-23",
-   "frozen": false,
-   "line": 10.0,
-   "total_line": 54.5,
-   "model_margin": 0.6000000000000001,
-   "blend_margin": 8.6464,
-   "proj_total": 52.79600000000001,
-   "factors": [
-    "weather -0.0 to home",
-    "injuries: home -0.2, away -0.07",
-    "weather: 46F, wind 16mph, precip 0% | sev=0.60 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -2.1",
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "UTSA",
-     "line": 10.0,
-     "price": -112.0,
-     "proj": 0.6000000000000001,
-     "prob": 0.5309,
-     "edge": 9.6,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "UTSA +10 (spread)",
-     "game_id": "rec_8b940253d76e4e",
-     "game": "UTSA @ Air Force",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 54.5,
-     "price": -108.0,
-     "proj": 52.8,
-     "prob": 0.5209,
-     "edge": 1.7,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 54.5",
-     "game_id": "rec_8b940253d76e4e",
-     "game": "UTSA @ Air Force",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "UTSA",
-     "line": 0.0,
-     "price": 280.0,
-     "price_estimated": false,
-     "proj": 8.65,
-     "prob": 0.2823,
-     "edge": 0.0191,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "UTSA ML +280",
-     "game_id": "rec_8b940253d76e4e",
-     "game": "UTSA @ Air Force",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "UTSA",
-     "base_line": 10.0,
-     "line": 16.0,
-     "price": 0.0,
-     "prob": 0.6605,
-     "push": 0.0226,
-     "crosses": [],
-     "selection": "UTSA +10 -> +16",
-     "game_id": "rec_8b940253d76e4e",
-     "game": "UTSA @ Air Force",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 54.5,
-     "line": 60.5,
-     "price": 0.0,
-     "prob": 0.6898,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 54.5 -> 60.5",
-     "game_id": "rec_8b940253d76e4e",
-     "game": "UTSA @ Air Force",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Air Force",
-     "line": -13.0,
-     "prob": 0.3619
-    },
-    {
-     "team": "UTSA",
-     "line": 7.0,
-     "prob": 0.4509
-    },
-    {
-     "team": "Air Force",
-     "line": -7.0,
-     "prob": 0.5162
-    },
-    {
-     "team": "UTSA",
-     "line": 13.0,
-     "prob": 0.6137
-    }
-   ]
-  },
-  {
    "game_id": "rec_49c6667b37804f",
    "game": "Green Bay Packers @ Chicago Bears",
    "league": "NFL",
@@ -1768,21 +2123,21 @@
    "picks": [
     {
      "market": "spread",
-     "side": "away",
-     "team": "Green Bay Packers",
-     "line": 4.5,
-     "price": -107.0,
+     "side": "home",
+     "team": "Chicago Bears",
+     "line": -3.5,
+     "price": -112.0,
      "proj": 4.4,
-     "prob": 0.5042,
-     "edge": 0.3,
+     "prob": 0.5098,
+     "edge": 0.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Green Bay Packers +4.5 (spread)",
+     "selection": "Chicago Bears -3.5 (spread)",
      "game_id": "rec_49c6667b37804f",
      "game": "Green Bay Packers @ Chicago Bears",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     },
     {
      "market": "total",
@@ -1812,7 +2167,7 @@
      "prob": 0.3793,
      "edge": 0.0048,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1955,7 +2310,7 @@
      "prob": 0.4588,
      "edge": 0.0042,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2098,7 +2453,7 @@
      "prob": 0.4428,
      "edge": 0.0444,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -2239,7 +2594,7 @@
      "prob": 0.1988,
      "edge": -0.0012,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2335,21 +2690,21 @@
    "picks": [
     {
      "market": "spread",
-     "side": "away",
-     "team": "Washington Commanders",
-     "line": 7.0,
-     "price": -104.0,
+     "side": "home",
+     "team": "Minnesota Vikings",
+     "line": -6.5,
+     "price": -115.0,
      "proj": 6.4,
-     "prob": 0.5014,
-     "edge": 0.1,
+     "prob": 0.5056,
+     "edge": 0.4,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Washington Commanders +7 (spread)",
+     "selection": "Minnesota Vikings -6.5 (spread)",
      "game_id": "rec_b814bf8accfb4f",
      "game": "Washington Commanders @ Minnesota Vikings",
      "priority": "primary",
-     "pro_favorite": false
+     "pro_favorite": true
     },
     {
      "market": "total",
@@ -2379,7 +2734,7 @@
      "prob": 0.2949,
      "edge": 0.0076,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2521,7 +2876,7 @@
      "prob": 0.4741,
      "edge": 0.0336,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -2661,7 +3016,7 @@
      "prob": 0.4396,
      "edge": 0.0159,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2800,7 +3155,7 @@
      "prob": 0.4223,
      "edge": -0.0015,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2939,7 +3294,7 @@
      "prob": 0.3449,
      "edge": 0.017,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3037,21 +3392,21 @@
    "picks": [
     {
      "market": "spread",
-     "side": "home",
-     "team": "New Orleans Saints",
-     "line": -4.5,
-     "price": -108.0,
+     "side": "away",
+     "team": "Arizona Cardinals",
+     "line": 6.0,
+     "price": -111.0,
      "proj": 5.4,
-     "prob": 0.5014,
-     "edge": 0.1,
+     "prob": 0.5196,
+     "edge": 1.4,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "New Orleans Saints -4.5 (spread)",
+     "selection": "Arizona Cardinals +6 (spread)",
      "game_id": "rec_57845f5855a44d",
      "game": "Arizona Cardinals @ New Orleans Saints",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     },
     {
      "market": "total",
@@ -3081,7 +3436,7 @@
      "prob": 0.3316,
      "edge": 0.0142,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3224,7 +3579,7 @@
      "prob": 0.4077,
      "edge": 0.026,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3366,7 +3721,7 @@
      "prob": 0.5786,
      "edge": -0.0081,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3509,7 +3864,7 @@
      "prob": 0.5441,
      "edge": 0.1595,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3650,7 +4005,7 @@
      "prob": 0.2525,
      "edge": 0.0199,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3787,7 +4142,7 @@
      "prob": 0.4269,
      "edge": 0.0187,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3926,7 +4281,7 @@
      "prob": 0.3361,
      "edge": 0.0236,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4063,7 +4418,7 @@
      "prob": 0.4468,
      "edge": -0.0077,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4205,7 +4560,7 @@
      "prob": 0.568,
      "edge": 0.0028,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4347,7 +4702,7 @@
      "prob": 0.2739,
      "edge": -0.0038,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4483,18 +4838,18 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 0.0,
-     "price": 454.0,
+     "price": 453.0,
      "price_estimated": false,
      "proj": 10.59,
      "prob": 0.1962,
-     "edge": 0.0157,
+     "edge": 0.0154,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "New England Patriots ML +454",
+     "selection": "New England Patriots ML +453",
      "game_id": "rec_df1bb579917b49",
      "game": "New England Patriots @ Kansas City Chiefs",
      "priority": "primary",
