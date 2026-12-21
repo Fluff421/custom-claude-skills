@@ -31,7 +31,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | UTSA @ Air Force | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +280 | 28% | +1.9% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +13.5 (spread) | 52% | +5.7 pts | No Play | 0 |
-| Western Michigan @ Texas State | total | Under 56.5 | 51% | +1.1 pts | No Play | 0 |
+| Western Michigan @ Texas State | total | Under 57.5 | 52% | +1.4 pts | No Play | 0 |
 | Western Michigan @ Texas State | moneyline | Western Michigan ML +400 | 20% | -0.1% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +160 | 54% | +16.0% | Lean | 0.5 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Under 37.5 | 51% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +450 | 20% | +1.4% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +451 | 20% | +1.5% | No Play | 0 |
 
 ### NFL Best parlays
 
