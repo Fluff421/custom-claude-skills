@@ -28,14 +28,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +1.0% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.2 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +126 | 44% | -0.2% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.3 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +112 | 45% | -2.2% | No Play | 0 |
 | Western Michigan @ Texas State | spread | Western Michigan +14 (spread) | 52% | +6.2 pts | No Play | 0 |
 | Western Michigan @ Texas State | total | Under 59.5 | 52% | +1.9 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Western Michigan ML +390 | 20% | -0.5% | No Play | 0 |
+| Western Michigan @ Texas State | moneyline | Western Michigan ML +490 | 15% | -1.6% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3 (spread) | 52% | +5.1 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +132 | 43% | -0.3% | No Play | 0 |
@@ -49,7 +49,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +340 | 25% | +2.5% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 52% | +5.2 pts | No Play | 0 |
-| Marshall @ Central Michigan | total | Over 47.5 | 53% | +2.5 pts | Lean | 0.5 |
+| Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +136 | 43% | +0.3% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
@@ -60,19 +60,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 41.5 + Over 47.5: model 29.3%, needs +265 to break even (reference payout +265), edge +1.8%, No Play
-- Over 45.5 + Over 41.5: model 29.6%, needs +258 to break even (reference payout +258), edge +1.7%, No Play
+- Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
 - Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
 - Over 43.5 + Over 41.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
 - UTSA +10 (spread) + Over 41.5: model 29.3%, needs +258 to break even (reference payout +258), edge +1.4%, No Play
+- Over 42.5 + Over 41.5: model 29.6%, needs +254 to break even (reference payout +254), edge +1.3%, No Play
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 38.9%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
-- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 42.5 -> 36.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.3%, No Play
 
 ## NFL
 

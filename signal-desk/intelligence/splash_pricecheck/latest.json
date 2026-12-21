@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-21T18:39:46.622160+00:00",
- "snapshot_age_hours": 1.6,
+ "generated_at": "2026-12-21T19:39:14.741648+00:00",
+ "snapshot_age_hours": 2.6,
  "games": [
-  {
-   "game": "App State @ Middle Tennessee",
-   "record_id": "rec_07b3da831dee4e",
-   "league": "NCAAF",
-   "date": "2026-12-21",
-   "snapshot_id": "SPL-L-20261220-1112",
-   "captured_at_central": "2026-12-20 11:12:00 CST",
-   "splash_home_margin": -6.5,
-   "splash_total": 51.5,
-   "import_home_margin": null,
-   "import_total": 50.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_07b3da831dee4e",
-   "model_status": "",
-   "spread": {
-    "pick": "Middle Tennessee +6.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5154,
-    "edge": 0.58,
-    "proj": -2.5999999999999996,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Middle Tennessee +12.5 (teased)",
-     "prob": 0.6802
-    }
-   },
-   "total": {
-    "pick": "Over 51.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.516,
-    "edge": 1.31,
-    "proj": 52.81,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 45.5 (teased)",
-     "prob": 0.7129
-    }
-   },
-   "moneyline": {
-    "pick": "Middle Tennessee ML +235",
-    "tier": "No Play",
-    "prob": 0.354,
-    "edge": 0.0554,
-    "model_ml_side": "home"
-   }
-  },
   {
    "game": "Western Michigan @ Texas State",
    "record_id": "rec_8e694a46878042",
