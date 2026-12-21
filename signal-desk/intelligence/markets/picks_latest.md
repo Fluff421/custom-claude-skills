@@ -90,9 +90,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +1.5 (spread) | 55% | +4.2 pts | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +105 | 51% | +2.3% | No Play | 0 |
-| New York Jets @ Arizona Cardinals | spread | Arizona Cardinals +4.5 (spread) | 55% | +3.6 pts | Lean | 0.5 |
-| New York Jets @ Arizona Cardinals | total | Over 42.5 | 54% | +1.1 pts | No Play | 0 |
-| New York Jets @ Arizona Cardinals | moneyline | Arizona Cardinals ML +182 | 41% | +5.2% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 41.5 | 52% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +191 | 39% | +4.2% | Lean | 0.5 |
@@ -114,9 +111,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 55% | +3.9 pts | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 48.5 | 54% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +124 | 47% | +2.8% | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | spread | Los Angeles Rams -3.5 (spread) | 52% | +1.3 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | total | Under 52.5 | 54% | +1.1 pts | No Play | 0 |
-| Dallas Cowboys @ Los Angeles Rams | moneyline | Dallas Cowboys ML +181 | 37% | +1.5% | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.4 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Over 41.5 | 50% | +0.0 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.6% | No Play | 0 |
