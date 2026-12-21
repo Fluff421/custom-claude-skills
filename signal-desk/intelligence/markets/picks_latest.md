@@ -6,6 +6,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +0.8 pts | No Play | 0 |
+| Army @ Virginia Tech | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.3% | No Play | 0 |
+| Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.2 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +130 | 43% | -0.8% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.6 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -135 | 58% | +0.1% | No Play | 0 |
@@ -27,12 +36,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +105 | 47% | -1.8% | No Play | 0 |
-| Western Michigan @ Texas State | spread | Western Michigan +14 (spread) | 52% | +6.2 pts | No Play | 0 |
-| Western Michigan @ Texas State | total | Under 59.5 | 52% | +1.9 pts | No Play | 0 |
-| Western Michigan @ Texas State | moneyline | Western Michigan ML +490 | 15% | -2.0% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +3.4 pts | No Play | 0 |
-| Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 25% | +1.8% | No Play | 0 |
+| Toledo @ Georgia Southern | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +320 | 25% | +1.2% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.2% | No Play | 0 |
@@ -45,15 +51,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona State @ Washington | spread | Arizona State +9.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Arizona State @ Washington | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
 | Arizona State @ Washington | moneyline | Arizona State ML +280 | 27% | +0.8% | No Play | 0 |
-| Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +0.8 pts | No Play | 0 |
-| Army @ Virginia Tech | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.3% | No Play | 0 |
-| Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.2 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +130 | 43% | -0.8% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.6 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 52% | +5.2 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | +3.1 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.5% | No Play | 0 |
@@ -63,7 +60,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
 - Over 41.5 + Over 45.5: model 29.6%, needs +258 to break even (reference payout +258), edge +1.7%, No Play
 - Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
-- Over 41.5 + Over 43.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
+- Over 43.5 + Over 41.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
 - Over 46.5 + Over 41.5 + Over 45.5: model 15.8%, needs +590 to break even (reference payout +590), edge +1.3%, No Play
 
 ### NCAAF Best 6-point teasers
@@ -89,14 +86,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +264 | 30% | +2.5% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 43.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 60% | -0.3% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -153 | 60% | -0.8% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +172 | 40% | +2.8% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 51% | +0.4 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +134 | 43% | +0.1% | No Play | 0 |
-| Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +4.5 (spread) | 59% | +9.1 pts | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 58% | +8.1 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | +3.4 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 49% | +11.4% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 50% | +0.0 pts | No Play | 0 |
@@ -120,20 +117,20 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -2.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Under 40.5 | 50% | +0.0 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -139 | 59% | +0.4% | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.4 pts | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 36.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +457 | 19% | +1.5% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +456 | 20% | +1.6% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +300 | 31% | +6.1% | Strong Play | 1 |
-| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
+| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 53% | +2.8 pts | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 52% | +0.7 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +131 | 44% | +0.6% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +131 | 44% | +0.5% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Under 53.5 + Dallas Cowboys ML +169: model 29.8%, needs +430 to break even (reference payout +430), edge +10.9%, Max Play
-- Dallas Cowboys +4.5 (spread) + Under 53.5: model 35.8%, needs +285 to break even (reference payout +285), edge +9.8%, Max Play
+- Dallas Cowboys +3.5 (spread) + Under 53.5: model 35.2%, needs +285 to break even (reference payout +285), edge +9.2%, Max Play
 - Under 53.5 + Under 49.5: model 34.5%, needs +292 to break even (reference payout +292), edge +9.0%, Max Play
 - Dallas Cowboys ML +169 + Under 49.5: model 27.4%, needs +435 to break even (reference payout +435), edge +8.7%, Max Play
 - Under 53.5 + Under 53.5: model 35.1%, needs +276 to break even (reference payout +276), edge +8.6%, Max Play

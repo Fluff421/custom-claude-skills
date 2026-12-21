@@ -1,7 +1,425 @@
 {
- "generated_at": "2026-12-21T21:17:49+00:00",
+ "generated_at": "2026-12-21T21:28:33+00:00",
  "date": "2026-12-21",
  "games": [
+  {
+   "game_id": "rec_e422231038834e",
+   "game": "Army @ Virginia Tech",
+   "league": "NCAAF",
+   "date": "2026-12-28",
+   "frozen": false,
+   "line": 2.5,
+   "total_line": 49.5,
+   "model_margin": 3.6,
+   "blend_margin": 2.5896,
+   "proj_total": 51.312000000000005,
+   "factors": [
+    "injuries: home -0.49, away -0.2",
+    "weather: 44F, Sunny | no severity"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Virginia Tech",
+     "line": -2.5,
+     "price": -105.0,
+     "proj": 3.6,
+     "prob": 0.5024,
+     "edge": 0.8,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Virginia Tech -2.5 (spread)",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 49.5,
+     "price": -110.0,
+     "proj": 51.31,
+     "prob": 0.5222,
+     "edge": 1.81,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 49.5",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Virginia Tech",
+     "line": 0.0,
+     "price": -130.0,
+     "price_estimated": false,
+     "proj": 2.59,
+     "prob": 0.5685,
+     "edge": 0.0033,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Virginia Tech ML -130",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Army",
+     "base_line": 2.5,
+     "line": 8.5,
+     "price": 0.0,
+     "prob": 0.6382,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "Army +2.5 -> +8.5 (crosses 3 and 7)",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 49.5,
+     "line": 43.5,
+     "price": 0.0,
+     "prob": 0.6921,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 49.5 -> 43.5",
+     "game_id": "rec_e422231038834e",
+     "game": "Army @ Virginia Tech",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Virginia Tech",
+     "line": -5.5,
+     "prob": 0.4198
+    },
+    {
+     "team": "Army",
+     "line": -0.5,
+     "prob": 0.4205
+    },
+    {
+     "team": "Virginia Tech",
+     "line": 0.5,
+     "prob": 0.5795
+    },
+    {
+     "team": "Army",
+     "line": 5.5,
+     "prob": 0.5802
+    }
+   ]
+  },
+  {
+   "game_id": "rec_1c17b728291b4f",
+   "game": "Louisiana @ Jacksonville State",
+   "league": "NCAAF",
+   "date": "2026-12-23",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 49.5,
+   "model_margin": -0.49999999999999956,
+   "blend_margin": -2.7536,
+   "proj_total": 51.362,
+   "factors": [
+    "injuries: home -0.37, away -0.07",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Jacksonville State",
+     "line": 3.0,
+     "price": -108.0,
+     "proj": -0.49999999999999956,
+     "prob": 0.5065,
+     "edge": 2.2,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Jacksonville State +3 (spread)",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 49.5,
+     "price": -105.0,
+     "proj": 51.36,
+     "prob": 0.5228,
+     "edge": 1.86,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 49.5",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Jacksonville State",
+     "line": 0.0,
+     "price": 130.0,
+     "price_estimated": false,
+     "proj": -2.75,
+     "prob": 0.4272,
+     "edge": -0.0076,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Jacksonville State ML +130",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Jacksonville State",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.6349,
+     "push": 0.0232,
+     "crosses": [
+      7
+     ],
+     "selection": "Jacksonville State +3 -> +9 (crosses 7)",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 49.5,
+     "line": 43.5,
+     "price": 0.0,
+     "prob": 0.6932,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 49.5 -> 43.5",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Jacksonville State",
+     "line": 0.0,
+     "prob": 0.4163
+    },
+    {
+     "team": "Louisiana",
+     "line": -6.0,
+     "prob": 0.3967
+    },
+    {
+     "team": "Jacksonville State",
+     "line": 6.0,
+     "prob": 0.576
+    },
+    {
+     "team": "Louisiana",
+     "line": 0.0,
+     "prob": 0.5588
+    }
+   ]
+  },
+  {
+   "game_id": "rec_960cf423035946",
+   "game": "Liberty @ New Mexico",
+   "league": "NCAAF",
+   "date": "2026-12-23",
+   "frozen": false,
+   "line": -3.5,
+   "total_line": 43.5,
+   "model_margin": 2.6,
+   "blend_margin": -2.8728,
+   "proj_total": 47.096,
+   "factors": [
+    "injuries: home -0.64, away -0.13",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "New Mexico",
+     "line": 3.5,
+     "price": -115.0,
+     "proj": 2.6,
+     "prob": 0.5167,
+     "edge": 5.6,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New Mexico +3.5 (spread)",
+     "game_id": "rec_960cf423035946",
+     "game": "Liberty @ New Mexico",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 43.5,
+     "price": -118.0,
+     "proj": 47.1,
+     "prob": 0.5436,
+     "edge": 3.6,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Over 43.5",
+     "game_id": "rec_960cf423035946",
+     "game": "Liberty @ New Mexico",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "New Mexico",
+     "line": 0.0,
+     "price": 142.0,
+     "price_estimated": false,
+     "proj": -2.87,
+     "prob": 0.4241,
+     "edge": 0.0109,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New Mexico ML +142",
+     "game_id": "rec_960cf423035946",
+     "game": "Liberty @ New Mexico",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "New Mexico",
+     "base_line": 3.5,
+     "line": 9.5,
+     "price": 0.0,
+     "prob": 0.6523,
+     "push": 0,
+     "crosses": [
+      7
+     ],
+     "selection": "New Mexico +3.5 -> +9.5 (crosses 7)",
+     "game_id": "rec_960cf423035946",
+     "game": "Liberty @ New Mexico",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 43.5,
+     "line": 37.5,
+     "price": 0.0,
+     "prob": 0.7293,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 43.5 -> 37.5",
+     "game_id": "rec_960cf423035946",
+     "game": "Liberty @ New Mexico",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "New Mexico",
+     "line": 0.5,
+     "prob": 0.4381
+    },
+    {
+     "team": "Liberty",
+     "line": -6.5,
+     "prob": 0.3997
+    },
+    {
+     "team": "New Mexico",
+     "line": 6.5,
+     "prob": 0.6003
+    },
+    {
+     "team": "Liberty",
+     "line": -0.5,
+     "prob": 0.5619
+    }
+   ]
+  },
   {
    "game_id": "rec_cf082d514c4344",
    "game": "New York Giants @ Detroit Lions",
@@ -69,7 +487,7 @@
      "prob": 0.315,
      "edge": 0.0074,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -210,7 +628,7 @@
      "prob": 0.5758,
      "edge": 0.0013,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -285,148 +703,6 @@
    ]
   },
   {
-   "game_id": "rec_d03101cbf62f4b",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "frozen": false,
-   "line": -3.0,
-   "total_line": 42.5,
-   "model_margin": -6.4,
-   "blend_margin": -3.9048000000000003,
-   "proj_total": 42.86202941176471,
-   "factors": [
-    "revenge +0.3 to home",
-    "look-ahead +0.5 to home",
-    "injuries: home -0.55, away -1.74",
-    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-21] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-21]",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.3"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": -3.0,
-     "price": -108.0,
-     "proj": -6.4,
-     "prob": 0.5291,
-     "edge": 2.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Tampa Bay Buccaneers -3 (spread)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -112.0,
-     "proj": 42.86,
-     "prob": 0.5123,
-     "edge": 0.36,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 42.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "price": -158.0,
-     "price_estimated": false,
-     "proj": -3.9,
-     "prob": 0.6238,
-     "edge": 0.0114,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Tampa Bay Buccaneers ML -158",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "base_line": -3.0,
-     "line": 3.0,
-     "price": 0.0,
-     "prob": 0.6851,
-     "push": 0.0466,
-     "crosses": [
-      3
-     ],
-     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.7377,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Atlanta Falcons",
-     "line": 0.0,
-     "prob": 0.3684
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": -6.0,
-     "prob": 0.397
-    },
-    {
-     "team": "Atlanta Falcons",
-     "line": 6.0,
-     "prob": 0.5677
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "prob": 0.6044
-    }
-   ]
-  },
-  {
    "game_id": "rec_3c7a3f1e7dfa40",
    "game": "Stanford @ Oregon State",
    "league": "NCAAF",
@@ -491,7 +767,7 @@
      "prob": 0.5622,
      "edge": 0.0067,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -566,6 +842,148 @@
    ]
   },
   {
+   "game_id": "rec_d03101cbf62f4b",
+   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "league": "NFL",
+   "date": "2026-12-27",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 42.5,
+   "model_margin": -6.4,
+   "blend_margin": -3.9048000000000003,
+   "proj_total": 42.86202941176471,
+   "factors": [
+    "revenge +0.3 to home",
+    "look-ahead +0.5 to home",
+    "injuries: home -0.55, away -1.74",
+    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-21] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-21]",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.3"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": -3.0,
+     "price": -108.0,
+     "proj": -6.4,
+     "prob": 0.5291,
+     "edge": 2.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Tampa Bay Buccaneers -3 (spread)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 42.5,
+     "price": -112.0,
+     "proj": 42.86,
+     "prob": 0.5123,
+     "edge": 0.36,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 42.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "price": -158.0,
+     "price_estimated": false,
+     "proj": -3.9,
+     "prob": 0.6238,
+     "edge": 0.0114,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Tampa Bay Buccaneers ML -158",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "base_line": -3.0,
+     "line": 3.0,
+     "price": 0.0,
+     "prob": 0.6851,
+     "push": 0.0466,
+     "crosses": [
+      3
+     ],
+     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 42.5,
+     "line": 36.5,
+     "price": 0.0,
+     "prob": 0.7377,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 42.5 -> 36.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Atlanta Falcons",
+     "line": 0.0,
+     "prob": 0.3684
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": -6.0,
+     "prob": 0.397
+    },
+    {
+     "team": "Atlanta Falcons",
+     "line": 6.0,
+     "prob": 0.5677
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "prob": 0.6044
+    }
+   ]
+  },
+  {
    "game_id": "rec_aac0c7b85eaf45",
    "game": "James Madison @ Pittsburgh",
    "league": "NCAAF",
@@ -632,7 +1050,7 @@
      "prob": 0.3876,
      "edge": 0.0088,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -777,7 +1195,7 @@
      "prob": 0.2995,
      "edge": 0.0248,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -875,7 +1293,7 @@
      "side": "away",
      "team": "Carolina Panthers",
      "line": -3.0,
-     "price": -101.0,
+     "price": -104.0,
      "proj": 0.30000000000000004,
      "prob": 0.5012,
      "edge": 0.1,
@@ -910,18 +1328,18 @@
      "side": "away",
      "team": "Carolina Panthers",
      "line": 0.0,
-     "price": -150.0,
+     "price": -153.0,
      "price_estimated": false,
      "proj": -3.04,
      "prob": 0.5969,
-     "edge": -0.0031,
+     "edge": -0.0078,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Carolina Panthers ML -150",
+     "selection": "Carolina Panthers ML -153",
      "game_id": "rec_4ddbff127c854e",
      "game": "Carolina Panthers @ Pittsburgh Steelers",
      "priority": "primary",
@@ -1057,7 +1475,7 @@
      "prob": 0.2761,
      "edge": 0.0129,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1197,7 +1615,7 @@
      "prob": 0.3957,
      "edge": 0.0281,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1336,7 +1754,7 @@
      "prob": 0.5558,
      "edge": -0.0094,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1480,7 +1898,7 @@
      "prob": 0.428,
      "edge": 0.0007,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1580,15 +1998,15 @@
      "market": "spread",
      "side": "home",
      "team": "Dallas Cowboys",
-     "line": 4.5,
+     "line": 3.5,
      "price": -105.0,
      "proj": 0.10000000000000009,
-     "prob": 0.588,
-     "edge": 9.1,
+     "prob": 0.5785,
+     "edge": 8.1,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Dallas Cowboys +4.5 (spread)",
+     "selection": "Dallas Cowboys +3.5 (spread)",
      "game_id": "rec_d227b62e83bf4c",
      "game": "Jacksonville Jaguars @ Dallas Cowboys",
      "priority": "primary",
@@ -1622,7 +2040,7 @@
      "prob": 0.4856,
      "edge": 0.1139,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1766,7 +2184,7 @@
      "prob": 0.3887,
      "edge": -0.0004,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1909,7 +2327,7 @@
      "prob": 0.4511,
      "edge": 0.0182,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2049,7 +2467,7 @@
      "prob": 0.3654,
      "edge": 0.0083,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2188,7 +2606,7 @@
      "prob": 0.47,
      "edge": -0.0178,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2268,7 +2686,7 @@
    "game": "Western Michigan @ Texas State",
    "league": "NCAAF",
    "date": "2026-12-21",
-   "frozen": false,
+   "frozen": true,
    "line": 16.5,
    "total_line": 59.5,
    "model_margin": 8.1,
@@ -2330,7 +2748,7 @@
      "prob": 0.1493,
      "edge": -0.0202,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2470,7 +2888,7 @@
      "prob": 0.4173,
      "edge": 0.0108,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2612,7 +3030,7 @@
      "prob": 0.2777,
      "edge": 0.0007,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2691,10 +3109,10 @@
    "date": "2026-12-22",
    "frozen": false,
    "line": 10.5,
-   "total_line": 53.5,
+   "total_line": 52.5,
    "model_margin": 7.0,
    "blend_margin": 10.1192,
-   "proj_total": 54.146,
+   "proj_total": 53.446,
    "factors": [
     "injuries: home -0.19, away -0.33",
     "weather: 68F, wind 7mph, precip 21% | sev=0.00 | open-meteo"
@@ -2724,15 +3142,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 53.5,
+     "line": 52.5,
      "price": -110.0,
-     "proj": 54.15,
-     "prob": 0.5079,
-     "edge": 0.65,
+     "proj": 53.45,
+     "prob": 0.5116,
+     "edge": 0.95,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 53.5",
+     "selection": "Over 52.5",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "primary",
@@ -2743,18 +3161,18 @@
      "side": "away",
      "team": "Toledo",
      "line": 0.0,
-     "price": 330.0,
+     "price": 320.0,
      "price_estimated": false,
      "proj": 10.12,
      "prob": 0.2501,
-     "edge": 0.0175,
+     "edge": 0.012,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Toledo ML +330",
+     "selection": "Toledo ML +320",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "primary",
@@ -2784,13 +3202,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 53.5,
-     "line": 47.5,
+     "base_line": 52.5,
+     "line": 46.5,
      "price": 0.0,
-     "prob": 0.6661,
+     "prob": 0.6729,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 53.5 -> 47.5",
+     "selection": "Over 52.5 -> 46.5",
      "game_id": "rec_3f65032687ac4d",
      "game": "Toledo @ Georgia Southern",
      "priority": "secondary",
@@ -2886,7 +3304,7 @@
      "prob": 0.422,
      "edge": -0.0018,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3025,7 +3443,7 @@
      "prob": 0.3423,
      "edge": 0.0033,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3167,7 +3585,7 @@
      "prob": 0.2937,
      "edge": -0.0188,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3287,7 +3705,7 @@
      "market": "total",
      "side": "under",
      "line": 41.5,
-     "price": -110.0,
+     "price": -114.0,
      "proj": 39.91,
      "prob": 0.5536,
      "edge": 1.59,
@@ -3311,7 +3729,7 @@
      "prob": 0.4022,
      "edge": 0.0525,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3455,7 +3873,7 @@
      "prob": 0.586,
      "edge": 0.0044,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3734,7 +4152,7 @@
      "prob": 0.5676,
      "edge": 0.0024,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3876,7 +4294,7 @@
      "prob": 0.2715,
      "edge": 0.0083,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3957,13 +4375,13 @@
    "line": 10.5,
    "total_line": 36.5,
    "model_margin": 10.9,
-   "blend_margin": 10.6508,
-   "proj_total": 37.6296875,
+   "blend_margin": 10.613100000000001,
+   "proj_total": 37.6161875,
    "factors": [
     "travel +0.3 to home",
     "look-ahead -0.5 to home",
     "weather -0.3 to home",
-    "injuries: home -0.42, away -0.36",
+    "injuries: home -0.51, away -0.36",
     "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-21] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-21] [priced: Drake Maye led passing 2026-10-22]",
     "weather: 52F, wind 14mph, precip 0% | sev=0.25 | open-meteo"
    ],
@@ -3979,8 +4397,8 @@
      "line": -10.5,
      "price": -110.0,
      "proj": 10.9,
-     "prob": 0.5049,
-     "edge": 0.4,
+     "prob": 0.5036,
+     "edge": 0.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -3995,9 +4413,9 @@
      "side": "over",
      "line": 36.5,
      "price": -113.0,
-     "proj": 37.63,
-     "prob": 0.5382,
-     "edge": 1.13,
+     "proj": 37.62,
+     "prob": 0.5378,
+     "edge": 1.12,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4012,18 +4430,18 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 0.0,
-     "price": 457.0,
+     "price": 456.0,
      "price_estimated": false,
-     "proj": 10.65,
-     "prob": 0.1948,
-     "edge": 0.0153,
+     "proj": 10.61,
+     "prob": 0.1956,
+     "edge": 0.0158,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "New England Patriots ML +457",
+     "selection": "New England Patriots ML +456",
      "game_id": "rec_df1bb579917b49",
      "game": "New England Patriots @ Kansas City Chiefs",
      "priority": "primary",
@@ -4039,7 +4457,7 @@
      "base_line": 10.5,
      "line": 16.5,
      "price": 0.0,
-     "prob": 0.7078,
+     "prob": 0.7088,
      "push": 0,
      "crosses": [],
      "selection": "New England Patriots +10.5 -> +16.5",
@@ -4056,7 +4474,7 @@
      "base_line": 36.5,
      "line": 30.5,
      "price": 0.0,
-     "prob": 0.7621,
+     "prob": 0.7616,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 36.5 -> 30.5",
@@ -4071,22 +4489,22 @@
     {
      "team": "Kansas City Chiefs",
      "line": -13.5,
-     "prob": 0.3805
+     "prob": 0.3793
     },
     {
      "team": "New England Patriots",
      "line": 7.5,
-     "prob": 0.4379
+     "prob": 0.4391
     },
     {
      "team": "Kansas City Chiefs",
      "line": -7.5,
-     "prob": 0.5621
+     "prob": 0.5609
     },
     {
      "team": "New England Patriots",
      "line": 13.5,
-     "prob": 0.6195
+     "prob": 0.6207
     }
    ]
   },
@@ -4156,7 +4574,7 @@
      "prob": 0.3112,
      "edge": 0.0612,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -4229,424 +4647,6 @@
    ]
   },
   {
-   "game_id": "rec_e422231038834e",
-   "game": "Army @ Virginia Tech",
-   "league": "NCAAF",
-   "date": "2026-12-28",
-   "frozen": false,
-   "line": 2.5,
-   "total_line": 49.5,
-   "model_margin": 3.6,
-   "blend_margin": 2.5896,
-   "proj_total": 51.312000000000005,
-   "factors": [
-    "injuries: home -0.49, away -0.2",
-    "weather: 44F, Sunny | no severity"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Virginia Tech",
-     "line": -2.5,
-     "price": -105.0,
-     "proj": 3.6,
-     "prob": 0.5024,
-     "edge": 0.8,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Virginia Tech -2.5 (spread)",
-     "game_id": "rec_e422231038834e",
-     "game": "Army @ Virginia Tech",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 49.5,
-     "price": -110.0,
-     "proj": 51.31,
-     "prob": 0.5222,
-     "edge": 1.81,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 49.5",
-     "game_id": "rec_e422231038834e",
-     "game": "Army @ Virginia Tech",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Virginia Tech",
-     "line": 0.0,
-     "price": -130.0,
-     "price_estimated": false,
-     "proj": 2.59,
-     "prob": 0.5685,
-     "edge": 0.0033,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Virginia Tech ML -130",
-     "game_id": "rec_e422231038834e",
-     "game": "Army @ Virginia Tech",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Army",
-     "base_line": 2.5,
-     "line": 8.5,
-     "price": 0.0,
-     "prob": 0.6382,
-     "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "Army +2.5 -> +8.5 (crosses 3 and 7)",
-     "game_id": "rec_e422231038834e",
-     "game": "Army @ Virginia Tech",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 49.5,
-     "line": 43.5,
-     "price": 0.0,
-     "prob": 0.6921,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
-     "game_id": "rec_e422231038834e",
-     "game": "Army @ Virginia Tech",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Virginia Tech",
-     "line": -5.5,
-     "prob": 0.4198
-    },
-    {
-     "team": "Army",
-     "line": -0.5,
-     "prob": 0.4205
-    },
-    {
-     "team": "Virginia Tech",
-     "line": 0.5,
-     "prob": 0.5795
-    },
-    {
-     "team": "Army",
-     "line": 5.5,
-     "prob": 0.5802
-    }
-   ]
-  },
-  {
-   "game_id": "rec_1c17b728291b4f",
-   "game": "Louisiana @ Jacksonville State",
-   "league": "NCAAF",
-   "date": "2026-12-23",
-   "frozen": false,
-   "line": -3.0,
-   "total_line": 49.5,
-   "model_margin": -0.49999999999999956,
-   "blend_margin": -2.7536,
-   "proj_total": 51.362,
-   "factors": [
-    "injuries: home -0.37, away -0.07",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Jacksonville State",
-     "line": 3.0,
-     "price": -108.0,
-     "proj": -0.49999999999999956,
-     "prob": 0.5065,
-     "edge": 2.2,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Jacksonville State +3 (spread)",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 49.5,
-     "price": -105.0,
-     "proj": 51.36,
-     "prob": 0.5228,
-     "edge": 1.86,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 49.5",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Jacksonville State",
-     "line": 0.0,
-     "price": 130.0,
-     "price_estimated": false,
-     "proj": -2.75,
-     "prob": 0.4272,
-     "edge": -0.0076,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Jacksonville State ML +130",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Jacksonville State",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.6349,
-     "push": 0.0232,
-     "crosses": [
-      7
-     ],
-     "selection": "Jacksonville State +3 -> +9 (crosses 7)",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 49.5,
-     "line": 43.5,
-     "price": 0.0,
-     "prob": 0.6932,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Jacksonville State",
-     "line": 0.0,
-     "prob": 0.4163
-    },
-    {
-     "team": "Louisiana",
-     "line": -6.0,
-     "prob": 0.3967
-    },
-    {
-     "team": "Jacksonville State",
-     "line": 6.0,
-     "prob": 0.576
-    },
-    {
-     "team": "Louisiana",
-     "line": 0.0,
-     "prob": 0.5588
-    }
-   ]
-  },
-  {
-   "game_id": "rec_960cf423035946",
-   "game": "Liberty @ New Mexico",
-   "league": "NCAAF",
-   "date": "2026-12-23",
-   "frozen": false,
-   "line": -3.5,
-   "total_line": 43.5,
-   "model_margin": 2.6,
-   "blend_margin": -2.8728,
-   "proj_total": 47.096,
-   "factors": [
-    "injuries: home -0.64, away -0.13",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "New Mexico",
-     "line": 3.5,
-     "price": -115.0,
-     "proj": 2.6,
-     "prob": 0.5167,
-     "edge": 5.6,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "New Mexico +3.5 (spread)",
-     "game_id": "rec_960cf423035946",
-     "game": "Liberty @ New Mexico",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 43.5,
-     "price": -118.0,
-     "proj": 47.1,
-     "prob": 0.5436,
-     "edge": 3.6,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Over 43.5",
-     "game_id": "rec_960cf423035946",
-     "game": "Liberty @ New Mexico",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "New Mexico",
-     "line": 0.0,
-     "price": 142.0,
-     "price_estimated": false,
-     "proj": -2.87,
-     "prob": 0.4241,
-     "edge": 0.0109,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "New Mexico ML +142",
-     "game_id": "rec_960cf423035946",
-     "game": "Liberty @ New Mexico",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "New Mexico",
-     "base_line": 3.5,
-     "line": 9.5,
-     "price": 0.0,
-     "prob": 0.6523,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "New Mexico +3.5 -> +9.5 (crosses 7)",
-     "game_id": "rec_960cf423035946",
-     "game": "Liberty @ New Mexico",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 43.5,
-     "line": 37.5,
-     "price": 0.0,
-     "prob": 0.7293,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 43.5 -> 37.5",
-     "game_id": "rec_960cf423035946",
-     "game": "Liberty @ New Mexico",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "New Mexico",
-     "line": 0.5,
-     "prob": 0.4381
-    },
-    {
-     "team": "Liberty",
-     "line": -6.5,
-     "prob": 0.3997
-    },
-    {
-     "team": "New Mexico",
-     "line": 6.5,
-     "prob": 0.6003
-    },
-    {
-     "team": "Liberty",
-     "line": -0.5,
-     "prob": 0.5619
-    }
-   ]
-  },
-  {
    "game_id": "rec_c40fd586209449",
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "league": "NFL",
@@ -4655,12 +4655,12 @@
    "line": -3.0,
    "total_line": 47.5,
    "model_margin": -1.299999999999999,
-   "blend_margin": -1.9067,
-   "proj_total": 46.790014705882356,
+   "blend_margin": -1.9444000000000001,
+   "proj_total": 46.776514705882356,
    "factors": [
     "rest +0.5 to home",
     "travel +0.5 to home",
-    "injuries: home -0.42, away -0.6",
+    "injuries: home -0.51, away -0.6",
     "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-21] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-21]",
     "weather: 45F, Intermittent clouds | no severity"
    ],
@@ -4675,8 +4675,8 @@
      "line": 3.0,
      "price": -115.0,
      "proj": -1.299999999999999,
-     "prob": 0.5284,
-     "edge": 2.9,
+     "prob": 0.5274,
+     "edge": 2.8,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
@@ -4691,9 +4691,9 @@
      "side": "under",
      "line": 47.5,
      "price": -107.0,
-     "proj": 46.79,
-     "prob": 0.5241,
-     "edge": 0.71,
+     "proj": 46.78,
+     "prob": 0.5245,
+     "edge": 0.72,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4710,11 +4710,11 @@
      "line": 0.0,
      "price": 131.0,
      "price_estimated": false,
-     "proj": -1.91,
-     "prob": 0.4388,
-     "edge": 0.0059,
+     "proj": -1.94,
+     "prob": 0.4376,
+     "edge": 0.0047,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4735,7 +4735,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.7258,
+     "prob": 0.7248,
      "push": 0.0243,
      "crosses": [
       7
@@ -4754,7 +4754,7 @@
      "base_line": 47.5,
      "line": 53.5,
      "price": 0.0,
-     "prob": 0.7489,
+     "prob": 0.7493,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 47.5 -> 53.5",
@@ -4769,22 +4769,22 @@
     {
      "team": "Kansas City Chiefs",
      "line": 0.0,
-     "prob": 0.4276
+     "prob": 0.4265
     },
     {
      "team": "San Francisco 49ers",
      "line": -6.0,
-     "prob": 0.339
+     "prob": 0.34
     },
     {
      "team": "Kansas City Chiefs",
      "line": 6.0,
-     "prob": 0.6272
+     "prob": 0.6261
     },
     {
      "team": "San Francisco 49ers",
      "line": 0.0,
-     "prob": 0.5441
+     "prob": 0.5453
     }
    ]
   },
@@ -4853,7 +4853,7 @@
      "prob": 0.4229,
      "edge": 0.0148,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4929,6 +4929,504 @@
   }
  ],
  "combos": {
+  "NCAAF": {
+   "parlay": [
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_e84d479e99fe49",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5335,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Over 46.5",
+       "game": "Wyoming @ Tulane",
+       "line": 46.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5513,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2941,
+     "price": 265,
+     "break_even_prob": 0.2743,
+     "break_even_price": 265,
+     "edge": 0.0198,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5513,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_f7029d1410ff43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5379,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Marshall @ Central Michigan",
+       "line": 45.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2965,
+     "price": 258,
+     "break_even_prob": 0.2791,
+     "break_even_price": 258,
+     "edge": 0.0174,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5317,
+       "price": -110.0,
+       "pro_favorite": false,
+       "selection": "Under 64.5",
+       "game": "Stanford @ Oregon State",
+       "line": 64.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5513,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2931,
+     "price": 261,
+     "break_even_prob": 0.2767,
+     "break_even_price": 261,
+     "edge": 0.0164,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5436,
+       "price": -118.0,
+       "pro_favorite": false,
+       "selection": "Over 43.5",
+       "game": "Liberty @ New Mexico",
+       "line": 43.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5513,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2997,
+     "price": 250,
+     "break_even_prob": 0.286,
+     "break_even_price": 250,
+     "edge": 0.0137,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_e84d479e99fe49",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5335,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Over 46.5",
+       "game": "Wyoming @ Tulane",
+       "line": 46.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5513,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 41.5",
+       "game": "Minnesota @ UCF",
+       "line": 41.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_f7029d1410ff43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5379,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Marshall @ Central Michigan",
+       "line": 45.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.1582,
+     "price": 590,
+     "break_even_prob": 0.1449,
+     "break_even_price": 590,
+     "edge": 0.0133,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    }
+   ],
+   "teaser": [
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      },
+      {
+       "game_id": "rec_f7029d1410ff43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7197,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 45.5 -> 39.5",
+       "game": "Marshall @ Central Michigan",
+       "line": 39.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 45.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3896,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0049,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      },
+      {
+       "game_id": "rec_3137fc8a32df43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7171,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 42.5 -> 36.5",
+       "game": "Virginia @ Northwestern",
+       "line": 36.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 42.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3882,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0035,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      },
+      {
+       "game_id": "rec_e84d479e99fe49",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7121,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 46.5 -> 40.5",
+       "game": "Wyoming @ Tulane",
+       "line": 40.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 46.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3855,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0008,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_960cf423035946",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7293,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 43.5 -> 37.5",
+       "game": "Liberty @ New Mexico",
+       "line": 37.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 43.5
+      },
+      {
+       "game_id": "rec_3c7a3f1e7dfa40",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.7089,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Under 64.5 -> 70.5",
+       "game": "Stanford @ Oregon State",
+       "line": 70.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 64.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3837,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": -0.0009,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_f7029d1410ff43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7197,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 45.5 -> 39.5",
+       "game": "Marshall @ Central Michigan",
+       "line": 39.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 45.5
+      },
+      {
+       "game_id": "rec_3137fc8a32df43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7171,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 42.5 -> 36.5",
+       "game": "Virginia @ Northwestern",
+       "line": 36.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 42.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.383,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": -0.0016,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    }
+   ]
+  },
   "NFL": {
    "parlay": [
     {
@@ -4977,12 +5475,12 @@
        "game_id": "rec_d227b62e83bf4c",
        "market_kind": "spread",
        "side": "home",
-       "prob": 0.588,
+       "prob": 0.5785,
        "price": -105.0,
        "pro_favorite": false,
-       "selection": "Dallas Cowboys +4.5 (spread)",
+       "selection": "Dallas Cowboys +3.5 (spread)",
        "game": "Jacksonville Jaguars @ Dallas Cowboys",
-       "line": 4.5,
+       "line": 3.5,
        "grade_market": "spread"
       },
       {
@@ -4999,11 +5497,11 @@
       }
      ],
      "n_legs": 2,
-     "prob": 0.3583,
+     "prob": 0.3523,
      "price": 285,
      "break_even_prob": 0.2599,
      "break_even_price": 285,
-     "edge": 0.0984,
+     "edge": 0.0925,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
@@ -5411,504 +5909,6 @@
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
-     "same_game": false
-    }
-   ]
-  },
-  "NCAAF": {
-   "parlay": [
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_e84d479e99fe49",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5335,
-       "price": -108.0,
-       "pro_favorite": false,
-       "selection": "Over 46.5",
-       "game": "Wyoming @ Tulane",
-       "line": 46.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5513,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 41.5",
-       "game": "Minnesota @ UCF",
-       "line": 41.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.2941,
-     "price": 265,
-     "break_even_prob": 0.2743,
-     "break_even_price": 265,
-     "edge": 0.0198,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5513,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 41.5",
-       "game": "Minnesota @ UCF",
-       "line": 41.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5379,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 45.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 45.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.2965,
-     "price": 258,
-     "break_even_prob": 0.2791,
-     "break_even_price": 258,
-     "edge": 0.0174,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.5317,
-       "price": -110.0,
-       "pro_favorite": false,
-       "selection": "Under 64.5",
-       "game": "Stanford @ Oregon State",
-       "line": 64.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5513,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 41.5",
-       "game": "Minnesota @ UCF",
-       "line": 41.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.2931,
-     "price": 261,
-     "break_even_prob": 0.2767,
-     "break_even_price": 261,
-     "edge": 0.0164,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5513,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 41.5",
-       "game": "Minnesota @ UCF",
-       "line": 41.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5436,
-       "price": -118.0,
-       "pro_favorite": false,
-       "selection": "Over 43.5",
-       "game": "Liberty @ New Mexico",
-       "line": 43.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.2997,
-     "price": 250,
-     "break_even_prob": 0.286,
-     "break_even_price": 250,
-     "edge": 0.0137,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_e84d479e99fe49",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5335,
-       "price": -108.0,
-       "pro_favorite": false,
-       "selection": "Over 46.5",
-       "game": "Wyoming @ Tulane",
-       "line": 46.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5513,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 41.5",
-       "game": "Minnesota @ UCF",
-       "line": 41.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5379,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 45.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 45.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.1582,
-     "price": 590,
-     "break_even_prob": 0.1449,
-     "break_even_price": 590,
-     "edge": 0.0133,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    }
-   ],
-   "teaser": [
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7293,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
-       "game": "Liberty @ New Mexico",
-       "line": 37.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 43.5
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7197,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 45.5 -> 39.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 39.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 45.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.3896,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": 0.0049,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7293,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
-       "game": "Liberty @ New Mexico",
-       "line": 37.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 43.5
-      },
-      {
-       "game_id": "rec_3137fc8a32df43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7171,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 42.5 -> 36.5",
-       "game": "Virginia @ Northwestern",
-       "line": 36.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 42.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.3882,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": 0.0035,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7293,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
-       "game": "Liberty @ New Mexico",
-       "line": 37.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 43.5
-      },
-      {
-       "game_id": "rec_e84d479e99fe49",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7121,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 46.5 -> 40.5",
-       "game": "Wyoming @ Tulane",
-       "line": 40.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 46.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.3855,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": 0.0008,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
-       "game_id": "rec_960cf423035946",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7293,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
-       "game": "Liberty @ New Mexico",
-       "line": 37.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 43.5
-      },
-      {
-       "game_id": "rec_3c7a3f1e7dfa40",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.7089,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Under 64.5 -> 70.5",
-       "game": "Stanford @ Oregon State",
-       "line": 70.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 64.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.3837,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": -0.0009,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7197,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 45.5 -> 39.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 39.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 45.5
-      },
-      {
-       "game_id": "rec_3137fc8a32df43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7171,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 42.5 -> 36.5",
-       "game": "Virginia @ Northwestern",
-       "line": 36.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 42.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.383,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": -0.0016,
-     "edge_unit": "prob",
-     "tier": "No Play",
-     "units": 0.0,
      "same_game": false
     }
    ]
