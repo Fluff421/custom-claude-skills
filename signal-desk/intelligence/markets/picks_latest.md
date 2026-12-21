@@ -11,7 +11,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.3% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 51% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +130 | 43% | -0.8% | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +136 | 43% | +0.4% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.6 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
@@ -60,8 +60,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
 - Over 41.5 + Over 45.5: model 29.6%, needs +258 to break even (reference payout +258), edge +1.7%, No Play
 - Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
+- UTSA +10 (spread) + Over 41.5: model 28.9%, needs +265 to break even (reference payout +265), edge +1.5%, No Play
 - Over 43.5 + Over 41.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
-- Over 46.5 + Over 41.5 + Over 45.5: model 15.8%, needs +590 to break even (reference payout +590), edge +1.3%, No Play
 
 ### NCAAF Best 6-point teasers
 
@@ -76,8 +76,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | New York Giants @ Detroit Lions | spread | New York Giants +6 (spread) | 50% | +0.1 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | total | Under 48.5 | 52% | +0.7 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +222 | 32% | +0.4% | No Play | 0 |
+| New York Giants @ Detroit Lions | total | Under 49.5 | 54% | +1.0 pts | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +232 | 32% | +1.4% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 51% | +0.4 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -158 | 62% | +1.1% | No Play | 0 |
@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +276 | 30% | +3.4% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 43.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Pittsburgh Steelers ML +140 | 40% | -1.4% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -154 | 60% | -0.9% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +171 | 40% | +2.7% | No Play | 0 |
@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 49% | +11.4% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +156 | 39% | -0.2% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +161 | 39% | +0.6% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +2.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +131 | 45% | +1.8% | No Play | 0 |
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +146 | 42% | +1.1% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +261 | 28% | +0.1% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +264 | 28% | +0.3% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +0.8 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +220 | 29% | -1.9% | No Play | 0 |
@@ -116,10 +116,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +186 | 40% | +5.2% | Lean | 0.5 |
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -2.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Under 40.5 | 50% | +0.0 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -139 | 59% | +0.4% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -149 | 60% | -0.3% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 36.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +456 | 20% | +1.6% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +457 | 20% | +1.6% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +294 | 31% | +5.7% | Lean | 0.5 |
@@ -129,10 +129,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 53.5 + Dallas Cowboys ML +169: model 29.8%, needs +430 to break even (reference payout +430), edge +10.9%, Max Play
-- Dallas Cowboys +3.5 (spread) + Under 53.5: model 35.2%, needs +285 to break even (reference payout +285), edge +9.2%, Max Play
-- Under 53.5 + Under 53.5: model 35.1%, needs +285 to break even (reference payout +285), edge +9.2%, Max Play
-- Under 53.5 + Under 49.5: model 34.5%, needs +292 to break even (reference payout +292), edge +9.0%, Max Play
+- Under 53.5 + Dallas Cowboys ML +169: model 29.8%, needs +428 to break even (reference payout +428), edge +10.8%, Max Play
+- Dallas Cowboys +3.5 (spread) + Under 53.5: model 35.2%, needs +283 to break even (reference payout +283), edge +9.1%, Max Play
+- Under 53.5 + Under 53.5: model 35.1%, needs +283 to break even (reference payout +283), edge +9.0%, Max Play
+- Under 53.5 + Under 49.5: model 34.5%, needs +290 to break even (reference payout +290), edge +8.9%, Max Play
 - Dallas Cowboys ML +169 + Under 53.5: model 27.9%, needs +425 to break even (reference payout +425), edge +8.8%, Max Play
 
 ### NFL Best 6-point teasers
