@@ -154,11 +154,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Los Angeles Chargers @ Miami Dolphins | total | Under 41.5 | 56% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +179 | 40% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 63% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +173 | 46% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +167 | 48% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
+- NFL parlay: Under 53.5 + Dallas Cowboys ML +167 | model 30.0%, needs +426 to break even, edge +11.0%, Max Play
+- NFL parlay: Dallas Cowboys +4.5 (spread) + Under 53.5 | model 36.2%, needs +287 to break even, edge +10.3%, Max Play
 - NFL parlay: Under 53.5 + Under 53.5 | model 36.9%, needs +276 to break even, edge +10.3%, Max Play
-- NFL parlay: Under 53.5 + Dallas Cowboys ML +173 | model 28.6%, needs +438 to break even, edge +10.0%, Max Play
-- NFL parlay: Under 48.5 + Under 53.5 | model 35.3%, needs +287 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5 | model 52.9%, needs +160 to break even, edge +14.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 48.5 -> 54.5 | model 52.9%, needs +160 to break even, edge +14.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 52.5%, needs +160 to break even, edge +14.0%, Max Play
