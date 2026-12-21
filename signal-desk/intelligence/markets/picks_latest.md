@@ -119,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -149 | 60% | -0.3% | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | New England Patriots @ Kansas City Chiefs | total | Over 36.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +457 | 20% | +1.6% | No Play | 0 |
+| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +467 | 20% | +1.9% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +294 | 31% | +5.7% | Lean | 0.5 |
