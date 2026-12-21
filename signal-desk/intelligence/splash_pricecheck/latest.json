@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T12:40:18.054813+00:00",
- "snapshot_age_hours": 19.5,
+ "generated_at": "2026-12-21T13:39:15.751407+00:00",
+ "snapshot_age_hours": 20.5,
  "games": [
   {
    "game": "App State @ Middle Tennessee",
@@ -12,7 +12,7 @@
    "splash_home_margin": -6.5,
    "splash_total": 51.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 50.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_07b3da831dee4e",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.516,
     "edge": 1.31,
     "proj": 52.81,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 45.5 (teased)",
      "prob": 0.7129
