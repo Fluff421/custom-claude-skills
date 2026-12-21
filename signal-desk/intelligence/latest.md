@@ -139,7 +139,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Duke @ Arizona; Army @ Virginia Tech; James Madison @ Pittsburgh; Virginia @ Northwestern; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; Wyoming @ Tulane
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Duke @ Arizona; Stanford @ Oregon State; Army @ Virginia Tech; James Madison @ Pittsburgh; Wyoming @ Tulane
 - 2 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 18 games (comes from the Grok feed only)
 
@@ -151,27 +151,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -153 | 64% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 33% | Strong Play | 1.0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +187 | 39% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +322 | 33% | Max Play | 1.0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +188 | 39% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 59% | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | total | Under 50.5 | 55% | Lean | 0.5 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +151 | 44% | Lean | 0.5 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +127 | 47% | Lean | 0.5 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +146 | 44% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 42% | Lean | 0.5 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +170 | 42% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 62% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +160 | 50% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +172 | 48% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | Lean | 0.5 |
-- NFL parlay: Under 53.5 + Dallas Cowboys ML +160 | model 30.9%, needs +412 to break even, edge +11.4%, Max Play
-- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 53.5 | model 37.0%, needs +276 to break even, edge +10.5%, Max Play
-- NFL parlay: Under 48.5 + Under 53.5 | model 36.8%, needs +276 to break even, edge +10.3%, Max Play
+- NFL parlay: Under 53.5 + Dallas Cowboys ML +172 | model 29.8%, needs +436 to break even, edge +11.2%, Max Play
+- NFL parlay: Under 48.5 + Under 53.5 | model 36.8%, needs +287 to break even, edge +11.0%, Max Play
+- NFL parlay: Dallas Cowboys +3.5 (spread) + Under 53.5 | model 37.0%, needs +270 to break even, edge +10.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 54.4%, needs +160 to break even, edge +16.0%, Max Play
+- NFL teaser: Under 48.5 -> 54.5 + Under 53.5 -> 59.5 + Dallas Cowboys +4.5 -> +10.5 (crosses 7) | model 52.8%, needs +160 to break even, edge +14.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 52.2%, needs +160 to break even, edge +13.7%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5 | model 52.0%, needs +160 to break even, edge +13.5%, Max Play
 - NCAAF parlay: Over 44.5 + Over 41.5 | model 29.8%, needs +275 to break even, edge +3.1%, Lean
 - NCAAF parlay: Over 45.5 + Over 44.5 | model 29.0%, needs +281 to break even, edge +2.8%, Lean
 - NCAAF parlay: Over 44.5 + Over 47.5 | model 28.7%, needs +281 to break even, edge +2.4%, Lean
