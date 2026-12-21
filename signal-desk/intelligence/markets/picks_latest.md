@@ -48,9 +48,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +330 | 25% | +2.0% | No Play | 0 |
-| App State @ Middle Tennessee | spread | Middle Tennessee +7 (spread) | 52% | +4.6 pts | No Play | 0 |
-| App State @ Middle Tennessee | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| App State @ Middle Tennessee | moneyline | Middle Tennessee ML +220 | 34% | +2.4% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 52% | +5.2 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 47.5 | 53% | +2.5 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 43% | +1.9% | No Play | 0 |
@@ -113,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +150 | 42% | +2.0% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -6.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.7% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +245 | 29% | -0.1% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 54% | +4.1 pts | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.9 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +129 | 45% | +1.7% | No Play | 0 |
