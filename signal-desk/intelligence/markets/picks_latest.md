@@ -6,21 +6,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.3 pts | No Play | 0 |
+| Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Virginia @ Northwestern | moneyline | Northwestern ML -142 | 58% | -0.9% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +2.8 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.0 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +180 | 37% | +1.0% | No Play | 0 |
+| Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.6 pts | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -125 | 57% | +1.2% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +1.1 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 49.5 | 50% | +0.0 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.5% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 51% | +2.9 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 37% | -0.3% | No Play | 0 |
-| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.3 pts | No Play | 0 |
-| Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Virginia @ Northwestern | moneyline | Northwestern ML -142 | 58% | -0.9% | No Play | 0 |
-| Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.6 pts | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
-| Stanford @ Oregon State | moneyline | Oregon State ML -125 | 57% | +1.2% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.3 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Tulane ML +105 | 47% | -1.5% | No Play | 0 |

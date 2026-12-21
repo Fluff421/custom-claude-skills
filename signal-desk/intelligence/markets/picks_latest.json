@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:38:54+00:00",
+ "generated_at": "2026-12-21T11:00:34+00:00",
  "date": "2026-12-21",
  "games": [
   {
@@ -66,7 +66,7 @@
      "prob": 0.2961,
      "edge": 0.0071,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -141,6 +141,289 @@
    ]
   },
   {
+   "game_id": "rec_3137fc8a32df43",
+   "game": "Virginia @ Northwestern",
+   "league": "NCAAF",
+   "date": "2026-12-26",
+   "frozen": false,
+   "line": 2.5,
+   "total_line": 42.5,
+   "model_margin": 5.6,
+   "blend_margin": 2.9653,
+   "proj_total": 45.489,
+   "factors": [
+    "weather -0.1 to home",
+    "injuries: home -0.27, away -0.66",
+    "weather: 50F, wind 13mph, precip 0% | sev=0.25 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -0.9",
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Northwestern",
+     "line": -2.5,
+     "price": -110.0,
+     "proj": 5.6,
+     "prob": 0.5124,
+     "edge": 3.3,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Northwestern -2.5 (spread)",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 42.5,
+     "price": -115.0,
+     "proj": 45.49,
+     "prob": 0.5364,
+     "edge": 2.99,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Over 42.5",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Northwestern",
+     "line": 0.0,
+     "price": -142.0,
+     "price_estimated": false,
+     "proj": 2.97,
+     "prob": 0.5783,
+     "edge": -0.0085,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Northwestern ML -142",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Northwestern",
+     "base_line": -2.5,
+     "line": 3.5,
+     "price": 0.0,
+     "prob": 0.6438,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Northwestern -2.5 -> +3.5 (crosses 3)",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 42.5,
+     "line": 36.5,
+     "price": 0.0,
+     "prob": 0.7171,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 42.5 -> 36.5",
+     "game_id": "rec_3137fc8a32df43",
+     "game": "Virginia @ Northwestern",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Northwestern",
+     "line": -5.5,
+     "prob": 0.4294
+    },
+    {
+     "team": "Virginia",
+     "line": -0.5,
+     "prob": 0.4109
+    },
+    {
+     "team": "Northwestern",
+     "line": 0.5,
+     "prob": 0.5891
+    },
+    {
+     "team": "Virginia",
+     "line": 5.5,
+     "prob": 0.5706
+    }
+   ]
+  },
+  {
+   "game_id": "rec_d03101cbf62f4b",
+   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "league": "NFL",
+   "date": "2026-12-27",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 42.5,
+   "model_margin": -6.4,
+   "blend_margin": -4.305,
+   "proj_total": 42.56815625,
+   "factors": [
+    "revenge +0.3 to home",
+    "look-ahead +0.5 to home",
+    "injuries: home -2.18, away -1.74",
+    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-20] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-20]",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.6"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": -3.0,
+     "price": -107.0,
+     "proj": -6.4,
+     "prob": 0.5386,
+     "edge": 3.0,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Tampa Bay Buccaneers -3 (spread)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 42.5,
+     "price": -110.0,
+     "proj": 42.57,
+     "prob": 0.5023,
+     "edge": 0.07,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 42.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "price": -153.0,
+     "price_estimated": false,
+     "proj": -4.3,
+     "prob": 0.636,
+     "edge": 0.0312,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Tampa Bay Buccaneers ML -153",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Tampa Bay Buccaneers",
+     "base_line": -3.0,
+     "line": 3.0,
+     "price": 0.0,
+     "prob": 0.6959,
+     "push": 0.0458,
+     "crosses": [
+      3
+     ],
+     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 42.5,
+     "line": 36.5,
+     "price": 0.0,
+     "prob": 0.728,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 42.5 -> 36.5",
+     "game_id": "rec_d03101cbf62f4b",
+     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Atlanta Falcons",
+     "line": 0.0,
+     "prob": 0.3568
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": -6.0,
+     "prob": 0.409
+    },
+    {
+     "team": "Atlanta Falcons",
+     "line": 6.0,
+     "prob": 0.5555
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "line": 0.0,
+     "prob": 0.6162
+    }
+   ]
+  },
+  {
    "game_id": "rec_7dda3eb708524b",
    "game": "Duke @ Arizona",
    "league": "NCAAF",
@@ -200,7 +483,7 @@
      "prob": 0.3669,
      "edge": 0.0097,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -275,6 +558,145 @@
    ]
   },
   {
+   "game_id": "rec_3c7a3f1e7dfa40",
+   "game": "Stanford @ Oregon State",
+   "league": "NCAAF",
+   "date": "2026-12-23",
+   "frozen": false,
+   "line": 1.5,
+   "total_line": 64.5,
+   "model_margin": 8.899999999999999,
+   "blend_margin": 2.5716,
+   "proj_total": 61.904,
+   "factors": [
+    "injuries: home -0.0, away -0.23",
+    "weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Oregon State",
+     "line": -1.5,
+     "price": -112.0,
+     "proj": 8.899999999999999,
+     "prob": 0.5245,
+     "edge": 7.6,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Oregon State -1.5 (spread)",
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "priority": "primary",
+     "pro_favorite": true
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 64.5,
+     "price": -110.0,
+     "proj": 61.9,
+     "prob": 0.5317,
+     "edge": 2.6,
+     "edge_unit": "pts",
+     "tier": "Lean",
+     "units": 0.5,
+     "selection": "Under 64.5",
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Oregon State",
+     "line": 0.0,
+     "price": -125.0,
+     "price_estimated": false,
+     "proj": 2.57,
+     "prob": 0.568,
+     "edge": 0.0125,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Oregon State ML -125",
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Oregon State",
+     "base_line": -1.5,
+     "line": 4.5,
+     "price": 0.0,
+     "prob": 0.6554,
+     "push": 0,
+     "crosses": [
+      3
+     ],
+     "selection": "Oregon State -1.5 -> +4.5 (crosses 3)",
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 64.5,
+     "line": 70.5,
+     "price": 0.0,
+     "prob": 0.7089,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 64.5 -> 70.5",
+     "game_id": "rec_3c7a3f1e7dfa40",
+     "game": "Stanford @ Oregon State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Oregon State",
+     "line": -4.5,
+     "prob": 0.4443
+    },
+    {
+     "team": "Stanford",
+     "line": -1.5,
+     "prob": 0.3963
+    },
+    {
+     "team": "Oregon State",
+     "line": 1.5,
+     "prob": 0.6037
+    },
+    {
+     "team": "Stanford",
+     "line": 4.5,
+     "prob": 0.5557
+    }
+   ]
+  },
+  {
    "game_id": "rec_e422231038834e",
    "game": "Army @ Virginia Tech",
    "league": "NCAAF",
@@ -334,7 +756,7 @@
      "prob": 0.5702,
      "edge": 0.005,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -475,7 +897,7 @@
      "prob": 0.3672,
      "edge": -0.0031,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -550,428 +972,6 @@
    ]
   },
   {
-   "game_id": "rec_3137fc8a32df43",
-   "game": "Virginia @ Northwestern",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": 2.5,
-   "total_line": 42.5,
-   "model_margin": 5.6,
-   "blend_margin": 2.9653,
-   "proj_total": 45.489,
-   "factors": [
-    "weather -0.1 to home",
-    "injuries: home -0.27, away -0.66",
-    "weather: 50F, wind 13mph, precip 0% | sev=0.25 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -0.9",
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Northwestern",
-     "line": -2.5,
-     "price": -110.0,
-     "proj": 5.6,
-     "prob": 0.5124,
-     "edge": 3.3,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Northwestern -2.5 (spread)",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -115.0,
-     "proj": 45.49,
-     "prob": 0.5364,
-     "edge": 2.99,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Over 42.5",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Northwestern",
-     "line": 0.0,
-     "price": -142.0,
-     "price_estimated": false,
-     "proj": 2.97,
-     "prob": 0.5783,
-     "edge": -0.0085,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Northwestern ML -142",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Northwestern",
-     "base_line": -2.5,
-     "line": 3.5,
-     "price": 0.0,
-     "prob": 0.6438,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Northwestern -2.5 -> +3.5 (crosses 3)",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.7171,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_3137fc8a32df43",
-     "game": "Virginia @ Northwestern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Northwestern",
-     "line": -5.5,
-     "prob": 0.4294
-    },
-    {
-     "team": "Virginia",
-     "line": -0.5,
-     "prob": 0.4109
-    },
-    {
-     "team": "Northwestern",
-     "line": 0.5,
-     "prob": 0.5891
-    },
-    {
-     "team": "Virginia",
-     "line": 5.5,
-     "prob": 0.5706
-    }
-   ]
-  },
-  {
-   "game_id": "rec_3c7a3f1e7dfa40",
-   "game": "Stanford @ Oregon State",
-   "league": "NCAAF",
-   "date": "2026-12-23",
-   "frozen": false,
-   "line": 1.5,
-   "total_line": 64.5,
-   "model_margin": 8.899999999999999,
-   "blend_margin": 2.5716,
-   "proj_total": 61.904,
-   "factors": [
-    "injuries: home -0.0, away -0.23",
-    "weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Oregon State",
-     "line": -1.5,
-     "price": -112.0,
-     "proj": 8.899999999999999,
-     "prob": 0.5245,
-     "edge": 7.6,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Oregon State -1.5 (spread)",
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 64.5,
-     "price": -110.0,
-     "proj": 61.9,
-     "prob": 0.5317,
-     "edge": 2.6,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Under 64.5",
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Oregon State",
-     "line": 0.0,
-     "price": -125.0,
-     "price_estimated": false,
-     "proj": 2.57,
-     "prob": 0.568,
-     "edge": 0.0125,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Oregon State ML -125",
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Oregon State",
-     "base_line": -1.5,
-     "line": 4.5,
-     "price": 0.0,
-     "prob": 0.6554,
-     "push": 0,
-     "crosses": [
-      3
-     ],
-     "selection": "Oregon State -1.5 -> +4.5 (crosses 3)",
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 64.5,
-     "line": 70.5,
-     "price": 0.0,
-     "prob": 0.7089,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 64.5 -> 70.5",
-     "game_id": "rec_3c7a3f1e7dfa40",
-     "game": "Stanford @ Oregon State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Oregon State",
-     "line": -4.5,
-     "prob": 0.4443
-    },
-    {
-     "team": "Stanford",
-     "line": -1.5,
-     "prob": 0.3963
-    },
-    {
-     "team": "Oregon State",
-     "line": 1.5,
-     "prob": 0.6037
-    },
-    {
-     "team": "Stanford",
-     "line": 4.5,
-     "prob": 0.5557
-    }
-   ]
-  },
-  {
-   "game_id": "rec_d03101cbf62f4b",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "frozen": false,
-   "line": -3.0,
-   "total_line": 42.5,
-   "model_margin": -6.4,
-   "blend_margin": -4.305,
-   "proj_total": 42.56815625,
-   "factors": [
-    "revenge +0.3 to home",
-    "look-ahead +0.5 to home",
-    "injuries: home -2.18, away -1.74",
-    "QB: HOME QB PLAYING Andy Dalton [auto espn 2026-12-20] | AWAY QB PLAYING Baker Mayfield [auto espn 2026-12-20]",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.6"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": -3.0,
-     "price": -107.0,
-     "proj": -6.4,
-     "prob": 0.5386,
-     "edge": 3.0,
-     "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers -3 (spread)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -110.0,
-     "proj": 42.57,
-     "prob": 0.5023,
-     "edge": 0.07,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 42.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "price": -153.0,
-     "price_estimated": false,
-     "proj": -4.3,
-     "prob": 0.636,
-     "edge": 0.0312,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Tampa Bay Buccaneers ML -153",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Tampa Bay Buccaneers",
-     "base_line": -3.0,
-     "line": 3.0,
-     "price": 0.0,
-     "prob": 0.6959,
-     "push": 0.0458,
-     "crosses": [
-      3
-     ],
-     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.728,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_d03101cbf62f4b",
-     "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Atlanta Falcons",
-     "line": 0.0,
-     "prob": 0.3568
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": -6.0,
-     "prob": 0.409
-    },
-    {
-     "team": "Atlanta Falcons",
-     "line": 6.0,
-     "prob": 0.5555
-    },
-    {
-     "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "prob": 0.6162
-    }
-   ]
-  },
-  {
    "game_id": "rec_e84d479e99fe49",
    "game": "Wyoming @ Tulane",
    "league": "NCAAF",
@@ -1036,7 +1036,7 @@
      "prob": 0.4725,
      "edge": -0.0153,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1177,7 +1177,7 @@
      "prob": 0.3272,
      "edge": 0.0851,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -1321,7 +1321,7 @@
      "prob": 0.3183,
      "edge": 0.0268,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1461,7 +1461,7 @@
      "prob": 0.4616,
      "edge": -0.0124,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1604,7 +1604,7 @@
      "prob": 0.3887,
      "edge": 0.0403,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1743,7 +1743,7 @@
      "prob": 0.4289,
      "edge": -0.0059,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1884,7 +1884,7 @@
      "prob": 0.2823,
      "edge": 0.0191,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2023,7 +2023,7 @@
      "prob": 0.4386,
      "edge": 0.0131,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2167,7 +2167,7 @@
      "prob": 0.386,
      "edge": 0.0129,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2310,7 +2310,7 @@
      "prob": 0.4476,
      "edge": -0.0069,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2386,6 +2386,145 @@
    ]
   },
   {
+   "game_id": "rec_8e694a46878042",
+   "game": "Western Michigan @ Texas State",
+   "league": "NCAAF",
+   "date": "2026-12-21",
+   "frozen": false,
+   "line": 13.5,
+   "total_line": 57.5,
+   "model_margin": 8.1,
+   "blend_margin": 12.6963,
+   "proj_total": 56.147,
+   "factors": [
+    "weather -0.2 to home",
+    "injuries: home -0.14, away -0.0",
+    "weather: 37F, wind 11mph, precip 3% | sev=0.25 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -0.9",
+    "injuries -0.0"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Western Michigan",
+     "line": 13.5,
+     "price": -108.0,
+     "proj": 8.1,
+     "prob": 0.5214,
+     "edge": 5.7,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Western Michigan +13.5 (spread)",
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 57.5,
+     "price": -115.0,
+     "proj": 56.15,
+     "prob": 0.5166,
+     "edge": 1.35,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 57.5",
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Western Michigan",
+     "line": 0.0,
+     "price": 400.0,
+     "price_estimated": false,
+     "proj": 12.7,
+     "prob": 0.1988,
+     "edge": -0.0012,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Western Michigan ML +400",
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Western Michigan",
+     "base_line": 13.5,
+     "line": 19.5,
+     "price": 0.0,
+     "prob": 0.659,
+     "push": 0,
+     "crosses": [],
+     "selection": "Western Michigan +13.5 -> +19.5",
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 57.5,
+     "line": 63.5,
+     "price": 0.0,
+     "prob": 0.682,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 57.5 -> 63.5",
+     "game_id": "rec_8e694a46878042",
+     "game": "Western Michigan @ Texas State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Texas State",
+     "line": -16.5,
+     "prob": 0.3862
+    },
+    {
+     "team": "Western Michigan",
+     "line": 10.5,
+     "prob": 0.4576
+    },
+    {
+     "team": "Texas State",
+     "line": -10.5,
+     "prob": 0.5424
+    },
+    {
+     "team": "Western Michigan",
+     "line": 16.5,
+     "prob": 0.6138
+    }
+   ]
+  },
+  {
    "game_id": "rec_11fb48ecc11f4b",
    "game": "Buffalo Bills @ Denver Broncos",
    "league": "NFL",
@@ -2453,7 +2592,7 @@
      "prob": 0.4386,
      "edge": 0.0402,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -2528,145 +2667,6 @@
    ]
   },
   {
-   "game_id": "rec_8e694a46878042",
-   "game": "Western Michigan @ Texas State",
-   "league": "NCAAF",
-   "date": "2026-12-21",
-   "frozen": false,
-   "line": 13.5,
-   "total_line": 57.5,
-   "model_margin": 8.1,
-   "blend_margin": 12.6963,
-   "proj_total": 56.147,
-   "factors": [
-    "weather -0.2 to home",
-    "injuries: home -0.14, away -0.0",
-    "weather: 37F, wind 11mph, precip 3% | sev=0.25 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -0.9",
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Western Michigan",
-     "line": 13.5,
-     "price": -108.0,
-     "proj": 8.1,
-     "prob": 0.5214,
-     "edge": 5.7,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Western Michigan +13.5 (spread)",
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 57.5,
-     "price": -115.0,
-     "proj": 56.15,
-     "prob": 0.5166,
-     "edge": 1.35,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 57.5",
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Western Michigan",
-     "line": 0.0,
-     "price": 400.0,
-     "price_estimated": false,
-     "proj": 12.7,
-     "prob": 0.1988,
-     "edge": -0.0012,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Western Michigan ML +400",
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Western Michigan",
-     "base_line": 13.5,
-     "line": 19.5,
-     "price": 0.0,
-     "prob": 0.659,
-     "push": 0,
-     "crosses": [],
-     "selection": "Western Michigan +13.5 -> +19.5",
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 57.5,
-     "line": 63.5,
-     "price": 0.0,
-     "prob": 0.682,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 57.5 -> 63.5",
-     "game_id": "rec_8e694a46878042",
-     "game": "Western Michigan @ Texas State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Texas State",
-     "line": -16.5,
-     "prob": 0.3862
-    },
-    {
-     "team": "Western Michigan",
-     "line": 10.5,
-     "prob": 0.4576
-    },
-    {
-     "team": "Texas State",
-     "line": -10.5,
-     "prob": 0.5424
-    },
-    {
-     "team": "Western Michigan",
-     "line": 16.5,
-     "prob": 0.6138
-    }
-   ]
-  },
-  {
    "game_id": "rec_b814bf8accfb4f",
    "game": "Washington Commanders @ Minnesota Vikings",
    "league": "NFL",
@@ -2734,7 +2734,7 @@
      "prob": 0.2913,
      "edge": 0.0039,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2876,7 +2876,7 @@
      "prob": 0.4727,
      "edge": 0.0322,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3016,7 +3016,7 @@
      "prob": 0.4396,
      "edge": 0.0159,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3155,7 +3155,7 @@
      "prob": 0.4223,
      "edge": -0.0015,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3294,7 +3294,7 @@
      "prob": 0.3449,
      "edge": 0.017,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3436,7 +3436,7 @@
      "prob": 0.3053,
      "edge": -0.0122,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3579,7 +3579,7 @@
      "prob": 0.42,
      "edge": 0.0564,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -3721,7 +3721,7 @@
      "prob": 0.5731,
      "edge": -0.0136,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3864,7 +3864,7 @@
      "prob": 0.4966,
      "edge": 0.1119,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -4005,7 +4005,7 @@
      "prob": 0.2525,
      "edge": 0.0199,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4142,7 +4142,7 @@
      "prob": 0.4269,
      "edge": 0.0187,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4281,7 +4281,7 @@
      "prob": 0.3361,
      "edge": 0.0236,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4418,7 +4418,7 @@
      "prob": 0.4468,
      "edge": -0.0077,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4560,7 +4560,7 @@
      "prob": 0.568,
      "edge": 0.0028,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4702,7 +4702,7 @@
      "prob": 0.2739,
      "edge": -0.0038,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4844,7 +4844,7 @@
      "prob": 0.1982,
      "edge": 0.0147,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
