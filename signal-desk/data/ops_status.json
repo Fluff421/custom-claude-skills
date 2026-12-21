@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-21T23:16:08Z",
+ "generated_at_utc": "2026-12-21T23:38:35Z",
  "generated_for_central_date": "2026-12-21",
  "graded_picks_csv_rows": 441,
  "ledger_health": {
@@ -162,6 +162,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 50923327510,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50923327510",
+     "event": "schedule",
+     "created_at": "2026-12-21T23:16:54Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 50903313386,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50903313386",
      "event": "workflow_run",
@@ -205,21 +220,6 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 50900501734,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50900501734",
-     "event": "workflow_run",
-     "created_at": "2026-12-21T21:13:41Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -230,6 +230,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 50926845682,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50926845682",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-21T23:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 50922921518,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50922921518",
@@ -267,22 +283,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50904989928",
      "event": "workflow_dispatch",
      "created_at": "2026-12-21T21:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 50893537699,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50893537699",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-21T20:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -613,7 +613,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-21T21:27:02Z",
-   "age_h": 1.8,
+   "age_h": 2.2,
    "status": "ok"
   },
   {
@@ -621,8 +621,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-21T21:28:17Z",
-   "age_h": 1.8,
+   "last_scheduled_run_utc": "2026-12-21T23:16:54Z",
+   "age_h": 0.4,
    "status": "ok"
   },
   {
@@ -630,7 +630,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-21T23:14:39Z",
+   "last_scheduled_run_utc": "2026-12-21T23:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -640,7 +640,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-21T21:00:51Z",
-   "age_h": 2.3,
+   "age_h": 2.6,
    "status": "ok"
   },
   {
@@ -649,7 +649,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-21T21:51:14Z",
-   "age_h": 1.4,
+   "age_h": 1.8,
    "status": "ok"
   },
   {
@@ -658,7 +658,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-21T23:10:56Z",
-   "age_h": 0.1,
+   "age_h": 0.5,
    "status": "ok"
   },
   {
@@ -668,7 +668,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-21T21:14:51Z",
-   "age_h": 2.0,
+   "age_h": 2.4,
    "status": "ok"
   }
  ],

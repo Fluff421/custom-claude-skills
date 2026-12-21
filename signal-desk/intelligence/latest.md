@@ -141,8 +141,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +276 | 30% | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | total | Under 43.5 | 55% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 30% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 49% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | Lean | 0.5 |
@@ -164,7 +163,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 53.5 + Under 53.5 | model 35.1%, needs +283 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 51.5%, needs +160 to break even, edge +13.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5 | model 50.9%, needs +160 to break even, edge +12.4%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 43.5 -> 49.5 | model 50.8%, needs +160 to break even, edge +12.4%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 50.6%, needs +160 to break even, edge +12.2%, Max Play
 
 ## Results and learning by market
 

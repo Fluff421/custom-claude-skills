@@ -83,10 +83,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -158 | 62% | +1.1% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 36.5 | 50% | +0.1 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +276 | 30% | +3.4% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 30% | +3.8% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | total | Under 43.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -154 | 60% | -0.9% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.3 pts | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -155 | 60% | -1.1% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +171 | 40% | +2.7% | No Play | 0 |
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +146 | 42% | +1.1% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +264 | 28% | +0.3% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +263 | 28% | +0.2% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +0.8 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +220 | 29% | -1.9% | No Play | 0 |
@@ -139,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5: model 51.5%, needs +160 to break even (reference payout +160), edge +13.0%, Max Play
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5: model 50.9%, needs +160 to break even (reference payout +160), edge +12.4%, Max Play
-- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 43.5 -> 49.5: model 50.8%, needs +160 to break even (reference payout +160), edge +12.4%, Max Play
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5: model 50.6%, needs +160 to break even (reference payout +160), edge +12.2%, Max Play
 - Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5: model 50.3%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
+- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 42.5 -> 48.5: model 50.2%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
 
