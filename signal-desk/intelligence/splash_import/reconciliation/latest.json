@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T03:38:53.613310+00:00",
+  "generated_at_utc": "2026-12-21T04:39:03.466605+00:00",
   "note": "Ledger-derived outcomes at recorded Splash lines. Not a new owner result dump.",
   "sample_size_legs": 198,
   "leg_results": {
-    "pending": 115,
+    "pending": 113,
     "Loss": 44,
-    "Win": 39
+    "Win": 41
   },
-  "stale_capture_status_count": 24,
+  "stale_capture_status_count": 26,
   "legs": [
     {
       "logged_at": "2026-11-01 21:42Z",
@@ -7689,8 +7689,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec_6468640547584f",
       "model_status": "",
-      "leg_result": "pending",
-      "ticket_result": "pending"
+      "leg_result": "Win",
+      "ticket_result": "Win"
     },
     {
       "logged_at": "2026-12-21 01:13Z",
@@ -7728,8 +7728,8 @@
       "reference_origin": "airtable",
       "ledger_record_id": "rec_6468640547584f",
       "model_status": "",
-      "leg_result": "pending",
-      "ticket_result": "pending"
+      "leg_result": "Win",
+      "ticket_result": "Win"
     }
   ]
 }
