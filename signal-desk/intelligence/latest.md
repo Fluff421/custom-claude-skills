@@ -8,16 +8,16 @@ Overall graded picks: 214-221 (Brier 0.2544).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 53.7% | 3.8 |
-| UTSA @ Air Force | 2026-12-23 | Lean | UTSA +10 (spread) | 0.5 | 52.5% | 9.6 |
-| Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | Lean | Tennessee Titans +3 (spread) | 0.5 | 53.0% | 3.1 |
+| Carolina Panthers @ Pittsburgh Steelers | 2026-12-27 | Lean | Carolina Panthers -3 (spread) | 0.5 | 53.6% | 3.7 |
+| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 53.6% | 3.7 |
+| UTSA @ Air Force | 2026-12-23 | Lean | UTSA +10 (spread) | 0.5 | 52.5% | 9.7 |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 57.8% | 8.0 |
+- Carolina Panthers @ Pittsburgh Steelers: injuries: home loses 5.2 pts, away loses 1.26 pts; QB: HOME QB OUT Mason Rudolph -> Will Howard [auto espn 2026-12-21] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-21]; weather: 46F, wind 9mph, precip 27% | sev=0.00 | open-meteo
 - Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.97 pts, away loses 1.2 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather +0.1 pts to home; weather: 78F, wind 16mph, precip 13% | sev=0.60 | open-meteo
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 45F, wind 18mph, precip 0% | sev=0.60 | open-meteo
-- Tennessee Titans @ Las Vegas Raiders: injuries: home loses 1.68 pts, away loses 0.72 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.48 pts, away loses 5.28 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-21] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-21]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 31. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3.5 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> New York Giants +6 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread)
+Tracking picks (paper, 0u): 31. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3.5 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); New York Giants @ Detroit Lions -> New York Giants +6 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -129,7 +129,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Tampa Bay Buccaneers @ Atlanta Falcons; Army @ Virginia Tech; Louisiana @ Jacksonville State; Stanford @ Oregon State; East Carolina @ South Carolina
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Louisiana @ Jacksonville State; Stanford @ Oregon State; East Carolina @ South Carolina; James Madison @ Pittsburgh
 - 3 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
@@ -139,12 +139,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +172 | 48% | Lean | 0.5 |
+| Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 30% | Lean | 0.5 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -152 | 64% | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
