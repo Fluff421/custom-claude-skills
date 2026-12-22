@@ -143,7 +143,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +175 | 44% | Strong Play | 1.0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +174 | 44% | Strong Play | 1.0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 63% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
@@ -154,12 +154,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +183 | 39% | Lean | 0.5 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +181 | 39% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +266 | 32% | Lean | 0.5 |
-- NFL parlay: Dallas Cowboys ML +175 + Under 53.5 | model 25.0%, needs +437 to break even, edge +6.3%, Strong Play
-- NFL parlay: Dallas Cowboys ML +175 + Carolina Panthers ML -151 | model 27.8%, needs +357 to break even, edge +6.0%, Strong Play
-- NFL parlay: Dallas Cowboys ML +175 + Under 49.5 | model 24.4%, needs +437 to break even, edge +5.8%, Strong Play
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +265 | 32% | Lean | 0.5 |
+- NFL parlay: Dallas Cowboys ML +174 + Under 53.5 | model 25.0%, needs +435 to break even, edge +6.3%, Strong Play
+- NFL parlay: Dallas Cowboys ML +174 + Carolina Panthers ML -151 | model 27.8%, needs +355 to break even, edge +5.9%, Strong Play
+- NFL parlay: Dallas Cowboys ML +174 + Under 49.5 | model 24.4%, needs +437 to break even, edge +5.8%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 54.5 -> 60.5 | model 47.7%, needs +160 to break even, edge +9.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 52.5 -> 58.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 52.5 -> 58.5 | model 47.1%, needs +160 to break even, edge +8.6%, Max Play
