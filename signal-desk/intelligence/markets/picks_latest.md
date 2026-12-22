@@ -2,8 +2,6 @@
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
-Markets not yet posted (no pick until a line is listed): San Francisco 49ers @ Kansas City Chiefs (2026-12-27)
-
 ## NCAAF
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
@@ -48,7 +46,7 @@ Markets not yet posted (no pick until a line is listed): San Francisco 49ers @ K
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +0.6% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +3 (spread) | 51% | +4.0 pts | No Play | 0 |
-| Delaware @ Miami (OH) | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
+| Delaware @ Miami (OH) | total | Under 58.5 | 51% | +0.9 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Miami (OH) ML +145 | 42% | +0.8% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
@@ -103,7 +101,7 @@ Markets not yet posted (no pick until a line is listed): San Francisco 49ers @ K
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +257 | 28% | +0.3% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.1 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 64% | +3.6% | Lean | 0.5 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -152 | 64% | +3.4% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +164 | 39% | +1.5% | No Play | 0 |
@@ -127,18 +125,18 @@ Markets not yet posted (no pick until a line is listed): San Francisco 49ers @ K
 | Arizona Cardinals @ New Orleans Saints | moneyline | New Orleans Saints ML -273 | 72% | -0.8% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 40.5 | 53% | +0.9 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -144 | 60% | +0.8% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -145 | 60% | +0.6% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.1 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +265 | 32% | +4.2% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +266 | 32% | +4.3% | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +0.8 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 52% | +0.7 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +142 (price estimated from the line) | 41% | +0.0% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +143 | 41% | +0.2% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Dallas Cowboys ML +174 + Under 53.5: model 25.0%, needs +435 to break even (reference payout +435), edge +6.3%, Strong Play
-- Dallas Cowboys ML +174 + Carolina Panthers ML -151: model 27.8%, needs +355 to break even (reference payout +355), edge +5.9%, Strong Play
+- Dallas Cowboys ML +174 + Carolina Panthers ML -152: model 27.8%, needs +354 to break even (reference payout +354), edge +5.8%, Strong Play
 - Dallas Cowboys ML +174 + Under 49.5: model 24.4%, needs +437 to break even (reference payout +437), edge +5.8%, Strong Play
 - Under 49.5 + Under 53.5: model 31.9%, needs +283 to break even (reference payout +283), edge +5.8%, Strong Play
 - Dallas Cowboys ML +174 + Tampa Bay Buccaneers ML -150: model 27.5%, needs +357 to break even (reference payout +357), edge +5.6%, Strong Play
