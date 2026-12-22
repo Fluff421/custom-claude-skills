@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:39:01+00:00",
+ "generated_at": "2026-12-22T08:39:22+00:00",
  "date": "2026-12-22",
  "games": [
   {
@@ -2008,18 +2008,18 @@
      "side": "away",
      "team": "Carolina Panthers",
      "line": 0.0,
-     "price": -152.0,
+     "price": -151.0,
      "price_estimated": false,
      "proj": -3.04,
      "prob": 0.5969,
-     "edge": -0.0063,
+     "edge": -0.0047,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Carolina Panthers ML -152",
+     "selection": "Carolina Panthers ML -151",
      "game_id": "rec_4ddbff127c854e",
      "game": "Carolina Panthers @ Pittsburgh Steelers",
      "priority": "primary",
@@ -2410,7 +2410,7 @@
      "market": "total",
      "side": "under",
      "line": 56.5,
-     "price": -112.0,
+     "price": -105.0,
      "proj": 56.19,
      "prob": 0.5038,
      "edge": 0.31,
@@ -2804,10 +2804,10 @@
    "league": "NFL",
    "date": "2026-12-27",
    "frozen": false,
-   "line": 3.0,
+   "line": 2.5,
    "total_line": 51.5,
    "model_margin": 0.1999999999999993,
-   "blend_margin": 1.8313,
+   "blend_margin": 1.5198,
    "proj_total": 50.69829411764706,
    "factors": [
     "travel +0.5 to home",
@@ -2826,7 +2826,7 @@
      "side": "away",
      "team": "Tennessee Titans",
      "line": 3.0,
-     "price": -119.0,
+     "price": 101.0,
      "proj": 0.1999999999999993,
      "prob": 0.5303,
      "edge": 3.1,
@@ -2861,18 +2861,18 @@
      "side": "away",
      "team": "Tennessee Titans",
      "line": 0.0,
-     "price": 132.0,
+     "price": 130.0,
      "price_estimated": false,
-     "proj": 1.83,
-     "prob": 0.4412,
-     "edge": 0.0102,
+     "proj": 1.52,
+     "prob": 0.4511,
+     "edge": 0.0164,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Tennessee Titans ML +132",
+     "selection": "Tennessee Titans ML +130",
      "game_id": "rec_cf1c8e4cb31842",
      "game": "Tennessee Titans @ Las Vegas Raiders",
      "priority": "primary",
@@ -2885,15 +2885,16 @@
      "kind": "spread",
      "side": "away",
      "team": "Tennessee Titans",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 2.5,
+     "line": 8.5,
      "price": 0.0,
-     "prob": 0.7277,
-     "push": 0.0242,
+     "prob": 0.7357,
+     "push": 0,
      "crosses": [
+      3,
       7
      ],
-     "selection": "Tennessee Titans +3 -> +9 (crosses 7)",
+     "selection": "Tennessee Titans +2.5 -> +8.5 (crosses 3 and 7)",
      "game_id": "rec_cf1c8e4cb31842",
      "game": "Tennessee Titans @ Las Vegas Raiders",
      "priority": "secondary",
@@ -2921,23 +2922,23 @@
    "alt_spreads": [
     {
      "team": "Las Vegas Raiders",
-     "line": -6.0,
-     "prob": 0.3368
+     "line": -5.5,
+     "prob": 0.3616
     },
     {
      "team": "Tennessee Titans",
-     "line": 0.0,
-     "prob": 0.4299
+     "line": -0.5,
+     "prob": 0.4393
     },
     {
      "team": "Las Vegas Raiders",
-     "line": 0.0,
-     "prob": 0.5418
+     "line": 0.5,
+     "prob": 0.5607
     },
     {
      "team": "Tennessee Titans",
-     "line": 6.0,
-     "prob": 0.6294
+     "line": 5.5,
+     "prob": 0.6384
     }
    ]
   },
@@ -4395,7 +4396,7 @@
      "market": "total",
      "side": "over",
      "line": 49.5,
-     "price": -112.0,
+     "price": -108.0,
      "proj": 50.42,
      "prob": 0.5112,
      "edge": 0.92,
