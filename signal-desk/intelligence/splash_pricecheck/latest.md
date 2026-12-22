@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-22 04:14Z
+# Pick-time check at the newest Splash lines, 2026-12-22 04:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-15 Lean-or-better plays at the current Splash lines (33 games checked).
+15 Lean-or-better plays at the current Splash lines (32 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|

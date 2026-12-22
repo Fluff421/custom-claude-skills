@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-22T04:13:19+00:00",
+ "generated_at": "2026-12-22T04:39:14+00:00",
  "upcoming_best": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -86,19 +86,6 @@
   }
  ],
  "upcoming_tracking": [
-  {
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "pick": "Kansas City Chiefs -10.5 (spread)",
-   "prob": 0.5036,
-   "why": [
-    "injuries: home loses 0.51 pts, away loses 0.36 pts",
-    "travel +0.3 pts to home",
-    "look-ahead -0.5 pts to home",
-    "weather -0.3 pts to home",
-    "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-21] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-21] [priced: Drake Maye led passing 2026-10-22]",
-    "weather: 52F, wind 14mph, precip 0% | sev=0.25 | open-meteo"
-   ]
-  },
   {
    "game": "Stanford @ Oregon State",
    "pick": "Oregon State -1.5 (spread)",
@@ -428,6 +415,38 @@
     "injuries +0.2"
    ],
    "cover_margin": -28.0
+  },
+  {
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "date": "2026-12-21",
+   "league": "NFL",
+   "tier": "No Play",
+   "pick": "Kansas City Chiefs -10.5 (spread)",
+   "grade": "Loss",
+   "units": 0.0,
+   "prob": 0.5036,
+   "clv": 0.0,
+   "actual_home_margin": -3.0,
+   "model_margin": 10.9,
+   "line_margin": null,
+   "closing_spread_home": -10.5,
+   "notes": [
+    "adjusted margin +10.3 (closer than base model)",
+    "factors that pointed the right way: injuries -0.2, lookahead -0.5, weather -0.3",
+    "factors that pointed the wrong way: travel +0.3",
+    "pick covered by -13.5 points"
+   ],
+   "model_error": -13.9,
+   "adjusted_margin": 10.3,
+   "factors_helped": [
+    "injuries -0.2",
+    "lookahead -0.5",
+    "weather -0.3"
+   ],
+   "factors_hurt": [
+    "travel +0.3"
+   ],
+   "cover_margin": -13.5
   },
   {
    "game": "Miami Dolphins @ Green Bay Packers",
@@ -1235,12 +1254,12 @@
    "league": "NFL",
    "tier": "No Play",
    "wins": 19,
-   "losses": 18,
+   "losses": 19,
    "pushes": 2,
-   "hit": 0.514,
-   "brier": 0.2486,
-   "avg_clv": 0.08,
-   "n": 39
+   "hit": 0.5,
+   "brier": 0.2487,
+   "avg_clv": 0.07,
+   "n": 40
   },
   {
    "league": "ALL",
@@ -1279,20 +1298,20 @@
    "league": "ALL",
    "tier": "No Play",
    "wins": 160,
-   "losses": 150,
+   "losses": 151,
    "pushes": 6,
-   "hit": 0.516,
+   "hit": 0.514,
    "brier": 0.2499,
-   "avg_clv": 0.38,
-   "n": 316
+   "avg_clv": 0.37,
+   "n": 317
   }
  ],
  "edge_buckets": [
   {
    "edge": "0-1",
    "wins": 24,
-   "losses": 21,
-   "hit": 0.533
+   "losses": 22,
+   "hit": 0.522
   },
   {
    "edge": "1-2.5",
@@ -1354,9 +1373,9 @@
    "scale_travel": null,
    "scale_revenge": 0.0,
    "scale_weather": null,
-   "graded": 103,
-   "graded_with_factor_record": 30,
-   "brier": 0.2559,
+   "graded": 104,
+   "graded_with_factor_record": 31,
+   "brier": 0.2558,
    "last_calibrated": "2026-12-21T21:15:55.000Z",
    "scorecard": "NFL factor scorecard 2026-12-21 (shadow; picks unchanged)\nmarket blend: k=0.377 (raw 0.84 +/- 0.735, n=59); 0 = line already has what the model knows\nfactor scales: inj 0.857 (sd 0.488), lookahead 0.022 (sd 0.499), revenge 0.0 (sd 0.5), n=30; not enough non-zero games yet: rest, travel, weather\nmargin RMSE base 12.01 vs adjusted 12.21 vs line 12.26 (n=30); ATS base 0.552 vs adjusted 0.517 (n=29)"
   }
@@ -1414,7 +1433,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 12.38,
    "gate": ">= 30 graded",
-   "progress": "103/30",
+   "progress": "104/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1438,7 +1457,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.377,
    "gate": ">= 30 graded with scores",
-   "progress": "59/30",
+   "progress": "60/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1453,18 +1472,18 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "30/30",
+   "progress": "31/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   }
  ],
  "data_gaps": [
-  "33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Army @ Virginia Tech; Louisiana @ Jacksonville State; Liberty @ New Mexico; James Madison @ Pittsburgh",
+  "32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Army @ Virginia Tech; Louisiana @ Jacksonville State; Liberty @ New Mexico; James Madison @ Pittsburgh",
   "NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 441,
+  "graded": 442,
   "wins": 214,
-  "losses": 220,
+  "losses": 221,
   "brier": 0.2544
  },
  "splash_vs_model": [
@@ -9452,7 +9471,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-22T04:13:05+00:00",
+   "generated_at": "2026-12-22T04:39:00+00:00",
    "date": "2026-12-21",
    "games": [
     {
@@ -10921,18 +10940,18 @@
        "side": "home",
        "team": "Philadelphia Eagles",
        "line": 0.0,
-       "price": 287.0,
+       "price": 288.0,
        "price_estimated": false,
        "proj": -6.62,
        "prob": 0.2963,
-       "edge": 0.0379,
+       "edge": 0.0386,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Philadelphia Eagles ML +287",
+       "selection": "Philadelphia Eagles ML +288",
        "game_id": "rec_f26652006a2340",
        "game": "Houston Texans @ Philadelphia Eagles",
        "priority": "primary",
@@ -11060,18 +11079,18 @@
        "side": "away",
        "team": "Carolina Panthers",
        "line": 0.0,
-       "price": -158.0,
+       "price": -154.0,
        "price_estimated": false,
        "proj": -3.04,
        "prob": 0.5969,
-       "edge": -0.0155,
+       "edge": -0.0094,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Carolina Panthers ML -158",
+       "selection": "Carolina Panthers ML -154",
        "game_id": "rec_4ddbff127c854e",
        "game": "Carolina Panthers @ Pittsburgh Steelers",
        "priority": "primary",
@@ -11202,18 +11221,18 @@
        "side": "away",
        "team": "Los Angeles Rams",
        "line": 0.0,
-       "price": 171.0,
+       "price": 163.0,
        "price_estimated": false,
        "proj": 3.27,
        "prob": 0.3957,
-       "edge": 0.0267,
+       "edge": 0.0155,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Los Angeles Rams ML +171",
+       "selection": "Los Angeles Rams ML +163",
        "game_id": "rec_4a2998c036ec46",
        "game": "Los Angeles Rams @ Seattle Seahawks",
        "priority": "primary",
@@ -11445,7 +11464,7 @@
        "side": "home",
        "team": "Miami (OH)",
        "line": 2.5,
-       "price": -112.0,
+       "price": -108.0,
        "proj": 1.3999999999999995,
        "prob": 0.5104,
        "edge": 3.5,
@@ -12614,18 +12633,18 @@
        "side": "away",
        "team": "Washington Commanders",
        "line": 0.0,
-       "price": 249.0,
+       "price": 252.0,
        "price_estimated": false,
        "proj": 7.26,
        "prob": 0.2787,
-       "edge": -0.0078,
+       "edge": -0.0054,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Washington Commanders ML +249",
+       "selection": "Washington Commanders ML +252",
        "game_id": "rec_b814bf8accfb4f",
        "game": "Washington Commanders @ Minnesota Vikings",
        "priority": "primary",
@@ -13824,11 +13843,11 @@
      "league": "NFL",
      "date": "2026-12-21",
      "frozen": true,
-     "line": 11.5,
-     "total_line": 37.5,
+     "line": 10.5,
+     "total_line": 36.5,
      "model_margin": 10.9,
-     "blend_margin": 11.2361,
-     "proj_total": 38.316187500000005,
+     "blend_margin": 10.613100000000001,
+     "proj_total": 37.6161875,
      "factors": [
       "travel +0.3 to home",
       "look-ahead -0.5 to home",
@@ -13847,7 +13866,7 @@
        "side": "home",
        "team": "Kansas City Chiefs",
        "line": -10.5,
-       "price": -108.0,
+       "price": -110.0,
        "proj": 10.9,
        "prob": 0.5036,
        "edge": 0.3,
@@ -13863,15 +13882,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 37.5,
-       "price": -109.0,
-       "proj": 38.32,
-       "prob": 0.5276,
-       "edge": 0.82,
+       "line": 36.5,
+       "price": -110.0,
+       "proj": 37.62,
+       "prob": 0.5378,
+       "edge": 1.12,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 37.5",
+       "selection": "Over 36.5",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "primary",
@@ -13882,18 +13901,18 @@
        "side": "away",
        "team": "New England Patriots",
        "line": 0.0,
-       "price": 495.0,
-       "price_estimated": false,
-       "proj": 11.24,
-       "prob": 0.182,
-       "edge": 0.014,
+       "price": 393,
+       "price_estimated": true,
+       "proj": 10.61,
+       "prob": 0.1956,
+       "edge": -0.0072,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "New England Patriots ML +495",
+       "selection": "New England Patriots ML +393 (price estimated from the line)",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "primary",
@@ -13906,13 +13925,13 @@
        "kind": "spread",
        "side": "away",
        "team": "New England Patriots",
-       "base_line": 11.5,
-       "line": 17.5,
+       "base_line": 10.5,
+       "line": 16.5,
        "price": 0.0,
-       "prob": 0.7204,
+       "prob": 0.7088,
        "push": 0,
        "crosses": [],
-       "selection": "New England Patriots +11.5 -> +17.5",
+       "selection": "New England Patriots +10.5 -> +16.5",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "secondary",
@@ -13923,13 +13942,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 37.5,
-       "line": 31.5,
+       "base_line": 36.5,
+       "line": 30.5,
        "price": 0.0,
-       "prob": 0.7523,
+       "prob": 0.7616,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 37.5 -> 31.5",
+       "selection": "Over 36.5 -> 30.5",
        "game_id": "rec_df1bb579917b49",
        "game": "New England Patriots @ Kansas City Chiefs",
        "priority": "secondary",
@@ -13940,23 +13959,23 @@
      "alt_spreads": [
       {
        "team": "Kansas City Chiefs",
-       "line": -14.5,
-       "prob": 0.364
+       "line": -13.5,
+       "prob": 0.3793
       },
       {
        "team": "New England Patriots",
-       "line": 8.5,
-       "prob": 0.4482
+       "line": 7.5,
+       "prob": 0.4391
       },
       {
        "team": "Kansas City Chiefs",
-       "line": -8.5,
-       "prob": 0.5518
+       "line": -7.5,
+       "prob": 0.5609
       },
       {
        "team": "New England Patriots",
-       "line": 14.5,
-       "prob": 0.636
+       "line": 13.5,
+       "prob": 0.6207
       }
      ]
     },
@@ -17307,5 +17326,5 @@
    "NFL teaser_leg: n=189, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "2ec6d44e27b9265ad10cd0baff724e38a57be837dfab16bd51e1df0692ce49f3"
+ "narrative_sha256": "adca99264722e6cbb68ee3e7c5bab6f546b8e69f2b3b7657506f5d838fe8332e"
 }
