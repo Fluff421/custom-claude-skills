@@ -95,13 +95,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +171 | 40% | +2.7% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 51% | +1.1 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +135 | 42% | -0.8% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +142 (price estimated from the line) | 42% | +0.4% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +161 | 39% | +0.6% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +158 | 39% | +0.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +131 | 44% | +0.8% | No Play | 0 |
+| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +131 | 45% | +1.8% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 52.5 | 55% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +146 | 42% | +1.1% | No Play | 0 |
@@ -117,15 +117,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Under 40.5 | 50% | +0.0 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -149 | 60% | -0.3% | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | spread | Kansas City Chiefs -10.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | total | Over 37.5 | 53% | +0.8 pts | No Play | 0 |
-| New England Patriots @ Kansas City Chiefs | moneyline | New England Patriots ML +466 | 20% | +1.9% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +278 | 31% | +4.7% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +282 | 31% | +5.0% | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.9 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +124 | 43% | -1.5% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +133 (price estimated from the line) | 43% | +0.3% | No Play | 0 |
 
 ### NFL Best parlays
 
