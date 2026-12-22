@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T09:39:31+00:00",
+ "generated_at": "2026-12-22T10:39:30+00:00",
  "upcoming_best": [
   {
    "game": "Carolina Panthers @ Pittsburgh Steelers",
@@ -9455,7 +9455,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-22T09:39:18+00:00",
+   "generated_at": "2026-12-22T10:39:17+00:00",
    "date": "2026-12-22",
    "games": [
     {
@@ -11281,73 +11281,83 @@
      ]
     },
     {
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "league": "NCAAF",
-     "date": "2026-12-29",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "league": "NFL",
+     "date": "2026-12-27",
      "frozen": false,
-     "line": 3.5,
-     "total_line": 56.5,
-     "model_margin": 8.0,
-     "blend_margin": 4.004,
-     "proj_total": 56.5,
-     "factors": [],
-     "total_factor_why": [],
+     "line": 1.5,
+     "total_line": 40.5,
+     "model_margin": -0.30000000000000027,
+     "blend_margin": 0.9345,
+     "proj_total": 40.69929044117647,
+     "factors": [
+      "rest -0.5 to home",
+      "revenge +0.3 to home",
+      "weather +0.0 to home",
+      "injuries: home -0.6, away -1.51",
+      "QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-21] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-21] [priced: Drake Maye led passing 2026-10-22]",
+      "weather: 50F, wind 10mph, precip 14% | sev=0.25 | open-meteo"
+     ],
+     "total_factor_why": [
+      "weather -0.8",
+      "injuries -0.3"
+     ],
      "picks": [
       {
        "market": "spread",
-       "side": "home",
-       "team": "Oregon",
-       "line": -3.5,
-       "price": 102.0,
-       "proj": 8.0,
-       "prob": 0.5134,
-       "edge": 4.5,
+       "side": "away",
+       "team": "New England Patriots",
+       "line": 1.5,
+       "price": -112.0,
+       "proj": -0.30000000000000027,
+       "prob": 0.5182,
+       "edge": 1.5,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Oregon -3.5 (spread)",
-       "game_id": "rec_21ac77c7632948",
-       "game": "Houston @ Oregon",
+       "selection": "New England Patriots +1.5 (spread)",
+       "game_id": "rec_407d3f2205e741",
+       "game": "New England Patriots @ New York Jets",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       },
       {
        "market": "total",
        "side": "over",
-       "line": 56.5,
+       "line": 40.5,
        "price": -115.0,
-       "proj": 56.5,
-       "prob": 0.5,
-       "edge": 0.0,
+       "proj": 40.7,
+       "prob": 0.5068,
+       "edge": 0.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 56.5",
-       "game_id": "rec_21ac77c7632948",
-       "game": "Houston @ Oregon",
+       "selection": "Over 40.5",
+       "game_id": "rec_407d3f2205e741",
+       "game": "New England Patriots @ New York Jets",
        "priority": "primary",
        "pro_favorite": false
       },
       {
        "market": "moneyline",
        "side": "home",
-       "team": "Oregon",
+       "team": "New York Jets",
        "line": 0.0,
-       "price": -166.0,
+       "price": -121.0,
        "price_estimated": false,
-       "proj": 4.0,
-       "prob": 0.6052,
-       "edge": -0.0189,
+       "proj": 0.93,
+       "prob": 0.5301,
+       "edge": -0.0174,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Oregon ML -166",
-       "game_id": "rec_21ac77c7632948",
-       "game": "Houston @ Oregon",
+       "selection": "New York Jets ML -121",
+       "game_id": "rec_407d3f2205e741",
+       "game": "New England Patriots @ New York Jets",
        "priority": "primary",
        "pro_favorite": true
       }
@@ -11356,19 +11366,20 @@
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "home",
-       "team": "Oregon",
-       "base_line": -3.5,
-       "line": 2.5,
+       "side": "away",
+       "team": "New England Patriots",
+       "base_line": 1.5,
+       "line": 7.5,
        "price": 0.0,
-       "prob": 0.6382,
+       "prob": 0.726,
        "push": 0,
        "crosses": [
-        3
+        3,
+        7
        ],
-       "selection": "Oregon -3.5 -> +2.5 (crosses 3)",
-       "game_id": "rec_21ac77c7632948",
-       "game": "Houston @ Oregon",
+       "selection": "New England Patriots +1.5 -> +7.5 (crosses 3 and 7)",
+       "game_id": "rec_407d3f2205e741",
+       "game": "New England Patriots @ New York Jets",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -11377,15 +11388,15 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 56.5,
-       "line": 50.5,
+       "base_line": 40.5,
+       "line": 34.5,
        "price": 0.0,
-       "prob": 0.6511,
+       "prob": 0.7323,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 56.5 -> 50.5",
-       "game_id": "rec_21ac77c7632948",
-       "game": "Houston @ Oregon",
+       "selection": "Over 40.5 -> 34.5",
+       "game_id": "rec_407d3f2205e741",
+       "game": "New England Patriots @ New York Jets",
        "priority": "secondary",
        "tier": "No Play",
        "units": 0.0
@@ -11393,24 +11404,24 @@
      ],
      "alt_spreads": [
       {
-       "team": "Oregon",
-       "line": -6.5,
-       "prob": 0.4285
+       "team": "New York Jets",
+       "line": -4.5,
+       "prob": 0.3719
       },
       {
-       "team": "Houston",
-       "line": 0.5,
-       "prob": 0.4092
+       "team": "New England Patriots",
+       "line": -1.5,
+       "prob": 0.4275
       },
       {
-       "team": "Oregon",
-       "line": -0.5,
-       "prob": 0.5908
+       "team": "New York Jets",
+       "line": 1.5,
+       "prob": 0.5725
       },
       {
-       "team": "Houston",
-       "line": 6.5,
-       "prob": 0.5715
+       "team": "New England Patriots",
+       "line": 4.5,
+       "prob": 0.6281
       }
      ]
     },
@@ -11687,151 +11698,6 @@
      ]
     },
     {
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "league": "NFL",
-     "date": "2026-12-27",
-     "frozen": false,
-     "line": 1.5,
-     "total_line": 40.5,
-     "model_margin": -0.30000000000000027,
-     "blend_margin": 0.9345,
-     "proj_total": 40.69929044117647,
-     "factors": [
-      "rest -0.5 to home",
-      "revenge +0.3 to home",
-      "weather +0.0 to home",
-      "injuries: home -0.6, away -1.51",
-      "QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-21] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-21] [priced: Drake Maye led passing 2026-10-22]",
-      "weather: 50F, wind 10mph, precip 14% | sev=0.25 | open-meteo"
-     ],
-     "total_factor_why": [
-      "weather -0.8",
-      "injuries -0.3"
-     ],
-     "picks": [
-      {
-       "market": "spread",
-       "side": "away",
-       "team": "New England Patriots",
-       "line": 1.5,
-       "price": -111.0,
-       "proj": -0.30000000000000027,
-       "prob": 0.5182,
-       "edge": 1.5,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "New England Patriots +1.5 (spread)",
-       "game_id": "rec_407d3f2205e741",
-       "game": "New England Patriots @ New York Jets",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "total",
-       "side": "over",
-       "line": 40.5,
-       "price": -115.0,
-       "proj": 40.7,
-       "prob": 0.5068,
-       "edge": 0.2,
-       "edge_unit": "pts",
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Over 40.5",
-       "game_id": "rec_407d3f2205e741",
-       "game": "New England Patriots @ New York Jets",
-       "priority": "primary",
-       "pro_favorite": false
-      },
-      {
-       "market": "moneyline",
-       "side": "home",
-       "team": "New York Jets",
-       "line": 0.0,
-       "price": -121.0,
-       "price_estimated": false,
-       "proj": 0.93,
-       "prob": 0.5301,
-       "edge": -0.0174,
-       "edge_unit": "prob",
-       "price_source": "DraftKings",
-       "quote_captured_at": null,
-       "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "New York Jets ML -121",
-       "game_id": "rec_407d3f2205e741",
-       "game": "New England Patriots @ New York Jets",
-       "priority": "primary",
-       "pro_favorite": true
-      }
-     ],
-     "teaser_legs": [
-      {
-       "market": "teaser_leg",
-       "kind": "spread",
-       "side": "away",
-       "team": "New England Patriots",
-       "base_line": 1.5,
-       "line": 7.5,
-       "price": 0.0,
-       "prob": 0.726,
-       "push": 0,
-       "crosses": [
-        3,
-        7
-       ],
-       "selection": "New England Patriots +1.5 -> +7.5 (crosses 3 and 7)",
-       "game_id": "rec_407d3f2205e741",
-       "game": "New England Patriots @ New York Jets",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      },
-      {
-       "market": "teaser_leg",
-       "kind": "total",
-       "side": "over",
-       "base_line": 40.5,
-       "line": 34.5,
-       "price": 0.0,
-       "prob": 0.7323,
-       "push": 0.0,
-       "crosses": [],
-       "selection": "Over 40.5 -> 34.5",
-       "game_id": "rec_407d3f2205e741",
-       "game": "New England Patriots @ New York Jets",
-       "priority": "secondary",
-       "tier": "No Play",
-       "units": 0.0
-      }
-     ],
-     "alt_spreads": [
-      {
-       "team": "New York Jets",
-       "line": -4.5,
-       "prob": 0.3719
-      },
-      {
-       "team": "New England Patriots",
-       "line": -1.5,
-       "prob": 0.4275
-      },
-      {
-       "team": "New York Jets",
-       "line": 1.5,
-       "prob": 0.5725
-      },
-      {
-       "team": "New England Patriots",
-       "line": 4.5,
-       "prob": 0.6281
-      }
-     ]
-    },
-    {
      "game_id": "rec_960cf423035946",
      "game": "Liberty @ New Mexico",
      "league": "NCAAF",
@@ -11967,6 +11833,140 @@
        "team": "Liberty",
        "line": -0.5,
        "prob": 0.5616
+      }
+     ]
+    },
+    {
+     "game_id": "rec_21ac77c7632948",
+     "game": "Houston @ Oregon",
+     "league": "NCAAF",
+     "date": "2026-12-29",
+     "frozen": false,
+     "line": 3.5,
+     "total_line": 56.5,
+     "model_margin": 8.0,
+     "blend_margin": 4.004,
+     "proj_total": 56.5,
+     "factors": [],
+     "total_factor_why": [],
+     "picks": [
+      {
+       "market": "spread",
+       "side": "home",
+       "team": "Oregon",
+       "line": -3.5,
+       "price": 102.0,
+       "proj": 8.0,
+       "prob": 0.5134,
+       "edge": 4.5,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Oregon -3.5 (spread)",
+       "game_id": "rec_21ac77c7632948",
+       "game": "Houston @ Oregon",
+       "priority": "primary",
+       "pro_favorite": true
+      },
+      {
+       "market": "total",
+       "side": "over",
+       "line": 56.5,
+       "price": -115.0,
+       "proj": 56.5,
+       "prob": 0.5,
+       "edge": 0.0,
+       "edge_unit": "pts",
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Over 56.5",
+       "game_id": "rec_21ac77c7632948",
+       "game": "Houston @ Oregon",
+       "priority": "primary",
+       "pro_favorite": false
+      },
+      {
+       "market": "moneyline",
+       "side": "home",
+       "team": "Oregon",
+       "line": 0.0,
+       "price": -166.0,
+       "price_estimated": false,
+       "proj": 4.0,
+       "prob": 0.6052,
+       "edge": -0.0189,
+       "edge_unit": "prob",
+       "price_source": "DraftKings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
+       "tier": "No Play",
+       "units": 0.0,
+       "selection": "Oregon ML -166",
+       "game_id": "rec_21ac77c7632948",
+       "game": "Houston @ Oregon",
+       "priority": "primary",
+       "pro_favorite": true
+      }
+     ],
+     "teaser_legs": [
+      {
+       "market": "teaser_leg",
+       "kind": "spread",
+       "side": "home",
+       "team": "Oregon",
+       "base_line": -3.5,
+       "line": 2.5,
+       "price": 0.0,
+       "prob": 0.6382,
+       "push": 0,
+       "crosses": [
+        3
+       ],
+       "selection": "Oregon -3.5 -> +2.5 (crosses 3)",
+       "game_id": "rec_21ac77c7632948",
+       "game": "Houston @ Oregon",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      },
+      {
+       "market": "teaser_leg",
+       "kind": "total",
+       "side": "over",
+       "base_line": 56.5,
+       "line": 50.5,
+       "price": 0.0,
+       "prob": 0.6511,
+       "push": 0.0,
+       "crosses": [],
+       "selection": "Over 56.5 -> 50.5",
+       "game_id": "rec_21ac77c7632948",
+       "game": "Houston @ Oregon",
+       "priority": "secondary",
+       "tier": "No Play",
+       "units": 0.0
+      }
+     ],
+     "alt_spreads": [
+      {
+       "team": "Oregon",
+       "line": -6.5,
+       "prob": 0.4285
+      },
+      {
+       "team": "Houston",
+       "line": 0.5,
+       "prob": 0.4092
+      },
+      {
+       "team": "Oregon",
+       "line": -0.5,
+       "prob": 0.5908
+      },
+      {
+       "team": "Houston",
+       "line": 6.5,
+       "prob": 0.5715
       }
      ]
     },
@@ -12174,18 +12174,18 @@
        "side": "away",
        "team": "Green Bay Packers",
        "line": 0.0,
-       "price": 159.0,
+       "price": 158.0,
        "price_estimated": false,
        "proj": 3.5,
        "prob": 0.3887,
-       "edge": 0.0026,
+       "edge": 0.0011,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Green Bay Packers ML +159",
+       "selection": "Green Bay Packers ML +158",
        "game_id": "rec_49c6667b37804f",
        "game": "Green Bay Packers @ Chicago Bears",
        "priority": "primary",
