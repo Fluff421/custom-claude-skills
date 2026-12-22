@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +261 | 31% | +3.4% | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +1.2 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +1.0 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +140 | 42% | +0.2% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 42% | +1.7% | No Play | 0 |
 
 ### NFL Best parlays
 

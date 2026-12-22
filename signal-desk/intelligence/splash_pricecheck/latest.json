@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T05:39:53.547243+00:00",
- "snapshot_age_hours": 12.6,
+ "generated_at": "2026-12-22T06:39:24.645438+00:00",
+ "snapshot_age_hours": 13.6,
  "games": [
   {
    "game": "Arizona State @ Washington",
@@ -1045,10 +1045,10 @@
     }
    },
    "moneyline": {
-    "pick": "Arizona Cardinals ML +225",
+    "pick": "New Orleans Saints ML -275",
     "tier": "No Play",
-    "prob": 0.2921,
-    "edge": -0.0156,
+    "prob": 0.7174,
+    "edge": -0.0159,
     "model_ml_side": "home"
    }
   },
@@ -1284,22 +1284,22 @@
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5071,
-    "edge": 0.21,
-    "proj": 40.71,
+    "prob": 0.5068,
+    "edge": 0.2,
+    "proj": 40.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7327
+     "prob": 0.7323
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +142",
     "tier": "No Play",
-    "prob": 0.4154,
-    "edge": 0.0022,
-    "model_ml_side": "away"
+    "prob": 0.4484,
+    "edge": 0.0352,
+    "model_ml_side": "home"
    }
   },
   {
@@ -1320,35 +1320,35 @@
     "pick": "Kansas City Chiefs +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5121,
-    "edge": 0.38,
+    "prob": 0.5085,
+    "edge": 0.26,
     "proj": -1.299999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +8.5 (teased)",
-     "prob": 0.7202
+     "prob": 0.7172
     }
    },
    "total": {
     "pick": "Under 48.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5424,
-    "edge": 1.25,
-    "proj": 47.25,
+    "prob": 0.5442,
+    "edge": 1.31,
+    "proj": 47.19,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 54.5 (teased)",
-     "prob": 0.7659
+     "prob": 0.7675
     }
    },
    "moneyline": {
-    "pick": "Kansas City Chiefs ML +122",
+    "pick": "San Francisco 49ers ML -144",
     "tier": "No Play",
-    "prob": 0.4301,
-    "edge": -0.0203,
+    "prob": 0.5836,
+    "edge": -0.0065,
     "model_ml_side": "home"
    }
   },

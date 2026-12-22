@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-22 05:39Z
+# Pick-time check at the newest Splash lines, 2026-12-22 06:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 13 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 14 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 15 Lean-or-better plays at the current Splash lines (32 games checked).
 
@@ -35,7 +35,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Jacksonville Jaguars @ Dallas Cowboys | Dallas Cowboys +9.5 (teased) | 78.4% |
 | Los Angeles Chargers @ Miami Dolphins | Under 47.5 (teased) | 77.6% |
 | Carolina Panthers @ Pittsburgh Steelers | Under 49.5 (teased) | 77.5% |
-| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 76.6% |
+| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 76.8% |
 | Liberty @ New Mexico | Over 38.5 (teased) | 76.3% |
 | Buffalo Bills @ Denver Broncos | Under 57.5 (teased) | 76.3% |
 
