@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +288 | 30% | +3.9% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.3 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.4% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -158 | 60% | -1.6% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +171 | 40% | +2.7% | No Play | 0 |

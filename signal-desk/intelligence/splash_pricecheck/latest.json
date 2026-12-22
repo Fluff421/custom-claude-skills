@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T02:40:03.355207+00:00",
- "snapshot_age_hours": 9.7,
+ "generated_at": "2026-12-22T03:39:19.676472+00:00",
+ "snapshot_age_hours": 10.6,
  "games": [
   {
    "game": "New England Patriots @ Kansas City Chiefs",
@@ -520,35 +520,35 @@
     "pick": "Philadelphia Eagles +7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5097,
-    "edge": 0.3,
+    "prob": 0.5121,
+    "edge": 0.38,
     "proj": -5.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +13 (teased)",
-     "prob": 0.7066
+     "prob": 0.7087
     }
    },
    "total": {
-    "pick": "Under 37.5",
-    "side": "under",
+    "pick": "Over 37.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5031,
-    "edge": 0.09,
-    "proj": 37.41,
+    "prob": 0.5029,
+    "edge": 0.08,
+    "proj": 37.58,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 43.5 (teased)",
-     "prob": 0.7288
+     "pick": "Over 31.5 (teased)",
+     "prob": 0.7286
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +290",
     "tier": "No Play",
-    "prob": 0.2943,
-    "edge": 0.0379,
+    "prob": 0.296,
+    "edge": 0.0396,
     "model_ml_side": "home"
    }
   },
