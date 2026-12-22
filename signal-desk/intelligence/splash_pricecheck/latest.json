@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:34:34.521548+00:00",
+ "generated_at": "2026-12-22T19:39:14.200057+00:00",
  "snapshot_age_hours": 26.6,
  "games": [
   {
@@ -112,7 +112,7 @@
    "splash_home_margin": 10.5,
    "splash_total": 53.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 50.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_3f65032687ac4d",
    "model_status": "",
@@ -137,8 +137,8 @@
     "prob": 0.5079,
     "edge": 0.65,
     "proj": 54.15,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 47.5 (teased)",
      "prob": 0.6954
