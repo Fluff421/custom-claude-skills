@@ -8,16 +8,18 @@ Overall graded picks: 214-220 (Brier 0.2544).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
+| Arizona Cardinals @ New Orleans Saints | 2026-12-27 | Lean | New Orleans Saints -6 (spread) | 0.5 | 52.7% | 2.8 |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 53.7% | 3.8 |
-| San Francisco 49ers @ Kansas City Chiefs | 2026-12-27 | Lean | Kansas City Chiefs +3 (spread) | 0.5 | 52.7% | 2.8 |
 | UTSA @ Air Force | 2026-12-23 | Lean | UTSA +10 (spread) | 0.5 | 52.5% | 9.6 |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 57.9% | 8.1 |
+| Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | Lean | Tennessee Titans +3 (spread) | 0.5 | 53.0% | 3.1 |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 57.8% | 8.0 |
+- Arizona Cardinals @ New Orleans Saints: injuries: home loses 1.14 pts, away loses 2.28 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-21] [priced: Spencer Rattler led passing 2026-12-13] | AWAY QB QUESTIONABLE Kedon Slovis -> Carson Beck [auto espn 2026-12-21] [priced: Gardner Minshew II led passing 2026-11-08]; weather: indoor | sev=0.00
 - Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.97 pts, away loses 1.2 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather +0.1 pts to home; weather: 78F, wind 16mph, precip 13% | sev=0.60 | open-meteo
-- San Francisco 49ers @ Kansas City Chiefs: injuries: home loses 0.51 pts, away loses 0.6 pts; rest +0.5 pts to home; travel +0.5 pts to home; weather: 45F, Intermittent clouds | no severity
 - UTSA @ Air Force: injuries: home loses 0.2 pts, away loses 0.07 pts; weather -0.0 pts to home; weather: 45F, wind 18mph, precip 0% | sev=0.60 | open-meteo
-- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.39 pts, away loses 5.28 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-21] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-21]; weather: indoor | sev=0.00
+- Tennessee Titans @ Las Vegas Raiders: injuries: home loses 1.68 pts, away loses 0.72 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
+- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.48 pts, away loses 5.28 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-21] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-21]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 29. Examples: New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6 (spread); New York Giants @ Detroit Lions -> New York Giants +6 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
+Tracking picks (paper, 0u): 28. Examples: New England Patriots @ Kansas City Chiefs -> Kansas City Chiefs -10.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); New York Giants @ Detroit Lions -> New York Giants +6 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread); Tampa Bay Buccaneers @ Atlanta Falcons -> Tampa Bay Buccaneers -3 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -129,7 +131,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Army @ Virginia Tech; Louisiana @ Jacksonville State; Liberty @ New Mexico; New York Giants @ Detroit Lions; Virginia @ Northwestern; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons; James Madison @ Pittsburgh
+- 33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Army @ Virginia Tech; Louisiana @ Jacksonville State; Liberty @ New Mexico; New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Stanford @ Oregon State; Tampa Bay Buccaneers @ Atlanta Falcons
 - NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -140,17 +142,17 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 30% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 49% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 48% | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +284 | 29% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +186 | 40% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +294 | 31% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +278 | 31% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
 - NCAAF parlay: Over 46.5 + Over 41.5 | model 29.4%, needs +265 to break even, edge +2.0%, No Play
 - NCAAF parlay: Over 41.5 + Over 45.5 | model 29.6%, needs +258 to break even, edge +1.7%, No Play
@@ -160,8 +162,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +169 | model 29.8%, needs +428 to break even, edge +10.8%, Max Play
 - NFL parlay: Dallas Cowboys +3.5 (spread) + Under 53.5 | model 35.2%, needs +283 to break even, edge +9.1%, Max Play
-- NFL parlay: Under 53.5 + Under 53.5 | model 35.1%, needs +283 to break even, edge +9.0%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 51.5%, needs +160 to break even, edge +13.0%, Max Play
+- NFL parlay: Under 53.5 + Under 53.5 | model 35.2%, needs +283 to break even, edge +9.1%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 51.5%, needs +160 to break even, edge +13.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5 | model 50.9%, needs +160 to break even, edge +12.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 52.5 -> 58.5 | model 50.6%, needs +160 to break even, edge +12.2%, Max Play
 
