@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-22T21:38:59Z",
+ "generated_at_utc": "2026-12-22T22:38:42Z",
  "generated_for_central_date": "2026-12-22",
- "graded_picks_csv_rows": 442,
+ "graded_picks_csv_rows": 443,
  "ledger_health": {
   "games_today_or_later": 35,
   "games_before_today": 27,
@@ -162,6 +162,21 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 51177445687,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51177445687",
+     "event": "schedule",
+     "created_at": "2026-12-22T21:43:01Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51174417749,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51174417749",
      "event": "workflow_run",
@@ -205,21 +220,6 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 51149864497,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51149864497",
-     "event": "workflow_run",
-     "created_at": "2026-12-22T19:31:24Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -230,6 +230,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 51188221186,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51188221186",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-22T22:37:03Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 2,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51176256764,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51176256764",
@@ -273,22 +289,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51151081792,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51151081792",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-22T19:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 1,
       "leg_patches": 0,
       "calibration_upserts": 40,
       "fpi_missing": 0
@@ -559,7 +559,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-22T21:27:02Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -567,8 +567,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-22T21:28:06Z",
-   "age_h": 0.2,
+   "last_scheduled_run_utc": "2026-12-22T21:43:01Z",
+   "age_h": 0.9,
    "status": "ok"
   },
   {
@@ -576,7 +576,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-22T21:37:02Z",
+   "last_scheduled_run_utc": "2026-12-22T22:37:03Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -586,7 +586,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T19:15:13Z",
-   "age_h": 2.4,
+   "age_h": 3.4,
    "status": "ok"
   },
   {
@@ -595,7 +595,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T20:01:39Z",
-   "age_h": 1.6,
+   "age_h": 2.6,
    "status": "ok"
   },
   {
@@ -605,7 +605,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-21T23:10:56Z",
-   "age_h": 22.5,
+   "age_h": 23.5,
    "status": "ok"
   },
   {
@@ -615,7 +615,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-22T19:33:38Z",
-   "age_h": 2.1,
+   "age_h": 3.1,
    "status": "ok"
   }
  ],
