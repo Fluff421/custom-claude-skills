@@ -145,14 +145,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 48% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +284 | 29% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +289 | 29% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +186 | 40% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +282 | 31% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +273 | 31% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
 - NCAAF parlay: Over 46.5 + Over 41.5 | model 29.4%, needs +265 to break even, edge +2.0%, No Play
 - NCAAF parlay: Over 41.5 + Over 45.5 | model 29.6%, needs +258 to break even, edge +1.7%, No Play
