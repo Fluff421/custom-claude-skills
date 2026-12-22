@@ -8,18 +8,22 @@ Overall graded picks: 214-221 (Brier 0.2544).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
+| Arizona Cardinals @ New Orleans Saints | 2026-12-27 | Lean | New Orleans Saints -6 (spread) | 0.5 | 52.7% | 2.8 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 52.9% | 3.0 |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7 (spread) | 0.5 | 53.2% | 3.3 |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7 (spread) | 0.5 | 54.6% | 4.8 |
 | Carolina Panthers @ Pittsburgh Steelers | 2026-12-27 | Lean | Carolina Panthers -3 (spread) | 0.5 | 53.5% | 3.6 |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.7% | 2.8 |
+| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +2.5 (spread) | 0.5 | 52.9% | 3.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 54.0% | 4.1 |
+- Arizona Cardinals @ New Orleans Saints: injuries: home loses 0.57 pts, away loses 1.79 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-22] [priced: Spencer Rattler led passing 2026-12-13] | AWAY QB PLAYING Carson Beck [auto espn 2026-12-22]; weather: indoor | sev=0.00
 - Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 0.28 pts, away loses 0.89 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
-- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 0.29 pts, away loses 0.22 pts; weather: indoor | sev=0.00
-- Carolina Panthers @ Pittsburgh Steelers: injuries: home loses 4.66 pts, away loses 0.79 pts; look-ahead +0.5 pts to home; QB: HOME QB OUT Mason Rudolph -> Will Howard [auto espn 2026-12-22] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-22]; weather: 44F, wind 3mph, precip 27% | sev=0.00 | open-meteo
-- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.48 pts, away loses 0.58 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather +0.0 pts to home; weather: 75F, wind 12mph, precip 14% | sev=0.25 | open-meteo
-- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.82 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-22] | AWAY QB OUT Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-22] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
+- Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 0.29 pts, away loses 1.88 pts; QB: HOME QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-22] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-22]; weather: indoor | sev=0.00
+- Carolina Panthers @ Pittsburgh Steelers: injuries: home loses 4.66 pts, away loses 0.79 pts; look-ahead +0.5 pts to home; QB: HOME QB OUT Mason Rudolph -> Will Howard [auto espn 2026-12-22] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-22]; weather: 40F, wind 6mph, precip 21% | sev=0.00 | open-meteo
+- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.48 pts, away loses 0.58 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather +0.0 pts to home; weather: 79F, wind 7mph, precip 17% | sev=0.00 | open-meteo
+- New England Patriots @ New York Jets: injuries: home loses 0.6 pts, away loses 0.32 pts; revenge +0.3 pts to home; weather: 48F, wind 3mph, precip 12% | sev=0.00 | open-meteo
+- Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.82 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-22] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-22] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 30. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -5.5 (spread)
+Tracking picks (paper, 0u): 28. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Toledo @ Georgia Southern -> Toledo +10.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -5.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -111,8 +115,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.07, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 338 (12 with factor records); last calibrated 2026-12-22T12:30:48.000Z
-- NFL: sigma 12.38, market k 0.374, scales injury 0.865 / look-ahead 0.032 / rest None / travel 0.005 / revenge 0.0 / weather None; graded 104 (31 with factor records); last calibrated 2026-12-22T12:30:48.000Z
+- NCAAF: sigma 15.01, market k 0.07, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 338 (12 with factor records); last calibrated 2026-12-22T19:31:14.000Z
+- NFL: sigma 12.38, market k 0.374, scales injury 0.865 / look-ahead 0.032 / rest None / travel 0.005 / revenge 0.0 / weather None; graded 104 (31 with factor records); last calibrated 2026-12-22T19:31:14.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -131,7 +135,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; Marshall @ Central Michigan; Louisiana @ Jacksonville State; Stanford @ Oregon State
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; New England Patriots @ New York Jets; Jacksonville Jaguars @ Dallas Cowboys; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; Louisiana @ Jacksonville State; Marshall @ Central Michigan
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -146,26 +150,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +284 | 30% | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -152 | 64% | Lean | 0.5 |
-| Liberty @ New Mexico | total | Over 44.5 | 54% | Lean | 0.5 |
-| Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +289 | 30% | Lean | 0.5 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 64% | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +181 | 39% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +266 | 32% | Lean | 0.5 |
-- NFL parlay: Dallas Cowboys ML +174 + Under 53.5 | model 24.9%, needs +435 to break even, edge +6.2%, Strong Play
-- NFL parlay: Dallas Cowboys ML +174 + Carolina Panthers ML -152 | model 27.8%, needs +354 to break even, edge +5.8%, Strong Play
-- NFL parlay: Dallas Cowboys ML +174 + Tampa Bay Buccaneers ML -150 | model 27.5%, needs +357 to break even, edge +5.6%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 48.5 -> 54.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 52.5 -> 58.5 | model 46.9%, needs +160 to break even, edge +8.5%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 46.8%, needs +160 to break even, edge +8.3%, Max Play
-- NCAAF parlay: Over 44.5 + Over 41.5 | model 29.8%, needs +275 to break even, edge +3.1%, Lean
-- NCAAF parlay: Over 46.5 + Over 44.5 | model 28.8%, needs +281 to break even, edge +2.6%, Lean
-- NCAAF parlay: Over 44.5 + Over 46.5 | model 28.8%, needs +281 to break even, edge +2.6%, Lean
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 42.5 -> 36.5 | model 38.5%, needs +160 to break even, edge +0.0%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5 | model 38.3%, needs +160 to break even, edge -0.1%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5 | model 38.2%, needs +160 to break even, edge -0.2%, No Play
+| Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +266 | 34% | Lean | 0.5 |
+- NFL parlay: Dallas Cowboys ML +174 + Under 53.5 | model 25.8%, needs +435 to break even, edge +7.1%, Strong Play
+- NFL parlay: Carolina Panthers ML -151 + Under 53.5 | model 37.6%, needs +225 to break even, edge +6.7%, Strong Play
+- NFL parlay: Tampa Bay Buccaneers ML -150 + Under 53.5 | model 37.2%, needs +225 to break even, edge +6.4%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 48.5 -> 54.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 52.5 -> 58.5 | model 48.0%, needs +160 to break even, edge +9.5%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 47.8%, needs +160 to break even, edge +9.3%, Max Play
+- NCAAF parlay: Over 46.5 + Over 41.5 | model 29.5%, needs +265 to break even, edge +2.0%, Lean
+- NCAAF parlay: Under 64.5 + Over 41.5 | model 29.3%, needs +261 to break even, edge +1.6%, No Play
+- NCAAF parlay: Over 46.5 + Over 41.5 | model 29.4%, needs +258 to break even, edge +1.5%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.2%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 
 ## Results and learning by market
 
