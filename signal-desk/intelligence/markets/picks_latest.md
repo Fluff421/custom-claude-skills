@@ -86,7 +86,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | New York Giants @ Detroit Lions | spread | New York Giants +6 (spread) | 51% | +0.8 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 49.5 | 53% | +0.9 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +226 | 32% | +1.6% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +218 | 32% | +0.8% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +252 | 28% | -0.4% | No Play | 0 |

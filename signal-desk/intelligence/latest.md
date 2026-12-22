@@ -131,8 +131,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Washington Commanders @ Minnesota Vikings; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Tampa Bay Buccaneers @ Atlanta Falcons; Louisiana @ Jacksonville State; Stanford @ Oregon State; East Carolina @ South Carolina
-- 3 upcoming games have no injury notes
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Washington Commanders @ Minnesota Vikings; Jacksonville Jaguars @ Dallas Cowboys; Marshall @ Central Michigan; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons; Houston @ Oregon; Louisiana @ Jacksonville State
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -141,8 +140,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +172 | 44% | Strong Play | 1.0 |
+| Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
+| Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -152 | 64% | Lean | 0.5 |
@@ -153,7 +153,6 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +186 | 39% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +261 | 31% | Lean | 0.5 |
-| Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
 - NFL parlay: Dallas Cowboys ML +172 + Under 53.5 | model 25.2%, needs +431 to break even, edge +6.4%, Strong Play
 - NFL parlay: Under 49.5 + Under 53.5 | model 32.4%, needs +281 to break even, edge +6.2%, Strong Play
 - NFL parlay: Dallas Cowboys ML +172 + Under 49.5 | model 24.8%, needs +431 to break even, edge +5.9%, Strong Play
@@ -161,11 +160,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 42.5 -> 48.5 | model 47.8%, needs +160 to break even, edge +9.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 51.5 -> 57.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
 - NCAAF parlay: Over 46.5 + Over 41.5 | model 29.4%, needs +265 to break even, edge +2.0%, No Play
-- NCAAF parlay: Over 41.5 + Over 45.5 | model 29.6%, needs +258 to break even, edge +1.7%, No Play
+- NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +258 to break even, edge +1.7%, No Play
 - NCAAF parlay: Under 64.5 + Over 41.5 | model 29.3%, needs +261 to break even, edge +1.6%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 39.0%, needs +160 to break even, edge +0.5%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.7%, needs +160 to break even, edge +0.2%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 
 ## Results and learning by market
 
