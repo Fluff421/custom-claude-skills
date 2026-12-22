@@ -18,9 +18,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 50% | +0.0 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +470 | 16% | -1.1% | No Play | 0 |
-| James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 51% | +1.7 pts | No Play | 0 |
-| James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +0.8% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +10 (spread) | 52% | +9.7 pts | Lean | 0.5 |
 | UTSA @ Air Force | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +280 | 28% | +1.3% | No Play | 0 |
@@ -36,11 +33,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.7 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
-| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.5 pts | No Play | 0 |
+| Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Houston @ Oregon | total | Over 56.5 | 50% | +0.0 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 41% | -1.0% | No Play | 0 |
+| James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 51% | +1.7 pts | No Play | 0 |
+| James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +0.8% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +2.5 (spread) | 51% | +3.5 pts | No Play | 0 |
-| Delaware @ Miami (OH) | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
+| Delaware @ Miami (OH) | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Delaware ML -135 | 56% | -1.9% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +2.9 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
@@ -84,18 +84,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| New York Giants @ Detroit Lions | spread | New York Giants +6 (spread) | 50% | +0.1 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | total | Under 49.5 | 54% | +1.0 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +226 | 32% | +0.8% | No Play | 0 |
+| New York Giants @ Detroit Lions | spread | New York Giants +6 (spread) | 51% | +0.8 pts | No Play | 0 |
+| New York Giants @ Detroit Lions | total | Under 49.5 | 53% | +0.9 pts | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +226 | 32% | +1.6% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 58% | +8.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 53.5 | 61% | +3.4 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +172 | 48% | +11.7% | Lean | 0.5 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +2.5 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 51% | +0.4 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -156 | 62% | +1.6% | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 51% | +1.0 pts | No Play | 0 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.2 pts | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -156 | 63% | +2.4% | No Play | 0 |
+| Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 36.5 | 51% | +0.4 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 30% | +3.5% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +283 | 29% | +3.3% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 54% | +3.7 pts | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.3 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -152 | 64% | +3.5% | Lean | 0.5 |
@@ -111,9 +111,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +2.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 45% | +1.6% | No Play | 0 |
-| Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +1.1 pts | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 51.5 | 54% | +1.1 pts | No Play | 0 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +148 | 42% | +1.4% | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +148 | 41% | +1.1% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +252 | 28% | -0.7% | No Play | 0 |
@@ -129,9 +129,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +261 | 31% | +3.4% | Lean | 0.5 |
-| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +0.6 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +1.0 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 41% | +1.0% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 52% | +2.0 pts | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.8 pts | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 43% | +2.6% | No Play | 0 |
 
 ### NFL Best parlays
 
@@ -147,5 +147,5 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 41.5 -> 47.5: model 50.9%, needs +160 to break even (reference payout +160), edge +12.4%, Max Play
 - Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5: model 50.3%, needs +160 to break even (reference payout +160), edge +11.9%, Max Play
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 42.5 -> 48.5: model 50.2%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
-- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5: model 50.0%, needs +160 to break even (reference payout +160), edge +11.6%, Max Play
+- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5: model 49.9%, needs +160 to break even (reference payout +160), edge +11.4%, Max Play
 
