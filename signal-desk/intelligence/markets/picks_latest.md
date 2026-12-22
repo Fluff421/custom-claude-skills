@@ -28,8 +28,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +470 | 17% | -1.0% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +2.9 pts | No Play | 0 |
-| Toledo @ Georgia Southern | total | Over 51.5 | 52% | +1.2 pts | No Play | 0 |
-| Toledo @ Georgia Southern | moneyline | Toledo ML +360 | 25% | +2.9% | No Play | 0 |
+| Toledo @ Georgia Southern | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
+| Toledo @ Georgia Southern | moneyline | Toledo ML +390 | 19% | -1.2% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +10 (spread) | 52% | +9.7 pts | No Play | 0 |
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +280 | 27% | +0.4% | No Play | 0 |
@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 63% | +3.0% | Lean | 0.5 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +112 | 46% | -1.6% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +110 | 48% | -0.0% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 51% | +1.2 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Under 36.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +289 | 30% | +4.1% | Lean | 0.5 |
@@ -107,10 +107,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +255 | 28% | +0.1% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +0.8 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 51% | +0.4 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +151 | 41% | +1.5% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 41% | +1.7% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 55% | +1.4 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +153 | 38% | -1.2% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +154 | 38% | -1.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +2.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +124 | 45% | +0.4% | No Play | 0 |
@@ -125,7 +125,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | New Orleans Saints ML -266 | 72% | -0.3% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -145 | 59% | +0.2% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -146 | 59% | -0.0% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 55% | +4.8 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +266 | 34% | +6.4% | Lean | 0.5 |

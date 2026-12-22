@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T20:39:59.479994+00:00",
- "snapshot_age_hours": 27.6,
+ "generated_at": "2026-12-22T21:39:46.787675+00:00",
+ "snapshot_age_hours": 28.6,
  "games": [
   {
    "game": "Arizona State @ Washington",
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "Toledo ML +340",
     "tier": "No Play",
-    "prob": 0.2604,
-    "edge": 0.0332,
+    "prob": 0.2455,
+    "edge": 0.0182,
     "model_ml_side": "away"
    }
   },
@@ -470,35 +470,35 @@
     "pick": "Philadelphia Eagles +7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5121,
-    "edge": 0.37,
+    "prob": 0.5145,
+    "edge": 0.45,
     "proj": -5.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +13 (teased)",
-     "prob": 0.7086
+     "prob": 0.7106
     }
    },
    "total": {
     "pick": "Under 37.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5143,
-    "edge": 0.42,
-    "proj": 37.08,
+    "prob": 0.5155,
+    "edge": 0.46,
+    "proj": 37.04,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 43.5 (teased)",
-     "prob": 0.7396
+     "prob": 0.7408
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +290",
     "tier": "No Play",
-    "prob": 0.296,
-    "edge": 0.0396,
+    "prob": 0.2976,
+    "edge": 0.0412,
     "model_ml_side": "home"
    }
   },
@@ -570,35 +570,35 @@
     "pick": "Chicago Bears -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5048,
-    "edge": 0.15,
+    "prob": 0.506,
+    "edge": 0.19,
     "proj": 3.8999999999999995,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Chicago Bears +2.5 (teased)",
-     "prob": 0.6781
+     "prob": 0.6791
     }
    },
    "total": {
     "pick": "Under 49.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5572,
-    "edge": 1.69,
-    "proj": 47.81,
+    "prob": 0.5567,
+    "edge": 1.68,
+    "proj": 47.82,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
-     "prob": 0.7792
+     "prob": 0.7787
     }
    },
    "moneyline": {
     "pick": "Green Bay Packers ML +164",
     "tier": "No Play",
-    "prob": 0.3861,
-    "edge": 0.0073,
+    "prob": 0.3851,
+    "edge": 0.0064,
     "model_ml_side": "home"
    }
   },
@@ -1045,10 +1045,10 @@
     }
    },
    "moneyline": {
-    "pick": "Arizona Cardinals ML +225",
+    "pick": "New Orleans Saints ML -275",
     "tier": "No Play",
-    "prob": 0.2921,
-    "edge": -0.0156,
+    "prob": 0.7174,
+    "edge": -0.0159,
     "model_ml_side": "home"
    }
   },
@@ -1170,35 +1170,35 @@
     "pick": "Dallas Cowboys +3.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5397,
-    "edge": 1.53,
+    "prob": 0.5359,
+    "edge": 1.38,
     "proj": 0.10000000000000009,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Dallas Cowboys +9.5 (teased)",
-     "prob": 0.7485
+     "prob": 0.7448
     }
    },
    "total": {
     "pick": "Under 54.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5499,
-    "edge": 1.48,
-    "proj": 53.02,
+    "prob": 0.5475,
+    "edge": 1.41,
+    "proj": 53.09,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 60.5 (teased)",
-     "prob": 0.7727
+     "prob": 0.7705
     }
    },
    "moneyline": {
     "pick": "Dallas Cowboys ML +164",
     "tier": "No Play",
-    "prob": 0.4279,
-    "edge": 0.0492,
+    "prob": 0.4242,
+    "edge": 0.0454,
     "model_ml_side": "home"
    }
   },
