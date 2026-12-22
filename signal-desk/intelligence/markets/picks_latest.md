@@ -27,9 +27,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Army @ Virginia Tech | spread | Virginia Tech -2.5 (spread) | 50% | +0.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Virginia Tech ML -130 | 57% | +0.3% | No Play | 0 |
-| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.5 pts | No Play | 0 |
-| Houston @ Oregon | total | Over 56.5 | 50% | +0.0 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Oregon ML -166 | 61% | -1.9% | No Play | 0 |
 | Toledo @ Georgia Southern | spread | Toledo +10.5 (spread) | 51% | +2.9 pts | No Play | 0 |
 | Toledo @ Georgia Southern | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Toledo @ Georgia Southern | moneyline | Toledo ML +320 | 25% | +1.1% | No Play | 0 |
@@ -39,6 +36,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.7 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
+| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.5 pts | No Play | 0 |
+| Houston @ Oregon | total | Over 56.5 | 50% | +0.0 pts | No Play | 0 |
+| Houston @ Oregon | moneyline | Oregon ML -166 | 61% | -1.9% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +2.5 (spread) | 51% | +3.5 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Delaware ML -135 | 56% | -1.9% | No Play | 0 |
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | moneyline | New York Jets ML -121 | 53% | -1.7% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 49.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +159 | 39% | +0.3% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +158 | 39% | +0.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +2.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 45% | +1.6% | No Play | 0 |
