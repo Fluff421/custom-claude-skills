@@ -34,11 +34,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.0 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +110 | 46% | -1.9% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 52% | +5.7 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +1.1% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.5 pts | No Play | 0 |
 | Houston @ Oregon | total | Over 56.5 | 50% | +0.0 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Oregon ML -166 | 61% | -1.9% | No Play | 0 |
+| Houston @ Oregon | moneyline | Houston ML +140 | 41% | -1.0% | No Play | 0 |
 | Delaware @ Miami (OH) | spread | Miami (OH) +2.5 (spread) | 51% | +3.5 pts | No Play | 0 |
 | Delaware @ Miami (OH) | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Delaware @ Miami (OH) | moneyline | Delaware ML -135 | 56% | -1.9% | No Play | 0 |
@@ -66,19 +66,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 46.5 + Over 41.5: model 29.4%, needs +265 to break even (reference payout +265), edge +2.0%, No Play
-- Over 41.5 + Over 45.5: model 29.6%, needs +258 to break even (reference payout +258), edge +1.7%, No Play
-- Under 64.5 + Over 41.5: model 29.3%, needs +261 to break even (reference payout +261), edge +1.6%, No Play
-- UTSA +10 (spread) + Over 41.5: model 28.9%, needs +265 to break even (reference payout +265), edge +1.5%, No Play
-- Over 43.5 + Over 41.5: model 30.0%, needs +250 to break even (reference payout +250), edge +1.4%, No Play
+- Over 44.5 + Over 41.5: model 29.8%, needs +275 to break even (reference payout +275), edge +3.1%, Lean
+- Over 44.5 + Over 46.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Over 44.5 + Over 45.5: model 29.0%, needs +275 to break even (reference payout +275), edge +2.4%, Lean
+- Under 64.5 + Over 44.5: model 28.7%, needs +278 to break even (reference payout +278), edge +2.3%, Lean
+- UTSA +10 (spread) + Over 44.5: model 28.3%, needs +281 to break even (reference payout +281), edge +2.1%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 39.0%, needs +160 to break even (reference payout +160), edge +0.5%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 64.5 -> 70.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 42.5 -> 36.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.0%, No Play
 - Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 42.5 -> 36.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Over 46.5 -> 40.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 44.5 -> 38.5 + Under 64.5 -> 70.5: model 38.1%, needs +160 to break even (reference payout +160), edge -0.4%, No Play
 
 ## NFL
 
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 45% | +1.6% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 51.5 | 54% | +1.1 pts | No Play | 0 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +146 | 42% | +1.1% | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +148 | 42% | +1.4% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +252 | 28% | -0.7% | No Play | 0 |

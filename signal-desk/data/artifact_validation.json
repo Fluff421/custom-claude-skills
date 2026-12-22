@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T10:39:34.762764+00:00",
+  "checked_at": "2026-12-22T11:39:14.273258+00:00",
   "central_date": "2026-12-22",
   "ready": true,
   "policy": {
@@ -14,52 +14,52 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.01,
+      "age_hours": 0.011,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 17.643,
+      "age_hours": 18.637,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.001,
+      "age_hours": 0.002,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 17.601,
+      "age_hours": 18.602,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.01,
+      "age_hours": 0.011,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.042,
+      "age_hours": 0.037,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 13.412
+      "age_hours": 14.406
     },
     "espn-sync.yml": {
-      "age_hours": 0.059,
+      "age_hours": 1.053,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.038,
+      "age_hours": 1.032,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 13.645,
+      "age_hours": 14.64,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 17.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 17.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 18.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 18.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
