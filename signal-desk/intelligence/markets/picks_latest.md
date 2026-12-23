@@ -35,7 +35,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +136 | 42% | +0.1% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +10 (spread) | 52% | +9.7 pts | No Play | 0 |
 | UTSA @ Air Force | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
-| UTSA @ Air Force | moneyline | UTSA ML +280 | 27% | +0.4% | No Play | 0 |
+| UTSA @ Air Force | moneyline | UTSA ML +295 | 27% | +1.4% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +8.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.8% | No Play | 0 |
