@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T03:38:35Z",
+ "generated_at_utc": "2026-12-23T04:38:49Z",
  "generated_for_central_date": "2026-12-22",
  "graded_picks_csv_rows": 444,
  "ledger_health": {
@@ -59,9 +59,9 @@
    "upcoming_espn_data_stale": {
     "count": 3,
     "games": [
-     "Toledo @ Georgia Southern (NCAAF, 2026-12-22) (6 h)",
-     "Delaware @ Miami (OH) (NCAAF, 2026-12-22) (6 h)",
-     "Arizona State @ Washington (NCAAF, 2026-12-22) (6 h)"
+     "Toledo @ Georgia Southern (NCAAF, 2026-12-22) (7 h)",
+     "Delaware @ Miami (OH) (NCAAF, 2026-12-22) (7 h)",
+     "Arizona State @ Washington (NCAAF, 2026-12-22) (7 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -235,6 +235,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 51248555883,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51248555883",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-23T04:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51239293350,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51239293350",
      "event": "workflow_dispatch",
@@ -271,22 +287,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51220067064",
      "event": "workflow_dispatch",
      "created_at": "2026-12-23T01:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51209980834,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51209980834",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-23T00:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -491,26 +491,6 @@
      "error_lines": [
       "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
      ]
-    },
-    {
-     "run_id": 50839868924,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/50839868924",
-     "event": "schedule",
-     "created_at": "2026-12-21T15:56:35Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -525,7 +505,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-23T03:27:02Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -534,7 +514,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-23T03:28:07Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -542,7 +522,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-23T03:37:02Z",
+   "last_scheduled_run_utc": "2026-12-23T04:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -552,7 +532,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T19:15:13Z",
-   "age_h": 8.4,
+   "age_h": 9.4,
    "status": "ok"
   },
   {
@@ -561,7 +541,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T20:01:39Z",
-   "age_h": 7.6,
+   "age_h": 8.6,
    "status": "ok"
   },
   {
@@ -571,7 +551,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-21T23:10:56Z",
-   "age_h": 28.5,
+   "age_h": 29.5,
    "status": "ok"
   },
   {
@@ -580,7 +560,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-22T19:33:38Z",
-   "age_h": 8.1,
+   "age_h": 9.1,
    "status": "missed"
   }
  ],
