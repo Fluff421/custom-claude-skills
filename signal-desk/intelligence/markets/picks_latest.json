@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T05:39:17+00:00",
- "date": "2026-12-22",
+ "generated_at": "2026-12-23T06:00:32+00:00",
+ "date": "2026-12-23",
  "games": [
   {
    "game_id": "rec_cf082d514c4344",
@@ -69,7 +69,7 @@
      "prob": 0.323,
      "edge": -0.0115,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -210,7 +210,7 @@
      "prob": 0.5722,
      "edge": -0.0023,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -351,7 +351,7 @@
      "prob": 0.4321,
      "edge": 0.0685,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -490,7 +490,7 @@
      "prob": 0.4119,
      "edge": -0.0048,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -632,7 +632,7 @@
      "prob": 0.6304,
      "edge": 0.032,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -764,25 +764,25 @@
     },
     {
      "market": "moneyline",
-     "side": "home",
-     "team": "UNLV",
+     "side": "away",
+     "team": "San Diego State",
      "line": 0.0,
-     "price": -142.0,
+     "price": 124.0,
      "price_estimated": false,
      "proj": 2.51,
-     "prob": 0.5663,
-     "edge": -0.0205,
+     "prob": 0.4337,
+     "edge": -0.0128,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "UNLV ML -142",
+     "selection": "San Diego State ML +124",
      "game_id": "rec_c0e8b9fcb3df45",
      "game": "San Diego State @ UNLV",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
@@ -913,7 +913,7 @@
      "prob": 0.4167,
      "edge": 0.0085,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1052,7 +1052,7 @@
      "prob": 0.5544,
      "edge": 0.0131,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1127,145 +1127,6 @@
    ]
   },
   {
-   "game_id": "rec_1c17b728291b4f",
-   "game": "Louisiana @ Jacksonville State",
-   "league": "NCAAF",
-   "date": "2026-12-23",
-   "frozen": false,
-   "line": -3.0,
-   "total_line": 49.5,
-   "model_margin": -0.7999999999999998,
-   "blend_margin": -2.867,
-   "proj_total": 51.362,
-   "factors": [
-    "injuries: home -0.37, away -0.07",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Jacksonville State",
-     "line": 3.0,
-     "price": -108.0,
-     "proj": -0.7999999999999998,
-     "prob": 0.5035,
-     "edge": 1.9,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Jacksonville State +3 (spread)",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 49.5,
-     "price": -105.0,
-     "proj": 51.36,
-     "prob": 0.5228,
-     "edge": 1.86,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 49.5",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Jacksonville State",
-     "line": 0.0,
-     "price": 136.0,
-     "price_estimated": false,
-     "proj": -2.87,
-     "prob": 0.4243,
-     "edge": 0.0005,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Jacksonville State ML +136",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Jacksonville State",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.6326,
-     "push": 0.0233,
-     "crosses": [
-      7
-     ],
-     "selection": "Jacksonville State +3 -> +9 (crosses 7)",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 49.5,
-     "line": 43.5,
-     "price": 0.0,
-     "prob": 0.6932,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
-     "game_id": "rec_1c17b728291b4f",
-     "game": "Louisiana @ Jacksonville State",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Jacksonville State",
-     "line": 0.0,
-     "prob": 0.4134
-    },
-    {
-     "team": "Louisiana",
-     "line": -6.0,
-     "prob": 0.3996
-    },
-    {
-     "team": "Jacksonville State",
-     "line": 6.0,
-     "prob": 0.5731
-    },
-    {
-     "team": "Louisiana",
-     "line": 0.0,
-     "prob": 0.5617
-    }
-   ]
-  },
-  {
    "game_id": "rec_2b062a0663fb42",
    "game": "East Carolina @ South Carolina",
    "league": "NCAAF",
@@ -1330,7 +1191,7 @@
      "prob": 0.1651,
      "edge": -0.0103,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1399,285 +1260,6 @@
      "team": "East Carolina",
      "line": 17.5,
      "prob": 0.5931
-    }
-   ]
-  },
-  {
-   "game_id": "rec_407d3f2205e741",
-   "game": "New England Patriots @ New York Jets",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "frozen": false,
-   "line": 1.5,
-   "total_line": 40.5,
-   "model_margin": -0.30000000000000027,
-   "blend_margin": 0.6398,
-   "proj_total": 41.65314705882353,
-   "factors": [
-    "revenge +0.3 to home",
-    "injuries: home -0.6, away -0.07",
-    "QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-22] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-12-22]",
-    "weather: 48F, wind 3mph, precip 12% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "New England Patriots",
-     "line": 1.5,
-     "price": -104.0,
-     "proj": -0.30000000000000027,
-     "prob": 0.5277,
-     "edge": 2.3,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "New England Patriots +1.5 (spread)",
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 40.5,
-     "price": -115.0,
-     "proj": 41.65,
-     "prob": 0.539,
-     "edge": 1.15,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 40.5",
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "New England Patriots",
-     "line": 0.0,
-     "price": 107.0,
-     "price_estimated": false,
-     "proj": 0.64,
-     "prob": 0.4794,
-     "edge": -0.0037,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "New England Patriots ML +107",
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "New England Patriots",
-     "base_line": 1.5,
-     "line": 7.5,
-     "price": 0.0,
-     "prob": 0.7335,
-     "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "New England Patriots +1.5 -> +7.5 (crosses 3 and 7)",
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 40.5,
-     "line": 34.5,
-     "price": 0.0,
-     "prob": 0.7628,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 40.5 -> 34.5",
-     "game_id": "rec_407d3f2205e741",
-     "game": "New England Patriots @ New York Jets",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "New York Jets",
-     "line": -4.5,
-     "prob": 0.3634
-    },
-    {
-     "team": "New England Patriots",
-     "line": -1.5,
-     "prob": 0.4364
-    },
-    {
-     "team": "New York Jets",
-     "line": 1.5,
-     "prob": 0.5636
-    },
-    {
-     "team": "New England Patriots",
-     "line": 4.5,
-     "prob": 0.6366
-    }
-   ]
-  },
-  {
-   "game_id": "rec_3f65032687ac4d",
-   "game": "Toledo @ Georgia Southern",
-   "league": "NCAAF",
-   "date": "2026-12-22",
-   "frozen": true,
-   "line": 11.5,
-   "total_line": 50.5,
-   "model_margin": 7.5,
-   "blend_margin": 11.227,
-   "proj_total": 52.046,
-   "factors": [
-    "injuries: home -0.19, away -0.33",
-    "weather: 72F, Cloudy | no severity"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Toledo",
-     "line": 10.5,
-     "price": -110.0,
-     "proj": 7.5,
-     "prob": 0.5054,
-     "edge": 2.9,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Toledo +10.5 (spread)",
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 50.5,
-     "price": -110.0,
-     "proj": 52.05,
-     "prob": 0.5189,
-     "edge": 1.55,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 50.5",
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Toledo",
-     "line": 0.0,
-     "price": 341,
-     "price_estimated": true,
-     "proj": 11.23,
-     "prob": 0.2272,
-     "edge": 0.0005,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Toledo ML +341 (price estimated from the line)",
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Toledo",
-     "base_line": 11.5,
-     "line": 17.5,
-     "price": 0.0,
-     "prob": 0.6491,
-     "push": 0,
-     "crosses": [],
-     "selection": "Toledo +11.5 -> +17.5",
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 50.5,
-     "line": 44.5,
-     "price": 0.0,
-     "prob": 0.6863,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 50.5 -> 44.5",
-     "game_id": "rec_3f65032687ac4d",
-     "game": "Toledo @ Georgia Southern",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Georgia Southern",
-     "line": -14.5,
-     "prob": 0.3985
-    },
-    {
-     "team": "Toledo",
-     "line": 8.5,
-     "prob": 0.4417
-    },
-    {
-     "team": "Georgia Southern",
-     "line": -8.5,
-     "prob": 0.5583
-    },
-    {
-     "team": "Toledo",
-     "line": 14.5,
-     "prob": 0.6015
     }
    ]
   },
@@ -1752,7 +1334,7 @@
      "prob": 0.2962,
      "edge": 0.0405,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -1892,7 +1474,7 @@
      "prob": 0.6372,
      "edge": 0.0325,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -2034,7 +1616,7 @@
      "prob": 0.3875,
      "edge": 0.0044,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2109,6 +1691,287 @@
    ]
   },
   {
+   "game_id": "rec_1c17b728291b4f",
+   "game": "Louisiana @ Jacksonville State",
+   "league": "NCAAF",
+   "date": "2026-12-23",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 49.5,
+   "model_margin": -0.7999999999999998,
+   "blend_margin": -2.867,
+   "proj_total": 51.362,
+   "factors": [
+    "injuries: home -0.37, away -0.07",
+    "weather: indoor | sev=0.00"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Jacksonville State",
+     "line": 3.0,
+     "price": -108.0,
+     "proj": -0.7999999999999998,
+     "prob": 0.5035,
+     "edge": 1.9,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Jacksonville State +3 (spread)",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 49.5,
+     "price": -105.0,
+     "proj": 51.36,
+     "prob": 0.5228,
+     "edge": 1.86,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 49.5",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Jacksonville State",
+     "line": 0.0,
+     "price": 136.0,
+     "price_estimated": false,
+     "proj": -2.87,
+     "prob": 0.4243,
+     "edge": 0.0005,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Jacksonville State ML +136",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Jacksonville State",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.6326,
+     "push": 0.0233,
+     "crosses": [
+      7
+     ],
+     "selection": "Jacksonville State +3 -> +9 (crosses 7)",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 49.5,
+     "line": 43.5,
+     "price": 0.0,
+     "prob": 0.6932,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 49.5 -> 43.5",
+     "game_id": "rec_1c17b728291b4f",
+     "game": "Louisiana @ Jacksonville State",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Jacksonville State",
+     "line": 0.0,
+     "prob": 0.4134
+    },
+    {
+     "team": "Louisiana",
+     "line": -6.0,
+     "prob": 0.3996
+    },
+    {
+     "team": "Jacksonville State",
+     "line": 6.0,
+     "prob": 0.5731
+    },
+    {
+     "team": "Louisiana",
+     "line": 0.0,
+     "prob": 0.5617
+    }
+   ]
+  },
+  {
+   "game_id": "rec_407d3f2205e741",
+   "game": "New England Patriots @ New York Jets",
+   "league": "NFL",
+   "date": "2026-12-27",
+   "frozen": false,
+   "line": 1.5,
+   "total_line": 40.5,
+   "model_margin": -0.30000000000000027,
+   "blend_margin": 0.6398,
+   "proj_total": 41.65314705882353,
+   "factors": [
+    "revenge +0.3 to home",
+    "injuries: home -0.6, away -0.07",
+    "QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-22] | AWAY QB PLAYING Tommy DeVito [auto espn 2026-12-22]",
+    "weather: 48F, wind 3mph, precip 12% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "New England Patriots",
+     "line": 1.5,
+     "price": -104.0,
+     "proj": -0.30000000000000027,
+     "prob": 0.5277,
+     "edge": 2.3,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New England Patriots +1.5 (spread)",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 40.5,
+     "price": -115.0,
+     "proj": 41.65,
+     "prob": 0.539,
+     "edge": 1.15,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 40.5",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "New England Patriots",
+     "line": 0.0,
+     "price": 107.0,
+     "price_estimated": false,
+     "proj": 0.64,
+     "prob": 0.4794,
+     "edge": -0.0037,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "New England Patriots ML +107",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "New England Patriots",
+     "base_line": 1.5,
+     "line": 7.5,
+     "price": 0.0,
+     "prob": 0.7335,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "New England Patriots +1.5 -> +7.5 (crosses 3 and 7)",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 40.5,
+     "line": 34.5,
+     "price": 0.0,
+     "prob": 0.7628,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 40.5 -> 34.5",
+     "game_id": "rec_407d3f2205e741",
+     "game": "New England Patriots @ New York Jets",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "New York Jets",
+     "line": -4.5,
+     "prob": 0.3634
+    },
+    {
+     "team": "New England Patriots",
+     "line": -1.5,
+     "prob": 0.4364
+    },
+    {
+     "team": "New York Jets",
+     "line": 1.5,
+     "prob": 0.5636
+    },
+    {
+     "team": "New England Patriots",
+     "line": 4.5,
+     "prob": 0.6366
+    }
+   ]
+  },
+  {
    "game_id": "rec_8b940253d76e4e",
    "game": "UTSA @ Air Force",
    "league": "NCAAF",
@@ -2134,7 +1997,7 @@
      "side": "away",
      "team": "UTSA",
      "line": 10.0,
-     "price": -108.0,
+     "price": -105.0,
      "proj": 0.3999999999999999,
      "prob": 0.518,
      "edge": 9.7,
@@ -2175,7 +2038,7 @@
      "prob": 0.2673,
      "edge": 0.0041,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2315,7 +2178,7 @@
      "prob": 0.2849,
      "edge": 0.0063,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2388,80 +2251,80 @@
    ]
   },
   {
-   "game_id": "rec_c40fd586209449",
-   "game": "San Francisco 49ers @ Kansas City Chiefs",
-   "league": "NFL",
-   "date": "2026-12-27",
+   "game_id": "rec_aac0c7b85eaf45",
+   "game": "James Madison @ Pittsburgh",
+   "league": "NCAAF",
+   "date": "2026-12-26",
    "frozen": false,
-   "line": -3.0,
-   "total_line": 46.5,
-   "model_margin": -1.8999999999999995,
-   "blend_margin": -2.7008,
-   "proj_total": 46.09508823529412,
+   "line": -4.5,
+   "total_line": 51.5,
+   "model_margin": -2.9,
+   "blend_margin": -4.381,
+   "proj_total": 50.726,
    "factors": [
-    "travel +0.5 to home",
-    "injuries: home -0.72, away -0.33",
-    "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-22] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-22]",
-    "weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+    "weather +0.2 to home",
+    "injuries: home -0.09, away -0.03",
+    "weather: 45F, wind 16mph, precip 0% | sev=0.60 | open-meteo"
    ],
    "total_factor_why": [
-    "injuries -0.2"
+    "weather -2.1",
+    "injuries -0.0"
    ],
    "picks": [
     {
      "market": "spread",
      "side": "home",
-     "team": "Kansas City Chiefs",
-     "line": 3.0,
-     "price": -102.0,
-     "proj": -1.8999999999999995,
-     "prob": 0.5096,
-     "edge": 0.8,
+     "team": "Pittsburgh",
+     "line": 4.5,
+     "price": -105.0,
+     "proj": -2.9,
+     "prob": 0.5032,
+     "edge": 1.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Kansas City Chiefs +3 (spread)",
-     "game_id": "rec_c40fd586209449",
-     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "selection": "Pittsburgh +4.5 (spread)",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
      "priority": "primary",
      "pro_favorite": false
     },
     {
      "market": "total",
      "side": "under",
-     "line": 46.5,
-     "price": -101.0,
-     "proj": 46.1,
-     "prob": 0.5137,
-     "edge": 0.4,
+     "line": 51.5,
+     "price": -112.0,
+     "proj": 50.73,
+     "prob": 0.5095,
+     "edge": 0.77,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Under 46.5",
-     "game_id": "rec_c40fd586209449",
-     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "selection": "Under 51.5",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
      "priority": "primary",
      "pro_favorite": false
     },
     {
      "market": "moneyline",
      "side": "home",
-     "team": "Kansas City Chiefs",
+     "team": "Pittsburgh",
      "line": 0.0,
-     "price": 152.0,
+     "price": 164.0,
      "price_estimated": false,
-     "proj": -2.7,
-     "prob": 0.4137,
-     "edge": 0.0168,
+     "proj": -4.38,
+     "prob": 0.3852,
+     "edge": 0.0064,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Kansas City Chiefs ML +152",
-     "game_id": "rec_c40fd586209449",
-     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "selection": "Pittsburgh ML +164",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
      "priority": "primary",
      "pro_favorite": false
     }
@@ -2471,18 +2334,18 @@
      "market": "teaser_leg",
      "kind": "spread",
      "side": "home",
-     "team": "Kansas City Chiefs",
-     "base_line": 3.0,
-     "line": 9.0,
+     "team": "Pittsburgh",
+     "base_line": 4.5,
+     "line": 10.5,
      "price": 0.0,
-     "prob": 0.7049,
-     "push": 0.0251,
+     "prob": 0.6447,
+     "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Kansas City Chiefs +3 -> +9 (crosses 7)",
-     "game_id": "rec_c40fd586209449",
-     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "selection": "Pittsburgh +4.5 -> +10.5 (crosses 7)",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -2491,15 +2354,15 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "under",
-     "base_line": 46.5,
-     "line": 52.5,
+     "base_line": 51.5,
+     "line": 57.5,
      "price": 0.0,
-     "prob": 0.7391,
+     "prob": 0.669,
      "push": 0.0,
      "crosses": [],
-     "selection": "Under 46.5 -> 52.5",
-     "game_id": "rec_c40fd586209449",
-     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "selection": "Under 51.5 -> 57.5",
+     "game_id": "rec_aac0c7b85eaf45",
+     "game": "James Madison @ Pittsburgh",
      "priority": "secondary",
      "tier": "No Play",
      "units": 0.0
@@ -2507,24 +2370,24 @@
    ],
    "alt_spreads": [
     {
-     "team": "Kansas City Chiefs",
-     "line": 0.0,
-     "prob": 0.4038
+     "team": "Pittsburgh",
+     "line": 1.5,
+     "prob": 0.4244
     },
     {
-     "team": "San Francisco 49ers",
-     "line": -6.0,
-     "prob": 0.3616
+     "team": "James Madison",
+     "line": -7.5,
+     "prob": 0.4057
     },
     {
-     "team": "Kansas City Chiefs",
-     "line": 6.0,
-     "prob": 0.6039
+     "team": "Pittsburgh",
+     "line": 7.5,
+     "prob": 0.5943
     },
     {
-     "team": "San Francisco 49ers",
-     "line": 0.0,
-     "prob": 0.5682
+     "team": "James Madison",
+     "line": -1.5,
+     "prob": 0.5756
     }
    ]
   },
@@ -2595,7 +2458,7 @@
      "prob": 0.4571,
      "edge": -0.0191,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2671,6 +2534,147 @@
    ]
   },
   {
+   "game_id": "rec_c40fd586209449",
+   "game": "San Francisco 49ers @ Kansas City Chiefs",
+   "league": "NFL",
+   "date": "2026-12-27",
+   "frozen": false,
+   "line": -3.0,
+   "total_line": 46.5,
+   "model_margin": -1.8999999999999995,
+   "blend_margin": -2.7008,
+   "proj_total": 46.09508823529412,
+   "factors": [
+    "travel +0.5 to home",
+    "injuries: home -0.72, away -0.33",
+    "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-22] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-22]",
+    "weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Kansas City Chiefs",
+     "line": 3.0,
+     "price": -102.0,
+     "proj": -1.8999999999999995,
+     "prob": 0.5096,
+     "edge": 0.8,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kansas City Chiefs +3 (spread)",
+     "game_id": "rec_c40fd586209449",
+     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 46.5,
+     "price": -101.0,
+     "proj": 46.1,
+     "prob": 0.5137,
+     "edge": 0.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 46.5",
+     "game_id": "rec_c40fd586209449",
+     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "home",
+     "team": "Kansas City Chiefs",
+     "line": 0.0,
+     "price": 151.0,
+     "price_estimated": false,
+     "proj": -2.7,
+     "prob": 0.4137,
+     "edge": 0.0152,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Kansas City Chiefs ML +151",
+     "game_id": "rec_c40fd586209449",
+     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Kansas City Chiefs",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.7049,
+     "push": 0.0251,
+     "crosses": [
+      7
+     ],
+     "selection": "Kansas City Chiefs +3 -> +9 (crosses 7)",
+     "game_id": "rec_c40fd586209449",
+     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 46.5,
+     "line": 52.5,
+     "price": 0.0,
+     "prob": 0.7391,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 46.5 -> 52.5",
+     "game_id": "rec_c40fd586209449",
+     "game": "San Francisco 49ers @ Kansas City Chiefs",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Kansas City Chiefs",
+     "line": 0.0,
+     "prob": 0.4038
+    },
+    {
+     "team": "San Francisco 49ers",
+     "line": -6.0,
+     "prob": 0.3616
+    },
+    {
+     "team": "Kansas City Chiefs",
+     "line": 6.0,
+     "prob": 0.6039
+    },
+    {
+     "team": "San Francisco 49ers",
+     "line": 0.0,
+     "prob": 0.5682
+    }
+   ]
+  },
+  {
    "game_id": "rec_aa7bc4d1c37344",
    "game": "Oklahoma State @ Clemson",
    "league": "NCAAF",
@@ -2735,7 +2739,7 @@
      "prob": 0.449,
      "edge": -0.0183,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2875,7 +2879,7 @@
      "prob": 0.4182,
      "edge": 0.0049,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2950,147 +2954,6 @@
    ]
   },
   {
-   "game_id": "rec_aac0c7b85eaf45",
-   "game": "James Madison @ Pittsburgh",
-   "league": "NCAAF",
-   "date": "2026-12-26",
-   "frozen": false,
-   "line": -4.5,
-   "total_line": 51.5,
-   "model_margin": -2.9,
-   "blend_margin": -4.381,
-   "proj_total": 50.726,
-   "factors": [
-    "weather +0.2 to home",
-    "injuries: home -0.09, away -0.03",
-    "weather: 45F, wind 16mph, precip 0% | sev=0.60 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -2.1",
-    "injuries -0.0"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Pittsburgh",
-     "line": 4.5,
-     "price": -105.0,
-     "proj": -2.9,
-     "prob": 0.5032,
-     "edge": 1.7,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Pittsburgh +4.5 (spread)",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 51.5,
-     "price": -112.0,
-     "proj": 50.73,
-     "prob": 0.5095,
-     "edge": 0.77,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 51.5",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Pittsburgh",
-     "line": 0.0,
-     "price": 164.0,
-     "price_estimated": false,
-     "proj": -4.38,
-     "prob": 0.3852,
-     "edge": 0.0064,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Pittsburgh ML +164",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Pittsburgh",
-     "base_line": 4.5,
-     "line": 10.5,
-     "price": 0.0,
-     "prob": 0.6447,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Pittsburgh +4.5 -> +10.5 (crosses 7)",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 51.5,
-     "line": 57.5,
-     "price": 0.0,
-     "prob": 0.669,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 51.5 -> 57.5",
-     "game_id": "rec_aac0c7b85eaf45",
-     "game": "James Madison @ Pittsburgh",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Pittsburgh",
-     "line": 1.5,
-     "prob": 0.4244
-    },
-    {
-     "team": "James Madison",
-     "line": -7.5,
-     "prob": 0.4057
-    },
-    {
-     "team": "Pittsburgh",
-     "line": 7.5,
-     "prob": 0.5943
-    },
-    {
-     "team": "James Madison",
-     "line": -1.5,
-     "prob": 0.5756
-    }
-   ]
-  },
-  {
    "game_id": "rec_49c6667b37804f",
    "game": "Green Bay Packers @ Chicago Bears",
    "league": "NFL",
@@ -3160,7 +3023,7 @@
      "prob": 0.3818,
      "edge": -0.0182,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3235,145 +3098,6 @@
    ]
   },
   {
-   "game_id": "rec_a218437e13684d",
-   "game": "Delaware @ Miami (OH)",
-   "league": "NCAAF",
-   "date": "2026-12-22",
-   "frozen": true,
-   "line": -4.0,
-   "total_line": 57.5,
-   "model_margin": 1.4000000000000004,
-   "blend_margin": -3.65,
-   "proj_total": 56.89,
-   "factors": [
-    "injuries: home -0.59, away -0.21",
-    "weather: 87F, wind 8mph, precip 8% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Miami (OH)",
-     "line": 3.0,
-     "price": -110.0,
-     "proj": 1.4000000000000004,
-     "prob": 0.5074,
-     "edge": 4.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Miami (OH) +3 (spread)",
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 57.5,
-     "price": -110.0,
-     "proj": 56.89,
-     "prob": 0.5075,
-     "edge": 0.61,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 57.5",
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "home",
-     "team": "Miami (OH)",
-     "line": 0.0,
-     "price": 148,
-     "price_estimated": true,
-     "proj": -3.65,
-     "prob": 0.4039,
-     "edge": 0.0007,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Miami (OH) ML +148 (price estimated from the line)",
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Miami (OH)",
-     "base_line": 4.0,
-     "line": 10.0,
-     "price": 0.0,
-     "prob": 0.6366,
-     "push": 0.0266,
-     "crosses": [
-      7
-     ],
-     "selection": "Miami (OH) +4 -> +10 (crosses 7)",
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 57.5,
-     "line": 63.5,
-     "price": 0.0,
-     "prob": 0.6653,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 57.5 -> 63.5",
-     "game_id": "rec_a218437e13684d",
-     "game": "Delaware @ Miami (OH)",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Miami (OH)",
-     "line": 1.0,
-     "prob": 0.4182
-    },
-    {
-     "team": "Delaware",
-     "line": -7.0,
-     "prob": 0.3873
-    },
-    {
-     "team": "Miami (OH)",
-     "line": 7.0,
-     "prob": 0.5805
-    },
-    {
-     "team": "Delaware",
-     "line": -1.0,
-     "prob": 0.5569
-    }
-   ]
-  },
-  {
    "game_id": "rec_7dda3eb708524b",
    "game": "Duke @ Arizona",
    "league": "NCAAF",
@@ -3440,7 +3164,7 @@
      "prob": 0.3623,
      "edge": -0.0081,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3581,7 +3305,7 @@
      "prob": 0.5339,
      "edge": -0.0157,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3725,7 +3449,7 @@
      "prob": 0.4509,
      "edge": 0.0104,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3865,7 +3589,7 @@
      "prob": 0.4213,
      "edge": -0.0024,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4001,18 +3725,18 @@
      "side": "home",
      "team": "Denver Broncos",
      "line": 0.0,
-     "price": 151.0,
+     "price": 152.0,
      "price_estimated": false,
      "proj": -2.89,
      "prob": 0.4078,
-     "edge": 0.0094,
+     "edge": 0.011,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Denver Broncos ML +151",
+     "selection": "Denver Broncos ML +152",
      "game_id": "rec_11fb48ecc11f4b",
      "game": "Buffalo Bills @ Denver Broncos",
      "priority": "primary",
@@ -4149,7 +3873,7 @@
      "prob": 0.3948,
      "edge": 0.0203,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4291,7 +4015,7 @@
      "prob": 0.2866,
      "edge": -0.0192,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4433,7 +4157,7 @@
      "prob": 0.5934,
      "edge": -0.0001,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4572,7 +4296,7 @@
      "prob": 0.3386,
      "edge": -0.0004,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4647,145 +4371,6 @@
    ]
   },
   {
-   "game_id": "rec_a7574b700e4445",
-   "game": "Arizona State @ Washington",
-   "league": "NCAAF",
-   "date": "2026-12-22",
-   "frozen": true,
-   "line": 9.5,
-   "total_line": 47.5,
-   "model_margin": 6.300000000000001,
-   "blend_margin": 9.276,
-   "proj_total": 49.016999999999996,
-   "factors": [
-    "weather -0.2 to home",
-    "injuries: home -0.32, away -0.47",
-    "weather: 61F, wind 10mph, precip 34% | sev=0.25 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -0.9",
-    "injuries -0.2"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Arizona State",
-     "line": 9.5,
-     "price": -110.0,
-     "proj": 6.300000000000001,
-     "prob": 0.506,
-     "edge": 3.2,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Arizona State +9.5 (spread)",
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 47.5,
-     "price": -110.0,
-     "proj": 49.02,
-     "prob": 0.5186,
-     "edge": 1.52,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 47.5",
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Arizona State",
-     "line": 0.0,
-     "price": 271,
-     "price_estimated": true,
-     "proj": 9.28,
-     "prob": 0.2683,
-     "edge": -0.0013,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Arizona State ML +271 (price estimated from the line)",
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Arizona State",
-     "base_line": 9.5,
-     "line": 15.5,
-     "price": 0.0,
-     "prob": 0.6479,
-     "push": 0,
-     "crosses": [],
-     "selection": "Arizona State +9.5 -> +15.5",
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 47.5,
-     "line": 41.5,
-     "price": 0.0,
-     "prob": 0.6857,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 47.5 -> 41.5",
-     "game_id": "rec_a7574b700e4445",
-     "game": "Arizona State @ Washington",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Washington",
-     "line": -12.5,
-     "prob": 0.4023
-    },
-    {
-     "team": "Arizona State",
-     "line": 6.5,
-     "prob": 0.4346
-    },
-    {
-     "team": "Washington",
-     "line": -6.5,
-     "prob": 0.5654
-    },
-    {
-     "team": "Arizona State",
-     "line": 12.5,
-     "prob": 0.5977
-    }
-   ]
-  },
-  {
    "game_id": "rec_8cbe9d9a06ca4e",
    "game": "Cincinnati Bengals @ Indianapolis Colts",
    "league": "NFL",
@@ -4852,7 +4437,7 @@
      "prob": 0.3371,
      "edge": 0.0608,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
