@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T08:40:04.214777+00:00",
- "snapshot_age_hours": 39.7,
+ "generated_at": "2026-12-23T09:39:08.193381+00:00",
+ "snapshot_age_hours": 40.6,
  "games": [
   {
    "game": "Liberty @ New Mexico",
@@ -1220,14 +1220,14 @@
     "pick": "Tampa Bay Buccaneers -3",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5291,
-    "edge": 1.12,
-    "proj": -6.5,
+    "prob": 0.5272,
+    "edge": 1.05,
+    "proj": -6.300000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers +3 (teased)",
-     "prob": 0.691
+     "prob": 0.6889
     }
    },
    "total": {
@@ -1247,8 +1247,8 @@
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML -162",
     "tier": "No Play",
-    "prob": 0.6225,
-    "edge": 0.0042,
+    "prob": 0.6207,
+    "edge": 0.0023,
     "model_ml_side": "away"
    }
   },
