@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3.5 (spread) | 51% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +145 | 41% | +0.5% | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +154 | 40% | +0.8% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +124 | 43% | -1.3% | No Play | 0 |

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T14:40:07.675279+00:00",
- "snapshot_age_hours": 45.7,
+ "generated_at": "2026-12-23T15:39:37.234127+00:00",
+ "snapshot_age_hours": 46.6,
  "games": [
   {
    "game": "Liberty @ New Mexico",
@@ -320,35 +320,35 @@
     "pick": "Philadelphia Eagles +7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5108,
-    "edge": 0.34,
+    "prob": 0.5072,
+    "edge": 0.22,
     "proj": -5.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +13 (teased)",
-     "prob": 0.7076
+     "prob": 0.7045
     }
    },
    "total": {
     "pick": "Over 37.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5066,
-    "edge": 0.19,
-    "proj": 37.69,
+    "prob": 0.5045,
+    "edge": 0.13,
+    "proj": 37.63,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 31.5 (teased)",
-     "prob": 0.7322
+     "prob": 0.7301
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +290",
     "tier": "No Play",
-    "prob": 0.2952,
-    "edge": 0.0387,
+    "prob": 0.2927,
+    "edge": 0.0363,
     "model_ml_side": "home"
    }
   },

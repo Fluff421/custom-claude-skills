@@ -135,7 +135,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Louisiana @ Jacksonville State; San Diego State @ UNLV; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Miami @ Utah; Tampa Bay Buccaneers @ Atlanta Falcons; Liberty @ New Mexico
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Louisiana @ Jacksonville State; Jacksonville Jaguars @ Dallas Cowboys; San Diego State @ UNLV; East Carolina @ South Carolina; Miami @ Utah; Tampa Bay Buccaneers @ Atlanta Falcons; Liberty @ New Mexico
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -148,9 +148,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 45.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +281 | 30% | Lean | 0.5 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 64% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +296 | 29% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 64% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Wyoming @ Tulane | total | Over 46.5 | 53% | Lean | 0.5 |
