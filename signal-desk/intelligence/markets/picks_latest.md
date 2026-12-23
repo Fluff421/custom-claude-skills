@@ -23,7 +23,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
-| Virginia @ Northwestern | moneyline | Northwestern ML -135 | 57% | +0.1% | No Play | 0 |
+| Virginia @ Northwestern | moneyline | Northwestern ML -142 | 57% | -1.2% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 52% | +9.2 pts | No Play | 0 |
 | UTSA @ Air Force | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +275 | 28% | +1.6% | No Play | 0 |
@@ -42,12 +42,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -122 | 53% | -1.8% | No Play | 0 |
-| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
-| Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
-| Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.9 pts | No Play | 0 |
 | Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -115 | 56% | +2.5% | No Play | 0 |
+| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
+| Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
+| Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | +3.1 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.2% | No Play | 0 |
@@ -66,8 +66,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 45.5 + Under 64.5: model 28.5%, needs +287 to break even (reference payout +287), edge +2.7%, Lean
 - Over 45.5 + Over 45.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
-- Over 42.5 + Over 45.5: model 29.4%, needs +270 to break even (reference payout +270), edge +2.4%, Lean
 - Under 64.5 + Over 41.5: model 29.3%, needs +270 to break even (reference payout +270), edge +2.2%, Lean
+- Over 45.5 + Over 45.5: model 28.9%, needs +275 to break even (reference payout +275), edge +2.2%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -95,7 +95,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 41% | +1.6% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 35.5 | 54% | +1.2 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +284 | 30% | +3.5% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +282 | 30% | +3.3% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.5% | No Play | 0 |
