@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-23T01:38:24Z",
+ "generated_at_utc": "2026-12-23T02:38:52Z",
  "generated_for_central_date": "2026-12-22",
- "graded_picks_csv_rows": 443,
+ "graded_picks_csv_rows": 444,
  "ledger_health": {
   "games_today_or_later": 35,
   "games_before_today": 25,
@@ -28,8 +28,8 @@
      "Louisiana @ Jacksonville State (NCAAF, 2026-12-23)",
      "East Carolina @ South Carolina (NCAAF, 2026-12-29)",
      "New England Patriots @ New York Jets (NFL, 2026-12-27)",
-     "Toledo @ Georgia Southern (NCAAF, 2026-12-22)",
      "Houston Texans @ Philadelphia Eagles (NFL, 2026-12-24)",
+     "Toledo @ Georgia Southern (NCAAF, 2026-12-22)",
      "Carolina Panthers @ Pittsburgh Steelers (NFL, 2026-12-27)",
      "Los Angeles Rams @ Seattle Seahawks (NFL, 2026-12-25)",
      "UTSA @ Air Force (NCAAF, 2026-12-23)",
@@ -59,9 +59,9 @@
    "upcoming_espn_data_stale": {
     "count": 3,
     "games": [
-     "Toledo @ Georgia Southern (NCAAF, 2026-12-22) (4 h)",
-     "Delaware @ Miami (OH) (NCAAF, 2026-12-22) (4 h)",
-     "Arizona State @ Washington (NCAAF, 2026-12-22) (4 h)"
+     "Toledo @ Georgia Southern (NCAAF, 2026-12-22) (5 h)",
+     "Delaware @ Miami (OH) (NCAAF, 2026-12-22) (5 h)",
+     "Arizona State @ Washington (NCAAF, 2026-12-22) (5 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -235,6 +235,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 51229773810,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51229773810",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-23T02:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 1,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51220067064,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51220067064",
      "event": "workflow_dispatch",
@@ -271,22 +287,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51202929521",
      "event": "schedule",
      "created_at": "2026-12-22T23:57:12Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51199412053,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51199412053",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-22T23:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -525,7 +525,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-23T01:31:30Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -534,7 +534,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-23T01:32:34Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -542,7 +542,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-23T01:37:02Z",
+   "last_scheduled_run_utc": "2026-12-23T02:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -552,7 +552,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T19:15:13Z",
-   "age_h": 6.4,
+   "age_h": 7.4,
    "status": "ok"
   },
   {
@@ -561,7 +561,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T20:01:39Z",
-   "age_h": 5.6,
+   "age_h": 6.6,
    "status": "ok"
   },
   {
@@ -571,7 +571,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-21T23:10:56Z",
-   "age_h": 26.5,
+   "age_h": 27.5,
    "status": "ok"
   },
   {
@@ -580,7 +580,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-22T19:33:38Z",
-   "age_h": 6.1,
+   "age_h": 7.1,
    "status": "missed"
   }
  ],
