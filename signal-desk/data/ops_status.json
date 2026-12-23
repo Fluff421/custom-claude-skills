@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T18:38:35Z",
+ "generated_at_utc": "2026-12-23T19:17:42Z",
  "generated_for_central_date": "2026-12-23",
  "graded_picks_csv_rows": 445,
  "ledger_health": {
@@ -19,29 +19,29 @@
     "games": [
      "New York Giants @ Detroit Lions (NFL, 2026-12-28)",
      "Louisiana @ Jacksonville State (NCAAF, 2026-12-23)",
-     "Jacksonville Jaguars @ Dallas Cowboys (NFL, 2026-12-27)",
-     "San Diego State @ UNLV (NCAAF, 2026-12-24)",
      "East Carolina @ South Carolina (NCAAF, 2026-12-29)",
-     "Miami @ Utah (NCAAF, 2026-12-30)",
      "Oklahoma State @ Clemson (NCAAF, 2026-12-29)",
      "Liberty @ New Mexico (NCAAF, 2026-12-23)",
      "Houston @ Oregon (NCAAF, 2026-12-29)",
      "Tampa Bay Buccaneers @ Atlanta Falcons (NFL, 2026-12-27)",
      "San Francisco 49ers @ Kansas City Chiefs (NFL, 2026-12-27)",
-     "Stanford @ Oregon State (NCAAF, 2026-12-23)",
      "Houston Texans @ Philadelphia Eagles (NFL, 2026-12-24)",
-     "Virginia @ Northwestern (NCAAF, 2026-12-26)",
      "Carolina Panthers @ Pittsburgh Steelers (NFL, 2026-12-27)",
-     "Marshall @ Central Michigan (NCAAF, 2026-12-26)",
+     "Virginia @ Northwestern (NCAAF, 2026-12-26)",
+     "Jacksonville Jaguars @ Dallas Cowboys (NFL, 2026-12-27)",
      "Washington Commanders @ Minnesota Vikings (NFL, 2026-12-26)",
-     "Louisville @ Auburn (NCAAF, 2026-12-30)",
      "New England Patriots @ New York Jets (NFL, 2026-12-27)",
      "UTSA @ Air Force (NCAAF, 2026-12-23)",
      "Green Bay Packers @ Chicago Bears (NFL, 2026-12-25)",
      "Army @ Virginia Tech (NCAAF, 2026-12-28)",
      "Penn State @ Kentucky (NCAAF, 2026-12-30)",
      "James Madison @ Pittsburgh (NCAAF, 2026-12-26)",
-     "Duke @ Arizona (NCAAF, 2026-12-28)"
+     "Duke @ Arizona (NCAAF, 2026-12-28)",
+     "Wyoming @ Tulane (NCAAF, 2026-12-24)",
+     "Tennessee Titans @ Las Vegas Raiders (NFL, 2026-12-27)",
+     "San Diego State @ UNLV (NCAAF, 2026-12-24)",
+     "Miami @ Utah (NCAAF, 2026-12-30)",
+     "Stanford @ Oregon State (NCAAF, 2026-12-23)"
     ]
    },
    "upcoming_no_espn_line": {
@@ -80,6 +80,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 51415779571,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51415779571",
+     "event": "schedule",
+     "created_at": "2026-12-23T19:12:12Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 35,
+      "rows_changed": 17,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51406650109,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51406650109",
@@ -133,24 +151,6 @@
       "rows_changed": 35,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 51311182742,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51311182742",
-     "event": "schedule",
-     "created_at": "2026-12-23T10:36:48Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 35,
-      "rows_changed": 25,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -161,6 +161,36 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 51416715049,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51416715049",
+     "event": "workflow_run",
+     "created_at": "2026-12-23T19:16:49Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 51416011879,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51416011879",
+     "event": "workflow_run",
+     "created_at": "2026-12-23T19:13:21Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51408041200,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51408041200",
@@ -181,36 +211,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51406881803",
      "event": "workflow_run",
      "created_at": "2026-12-23T18:28:11Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51399417033,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51399417033",
-     "event": "workflow_run",
-     "created_at": "2026-12-23T17:51:54Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51370136922,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51370136922",
-     "event": "workflow_run",
-     "created_at": "2026-12-23T15:33:35Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -409,6 +409,20 @@
    "file": "context-calibrate.yml",
    "runs": [
     {
+     "run_id": 51412792290,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51412792290",
+     "event": "schedule",
+     "created_at": "2026-12-23T18:57:32Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 480,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51329318614,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51329318614",
      "event": "workflow_dispatch",
@@ -503,8 +517,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-23T18:27:02Z",
-   "age_h": 0.2,
+   "last_scheduled_run_utc": "2026-12-23T19:12:12Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -512,8 +526,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-23T18:33:45Z",
-   "age_h": 0.1,
+   "last_scheduled_run_utc": "2026-12-23T19:16:49Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -522,7 +536,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-23T18:37:02Z",
-   "age_h": 0.0,
+   "age_h": 0.7,
    "status": "ok"
   },
   {
@@ -530,8 +544,8 @@
    "file": "context-calibrate.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-23T17:51:40Z",
-   "age_h": 0.8,
+   "last_scheduled_run_utc": "2026-12-23T18:57:32Z",
+   "age_h": 0.3,
    "status": "ok"
   },
   {
@@ -540,7 +554,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-22T20:01:39Z",
-   "age_h": 22.6,
+   "age_h": 23.3,
    "status": "ok"
   },
   {
@@ -550,7 +564,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-21T23:10:56Z",
-   "age_h": 43.5,
+   "age_h": 44.1,
    "status": "ok"
   },
   {
@@ -559,7 +573,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-23T18:33:02Z",
-   "age_h": 0.1,
+   "age_h": 0.7,
    "status": "ok"
   }
  ],
