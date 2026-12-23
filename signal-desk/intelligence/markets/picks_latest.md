@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3.5 (spread) | 51% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +180 | 36% | -0.2% | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +190 | 36% | +1.1% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | UNLV ML -148 | 58% | -1.8% | No Play | 0 |
@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +2.1% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +10 (spread) | 52% | +9.7 pts | No Play | 0 |
-| UTSA @ Air Force | total | Under 52.5 | 51% | +1.1 pts | No Play | 0 |
+| UTSA @ Air Force | total | Under 53.5 | 52% | +1.4 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +285 | 28% | +2.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |
