@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-23 00:40Z
+# Pick-time check at the newest Splash lines, 2026-12-23 01:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 32 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 33 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 13 Lean-or-better plays at the current Splash lines (31 games checked).
 
@@ -18,7 +18,7 @@ Warning: the newest Splash snapshot is 32 hours old. Paste a fresh File 1 dump b
 | Arizona Cardinals @ New Orleans Saints | 2026-12-27 | spread | New Orleans Saints -5.5 | Lean | 53.0% | 1.16 |  |
 | Carolina Panthers @ Pittsburgh Steelers | 2026-12-27 | spread | Carolina Panthers -2.5 | Lean | 54.0% | 1.53 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.6% | 1.38 |  |
-| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | spread | Miami Dolphins +4.5 | Lean | 52.7% | 1.05 |  |
+| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | spread | Miami Dolphins +4.5 | Lean | 53.1% | 1.2 |  |
 | New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +3 | Lean | 53.4% | 1.31 |  |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | spread | Tampa Bay Buccaneers -3 | Lean | 52.9% | 1.12 |  |
 
