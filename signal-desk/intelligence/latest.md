@@ -147,7 +147,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 45.5 | 54% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 63% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +287 | 30% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +290 | 30% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 55% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | Strong Play | 1.0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
