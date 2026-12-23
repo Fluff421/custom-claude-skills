@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T04:39:40.587002+00:00",
+  "checked_at": "2026-12-23T05:39:37.344308+00:00",
   "central_date": "2026-12-22",
   "ready": true,
   "policy": {
@@ -18,15 +18,15 @@
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 35.645,
+      "age_hours": 36.644,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.004,
+      "age_hours": 0.003,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 35.604,
+      "age_hours": 36.603,
       "max_age_hours": 168
     },
     "ops_export": {
@@ -34,32 +34,32 @@
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.044,
+      "age_hours": 0.043,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 9.101
+      "age_hours": 10.1
     },
     "espn-sync.yml": {
-      "age_hours": 1.211,
+      "age_hours": 2.21,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.193,
+      "age_hours": 2.192,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 9.408,
+      "age_hours": 10.407,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 35.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 35.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 36.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 36.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
