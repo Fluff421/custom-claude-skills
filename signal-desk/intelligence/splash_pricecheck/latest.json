@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T09:39:38.533824+00:00",
- "snapshot_age_hours": 40.6,
+ "generated_at": "2026-12-23T10:39:27.330393+00:00",
+ "snapshot_age_hours": 41.6,
  "games": [
   {
    "game": "Liberty @ New Mexico",
@@ -20,14 +20,14 @@
     "pick": "New Mexico +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5106,
-    "edge": 0.4,
-    "proj": 2.6999999999999997,
+    "prob": 0.511,
+    "edge": 0.41,
+    "proj": 2.8999999999999995,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New Mexico +9.5 (teased)",
-     "prob": 0.6738
+     "prob": 0.6741
     }
    },
    "total": {
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "New Mexico ML +132",
     "tier": "No Play",
-    "prob": 0.4525,
-    "edge": 0.0215,
+    "prob": 0.4541,
+    "edge": 0.0231,
     "model_ml_side": "home"
    }
   },
@@ -70,14 +70,14 @@
     "pick": "Jacksonville State +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5026,
-    "edge": 0.1,
-    "proj": -0.7999999999999998,
+    "prob": 0.5022,
+    "edge": 0.08,
+    "proj": -1.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville State +8.5 (teased)",
-     "prob": 0.6671
+     "prob": 0.6668
     }
    },
    "total": {
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Jacksonville State ML +126",
     "tier": "No Play",
-    "prob": 0.4357,
-    "edge": -0.0068,
+    "prob": 0.4341,
+    "edge": -0.0084,
     "model_ml_side": "home"
    }
   },
@@ -620,14 +620,14 @@
     "pick": "Central Michigan +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5091,
-    "edge": 0.34,
-    "proj": 1.5999999999999996,
+    "prob": 0.5093,
+    "edge": 0.35,
+    "proj": 1.6999999999999993,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Central Michigan +9.5 (teased)",
-     "prob": 0.6724
+     "prob": 0.6726
     }
    },
    "total": {
@@ -647,8 +647,8 @@
    "moneyline": {
     "pick": "Central Michigan ML +136",
     "tier": "No Play",
-    "prob": 0.4462,
-    "edge": 0.0224,
+    "prob": 0.447,
+    "edge": 0.0232,
     "model_ml_side": "home"
    }
   },
@@ -667,17 +667,17 @@
    "ledger_record_id": "rec_5c9fc26697d94a",
    "model_status": "",
    "spread": {
-    "pick": "UCF -2.5",
-    "side": "home",
+    "pick": "Minnesota +2.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5004,
-    "edge": 0.01,
-    "proj": 2.9,
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": 2.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "UCF +3.5 (teased)",
-     "prob": 0.6584
+     "pick": "Minnesota +8.5 (teased)",
+     "prob": 0.6648
     }
    },
    "total": {
@@ -697,8 +697,8 @@
    "moneyline": {
     "pick": "Minnesota ML +130",
     "tier": "No Play",
-    "prob": 0.4231,
-    "edge": -0.0117,
+    "prob": 0.4247,
+    "edge": -0.0101,
     "model_ml_side": "away"
    }
   },
@@ -720,14 +720,14 @@
     "pick": "Northwestern -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5061,
-    "edge": 0.23,
-    "proj": 5.6,
+    "prob": 0.5063,
+    "edge": 0.24,
+    "proj": 5.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Northwestern +3.5 (teased)",
-     "prob": 0.6636
+     "prob": 0.6637
     }
    },
    "total": {
@@ -747,8 +747,8 @@
    "moneyline": {
     "pick": "Northwestern ML -134",
     "tier": "No Play",
-    "prob": 0.592,
-    "edge": 0.0193,
+    "prob": 0.5928,
+    "edge": 0.0201,
     "model_ml_side": "home"
    }
   },
@@ -1370,14 +1370,14 @@
     "pick": "Duke +5.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5056,
-    "edge": 0.21,
-    "proj": 2.8000000000000007,
+    "prob": 0.5058,
+    "edge": 0.22,
+    "proj": 2.700000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Duke +11.5 (teased)",
-     "prob": 0.6719
+     "prob": 0.6721
     }
    },
    "total": {
@@ -1397,8 +1397,8 @@
    "moneyline": {
     "pick": "Duke ML +168",
     "tier": "No Play",
-    "prob": 0.3795,
-    "edge": 0.0064,
+    "prob": 0.3803,
+    "edge": 0.0072,
     "model_ml_side": "away"
    }
   },
