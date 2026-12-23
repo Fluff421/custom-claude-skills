@@ -148,19 +148,19 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | Strong Play | 1.0 |
+| Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +170 | 43% | Strong Play | 1.0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 45.5 | 54% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 64% | Lean | 0.5 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +288 | 30% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +286 | 30% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 55% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +176 | 39% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +267 | 34% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +271 | 34% | Lean | 0.5 |
 - NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 45.5 + Over 45.5 | model 28.8%, needs +281 to break even, edge +2.6%, Lean
 - NCAAF parlay: Over 45.5 + Over 46.5 | model 28.7%, needs +281 to break even, edge +2.5%, Lean
@@ -168,11 +168,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.1%, needs +160 to break even, edge +0.6%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Under 65.5 -> 71.5 | model 39.0%, needs +160 to break even, edge +0.5%, No Play
 - NFL parlay: Tampa Bay Buccaneers ML -150 + Under 53.5 | model 37.6%, needs +232 to break even, edge +7.4%, Strong Play
-- NFL parlay: Dallas Cowboys ML +171 + Under 53.5 | model 25.5%, needs +439 to break even, edge +7.0%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +267 | model 20.1%, needs +630 to break even, edge +6.5%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Over 35.5 -> 29.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Over 35.5 -> 29.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL parlay: Dallas Cowboys ML +170 + Under 53.5 | model 25.5%, needs +437 to break even, edge +6.9%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +271 | model 20.1%, needs +638 to break even, edge +6.6%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 52.5 -> 58.5 | model 48.5%, needs +160 to break even, edge +10.1%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 35.5 -> 29.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 
 ## Results and learning by market
 
