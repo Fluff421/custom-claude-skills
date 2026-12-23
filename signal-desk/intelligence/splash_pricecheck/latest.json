@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T02:40:15.455945+00:00",
- "snapshot_age_hours": 33.7,
+ "generated_at": "2026-12-23T03:39:16.724188+00:00",
+ "snapshot_age_hours": 34.6,
  "games": [
   {
    "game": "Arizona State @ Washington",
@@ -1170,35 +1170,35 @@
     "pick": "New England Patriots +3",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5339,
-    "edge": 1.31,
+    "prob": 0.5368,
+    "edge": 1.42,
     "proj": -0.30000000000000027,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New England Patriots +9 (teased)",
-     "prob": 0.7313
+     "prob": 0.7342
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5378,
-    "edge": 1.12,
-    "proj": 41.62,
+    "prob": 0.539,
+    "edge": 1.15,
+    "proj": 41.65,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7616
+     "prob": 0.7628
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +142",
     "tier": "No Play",
-    "prob": 0.4713,
-    "edge": 0.0581,
+    "prob": 0.4742,
+    "edge": 0.0609,
     "model_ml_side": "away"
    }
   },
