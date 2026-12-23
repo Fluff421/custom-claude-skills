@@ -23,9 +23,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
-| Virginia @ Northwestern | moneyline | Northwestern ML -142 | 57% | -1.2% | No Play | 0 |
+| Virginia @ Northwestern | moneyline | Northwestern ML -135 | 57% | +0.1% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 52% | +9.2 pts | No Play | 0 |
-| UTSA @ Air Force | total | Over 53.5 | 51% | +0.7 pts | No Play | 0 |
+| UTSA @ Air Force | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +275 | 28% | +1.6% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |
@@ -66,8 +66,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 45.5 + Under 64.5: model 28.5%, needs +287 to break even (reference payout +287), edge +2.7%, Lean
 - Over 45.5 + Over 45.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Over 42.5 + Over 45.5: model 29.4%, needs +270 to break even (reference payout +270), edge +2.4%, Lean
 - Under 64.5 + Over 41.5: model 29.3%, needs +270 to break even (reference payout +270), edge +2.2%, Lean
-- Over 45.5 + Over 45.5: model 28.9%, needs +275 to break even (reference payout +275), edge +2.2%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +145 | 41% | -0.0% | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +172 | 39% | +2.5% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.9% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +1.0 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +225 | 30% | -0.8% | No Play | 0 |
