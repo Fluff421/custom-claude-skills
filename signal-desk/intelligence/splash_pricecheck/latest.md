@@ -1,14 +1,15 @@
-# Pick-time check at the newest Splash lines, 2026-12-23 11:40Z
+# Pick-time check at the newest Splash lines, 2026-12-23 12:32Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 43 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 44 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-13 Lean-or-better plays at the current Splash lines (29 games checked).
+14 Lean-or-better plays at the current Splash lines (29 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Liberty @ New Mexico | 2026-12-23 | total | Over 44.5 | Lean | 54.0% | 3.3 |  |
+| Wyoming @ Tulane | 2026-12-24 | total | Over 45.5 | Lean | 53.7% | 3.05 |  |
 | Green Bay Packers @ Chicago Bears | 2026-12-25 | total | Under 49.5 | Lean | 55.8% | 1.71 |  |
 | Marshall @ Central Michigan | 2026-12-26 | total | Over 47.5 | Lean | 53.1% | 2.52 |  |
 | Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
