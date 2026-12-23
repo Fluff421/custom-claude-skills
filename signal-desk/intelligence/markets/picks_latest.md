@@ -6,13 +6,25 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.3 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 50% | +1.7 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +136 | 42% | +0.0% | No Play | 0 |
+| Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.1 pts | No Play | 0 |
+| Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
+| Houston @ Oregon | moneyline | Houston ML +140 | 41% | -0.5% | No Play | 0 |
+| Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.4 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -135 | 57% | -0.2% | No Play | 0 |
+| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +8.1 pts | No Play | 0 |
+| Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
+| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.8% | No Play | 0 |
+| Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 51% | +5.9 pts | No Play | 0 |
+| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +0.5% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -2.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +124 | 43% | -1.3% | No Play | 0 |
-| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +4.9 pts | No Play | 0 |
+| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +0.9% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 51% | +7.9 pts | No Play | 0 |
@@ -30,34 +42,22 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.9% | No Play | 0 |
-| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.5 pts | No Play | 0 |
+| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.7 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Under 45.5 | 50% | +0.1 pts | No Play | 0 |
-| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.6% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.5% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 50% | +0.1 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.2% | No Play | 0 |
-| Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +4.9 pts | No Play | 0 |
-| Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Houston ML +140 | 41% | -0.5% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +0.6% | No Play | 0 |
-| Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 50% | +1.9 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +136 | 42% | +0.1% | No Play | 0 |
-| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +8.2 pts | No Play | 0 |
-| Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
-| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.8% | No Play | 0 |
-| Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 51% | +5.7 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
-| Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +0.5% | No Play | 0 |
-| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.0 pts | No Play | 0 |
+| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +170 | 36% | -0.8% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -122 | 53% | -1.6% | No Play | 0 |
-| Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.3 pts | No Play | 0 |
+| Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.2% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
