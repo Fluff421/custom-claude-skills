@@ -7,8 +7,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 50% | +1.7 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +140 | 42% | +0.7% | No Play | 0 |
+| Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
+| Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +140 | 41% | -0.5% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.1 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -1.7% | No Play | 0 |

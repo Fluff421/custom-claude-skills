@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:39:32+00:00",
+ "generated_at": "2026-12-23T11:52:48+00:00",
  "date": "2026-12-23",
  "games": [
   {
@@ -8,11 +8,11 @@
    "league": "NCAAF",
    "date": "2026-12-23",
    "frozen": false,
-   "line": -3.0,
-   "total_line": 49.5,
+   "line": -3.5,
+   "total_line": 48.5,
    "model_margin": -1.0,
-   "blend_margin": -2.881,
-   "proj_total": 51.362,
+   "blend_margin": -3.346,
+   "proj_total": 50.662,
    "factors": [
     "injuries: home -0.37, away -0.07",
     "weather: indoor | sev=0.00"
@@ -26,7 +26,7 @@
      "side": "home",
      "team": "Jacksonville State",
      "line": 3.0,
-     "price": 102.0,
+     "price": -115.0,
      "proj": -1.0,
      "prob": 0.5032,
      "edge": 1.7,
@@ -42,15 +42,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 49.5,
-     "price": -105.0,
-     "proj": 51.36,
-     "prob": 0.5228,
-     "edge": 1.86,
+     "line": 48.5,
+     "price": -115.0,
+     "proj": 50.66,
+     "prob": 0.5264,
+     "edge": 2.16,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 49.5",
+     "selection": "Over 48.5",
      "game_id": "rec_1c17b728291b4f",
      "game": "Louisiana @ Jacksonville State",
      "priority": "primary",
@@ -63,9 +63,9 @@
      "line": 0.0,
      "price": 140.0,
      "price_estimated": false,
-     "proj": -2.88,
-     "prob": 0.4239,
-     "edge": 0.0072,
+     "proj": -3.35,
+     "prob": 0.4118,
+     "edge": -0.0049,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -85,15 +85,15 @@
      "kind": "spread",
      "side": "home",
      "team": "Jacksonville State",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 3.5,
+     "line": 9.5,
      "price": 0.0,
-     "prob": 0.6323,
-     "push": 0.0233,
+     "prob": 0.6428,
+     "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Jacksonville State +3 -> +9 (crosses 7)",
+     "selection": "Jacksonville State +3.5 -> +9.5 (crosses 7)",
      "game_id": "rec_1c17b728291b4f",
      "game": "Louisiana @ Jacksonville State",
      "priority": "secondary",
@@ -104,13 +104,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 49.5,
-     "line": 43.5,
+     "base_line": 48.5,
+     "line": 42.5,
      "price": 0.0,
-     "prob": 0.6932,
+     "prob": 0.6997,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
+     "selection": "Over 48.5 -> 42.5",
      "game_id": "rec_1c17b728291b4f",
      "game": "Louisiana @ Jacksonville State",
      "priority": "secondary",
@@ -121,23 +121,23 @@
    "alt_spreads": [
     {
      "team": "Jacksonville State",
-     "line": 0.0,
-     "prob": 0.413
+     "line": 0.5,
+     "prob": 0.426
     },
     {
      "team": "Louisiana",
-     "line": -6.0,
-     "prob": 0.4
+     "line": -6.5,
+     "prob": 0.4117
     },
     {
      "team": "Jacksonville State",
-     "line": 6.0,
-     "prob": 0.5728
+     "line": 6.5,
+     "prob": 0.5883
     },
     {
      "team": "Louisiana",
-     "line": 0.0,
-     "prob": 0.5621
+     "line": -0.5,
+     "prob": 0.574
     }
    ]
   },
@@ -2551,7 +2551,7 @@
      "side": "away",
      "team": "UTSA",
      "line": 10.0,
-     "price": -105.0,
+     "price": -108.0,
      "proj": 0.3999999999999999,
      "prob": 0.518,
      "edge": 9.7,
