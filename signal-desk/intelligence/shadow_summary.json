@@ -1,10 +1,10 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-23T05:39:27+00:00",
+  "updated_at_utc": "2026-12-23T06:33:12+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
-  "rows_logged_total": 62,
-  "rows_added": 0,
+  "rows_logged_total": 65,
+  "rows_added": 3,
   "rows_updated": 0,
   "sources": {
     "nflverse_epa": {
@@ -27,11 +27,11 @@
     }
   },
   "signal_coverage": {
-    "rows_total": 62,
+    "rows_total": 65,
     "epa_margin_populated": 31,
     "sp_margin_populated": 0,
     "delta_vs_fpi_nonzero": 31,
-    "pace_delta_nonzero": 56,
+    "pace_delta_nonzero": 59,
     "redzone_delta_nonzero": 31,
     "weather_delta_nonzero": 7
   },

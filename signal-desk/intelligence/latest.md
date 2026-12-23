@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-22
+# Signal Desk intelligence report, 2026-12-23
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -19,7 +19,7 @@ Overall graded picks: 216-222 (Brier 0.2544).
 - Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.48 pts, away loses 1.06 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 79F, wind 7mph, precip 17% | sev=0.00 | open-meteo
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.35 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-22] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-22] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 27. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -5.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
+Tracking picks (paper, 0u): 30. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Stanford @ Oregon State -> Oregon State -1.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6 (spread); New York Giants @ Detroit Lions -> Detroit Lions -5.5 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -53,8 +53,6 @@ Tracking picks (paper, 0u): 27. Examples: East Carolina @ South Carolina -> Sout
 | UConn @ Florida Atlantic | No Play | Florida Atlantic +1.5 (spread) | Loss | -25.0 | 1.6 |  | 0.0 |
 | San Francisco 49ers @ Los Angeles Chargers | No Play | Los Angeles Chargers +10 (spread) | Push | -10.0 | -9.8 |  | 0.0 |
 | South Alabama @ Fresno State | No Play | Fresno State -3.5 (spread) | Win | 31.0 | 7.7 |  | 0.0 |
-| Kennesaw State @ Tulsa | No Play | Tulsa -4 (spread) | Win | 6.0 | 10.1 |  | 0.0 |
-| Buffalo @ North Texas | No Play | Buffalo +13.5 (spread) | Win | 9.0 | 11.5 |  | 0.0 |
 
 ### Why each result happened
 - Toledo @ Georgia Southern (Win): adjusted margin +7.6 (closer than base model); factors that pointed the right way: injuries +0.1; pick covered by +2.5 points
@@ -85,8 +83,6 @@ Tracking picks (paper, 0u): 27. Examples: East Carolina @ South Carolina -> Sout
 - UConn @ Florida Atlantic (Loss): adjusted margin +1.9 (farther than base model); factors that pointed the right way: weather -0.1; factors that pointed the wrong way: injuries +0.1, revenge +0.3; pick covered by -23.5 points
 - San Francisco 49ers @ Los Angeles Chargers (Push): adjusted margin -9.4 (farther than base model); factors that pointed the right way: injuries -0.1; factors that pointed the wrong way: lookahead +0.5; pick covered by +0.0 points
 - South Alabama @ Fresno State (Win): adjusted margin +7.7 (closer than base model); factors that pointed the right way: injuries +0.2; factors that pointed the wrong way: weather -0.2; pick covered by +27.5 points
-- Kennesaw State @ Tulsa (Win): adjusted margin +9.8 (closer than base model); factors that pointed the right way: weather -0.2; pick covered by +2.0 points
-- Buffalo @ North Texas (Win): adjusted margin +12.3 (farther than base model); factors that pointed the wrong way: injuries +0.5, travel +0.3; pick covered by +4.5 points
 
 ## How accurate the system has been
 
@@ -137,8 +133,9 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 32 of 32 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; San Diego State @ UNLV; Marshall @ Central Michigan; Stanford @ Oregon State
-- NCAAF quarterback checks cover 0 of 16 games (comes from the Grok feed only)
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; San Diego State @ UNLV; Marshall @ Central Michigan; Stanford @ Oregon State
+- 3 upcoming games have no injury notes
+- NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
