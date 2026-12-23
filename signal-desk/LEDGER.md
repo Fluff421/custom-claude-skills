@@ -1,8 +1,8 @@
 # Signal Desk Ledger
 
-Auto-generated from the Signal Desk Ledger by signal-desk/snapshot.py (2026-12-22). Do not edit by hand.
+Auto-generated from the Signal Desk Ledger by signal-desk/snapshot.py (2026-12-23). Do not edit by hand.
 
-443 graded picks as of 2026-12-22.
+443 graded picks as of 2026-12-23.
 
 ATS: 214-219-7 (n=440)
 ML: 0-0-0 (n=0)
