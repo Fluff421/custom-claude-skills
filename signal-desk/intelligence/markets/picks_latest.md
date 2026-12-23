@@ -26,7 +26,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | moneyline | Northwestern ML -142 | 57% | -1.2% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +9.5 (spread) | 52% | +9.2 pts | No Play | 0 |
 | UTSA @ Air Force | total | Over 52.5 | 51% | +1.0 pts | No Play | 0 |
-| UTSA @ Air Force | moneyline | UTSA ML +275 | 28% | +1.6% | No Play | 0 |
+| UTSA @ Air Force | moneyline | UTSA ML +285 | 28% | +2.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -2.0% | No Play | 0 |
@@ -43,13 +43,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -122 | 53% | -1.8% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.9 pts | No Play | 0 |
-| Stanford @ Oregon State | total | Under 64.5 | 53% | +2.6 pts | Lean | 0.5 |
-| Stanford @ Oregon State | moneyline | Oregon State ML -115 | 56% | +2.5% | No Play | 0 |
+| Stanford @ Oregon State | total | Under 65.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -118 | 56% | +1.8% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
-| Marshall @ Central Michigan | total | Over 45.5 | 54% | +3.1 pts | Lean | 0.5 |
+| Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.2% | No Play | 0 |
 | Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +10.9 pts | Lean | 0.5 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
@@ -64,18 +64,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
-- Over 45.5 + Under 64.5: model 28.5%, needs +287 to break even (reference payout +287), edge +2.7%, Lean
 - Over 45.5 + Over 45.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
-- Under 64.5 + Over 41.5: model 29.3%, needs +270 to break even (reference payout +270), edge +2.2%, Lean
-- Over 45.5 + Over 45.5: model 28.9%, needs +275 to break even (reference payout +275), edge +2.2%, Lean
+- Over 45.5 + Over 46.5: model 28.7%, needs +281 to break even (reference payout +281), edge +2.5%, Lean
+- Over 45.5 + Over 41.5: model 29.6%, needs +265 to break even (reference payout +265), edge +2.1%, Lean
+- Over 42.5 + Over 45.5: model 29.4%, needs +266 to break even (reference payout +266), edge +2.0%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.1%, needs +160 to break even (reference payout +160), edge +0.7%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.1%, needs +160 to break even (reference payout +160), edge +0.6%, No Play
+- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Under 65.5 -> 71.5: model 39.0%, needs +160 to break even (reference payout +160), edge +0.5%, No Play
+- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 46.5 -> 40.5: model 38.9%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 46.5 -> 40.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
-- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Under 64.5 -> 70.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
 
 ## NFL
 
@@ -95,37 +95,37 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 41% | +1.6% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 35.5 | 54% | +1.2 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +282 | 30% | +3.3% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +288 | 30% | +3.8% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.5% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -156 | 60% | -1.4% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +256 | 28% | +0.2% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +255 | 28% | +0.1% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +115 | 46% | -0.9% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +116 | 46% | -0.7% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 52% | +0.6 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -175 | 62% | -1.4% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -176 | 62% | -1.5% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +129 | 44% | +0.4% | No Play | 0 |
+| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 44% | +0.6% | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 52.5 | 55% | +1.4 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +145 | 41% | -0.0% | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.9% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +176 | 39% | +3.0% | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +1.0 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +225 | 30% | -0.8% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 50% | +0.2 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -156 | 59% | -1.6% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -154 | 59% | -1.3% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 55% | +5.0 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +263 | 34% | +6.4% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +267 | 34% | +6.7% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Seattle Seahawks -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +162 | 39% | +0.6% | No Play | 0 |
@@ -134,9 +134,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Tampa Bay Buccaneers ML -150 + Under 53.5: model 37.6%, needs +232 to break even (reference payout +232), edge +7.4%, Strong Play
 - Dallas Cowboys ML +171 + Under 53.5: model 25.5%, needs +439 to break even (reference payout +439), edge +7.0%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +263: model 20.1%, needs +622 to break even (reference payout +622), edge +6.3%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +267: model 20.1%, needs +630 to break even (reference payout +630), edge +6.5%, Strong Play
+- Indianapolis Colts +7 (spread) + Under 53.5: model 32.2%, needs +285 to break even (reference payout +285), edge +6.3%, Strong Play
 - Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +294 to break even (reference payout +294), edge +6.2%, Strong Play
-- Dallas Cowboys +3.5 (spread) + Under 53.5: model 31.6%, needs +289 to break even (reference payout +289), edge +5.9%, Strong Play
 
 ### NFL Best 6-point teasers
 
