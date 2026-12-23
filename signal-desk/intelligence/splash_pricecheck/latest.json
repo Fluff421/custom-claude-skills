@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T19:20:03.255433+00:00",
- "snapshot_age_hours": 50.3,
+ "generated_at": "2026-12-23T19:39:21.737919+00:00",
+ "snapshot_age_hours": 50.6,
  "games": [
   {
    "game": "Liberty @ New Mexico",
@@ -162,7 +162,7 @@
    "splash_home_margin": 9.5,
    "splash_total": 54.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 53.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_8b940253d76e4e",
    "model_status": "",
@@ -187,8 +187,8 @@
     "prob": 0.5049,
     "edge": 0.4,
     "proj": 54.9,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 48.5 (teased)",
      "prob": 0.6886
