@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 51% | +5.9 pts | No Play | 0 |
-| Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
+| Liberty @ New Mexico | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +0.9% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +2.1% | No Play | 0 |
 | UTSA @ Air Force | spread | UTSA +10 (spread) | 52% | +9.7 pts | No Play | 0 |
-| UTSA @ Air Force | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
+| UTSA @ Air Force | total | Under 53.5 | 52% | +1.4 pts | No Play | 0 |
 | UTSA @ Air Force | moneyline | UTSA ML +285 | 27% | +1.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |
@@ -66,19 +66,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Over 45.5 + Over 45.5: model 28.8%, needs +292 to break even (reference payout +292), edge +3.3%, Lean
+- Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 45.5 + Over 46.5: model 28.6%, needs +281 to break even (reference payout +281), edge +2.4%, Lean
-- Over 45.5 + Over 45.5: model 28.9%, needs +275 to break even (reference payout +275), edge +2.2%, Lean
-- Under 64.5 + Over 45.5: model 28.5%, needs +278 to break even (reference payout +278), edge +2.1%, Lean
-- Over 46.5 + Over 45.5: model 28.6%, needs +275 to break even (reference payout +275), edge +2.0%, No Play
+- Over 45.5 + Over 45.5 + Over 41.5: model 15.9%, needs +642 to break even (reference payout +642), edge +2.4%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 39.0%, needs +160 to break even (reference payout +160), edge +0.5%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 38.9%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 42.5 -> 36.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
+- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 45.5 -> 39.5: model 38.4%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 45.5 -> 39.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.1%, No Play
+- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 42.5 -> 36.5: model 38.3%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 45.5 -> 39.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
+- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 42.5 -> 36.5: model 38.2%, needs +160 to break even (reference payout +160), edge -0.2%, No Play
 
 ## NFL
 
@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +255 | 28% | +0.3% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +0.8 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 51% | +0.4 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 41% | +1.7% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +151 | 41% | +1.5% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +1.5 (spread) | 53% | +2.3 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +107 | 48% | -0.4% | No Play | 0 |

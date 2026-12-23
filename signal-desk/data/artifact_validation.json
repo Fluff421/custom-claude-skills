@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T13:39:17.602807+00:00",
+  "checked_at": "2026-12-23T14:21:41.373648+00:00",
   "central_date": "2026-12-23",
   "ready": true,
   "policy": {
@@ -10,56 +10,56 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.002,
+      "age_hours": 0.005,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.011,
+      "age_hours": 0.015,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 44.638,
+      "age_hours": 45.345,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.002,
+      "age_hours": 0.005,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 44.602,
+      "age_hours": 45.305,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.011,
+      "age_hours": 0.015,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.038,
+      "age_hours": 0.045,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 1.104
+      "age_hours": 0.546
     },
     "espn-sync.yml": {
-      "age_hours": 1.204,
+      "age_hours": 1.911,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 1.099,
+      "age_hours": 0.541,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 1.437,
+      "age_hours": 2.144,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 44.64h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 44.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 45.34h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 45.30h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
