@@ -146,7 +146,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Liberty @ New Mexico | total | Over 45.5 | 54% | Lean | 0.5 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -151 | 63% | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 63% | Lean | 0.5 |
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +287 | 30% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 55% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | Strong Play | 1.0 |
@@ -156,7 +156,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +262 | 34% | Lean | 0.5 |
-- NFL parlay: Tampa Bay Buccaneers ML -151 + Under 53.5 | model 37.3%, needs +231 to break even, edge +7.1%, Strong Play
+- NFL parlay: Tampa Bay Buccaneers ML -150 + Under 53.5 | model 37.3%, needs +232 to break even, edge +7.1%, Strong Play
 - NFL parlay: Dallas Cowboys ML +171 + Under 53.5 | model 25.5%, needs +439 to break even, edge +6.9%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +262 | model 20.0%, needs +620 to break even, edge +6.1%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
