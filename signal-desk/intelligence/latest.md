@@ -134,7 +134,6 @@ By size of base edge:
 ## Data gaps right now
 
 - 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; San Diego State @ UNLV; Marshall @ Central Michigan; Stanford @ Oregon State
-- 3 upcoming games have no injury notes
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
