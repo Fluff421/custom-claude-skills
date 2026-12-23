@@ -27,9 +27,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +164 | 39% | +0.6% | No Play | 0 |
-| Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +11.2 pts | No Play | 0 |
-| Louisville @ Auburn | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +1.5% | No Play | 0 |
+| Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +10.9 pts | No Play | 0 |
+| Louisville @ Auburn | total | Under 50.5 | 50% | +0.1 pts | No Play | 0 |
+| Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +1.4% | No Play | 0 |
 | Louisiana @ Jacksonville State | spread | Jacksonville State +3 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
 | Louisiana @ Jacksonville State | moneyline | Jacksonville State ML +136 | 42% | +0.1% | No Play | 0 |
@@ -42,14 +42,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Liberty @ New Mexico | spread | New Mexico +3.5 (spread) | 51% | +5.7 pts | No Play | 0 |
 | Liberty @ New Mexico | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Liberty @ New Mexico | moneyline | New Mexico ML +142 | 42% | +0.5% | No Play | 0 |
-| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.7 pts | No Play | 0 |
-| Penn State @ Kentucky | total | Over 45.5 | 50% | +0.0 pts | No Play | 0 |
-| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.5% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 49.5 | 51% | +0.9 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.9% | No Play | 0 |
-| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.1 pts | No Play | 0 |
-| Miami @ Utah | total | Over 59.5 | 50% | +0.0 pts | No Play | 0 |
+| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.5 pts | No Play | 0 |
+| Penn State @ Kentucky | total | Under 45.5 | 50% | +0.1 pts | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.6% | No Play | 0 |
+| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
+| Miami @ Utah | total | Under 59.5 | 50% | +0.1 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.2% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |

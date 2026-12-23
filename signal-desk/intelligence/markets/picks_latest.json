@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:33:02+00:00",
+ "generated_at": "2026-12-23T06:33:36+00:00",
  "date": "2026-12-23",
  "games": [
   {
@@ -1979,10 +1979,14 @@
    "line": 7.5,
    "total_line": 50.5,
    "model_margin": -3.6999999999999993,
-   "blend_margin": 6.716,
-   "proj_total": 50.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 6.737,
+   "proj_total": 50.36,
+   "factors": [
+    "injuries: home -0.2, away -0.5"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -1991,8 +1995,8 @@
      "line": 7.5,
      "price": -115.0,
      "proj": -3.6999999999999993,
-     "prob": 0.5208,
-     "edge": 11.2,
+     "prob": 0.5203,
+     "edge": 10.9,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2004,16 +2008,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 50.5,
-     "price": -105.0,
-     "proj": 50.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -115.0,
+     "proj": 50.36,
+     "prob": 0.5017,
+     "edge": 0.14,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 50.5",
+     "selection": "Under 50.5",
      "game_id": "rec_0f9d03d2d8c244",
      "game": "Louisville @ Auburn",
      "priority": "primary",
@@ -2026,9 +2030,9 @@
      "line": 0.0,
      "price": 220.0,
      "price_estimated": false,
-     "proj": 6.72,
-     "prob": 0.3273,
-     "edge": 0.0148,
+     "proj": 6.74,
+     "prob": 0.3268,
+     "edge": 0.0143,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2051,7 +2055,7 @@
      "base_line": 7.5,
      "line": 13.5,
      "price": 0.0,
-     "prob": 0.6569,
+     "prob": 0.6565,
      "push": 0,
      "crosses": [],
      "selection": "Louisville +7.5 -> +13.5",
@@ -2064,14 +2068,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 50.5,
-     "line": 44.5,
+     "line": 56.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6544,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 50.5 -> 44.5",
+     "selection": "Under 50.5 -> 56.5",
      "game_id": "rec_0f9d03d2d8c244",
      "game": "Louisville @ Auburn",
      "priority": "secondary",
@@ -2083,22 +2087,22 @@
     {
      "team": "Auburn",
      "line": -10.5,
-     "prob": 0.3869
+     "prob": 0.3875
     },
     {
      "team": "Louisville",
      "line": 4.5,
-     "prob": 0.4481
+     "prob": 0.4475
     },
     {
      "team": "Auburn",
      "line": -4.5,
-     "prob": 0.5519
+     "prob": 0.5525
     },
     {
      "team": "Louisville",
      "line": 10.5,
-     "prob": 0.6131
+     "prob": 0.6125
     }
    ]
   },
@@ -3088,140 +3092,6 @@
    ]
   },
   {
-   "game_id": "rec_f282266700214c",
-   "game": "Penn State @ Kentucky",
-   "league": "NCAAF",
-   "date": "2026-12-30",
-   "frozen": false,
-   "line": 3.0,
-   "total_line": 45.5,
-   "model_margin": -1.6999999999999993,
-   "blend_margin": 2.671,
-   "proj_total": 45.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Penn State",
-     "line": 3.0,
-     "price": -110.0,
-     "proj": -1.6999999999999993,
-     "prob": 0.5087,
-     "edge": 4.7,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Penn State +3 (spread)",
-     "game_id": "rec_f282266700214c",
-     "game": "Penn State @ Kentucky",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 45.5,
-     "price": -102.0,
-     "proj": 45.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 45.5",
-     "game_id": "rec_f282266700214c",
-     "game": "Penn State @ Kentucky",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Penn State",
-     "line": 0.0,
-     "price": 130.0,
-     "price_estimated": false,
-     "proj": 2.67,
-     "prob": 0.4294,
-     "edge": -0.0054,
-     "edge_unit": "prob",
-     "price_source": "DraftKings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Penn State ML +130",
-     "game_id": "rec_f282266700214c",
-     "game": "Penn State @ Kentucky",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Penn State",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.6366,
-     "push": 0.0232,
-     "crosses": [
-      7
-     ],
-     "selection": "Penn State +3 -> +9 (crosses 7)",
-     "game_id": "rec_f282266700214c",
-     "game": "Penn State @ Kentucky",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 45.5,
-     "line": 39.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 45.5 -> 39.5",
-     "game_id": "rec_f282266700214c",
-     "game": "Penn State @ Kentucky",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Kentucky",
-     "line": -6.0,
-     "prob": 0.3947
-    },
-    {
-     "team": "Penn State",
-     "line": 0.0,
-     "prob": 0.4184
-    },
-    {
-     "team": "Kentucky",
-     "line": 0.0,
-     "prob": 0.5567
-    },
-    {
-     "team": "Penn State",
-     "line": 6.0,
-     "prob": 0.5782
-    }
-   ]
-  },
-  {
    "game_id": "rec_e422231038834e",
    "game": "Army @ Virginia Tech",
    "league": "NCAAF",
@@ -3364,6 +3234,144 @@
    ]
   },
   {
+   "game_id": "rec_f282266700214c",
+   "game": "Penn State @ Kentucky",
+   "league": "NCAAF",
+   "date": "2026-12-30",
+   "frozen": false,
+   "line": 3.0,
+   "total_line": 45.5,
+   "model_margin": -1.6999999999999993,
+   "blend_margin": 2.685,
+   "proj_total": 45.392,
+   "factors": [
+    "injuries: home -0.18, away -0.36"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Penn State",
+     "line": 3.0,
+     "price": -110.0,
+     "proj": -1.6999999999999993,
+     "prob": 0.5084,
+     "edge": 4.5,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Penn State +3 (spread)",
+     "game_id": "rec_f282266700214c",
+     "game": "Penn State @ Kentucky",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 45.5,
+     "price": -118.0,
+     "proj": 45.39,
+     "prob": 0.5013,
+     "edge": 0.11,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 45.5",
+     "game_id": "rec_f282266700214c",
+     "game": "Penn State @ Kentucky",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Penn State",
+     "line": 0.0,
+     "price": 130.0,
+     "price_estimated": false,
+     "proj": 2.69,
+     "prob": 0.429,
+     "edge": -0.0058,
+     "edge_unit": "prob",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Penn State ML +130",
+     "game_id": "rec_f282266700214c",
+     "game": "Penn State @ Kentucky",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Penn State",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.6363,
+     "push": 0.0232,
+     "crosses": [
+      7
+     ],
+     "selection": "Penn State +3 -> +9 (crosses 7)",
+     "game_id": "rec_f282266700214c",
+     "game": "Penn State @ Kentucky",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 45.5,
+     "line": 51.5,
+     "price": 0.0,
+     "prob": 0.6537,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 45.5 -> 51.5",
+     "game_id": "rec_f282266700214c",
+     "game": "Penn State @ Kentucky",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Kentucky",
+     "line": -6.0,
+     "prob": 0.395
+    },
+    {
+     "team": "Penn State",
+     "line": 0.0,
+     "prob": 0.418
+    },
+    {
+     "team": "Kentucky",
+     "line": 0.0,
+     "prob": 0.5571
+    },
+    {
+     "team": "Penn State",
+     "line": 6.0,
+     "prob": 0.5778
+    }
+   ]
+  },
+  {
    "game_id": "rec_984d9ba21b3742",
    "game": "Miami @ Utah",
    "league": "NCAAF",
@@ -3372,10 +3380,14 @@
    "line": -1.5,
    "total_line": 59.5,
    "model_margin": -3.6000000000000014,
-   "blend_margin": -1.647,
-   "proj_total": 59.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -1.633,
+   "proj_total": 59.442,
+   "factors": [
+    "injuries: home -0.02, away -0.27"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -3384,8 +3396,8 @@
      "line": -1.5,
      "price": -110.0,
      "proj": -3.6000000000000014,
-     "prob": 0.5039,
-     "edge": 2.1,
+     "prob": 0.5035,
+     "edge": 1.9,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -3397,16 +3409,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 59.5,
      "price": -110.0,
-     "proj": 59.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "proj": 59.44,
+     "prob": 0.5007,
+     "edge": 0.06,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 59.5",
+     "selection": "Under 59.5",
      "game_id": "rec_984d9ba21b3742",
      "game": "Miami @ Utah",
      "priority": "primary",
@@ -3419,9 +3431,9 @@
      "line": 0.0,
      "price": -120.0,
      "price_estimated": false,
-     "proj": -1.65,
-     "prob": 0.5437,
-     "edge": -0.0018,
+     "proj": -1.63,
+     "prob": 0.5433,
+     "edge": -0.0021,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -3444,7 +3456,7 @@
      "base_line": 1.5,
      "line": 7.5,
      "price": 0.0,
-     "prob": 0.6374,
+     "prob": 0.6377,
      "push": 0,
      "crosses": [
       3,
@@ -3460,14 +3472,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 59.5,
-     "line": 53.5,
+     "line": 65.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6525,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 59.5 -> 53.5",
+     "selection": "Under 59.5 -> 65.5",
      "game_id": "rec_984d9ba21b3742",
      "game": "Miami @ Utah",
      "priority": "secondary",
@@ -3479,22 +3491,22 @@
     {
      "team": "Utah",
      "line": -1.5,
-     "prob": 0.4197
+     "prob": 0.4201
     },
     {
      "team": "Miami",
      "line": -4.5,
-     "prob": 0.4206
+     "prob": 0.4202
     },
     {
      "team": "Utah",
      "line": 4.5,
-     "prob": 0.5794
+     "prob": 0.5798
     },
     {
      "team": "Miami",
      "line": 1.5,
-     "prob": 0.5803
+     "prob": 0.5799
     }
    ]
   },
