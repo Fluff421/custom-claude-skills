@@ -6,61 +6,61 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.6 pts | No Play | 0 |
+| Florida @ Nebraska | spread | Nebraska +3 (spread) | 51% | +3.3 pts | No Play | 0 |
+| Florida @ Nebraska | total | Under 46.5 | 50% | +0.1 pts | No Play | 0 |
+| Florida @ Nebraska | moneyline | Nebraska ML +124 | 43% | -1.8% | No Play | 0 |
+| Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.2 pts | No Play | 0 |
+| Baylor @ Missouri | total | Under 42.5 | 50% | +0.1 pts | No Play | 0 |
+| Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.1% | No Play | 0 |
+| San Diego State @ UNLV | spread | UNLV -3 (spread) | 50% | +0.1 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
+| San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.4% | No Play | 0 |
+| East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +470 | 16% | -1.1% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.2% | No Play | 0 |
-| SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +1.9 pts | No Play | 0 |
+| SMU @ UCLA | spread | SMU +4.5 (spread) | 51% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | total | Under 49.5 | 50% | +0.2 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +164 | 39% | +0.8% | No Play | 0 |
-| Florida @ Nebraska | spread | Nebraska +3 (spread) | 51% | +3.3 pts | No Play | 0 |
-| Florida @ Nebraska | total | Under 46.5 | 50% | +0.1 pts | No Play | 0 |
-| Florida @ Nebraska | moneyline | Nebraska ML +124 | 43% | -1.8% | No Play | 0 |
-| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +7.9 pts | No Play | 0 |
+| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +7.8 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.4% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -142 | 57% | -1.2% | No Play | 0 |
-| USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.5 pts | No Play | 0 |
+| USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 61.5 | 50% | +0.1 pts | No Play | 0 |
-| USC @ Ole Miss | moneyline | USC ML -118 | 53% | -1.3% | No Play | 0 |
-| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML -118 | 53% | -1.2% | No Play | 0 |
+| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.7 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
-| San Diego State @ UNLV | spread | San Diego State +3 (spread) | 50% | +0.4 pts | No Play | 0 |
-| San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
-| San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.3% | No Play | 0 |
-| Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.2 pts | No Play | 0 |
-| Baylor @ Missouri | total | Under 42.5 | 50% | +0.1 pts | No Play | 0 |
-| Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.1% | No Play | 0 |
-| Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
+| Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -2.0% | No Play | 0 |
-| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.7 pts | No Play | 0 |
+| Penn State @ Kentucky | spread | Penn State +3 (spread) | 51% | +4.6 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.2% | No Play | 0 |
-| James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 50% | +1.7 pts | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +130 | 43% | -0.3% | No Play | 0 |
+| James Madison @ Pittsburgh | spread | Pittsburgh +4.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Under 51.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +170 | 39% | +1.6% | No Play | 0 |
-| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.0 pts | No Play | 0 |
+| Duke @ Arizona | spread | Duke +5.5 (spread) | 51% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +170 | 36% | -0.6% | No Play | 0 |
-| Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +2.8 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
-| Wyoming @ Tulane | moneyline | Wyoming ML -118 | 53% | -0.9% | No Play | 0 |
-| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
+| Wyoming @ Tulane | moneyline | Wyoming ML -118 | 53% | -0.8% | No Play | 0 |
+| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
-| Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +10.9 pts | Lean | 0.5 |
+| Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +11.0 pts | Lean | 0.5 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +2.1% | No Play | 0 |
-| Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.5 pts | No Play | 0 |
+| Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +136 | 41% | -1.4% | No Play | 0 |
-| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
+| Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.5 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
 | Illinois @ North Carolina | moneyline | Illinois ML +205 | 34% | +1.3% | No Play | 0 |
 
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +264 | 28% | +0.6% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.8% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +266 | 28% | +0.9% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 45% | +0.0% | No Play | 0 |
