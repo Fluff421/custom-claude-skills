@@ -1,24 +1,25 @@
-# Pick-time check at the newest Splash lines, 2026-12-24 20:35Z
+# Pick-time check at the newest Splash lines, 2026-12-24 20:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-13 Lean-or-better plays at the current Splash lines (24 games checked).
+14 Lean-or-better plays at the current Splash lines (25 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Green Bay Packers @ Chicago Bears | 2026-12-25 | total | Under 48.5 | Lean | 58.3% | 2.48 |  |
+| Wyoming @ Tulane | 2026-12-24 | total | Over 45.5 | Lean | 53.7% | 3.05 |  |
 | Buffalo Bills @ Denver Broncos | 2026-12-25 | total | Under 52.5 | Lean | 57.4% | 2.21 |  |
+| Green Bay Packers @ Chicago Bears | 2026-12-25 | total | Under 48.5 | Lean | 58.3% | 2.48 |  |
+| Marshall @ Central Michigan | 2026-12-26 | total | Over 45.5 | Lean | 53.8% | 3.12 |  |
+| Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
 | Virginia @ Northwestern | 2026-12-26 | total | Over 42.5 | Lean | 53.6% | 2.99 |  |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | spread | Indianapolis Colts +7.5 | Lean | 55.4% | 2.09 |  |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | total | Under 53.5 | Lean | 59.1% | 2.7 |  |
-| Marshall @ Central Michigan | 2026-12-26 | total | Over 45.5 | Lean | 53.8% | 3.12 |  |
-| Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.6% | 1.38 |  |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.3% | 1.56 |  |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | spread | Miami Dolphins +4.5 | Lean | 52.6% | 1.01 |  |
 | New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +2.5 | Lean | 53.0% | 1.16 |  |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | spread | Tampa Bay Buccaneers -3 | Lean | 53.4% | 1.31 |  |
 | Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | spread | Tennessee Titans +3 | Lean | 52.8% | 1.08 |  |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.6% | 1.38 |  |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.3% | 1.56 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
@@ -33,6 +34,6 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Carolina Panthers @ Pittsburgh Steelers | Under 48.5 (teased) | 76.2% |
 | New England Patriots @ New York Jets | Over 34.5 (teased) | 75.9% |
 | Marshall @ Central Michigan | Over 39.5 (teased) | 75.8% |
-| Arizona Cardinals @ New Orleans Saints | Over 38.5 (teased) | 75.7% |
+| Wyoming @ Tulane | Over 39.5 (teased) | 75.7% |
 
 All games and markets are in latest.json.

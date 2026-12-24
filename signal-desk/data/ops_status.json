@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24T19:41:01Z",
+ "generated_at_utc": "2026-12-24T20:38:36Z",
  "generated_for_central_date": "2026-12-24",
  "graded_picks_csv_rows": 449,
  "ledger_health": {
@@ -231,6 +231,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 51662882175,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51662882175",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-24T20:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51654212601,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51654212601",
      "event": "workflow_dispatch",
@@ -273,22 +289,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51626315428,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51626315428",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-24T16:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 1,
       "leg_patches": 0,
       "calibration_upserts": 40,
       "fpi_missing": 0
@@ -485,6 +485,19 @@
    "file": "snapshot.yml",
    "runs": [
     {
+     "run_id": 51654752195,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51654752195",
+     "event": "schedule",
+     "created_at": "2026-12-24T19:40:49Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51651082884,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51651082884",
      "event": "schedule",
@@ -501,7 +514,7 @@
    ],
    "skipped_chains": [],
    "gate_skipped": [],
-   "latest_health": "warn"
+   "latest_health": "ok"
   },
   {
    "workflow": "BIM Grader",
@@ -560,7 +573,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-24T19:02:38Z",
-   "age_h": 0.6,
+   "age_h": 1.6,
    "status": "ok"
   },
   {
@@ -569,7 +582,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-24T19:04:01Z",
-   "age_h": 0.6,
+   "age_h": 1.6,
    "status": "ok"
   },
   {
@@ -577,8 +590,8 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-24T19:37:02Z",
-   "age_h": 0.1,
+   "last_scheduled_run_utc": "2026-12-24T20:37:02Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -587,7 +600,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-24T18:41:57Z",
-   "age_h": 1.0,
+   "age_h": 1.9,
    "status": "ok"
   },
   {
@@ -595,8 +608,8 @@
    "file": "snapshot.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-24T19:15:48Z",
-   "age_h": 0.4,
+   "last_scheduled_run_utc": "2026-12-24T19:40:49Z",
+   "age_h": 1.0,
    "status": "ok"
   },
   {
@@ -605,7 +618,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-24T15:49:34Z",
-   "age_h": 3.9,
+   "age_h": 4.8,
    "status": "ok"
   },
   {
@@ -614,7 +627,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-24T18:44:16Z",
-   "age_h": 0.9,
+   "age_h": 1.9,
    "status": "ok"
   }
  ],
