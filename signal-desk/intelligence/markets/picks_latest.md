@@ -48,7 +48,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.3% | No Play | 0 |
-| San Diego State @ UNLV | spread | San Diego State +4.5 (spread) | 50% | +1.4 pts | No Play | 0 |
+| San Diego State @ UNLV | spread | San Diego State +5.5 (spread) | 50% | +2.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +170 | 36% | -1.0% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +8.0 pts | No Play | 0 |
@@ -111,9 +111,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +125 | 45% | +0.2% | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +0.8 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | total | Under 48.5 | 58% | +2.4 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -173 | 62% | -1.3% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | total | Under 48.5 | 58% | +2.5 pts | Lean | 0.5 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +145 | 39% | -2.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 44% | +0.4% | No Play | 0 |
@@ -138,17 +138,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
+- Under 48.5 + Under 53.5: model 34.4%, needs +272 to break even (reference payout +272), edge +7.6%, Strong Play
 - Under 52.5 + Under 53.5: model 33.9%, needs +278 to break even (reference payout +278), edge +7.5%, Strong Play
-- Under 48.5 + Under 53.5: model 34.3%, needs +272 to break even (reference payout +272), edge +7.4%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +305: model 19.7%, needs +706 to break even (reference payout +706), edge +7.3%, Strong Play
 - Tampa Bay Buccaneers ML -153 + Under 53.5: model 37.6%, needs +229 to break even (reference payout +229), edge +7.2%, Strong Play
 - Dallas Cowboys ML +171 + Under 53.5: model 25.5%, needs +439 to break even (reference payout +439), edge +7.0%, Strong Play
 
 ### NFL Best 6-point teasers
 
-- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5: model 51.3%, needs +160 to break even (reference payout +160), edge +12.9%, Max Play
-- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5: model 50.1%, needs +160 to break even (reference payout +160), edge +11.6%, Max Play
-- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5: model 49.8%, needs +160 to break even (reference payout +160), edge +11.3%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5: model 51.4%, needs +160 to break even (reference payout +160), edge +13.0%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5: model 50.2%, needs +160 to break even (reference payout +160), edge +11.7%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5: model 49.9%, needs +160 to break even (reference payout +160), edge +11.5%, Max Play
 - Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5: model 49.7%, needs +160 to break even (reference payout +160), edge +11.2%, Max Play
 - Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5: model 49.4%, needs +160 to break even (reference payout +160), edge +11.0%, Max Play
 
