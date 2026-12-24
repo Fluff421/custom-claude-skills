@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T18:59:21.785283+00:00",
- "snapshot_age_hours": 74.0,
+ "generated_at": "2026-12-24T19:16:16.308629+00:00",
+ "snapshot_age_hours": 74.3,
  "games": [
   {
    "game": "San Diego State @ UNLV",
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "UNLV ML -130",
     "tier": "No Play",
-    "prob": 0.6072,
-    "edge": 0.042,
+    "prob": 0.625,
+    "edge": 0.0598,
     "model_ml_side": "away"
    }
   },
@@ -220,36 +220,36 @@
     "pick": "Chicago Bears -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.3,
+    "prob": 0.5012,
+    "edge": 0.04,
     "proj": 3.8999999999999995,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Chicago Bears +2.5 (teased)",
-     "prob": 0.6822
+     "prob": 0.675
     }
    },
    "total": {
     "pick": "Under 49.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.591,
-    "edge": 2.72,
-    "proj": 46.78,
+    "prob": 0.5931,
+    "edge": 2.78,
+    "proj": 46.72,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 55.5 (teased)",
-     "prob": 0.8083
+     "prob": 0.81
     }
    },
    "moneyline": {
     "pick": "Green Bay Packers ML +164",
     "tier": "No Play",
-    "prob": 0.3824,
-    "edge": 0.0036,
-    "model_ml_side": "home"
+    "prob": 0.3888,
+    "edge": 0.01,
+    "model_ml_side": "away"
    }
   },
   {
