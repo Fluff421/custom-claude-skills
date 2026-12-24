@@ -6,9 +6,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +7.9 pts | No Play | 0 |
-| Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
-| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.4% | No Play | 0 |
 | San Diego State @ UNLV | spread | San Diego State +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.3% | No Play | 0 |
@@ -18,6 +15,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.2% | No Play | 0 |
+| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +7.9 pts | No Play | 0 |
+| Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
+| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.4% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
@@ -80,13 +80,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +168 | 43% | +5.9% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -150 | 64% | +3.7% | Lean | 0.5 |
-| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 51% | +1.1 pts | No Play | 0 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -149 | 64% | +3.9% | Lean | 0.5 |
+| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 52% | +1.3 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.8 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 42% | +2.0% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 42% | +2.3% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 35.5 | 54% | +1.1 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +280 | 30% | +4.0% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +263 | 30% | +2.8% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.4% | No Play | 0 |
@@ -116,17 +116,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -155 | 60% | -1.0% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 55% | +5.1 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +272 | 34% | +7.2% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +275 | 34% | +7.4% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +178 | 39% | +3.1% | Lean | 0.5 |
 
 ### NFL Best parlays
 
-- Tampa Bay Buccaneers ML -150 + Under 53.5: model 37.6%, needs +232 to break even (reference payout +232), edge +7.5%, Strong Play
+- Tampa Bay Buccaneers ML -149 + Under 53.5: model 37.6%, needs +233 to break even (reference payout +233), edge +7.6%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +275: model 20.2%, needs +646 to break even (reference payout +646), edge +6.8%, Strong Play
 - Dallas Cowboys ML +168 + Under 53.5: model 25.5%, needs +433 to break even (reference payout +433), edge +6.8%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +272: model 20.2%, needs +640 to break even (reference payout +640), edge +6.7%, Strong Play
-- Indianapolis Colts +7 (spread) + Under 53.5: model 32.3%, needs +287 to break even (reference payout +287), edge +6.5%, Strong Play
+- Indianapolis Colts +7 (spread) + Under 53.5: model 32.3%, needs +289 to break even (reference payout +289), edge +6.6%, Strong Play
 - Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +294 to break even (reference payout +294), edge +6.2%, Strong Play
 
 ### NFL Best 6-point teasers
