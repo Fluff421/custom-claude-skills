@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:28:40+00:00",
+ "generated_at": "2026-12-24T21:32:09+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -349,7 +349,7 @@
      "prob": 0.385,
      "edge": 0.0062,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -488,7 +488,7 @@
      "prob": 0.4254,
      "edge": -0.0211,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -627,7 +627,7 @@
      "prob": 0.1652,
      "edge": -0.0103,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -764,7 +764,7 @@
      "prob": 0.4225,
      "edge": -0.0123,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1895,7 +1895,7 @@
      "prob": 0.29,
      "edge": 0.0153,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2133,7 +2133,7 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 3.0,
-     "price": -113.0,
+     "price": -114.0,
      "proj": -0.30000000000000027,
      "prob": 0.5359,
      "edge": 3.7,
@@ -2313,7 +2313,7 @@
      "prob": 0.4136,
      "edge": -0.003,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2738,7 +2738,7 @@
      "prob": 0.4272,
      "edge": 0.0034,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3157,7 +3157,7 @@
      "prob": 0.5357,
      "edge": -0.0138,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3376,6 +3376,147 @@
    ]
   },
   {
+   "game_id": "rec_c0e8b9fcb3df45",
+   "game": "San Diego State @ UNLV",
+   "league": "NCAAF",
+   "date": "2026-12-24",
+   "frozen": false,
+   "line": 6.0,
+   "total_line": 50.5,
+   "model_margin": 3.0,
+   "blend_margin": 5.8463,
+   "proj_total": 51.193,
+   "factors": [
+    "weather -0.1 to home",
+    "injuries: home -0.14, away -0.27",
+    "weather: 77F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
+   ],
+   "total_factor_why": [
+    "weather -0.9",
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "San Diego State",
+     "line": 5.5,
+     "price": -110.0,
+     "proj": 3.0,
+     "prob": 0.5034,
+     "edge": 2.4,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "San Diego State +5.5 (spread)",
+     "game_id": "rec_c0e8b9fcb3df45",
+     "game": "San Diego State @ UNLV",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "over",
+     "line": 50.5,
+     "price": -118.0,
+     "proj": 51.19,
+     "prob": 0.5085,
+     "edge": 0.69,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Over 50.5",
+     "game_id": "rec_c0e8b9fcb3df45",
+     "game": "San Diego State @ UNLV",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "San Diego State",
+     "line": 0.0,
+     "price": 177.0,
+     "price_estimated": false,
+     "proj": 5.37,
+     "prob": 0.3602,
+     "edge": -0.0008,
+     "edge_unit": "prob",
+     "price_source": "Splash File 1",
+     "quote_captured_at": "2026-12-24T20:32:00Z",
+     "quote_snapshot_id": "SPL-L-20261224-1432",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "San Diego State ML +177",
+     "game_id": "rec_c0e8b9fcb3df45",
+     "game": "San Diego State @ UNLV",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "San Diego State",
+     "base_line": 6.0,
+     "line": 12.0,
+     "price": 0.0,
+     "prob": 0.6349,
+     "push": 0.0233,
+     "crosses": [
+      7
+     ],
+     "selection": "San Diego State +6 -> +12 (crosses 7)",
+     "game_id": "rec_c0e8b9fcb3df45",
+     "game": "San Diego State @ UNLV",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "over",
+     "base_line": 50.5,
+     "line": 44.5,
+     "price": 0.0,
+     "prob": 0.6672,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Over 50.5 -> 44.5",
+     "game_id": "rec_c0e8b9fcb3df45",
+     "game": "San Diego State @ UNLV",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "UNLV",
+     "line": -9.0,
+     "prob": 0.3933
+    },
+    {
+     "team": "San Diego State",
+     "line": 3.0,
+     "prob": 0.4118
+    },
+    {
+     "team": "UNLV",
+     "line": -3.0,
+     "prob": 0.5546
+    },
+    {
+     "team": "San Diego State",
+     "line": 9.0,
+     "prob": 0.5818
+    }
+   ]
+  },
+  {
    "game_id": "rec_984d9ba21b3742",
    "game": "Miami @ Utah",
    "league": "NCAAF",
@@ -3440,7 +3581,7 @@
      "prob": 0.5426,
      "edge": -0.0029,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3516,147 +3657,6 @@
    ]
   },
   {
-   "game_id": "rec_c0e8b9fcb3df45",
-   "game": "San Diego State @ UNLV",
-   "league": "NCAAF",
-   "date": "2026-12-24",
-   "frozen": false,
-   "line": 5.5,
-   "total_line": 50.5,
-   "model_margin": 3.0,
-   "blend_margin": 5.3728,
-   "proj_total": 51.193,
-   "factors": [
-    "weather -0.1 to home",
-    "injuries: home -0.14, away -0.27",
-    "weather: 77F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
-   ],
-   "total_factor_why": [
-    "weather -0.9",
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "San Diego State",
-     "line": 5.5,
-     "price": -112.0,
-     "proj": 3.0,
-     "prob": 0.5034,
-     "edge": 2.4,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "San Diego State +5.5 (spread)",
-     "game_id": "rec_c0e8b9fcb3df45",
-     "game": "San Diego State @ UNLV",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 50.5,
-     "price": -118.0,
-     "proj": 51.19,
-     "prob": 0.5085,
-     "edge": 0.69,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 50.5",
-     "game_id": "rec_c0e8b9fcb3df45",
-     "game": "San Diego State @ UNLV",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "San Diego State",
-     "line": 0.0,
-     "price": 177.0,
-     "price_estimated": false,
-     "proj": 5.37,
-     "prob": 0.3602,
-     "edge": -0.0008,
-     "edge_unit": "prob",
-     "price_source": "Splash File 1",
-     "quote_captured_at": "2026-12-24T20:32:00Z",
-     "quote_snapshot_id": "SPL-L-20261224-1432",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "San Diego State ML +177",
-     "game_id": "rec_c0e8b9fcb3df45",
-     "game": "San Diego State @ UNLV",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "San Diego State",
-     "base_line": 5.5,
-     "line": 11.5,
-     "price": 0.0,
-     "prob": 0.6445,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "San Diego State +5.5 -> +11.5 (crosses 7)",
-     "game_id": "rec_c0e8b9fcb3df45",
-     "game": "San Diego State @ UNLV",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 50.5,
-     "line": 44.5,
-     "price": 0.0,
-     "prob": 0.6672,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 50.5 -> 44.5",
-     "game_id": "rec_c0e8b9fcb3df45",
-     "game": "San Diego State @ UNLV",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "UNLV",
-     "line": -8.5,
-     "prob": 0.4061
-    },
-    {
-     "team": "San Diego State",
-     "line": 2.5,
-     "prob": 0.4239
-    },
-    {
-     "team": "UNLV",
-     "line": -2.5,
-     "prob": 0.5761
-    },
-    {
-     "team": "San Diego State",
-     "line": 8.5,
-     "prob": 0.5939
-    }
-   ]
-  },
-  {
    "game_id": "rec_aa7bc4d1c37344",
    "game": "Oklahoma State @ Clemson",
    "league": "NCAAF",
@@ -3721,7 +3721,7 @@
      "prob": 0.555,
      "edge": -0.0195,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3861,7 +3861,7 @@
      "prob": 0.5336,
      "edge": -0.0077,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4140,7 +4140,7 @@
      "prob": 0.3225,
      "edge": 0.01,
      "edge_unit": "prob",
-     "price_source": "DraftKings",
+     "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",

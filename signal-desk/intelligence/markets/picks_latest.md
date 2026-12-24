@@ -42,12 +42,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +178 | 36% | +0.1% | No Play | 0 |
-| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
-| Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
-| Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.3% | No Play | 0 |
 | San Diego State @ UNLV | spread | San Diego State +5.5 (spread) | 50% | +2.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +177 | 36% | -0.1% | No Play | 0 |
+| Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
+| Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
+| Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.3% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +8.0 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.9% | No Play | 0 |

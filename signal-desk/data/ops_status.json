@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24T20:38:36Z",
+ "generated_at_utc": "2026-12-24T21:31:36Z",
  "generated_for_central_date": "2026-12-24",
  "graded_picks_csv_rows": 449,
  "ledger_health": {
@@ -17,13 +17,13 @@
    "upcoming_no_splash_line": {
     "count": 36,
     "games": [
+     "New York Giants @ Detroit Lions (NFL, 2026-12-28)",
+     "Jacksonville Jaguars @ Dallas Cowboys (NFL, 2026-12-27)",
      "SMU @ UCLA (NCAAF, 2026-12-31)",
      "Florida @ Nebraska (NCAAF, 2026-12-31)",
-     "Baylor @ Missouri (NCAAF, 2026-12-31)",
-     "New York Giants @ Detroit Lions (NFL, 2026-12-28)",
-     "Virginia @ Northwestern (NCAAF, 2026-12-26)",
-     "Jacksonville Jaguars @ Dallas Cowboys (NFL, 2026-12-27)",
      "East Carolina @ South Carolina (NCAAF, 2026-12-29)",
+     "Baylor @ Missouri (NCAAF, 2026-12-31)",
+     "Virginia @ Northwestern (NCAAF, 2026-12-26)",
      "Tampa Bay Buccaneers @ Atlanta Falcons (NFL, 2026-12-27)",
      "San Francisco 49ers @ Kansas City Chiefs (NFL, 2026-12-27)",
      "Illinois @ North Carolina (NCAAF, 2026-12-26)",
@@ -41,7 +41,7 @@
      "Duke @ Arizona (NCAAF, 2026-12-28)",
      "Wyoming @ Tulane (NCAAF, 2026-12-24)",
      "Tennessee Titans @ Las Vegas Raiders (NFL, 2026-12-27)",
-     "Miami @ Utah (NCAAF, 2026-12-30)"
+     "San Diego State @ UNLV (NCAAF, 2026-12-24)"
     ]
    },
    "upcoming_no_espn_line": {
@@ -80,6 +80,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 51669943075,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51669943075",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-24T21:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 36,
+      "rows_changed": 36,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51649096525,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51649096525",
@@ -133,24 +151,6 @@
       "rows_changed": 21,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 51584820123,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51584820123",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-24T12:27:03Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 36,
-      "rows_changed": 17,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -161,6 +161,21 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 51670103588,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51670103588",
+     "event": "workflow_run",
+     "created_at": "2026-12-24T21:28:16Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51649303483,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51649303483",
@@ -205,24 +220,15 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 51644742208,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51644742208",
-     "event": "workflow_run",
-     "created_at": "2026-12-24T18:33:45Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
     }
    ],
-   "skipped_chains": [],
+   "skipped_chains": [
+    {
+     "run_id": 51668786096,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51668786096",
+     "created_at": "2026-12-24T21:18:53Z"
+    }
+   ],
    "gate_skipped": [],
    "latest_health": "ok"
   },
@@ -230,6 +236,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 51670292972,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51670292972",
+     "event": "schedule",
+     "created_at": "2026-12-24T21:29:44Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 1,
+      "leg_patches": 0,
+      "calibration_upserts": 40,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 51662882175,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51662882175",
@@ -267,22 +289,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51645253100",
      "event": "workflow_dispatch",
      "created_at": "2026-12-24T18:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 40,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51635927707,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51635927707",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-24T17:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -521,6 +527,26 @@
    "file": "grade-bim-board.yml",
    "runs": [
     {
+     "run_id": 51669425577,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51669425577",
+     "event": "schedule",
+     "created_at": "2026-12-24T21:23:20Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "http_errors": {
+       "429 api.airtable.com": 1
+      },
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
+     ]
+    },
+    {
      "run_id": 51618427683,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51618427683",
      "event": "schedule",
@@ -572,8 +598,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-24T19:02:38Z",
-   "age_h": 1.6,
+   "last_scheduled_run_utc": "2026-12-24T21:27:02Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -581,8 +607,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-24T19:04:01Z",
-   "age_h": 1.6,
+   "last_scheduled_run_utc": "2026-12-24T21:28:16Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -590,7 +616,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-24T20:37:02Z",
+   "last_scheduled_run_utc": "2026-12-24T21:29:44Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -600,7 +626,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-24T18:41:57Z",
-   "age_h": 1.9,
+   "age_h": 2.8,
    "status": "ok"
   },
   {
@@ -609,7 +635,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-24T19:40:49Z",
-   "age_h": 1.0,
+   "age_h": 1.8,
    "status": "ok"
   },
   {
@@ -617,8 +643,8 @@
    "file": "grade-bim-board.yml",
    "expected_every_h": 2,
    "max_gap_h": 6,
-   "last_scheduled_run_utc": "2026-12-24T15:49:34Z",
-   "age_h": 4.8,
+   "last_scheduled_run_utc": "2026-12-24T21:23:20Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -627,7 +653,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-24T18:44:16Z",
-   "age_h": 1.9,
+   "age_h": 2.8,
    "status": "ok"
   }
  ],
