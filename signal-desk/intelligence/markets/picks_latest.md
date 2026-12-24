@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 45% | +0.0% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 52% | +0.6 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -173 | 62% | -1.1% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -0.9% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +132 | 44% | +0.8% | No Play | 0 |
