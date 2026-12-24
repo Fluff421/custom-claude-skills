@@ -15,12 +15,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
-| SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +1.8 pts | No Play | 0 |
-| SMU @ UCLA | total | Over 49.5 | 50% | +0.0 pts | No Play | 0 |
+| SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +1.9 pts | No Play | 0 |
+| SMU @ UCLA | total | Under 49.5 | 50% | +0.2 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +164 | 39% | +0.8% | No Play | 0 |
-| Florida @ Nebraska | spread | Nebraska +3 (spread) | 51% | +3.4 pts | No Play | 0 |
-| Florida @ Nebraska | total | Over 47.5 | 50% | +0.0 pts | No Play | 0 |
-| Florida @ Nebraska | moneyline | Nebraska ML +124 | 43% | -1.7% | No Play | 0 |
+| Florida @ Nebraska | spread | Nebraska +3 (spread) | 51% | +3.3 pts | No Play | 0 |
+| Florida @ Nebraska | total | Under 47.5 | 50% | +0.1 pts | No Play | 0 |
+| Florida @ Nebraska | moneyline | Nebraska ML +124 | 43% | -1.8% | No Play | 0 |
 | San Diego State @ UNLV | spread | San Diego State +3 (spread) | 50% | +0.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.3% | No Play | 0 |
@@ -30,11 +30,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -142 | 57% | -1.2% | No Play | 0 |
-| USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.0 pts | No Play | 0 |
-| USC @ Ole Miss | total | Over 61.5 | 50% | +0.0 pts | No Play | 0 |
-| USC @ Ole Miss | moneyline | USC ML -118 | 53% | -1.1% | No Play | 0 |
-| Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.0 pts | No Play | 0 |
-| Baylor @ Missouri | total | Over 42.5 | 50% | +0.0 pts | No Play | 0 |
+| USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.5 pts | No Play | 0 |
+| USC @ Ole Miss | total | Under 61.5 | 50% | +0.1 pts | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML -118 | 53% | -1.3% | No Play | 0 |
+| Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.2 pts | No Play | 0 |
+| Baylor @ Missouri | total | Under 42.5 | 50% | +0.1 pts | No Play | 0 |
 | Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.1% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 49.5 | 50% | +0.3 pts | No Play | 0 |

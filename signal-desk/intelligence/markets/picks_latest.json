@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:28:47+00:00",
+ "generated_at": "2026-12-24T06:33:46+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -991,10 +991,14 @@
    "line": 4.5,
    "total_line": 49.5,
    "model_margin": 2.7,
-   "blend_margin": 4.3308,
-   "proj_total": 49.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 4.3214,
+   "proj_total": 49.318,
+   "factors": [
+    "injuries: home -0.52, away -0.39"
+   ],
+   "total_factor_why": [
+    "injuries -0.2"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -1003,8 +1007,8 @@
      "line": 4.5,
      "price": -110.0,
      "proj": 2.7,
-     "prob": 0.5045,
-     "edge": 1.8,
+     "prob": 0.5047,
+     "edge": 1.9,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1016,16 +1020,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 49.5,
-     "price": -105.0,
-     "proj": 49.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -115.0,
+     "proj": 49.32,
+     "prob": 0.5022,
+     "edge": 0.18,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 49.5",
+     "selection": "Under 49.5",
      "game_id": "rec_a554acdf009b48",
      "game": "SMU @ UCLA",
      "priority": "primary",
@@ -1038,9 +1042,9 @@
      "line": 0.0,
      "price": 164.0,
      "price_estimated": false,
-     "proj": 4.33,
-     "prob": 0.3865,
-     "edge": 0.0077,
+     "proj": 4.32,
+     "prob": 0.3867,
+     "edge": 0.0079,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1063,7 +1067,7 @@
      "base_line": 4.5,
      "line": 10.5,
      "price": 0.0,
-     "prob": 0.6457,
+     "prob": 0.6459,
      "push": 0,
      "crosses": [
       7
@@ -1078,14 +1082,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 49.5,
-     "line": 43.5,
+     "line": 55.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6554,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
+     "selection": "Under 49.5 -> 55.5",
      "game_id": "rec_a554acdf009b48",
      "game": "SMU @ UCLA",
      "priority": "secondary",
@@ -1097,22 +1101,22 @@
     {
      "team": "UCLA",
      "line": -7.5,
-     "prob": 0.4045
+     "prob": 0.4042
     },
     {
      "team": "SMU",
      "line": 1.5,
-     "prob": 0.4256
+     "prob": 0.4259
     },
     {
      "team": "UCLA",
      "line": -1.5,
-     "prob": 0.5744
+     "prob": 0.5741
     },
     {
      "team": "SMU",
      "line": 7.5,
-     "prob": 0.5955
+     "prob": 0.5958
     }
    ]
   },
@@ -1267,10 +1271,14 @@
    "line": -3.0,
    "total_line": 47.5,
    "model_margin": 0.40000000000000036,
-   "blend_margin": -2.6804,
-   "proj_total": 47.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -2.6898,
+   "proj_total": 47.388,
+   "factors": [
+    "injuries: home -0.32, away -0.24"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -1279,8 +1287,8 @@
      "line": 3.0,
      "price": -118.0,
      "proj": 0.40000000000000036,
-     "prob": 0.5085,
-     "edge": 3.4,
+     "prob": 0.5082,
+     "edge": 3.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1292,16 +1300,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 47.5,
-     "price": -102.0,
-     "proj": 47.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -118.0,
+     "proj": 47.39,
+     "prob": 0.5014,
+     "edge": 0.11,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 47.5",
+     "selection": "Under 47.5",
      "game_id": "rec_ab06f65ccd7646",
      "game": "Florida @ Nebraska",
      "priority": "primary",
@@ -1314,9 +1322,9 @@
      "line": 0.0,
      "price": 124.0,
      "price_estimated": false,
-     "proj": -2.68,
-     "prob": 0.4291,
-     "edge": -0.0173,
+     "proj": -2.69,
+     "prob": 0.4289,
+     "edge": -0.0175,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1339,7 +1347,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6364,
+     "prob": 0.6362,
      "push": 0.0232,
      "crosses": [
       7
@@ -1354,14 +1362,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 47.5,
-     "line": 41.5,
+     "line": 53.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6537,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 47.5 -> 41.5",
+     "selection": "Under 47.5 -> 53.5",
      "game_id": "rec_ab06f65ccd7646",
      "game": "Florida @ Nebraska",
      "priority": "secondary",
@@ -1373,22 +1381,22 @@
     {
      "team": "Nebraska",
      "line": 0.0,
-     "prob": 0.4181
+     "prob": 0.4179
     },
     {
      "team": "Florida",
      "line": -6.0,
-     "prob": 0.3949
+     "prob": 0.3951
     },
     {
      "team": "Nebraska",
      "line": 6.0,
-     "prob": 0.5779
+     "prob": 0.5777
     },
     {
      "team": "Florida",
      "line": 0.0,
-     "prob": 0.5569
+     "prob": 0.5572
     }
    ]
   },
@@ -1954,275 +1962,6 @@
    ]
   },
   {
-   "game_id": "rec_b4523346009d47",
-   "game": "USC @ Ole Miss",
-   "league": "NCAAF",
-   "date": "2026-12-31",
-   "frozen": false,
-   "line": -1.5,
-   "total_line": 61.5,
-   "model_margin": 2.5,
-   "blend_margin": -1.124,
-   "proj_total": 61.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Ole Miss",
-     "line": 1.5,
-     "price": -115.0,
-     "proj": 2.5,
-     "prob": 0.51,
-     "edge": 4.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Ole Miss +1.5 (spread)",
-     "game_id": "rec_b4523346009d47",
-     "game": "USC @ Ole Miss",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 61.5,
-     "price": -115.0,
-     "proj": 61.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 61.5",
-     "game_id": "rec_b4523346009d47",
-     "game": "USC @ Ole Miss",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "USC",
-     "line": 0.0,
-     "price": -118.0,
-     "price_estimated": false,
-     "proj": -1.12,
-     "prob": 0.5298,
-     "edge": -0.0114,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "USC ML -118",
-     "game_id": "rec_b4523346009d47",
-     "game": "USC @ Ole Miss",
-     "priority": "primary",
-     "pro_favorite": true
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "home",
-     "team": "Ole Miss",
-     "base_line": 1.5,
-     "line": 7.5,
-     "price": 0.0,
-     "prob": 0.6479,
-     "push": 0,
-     "crosses": [
-      3,
-      7
-     ],
-     "selection": "Ole Miss +1.5 -> +7.5 (crosses 3 and 7)",
-     "game_id": "rec_b4523346009d47",
-     "game": "USC @ Ole Miss",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 61.5,
-     "line": 55.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 61.5 -> 55.5",
-     "game_id": "rec_b4523346009d47",
-     "game": "USC @ Ole Miss",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Ole Miss",
-     "line": -1.5,
-     "prob": 0.4331
-    },
-    {
-     "team": "USC",
-     "line": -4.5,
-     "prob": 0.4073
-    },
-    {
-     "team": "Ole Miss",
-     "line": 4.5,
-     "prob": 0.5927
-    },
-    {
-     "team": "USC",
-     "line": 1.5,
-     "prob": 0.5669
-    }
-   ]
-  },
-  {
-   "game_id": "rec_f6de102354f742",
-   "game": "Baylor @ Missouri",
-   "league": "NCAAF",
-   "date": "2026-12-31",
-   "frozen": false,
-   "line": 3.0,
-   "total_line": 42.5,
-   "model_margin": 2.0,
-   "blend_margin": 2.906,
-   "proj_total": 42.5,
-   "factors": [],
-   "total_factor_why": [],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Baylor",
-     "line": 3.0,
-     "price": -112.0,
-     "proj": 2.0,
-     "prob": 0.5025,
-     "edge": 1.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Baylor +3 (spread)",
-     "game_id": "rec_f6de102354f742",
-     "game": "Baylor @ Missouri",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 42.5,
-     "price": -110.0,
-     "proj": 42.5,
-     "prob": 0.5,
-     "edge": 0.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 42.5",
-     "game_id": "rec_f6de102354f742",
-     "game": "Baylor @ Missouri",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Baylor",
-     "line": 0.0,
-     "price": 130.0,
-     "price_estimated": false,
-     "proj": 2.91,
-     "prob": 0.4232,
-     "edge": -0.0115,
-     "edge_unit": "prob",
-     "price_source": "Draft Kings",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Baylor ML +130",
-     "game_id": "rec_f6de102354f742",
-     "game": "Baylor @ Missouri",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Baylor",
-     "base_line": 3.0,
-     "line": 9.0,
-     "price": 0.0,
-     "prob": 0.6318,
-     "push": 0.0233,
-     "crosses": [
-      7
-     ],
-     "selection": "Baylor +3 -> +9 (crosses 7)",
-     "game_id": "rec_f6de102354f742",
-     "game": "Baylor @ Missouri",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 42.5,
-     "line": 36.5,
-     "price": 0.0,
-     "prob": 0.6511,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 42.5 -> 36.5",
-     "game_id": "rec_f6de102354f742",
-     "game": "Baylor @ Missouri",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Missouri",
-     "line": -6.0,
-     "prob": 0.4006
-    },
-    {
-     "team": "Baylor",
-     "line": 0.0,
-     "prob": 0.4124
-    },
-    {
-     "team": "Missouri",
-     "line": 0.0,
-     "prob": 0.5628
-    },
-    {
-     "team": "Baylor",
-     "line": 6.0,
-     "prob": 0.5721
-    }
-   ]
-  },
-  {
    "game_id": "rec_b54f8f061d2d44",
    "game": "Baltimore Ravens @ Cincinnati Bengals",
    "league": "NFL",
@@ -2495,6 +2234,283 @@
      "team": "Washington Commanders",
      "line": 10.0,
      "prob": 0.6047
+    }
+   ]
+  },
+  {
+   "game_id": "rec_b4523346009d47",
+   "game": "USC @ Ole Miss",
+   "league": "NCAAF",
+   "date": "2026-12-31",
+   "frozen": false,
+   "line": -1.5,
+   "total_line": 61.5,
+   "model_margin": 2.5,
+   "blend_margin": -1.077,
+   "proj_total": 61.402,
+   "factors": [
+    "injuries: home -0.0, away -0.49"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "home",
+     "team": "Ole Miss",
+     "line": 1.5,
+     "price": -115.0,
+     "proj": 2.5,
+     "prob": 0.5112,
+     "edge": 4.5,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Ole Miss +1.5 (spread)",
+     "game_id": "rec_b4523346009d47",
+     "game": "USC @ Ole Miss",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 61.5,
+     "price": -105.0,
+     "proj": 61.4,
+     "prob": 0.5012,
+     "edge": 0.1,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 61.5",
+     "game_id": "rec_b4523346009d47",
+     "game": "USC @ Ole Miss",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "USC",
+     "line": 0.0,
+     "price": -118.0,
+     "price_estimated": false,
+     "proj": -1.08,
+     "prob": 0.5286,
+     "edge": -0.0127,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "USC ML -118",
+     "game_id": "rec_b4523346009d47",
+     "game": "USC @ Ole Miss",
+     "priority": "primary",
+     "pro_favorite": true
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "home",
+     "team": "Ole Miss",
+     "base_line": 1.5,
+     "line": 7.5,
+     "price": 0.0,
+     "prob": 0.6489,
+     "push": 0,
+     "crosses": [
+      3,
+      7
+     ],
+     "selection": "Ole Miss +1.5 -> +7.5 (crosses 3 and 7)",
+     "game_id": "rec_b4523346009d47",
+     "game": "USC @ Ole Miss",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 61.5,
+     "line": 67.5,
+     "price": 0.0,
+     "prob": 0.6534,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 61.5 -> 67.5",
+     "game_id": "rec_b4523346009d47",
+     "game": "USC @ Ole Miss",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Ole Miss",
+     "line": -1.5,
+     "prob": 0.4343
+    },
+    {
+     "team": "USC",
+     "line": -4.5,
+     "prob": 0.4061
+    },
+    {
+     "team": "Ole Miss",
+     "line": 4.5,
+     "prob": 0.5939
+    },
+    {
+     "team": "USC",
+     "line": 1.5,
+     "prob": 0.5657
+    }
+   ]
+  },
+  {
+   "game_id": "rec_f6de102354f742",
+   "game": "Baylor @ Missouri",
+   "league": "NCAAF",
+   "date": "2026-12-31",
+   "frozen": false,
+   "line": 3.0,
+   "total_line": 42.5,
+   "model_margin": 2.0,
+   "blend_margin": 2.8872,
+   "proj_total": 42.376,
+   "factors": [
+    "injuries: home -0.42, away -0.2"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
+   "picks": [
+    {
+     "market": "spread",
+     "side": "away",
+     "team": "Baylor",
+     "line": 3.0,
+     "price": -112.0,
+     "proj": 2.0,
+     "prob": 0.503,
+     "edge": 1.2,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Baylor +3 (spread)",
+     "game_id": "rec_f6de102354f742",
+     "game": "Baylor @ Missouri",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "total",
+     "side": "under",
+     "line": 42.5,
+     "price": -110.0,
+     "proj": 42.38,
+     "prob": 0.5015,
+     "edge": 0.12,
+     "edge_unit": "pts",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Under 42.5",
+     "game_id": "rec_f6de102354f742",
+     "game": "Baylor @ Missouri",
+     "priority": "primary",
+     "pro_favorite": false
+    },
+    {
+     "market": "moneyline",
+     "side": "away",
+     "team": "Baylor",
+     "line": 0.0,
+     "price": 130.0,
+     "price_estimated": false,
+     "proj": 2.89,
+     "prob": 0.4237,
+     "edge": -0.011,
+     "edge_unit": "prob",
+     "price_source": "Draft Kings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Baylor ML +130",
+     "game_id": "rec_f6de102354f742",
+     "game": "Baylor @ Missouri",
+     "priority": "primary",
+     "pro_favorite": false
+    }
+   ],
+   "teaser_legs": [
+    {
+     "market": "teaser_leg",
+     "kind": "spread",
+     "side": "away",
+     "team": "Baylor",
+     "base_line": 3.0,
+     "line": 9.0,
+     "price": 0.0,
+     "prob": 0.6322,
+     "push": 0.0233,
+     "crosses": [
+      7
+     ],
+     "selection": "Baylor +3 -> +9 (crosses 7)",
+     "game_id": "rec_f6de102354f742",
+     "game": "Baylor @ Missouri",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    },
+    {
+     "market": "teaser_leg",
+     "kind": "total",
+     "side": "under",
+     "base_line": 42.5,
+     "line": 48.5,
+     "price": 0.0,
+     "prob": 0.654,
+     "push": 0.0,
+     "crosses": [],
+     "selection": "Under 42.5 -> 48.5",
+     "game_id": "rec_f6de102354f742",
+     "game": "Baylor @ Missouri",
+     "priority": "secondary",
+     "tier": "No Play",
+     "units": 0.0
+    }
+   ],
+   "alt_spreads": [
+    {
+     "team": "Missouri",
+     "line": -6.0,
+     "prob": 0.4001
+    },
+    {
+     "team": "Baylor",
+     "line": 0.0,
+     "prob": 0.4129
+    },
+    {
+     "team": "Missouri",
+     "line": 0.0,
+     "prob": 0.5623
+    },
+    {
+     "team": "Baylor",
+     "line": 6.0,
+     "prob": 0.5726
     }
    ]
   },
