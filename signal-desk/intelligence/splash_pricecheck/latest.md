@@ -1,14 +1,13 @@
-# Pick-time check at the newest Splash lines, 2026-12-24 04:39Z
+# Pick-time check at the newest Splash lines, 2026-12-24 05:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 60 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 61 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-10 Lean-or-better plays at the current Splash lines (26 games checked).
+9 Lean-or-better plays at the current Splash lines (25 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Liberty @ New Mexico | 2026-12-23 | total | Over 44.5 | Lean | 54.0% | 3.3 |  |
 | Marshall @ Central Michigan | 2026-12-26 | total | Over 47.5 | Lean | 53.1% | 2.52 |  |
 | Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
 | Virginia @ Northwestern | 2026-12-26 | total | Over 43.5 | Lean | 54.3% | 3.56 |  |
@@ -28,10 +27,10 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Jacksonville Jaguars @ Dallas Cowboys | Under 60.5 (teased) | 77.0% |
 | Virginia @ Northwestern | Over 37.5 (teased) | 76.9% |
 | Cincinnati Bengals @ Indianapolis Colts | Indianapolis Colts +13.5 (teased) | 76.4% |
-| Liberty @ New Mexico | Over 38.5 (teased) | 76.3% |
 | Buffalo Bills @ Denver Broncos | Under 57.5 (teased) | 76.2% |
 | San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 76.1% |
 | New England Patriots @ New York Jets | Over 34.5 (teased) | 75.9% |
 | Arizona Cardinals @ New Orleans Saints | Over 38.5 (teased) | 75.7% |
+| Green Bay Packers @ Chicago Bears | Under 55.5 (teased) | 75.5% |
 
 All games and markets are in latest.json.
