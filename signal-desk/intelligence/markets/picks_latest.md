@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +215 | 31% | -0.4% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 54% | +3.7 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 55% | +1.4 pts | No Play | 0 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 43% | +6.0% | Strong Play | 1 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +165 | 43% | +5.5% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -149 | 64% | +3.9% | Lean | 0.5 |
@@ -107,13 +107,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +264 | 28% | +0.6% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.8% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +266 | 28% | +0.9% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 45% | +0.0% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 52% | +0.6 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -0.9% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -173 | 62% | -1.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +132 | 44% | +0.8% | No Play | 0 |
@@ -128,10 +128,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +227 | 29% | -1.3% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -156 | 60% | -1.1% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -155 | 60% | -1.0% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 55% | +5.6 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +281 | 33% | +6.9% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +296 | 33% | +7.9% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +174 | 39% | +2.6% | No Play | 0 |
@@ -139,10 +139,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Tampa Bay Buccaneers ML -149 + Under 53.5: model 37.6%, needs +233 to break even (reference payout +233), edge +7.6%, Strong Play
-- Dallas Cowboys ML +169 + Under 53.5: model 25.5%, needs +435 to break even (reference payout +435), edge +6.8%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +281: model 19.7%, needs +658 to break even (reference payout +658), edge +6.5%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +296: model 19.7%, needs +688 to break even (reference payout +688), edge +7.0%, Strong Play
+- Dallas Cowboys ML +165 + Under 53.5: model 25.5%, needs +427 to break even (reference payout +427), edge +6.6%, Strong Play
 - Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +294 to break even (reference payout +294), edge +6.2%, Strong Play
-- Dallas Cowboys +3.5 (spread) + Under 53.5: model 31.6%, needs +289 to break even (reference payout +289), edge +5.9%, Strong Play
+- Tampa Bay Buccaneers ML -149 + Indianapolis Colts ML +296: model 21.1%, needs +562 to break even (reference payout +562), edge +6.0%, Strong Play
 
 ### NFL Best 6-point teasers
 

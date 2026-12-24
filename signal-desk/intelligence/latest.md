@@ -150,7 +150,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +169 | 43% | Strong Play | 1.0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +165 | 43% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -149 | 64% | Lean | 0.5 |
@@ -159,10 +159,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +281 | 33% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +296 | 33% | Lean | 0.5 |
 - NFL parlay: Tampa Bay Buccaneers ML -149 + Under 53.5 | model 37.6%, needs +233 to break even, edge +7.6%, Strong Play
-- NFL parlay: Dallas Cowboys ML +169 + Under 53.5 | model 25.5%, needs +435 to break even, edge +6.8%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +281 | model 19.7%, needs +658 to break even, edge +6.5%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +296 | model 19.7%, needs +688 to break even, edge +7.0%, Strong Play
+- NFL parlay: Dallas Cowboys ML +165 + Under 53.5 | model 25.5%, needs +427 to break even, edge +6.6%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 50.5 -> 56.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
