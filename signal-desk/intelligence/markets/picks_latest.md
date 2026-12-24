@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -155 | 60% | -1.0% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7 (spread) | 55% | +5.1 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +275 | 34% | +7.4% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +281 | 33% | +6.9% | Lean | 0.5 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Under 40.5 | 51% | +0.3 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +178 | 39% | +3.1% | Lean | 0.5 |
@@ -124,10 +124,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Tampa Bay Buccaneers ML -149 + Under 53.5: model 37.6%, needs +233 to break even (reference payout +233), edge +7.6%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +275: model 20.2%, needs +646 to break even (reference payout +646), edge +6.8%, Strong Play
 - Dallas Cowboys ML +168 + Under 53.5: model 25.5%, needs +433 to break even (reference payout +433), edge +6.8%, Strong Play
-- Indianapolis Colts +7 (spread) + Under 53.5: model 32.3%, needs +289 to break even (reference payout +289), edge +6.6%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +281: model 19.7%, needs +658 to break even (reference payout +658), edge +6.5%, Strong Play
 - Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +294 to break even (reference payout +294), edge +6.2%, Strong Play
+- Dallas Cowboys +3.5 (spread) + Under 53.5: model 31.6%, needs +289 to break even (reference payout +289), edge +5.9%, Strong Play
 
 ### NFL Best 6-point teasers
 
