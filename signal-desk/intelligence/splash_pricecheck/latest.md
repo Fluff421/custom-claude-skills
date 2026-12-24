@@ -1,10 +1,10 @@
-# Pick-time check at the newest Splash lines, 2026-12-24 03:40Z
+# Pick-time check at the newest Splash lines, 2026-12-24 04:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 59 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 60 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-10 Lean-or-better plays at the current Splash lines (27 games checked).
+10 Lean-or-better plays at the current Splash lines (26 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -18,12 +18,6 @@ Warning: the newest Splash snapshot is 59 hours old. Paste a fresh File 1 dump b
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | spread | Miami Dolphins +4.5 | Lean | 52.8% | 1.08 |  |
 | New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +3 | Lean | 53.5% | 1.35 |  |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | spread | Tampa Bay Buccaneers -3 | Lean | 53.5% | 1.35 |  |
-
-Tier or side changed since the early-week line:
-
-| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
-|---|---|---|---|---|---|---|---|
-| Stanford @ Oregon State | 2026-12-23 | total | Under 63.5 | No Play | 52.8% | 2.3 | was under Lean at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
