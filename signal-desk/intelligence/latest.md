@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-23
+# Signal Desk intelligence report, 2026-12-24
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -10,7 +10,7 @@ Overall graded picks: 217-225 (Brier 0.2544).
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 53.5% | 3.6 |
 | Louisville @ Auburn | 2026-12-30 | Lean | Louisville +7.5 (spread) | 0.5 | 52.3% | 10.9 |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7 (spread) | 0.5 | 54.9% | 5.1 |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.4% | 5.6 |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.8% | 2.9 |
 | New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +2.5 (spread) | 0.5 | 53.0% | 3.1 |
 | Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | Lean | Tennessee Titans +3 (spread) | 0.5 | 52.8% | 2.9 |
@@ -23,7 +23,7 @@ Overall graded picks: 217-225 (Brier 0.2544).
 - Tennessee Titans @ Las Vegas Raiders: injuries: home loses 0.48 pts, away loses 0.36 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.35 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-23] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-23] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 24. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Houston @ Oregon -> Oregon -3.5 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread); Houston Texans @ Philadelphia Eagles -> Philadelphia Eagles +7 (spread)
+Tracking picks (paper, 0u): 29. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Houston @ Oregon -> Oregon -3.5 (spread); Baltimore Ravens @ Cincinnati Bengals -> Cincinnati Bengals -7 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -141,8 +141,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 31 of 31 upcoming games have no Splash line (tracking picks use the ESPN line): San Diego State @ UNLV; New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Marshall @ Central Michigan; Oklahoma State @ Clemson; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons
-- NCAAF quarterback checks cover 0 of 15 games (comes from the Grok feed only)
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Marshall @ Central Michigan; Houston @ Oregon; Tampa Bay Buccaneers @ Atlanta Falcons; San Francisco 49ers @ Kansas City Chiefs; SMU @ UCLA
+- NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -154,23 +154,24 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -149 | 64% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +272 | 30% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +281 | 33% | Lean | 0.5 |
-- NCAAF parlay: Over 43.5 + Over 45.5 | model 29.2%, needs +292 to break even, edge +3.7%, Lean
-- NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
-- NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.5%, needs +160 to break even, edge +0.1%, No Play
 - NFL parlay: Tampa Bay Buccaneers ML -149 + Under 53.5 | model 37.6%, needs +233 to break even, edge +7.6%, Strong Play
 - NFL parlay: Dallas Cowboys ML +169 + Under 53.5 | model 25.5%, needs +435 to break even, edge +6.8%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +281 | model 19.7%, needs +658 to break even, edge +6.5%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 50.5 -> 56.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
+- NCAAF parlay: Over 43.5 + Over 45.5 | model 29.2%, needs +292 to break even, edge +3.7%, Lean
+- NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
+- NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.5%, needs +160 to break even, edge +0.1%, No Play
 
 ## Results and learning by market
 

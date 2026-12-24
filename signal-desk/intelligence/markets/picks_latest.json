@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:33:46+00:00",
+ "generated_at": "2026-12-24T06:39:27+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -2520,10 +2520,10 @@
    "league": "NFL",
    "date": "2026-12-27",
    "frozen": false,
-   "line": 2.5,
+   "line": 3.0,
    "total_line": 41.5,
    "model_margin": -0.30000000000000027,
-   "blend_margin": 1.3406,
+   "blend_margin": 1.6536,
    "proj_total": 42.24514705882353,
    "factors": [
     "revenge +0.3 to home",
@@ -2540,7 +2540,7 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 2.5,
-     "price": -107.0,
+     "price": -117.0,
      "proj": -0.30000000000000027,
      "prob": 0.5301,
      "edge": 3.1,
@@ -2575,18 +2575,18 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 0.0,
-     "price": 119.0,
+     "price": 124.0,
      "price_estimated": false,
-     "proj": 1.34,
-     "prob": 0.4569,
-     "edge": 0.0003,
+     "proj": 1.65,
+     "prob": 0.4469,
+     "edge": 0.0004,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "New England Patriots ML +119",
+     "selection": "New England Patriots ML +124",
      "game_id": "rec_407d3f2205e741",
      "game": "New England Patriots @ New York Jets",
      "priority": "primary",
@@ -2599,16 +2599,15 @@
      "kind": "spread",
      "side": "away",
      "team": "New England Patriots",
-     "base_line": 2.5,
-     "line": 8.5,
+     "base_line": 3.0,
+     "line": 9.0,
      "price": 0.0,
-     "prob": 0.7402,
-     "push": 0,
+     "prob": 0.7323,
+     "push": 0.024,
      "crosses": [
-      3,
       7
      ],
-     "selection": "New England Patriots +2.5 -> +8.5 (crosses 3 and 7)",
+     "selection": "New England Patriots +3 -> +9 (crosses 7)",
      "game_id": "rec_407d3f2205e741",
      "game": "New England Patriots @ New York Jets",
      "priority": "secondary",
@@ -2636,23 +2635,23 @@
    "alt_spreads": [
     {
      "team": "New York Jets",
-     "line": -5.5,
-     "prob": 0.3564
+     "line": -6.0,
+     "prob": 0.3319
     },
     {
      "team": "New England Patriots",
-     "line": -0.5,
-     "prob": 0.4448
+     "line": 0.0,
+     "prob": 0.4353
     },
     {
      "team": "New York Jets",
-     "line": 0.5,
-     "prob": 0.5552
+     "line": 0.0,
+     "prob": 0.5364
     },
     {
      "team": "New England Patriots",
-     "line": 5.5,
-     "prob": 0.6436
+     "line": 6.0,
+     "prob": 0.6346
     }
    ]
   },

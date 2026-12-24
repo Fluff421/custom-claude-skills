@@ -110,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.8% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +119 | 46% | +0.0% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 45% | +0.0% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 52% | +0.6 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -0.9% | No Play | 0 |
