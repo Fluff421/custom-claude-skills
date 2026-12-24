@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:39:04.431624+00:00",
+ "generated_at": "2026-12-24T01:39:49.285104+00:00",
  "snapshot_age_hours": 56.6,
  "games": [
   {
@@ -777,28 +777,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "New Orleans Saints +0.5 (teased)",
-     "prob": 0.6954
+     "prob": 0.6944
     }
    },
    "total": {
     "pick": "Over 44.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5348,
-    "edge": 1.03,
-    "proj": 45.53,
+    "prob": 0.5328,
+    "edge": 0.97,
+    "proj": 45.47,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 38.5 (teased)",
-     "prob": 0.7589
+     "prob": 0.7571
     }
    },
    "moneyline": {
     "pick": "Arizona Cardinals ML +225",
     "tier": "No Play",
-    "prob": 0.2949,
-    "edge": -0.0128,
+    "prob": 0.2957,
+    "edge": -0.012,
     "model_ml_side": "home"
    }
   },
@@ -1077,28 +1077,28 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +8.5 (teased)",
-     "prob": 0.7132
+     "prob": 0.7162
     }
    },
    "total": {
     "pick": "Under 48.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5339,
-    "edge": 1.0,
-    "proj": 47.5,
+    "prob": 0.5354,
+    "edge": 1.05,
+    "proj": 47.45,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 54.5 (teased)",
-     "prob": 0.758
+     "prob": 0.7595
     }
    },
    "moneyline": {
     "pick": "San Francisco 49ers ML -144",
     "tier": "No Play",
-    "prob": 0.5874,
-    "edge": -0.0028,
+    "prob": 0.5846,
+    "edge": -0.0056,
     "model_ml_side": "home"
    }
   },

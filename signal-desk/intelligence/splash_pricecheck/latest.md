@@ -36,8 +36,8 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Cincinnati Bengals @ Indianapolis Colts | Indianapolis Colts +13.5 (teased) | 76.4% |
 | Liberty @ New Mexico | Over 38.5 (teased) | 76.3% |
 | Buffalo Bills @ Denver Broncos | Under 57.5 (teased) | 76.2% |
-| Arizona Cardinals @ New Orleans Saints | Over 38.5 (teased) | 75.9% |
 | New England Patriots @ New York Jets | Over 34.5 (teased) | 75.9% |
-| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 75.8% |
+| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 75.9% |
+| Arizona Cardinals @ New Orleans Saints | Over 38.5 (teased) | 75.7% |
 
 All games and markets are in latest.json.
