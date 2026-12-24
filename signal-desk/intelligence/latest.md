@@ -139,7 +139,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; SMU @ UCLA; Florida @ Nebraska; Baylor @ Missouri; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Tampa Bay Buccaneers @ Atlanta Falcons
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): SMU @ UCLA; Florida @ Nebraska; Baylor @ Missouri; New York Giants @ Detroit Lions; Virginia @ Northwestern; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Tampa Bay Buccaneers @ Atlanta Falcons
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -163,18 +163,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Buffalo Bills @ Denver Broncos | total | Under 52.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +305 | 33% | Lean | 0.5 |
-- NFL parlay: Under 52.5 + Under 53.5 | model 33.9%, needs +278 to break even, edge +7.5%, Strong Play
-- NFL parlay: Under 48.5 + Under 53.5 | model 34.3%, needs +272 to break even, edge +7.4%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +305 | model 19.7%, needs +706 to break even, edge +7.3%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 51.3%, needs +160 to break even, edge +12.9%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 50.1%, needs +160 to break even, edge +11.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5 | model 49.8%, needs +160 to break even, edge +11.3%, Max Play
 - NCAAF parlay: Over 42.5 + Over 45.5 | model 29.4%, needs +278 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 42.5 + Over 41.5 | model 30.2%, needs +261 to break even, edge +2.5%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.3%, needs +160 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.2%, needs +160 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.2%, needs +160 to break even, edge +0.8%, No Play
+- NFL parlay: Under 48.5 + Under 53.5 | model 34.4%, needs +272 to break even, edge +7.6%, Strong Play
+- NFL parlay: Under 52.5 + Under 53.5 | model 33.9%, needs +278 to break even, edge +7.5%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +305 | model 19.7%, needs +706 to break even, edge +7.3%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 51.4%, needs +160 to break even, edge +13.0%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 50.2%, needs +160 to break even, edge +11.7%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5 | model 49.9%, needs +160 to break even, edge +11.5%, Max Play
 
 ## Results and learning by market
 
