@@ -42,6 +42,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +178 | 36% | +0.1% | No Play | 0 |
+| Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 50% | +2.9 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
+| Wyoming @ Tulane | moneyline | Wyoming ML -122 | 54% | -1.4% | No Play | 0 |
 | San Diego State @ UNLV | spread | San Diego State +5.5 (spread) | 50% | +2.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
 | San Diego State @ UNLV | moneyline | San Diego State ML +177 | 36% | -0.1% | No Play | 0 |
@@ -66,8 +69,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 42.5 + Over 45.5: model 29.4%, needs +278 to break even (reference payout +278), edge +2.9%, Lean
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 42.5 + Over 41.5: model 30.2%, needs +261 to break even (reference payout +261), edge +2.5%, Lean
+- Over 45.5 + Over 46.5: model 28.6%, needs +281 to break even (reference payout +281), edge +2.4%, Lean
 - Over 42.5 + Over 45.5 + Over 41.5: model 16.2%, needs +616 to break even (reference payout +616), edge +2.2%, Lean
-- Over 42.5 + Over 45.5: model 28.8%, needs +275 to break even (reference payout +275), edge +2.1%, Lean
 
 ### NCAAF Best 6-point teasers
 

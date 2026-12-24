@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:39:19+00:00",
+ "generated_at": "2026-12-24T23:17:02+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -3095,7 +3095,7 @@
    "game": "Wyoming @ Tulane",
    "league": "NCAAF",
    "date": "2026-12-24",
-   "frozen": true,
+   "frozen": false,
    "line": -1.5,
    "total_line": 46.5,
    "model_margin": 1.0999999999999996,
@@ -5671,6 +5671,45 @@
      "market": "parlay",
      "legs": [
       {
+       "game_id": "rec_f282266700214c",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.537,
+       "price": -102.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Penn State @ Kentucky",
+       "line": 45.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_e84d479e99fe49",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5335,
+       "price": -108.0,
+       "pro_favorite": false,
+       "selection": "Over 46.5",
+       "game": "Wyoming @ Tulane",
+       "line": 46.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2865,
+     "price": 281,
+     "break_even_prob": 0.2622,
+     "break_even_price": 281,
+     "edge": 0.0243,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
        "game_id": "rec_f6de102354f742",
        "market_kind": "total",
        "side": "over",
@@ -5713,45 +5752,6 @@
      "break_even_prob": 0.1397,
      "break_even_price": 616,
      "edge": 0.0224,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_3137fc8a32df43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5364,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Over 42.5",
-       "game": "Virginia @ Northwestern",
-       "line": 42.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_f282266700214c",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.537,
-       "price": -102.0,
-       "pro_favorite": false,
-       "selection": "Over 45.5",
-       "game": "Penn State @ Kentucky",
-       "line": 45.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.288,
-     "price": 275,
-     "break_even_prob": 0.2668,
-     "break_even_price": 275,
-     "edge": 0.0213,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,
@@ -6019,14 +6019,14 @@
        "base_line": 42.5
       },
       {
-       "game_id": "rec_ab06f65ccd7646",
+       "game_id": "rec_e84d479e99fe49",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.7119,
+       "prob": 0.7121,
        "price": null,
        "pro_favorite": false,
        "selection": "Over 46.5 -> 40.5",
-       "game": "Florida @ Nebraska",
+       "game": "Wyoming @ Tulane",
        "line": 40.5,
        "grade_market": "teaser_leg",
        "kind": "total",
@@ -6034,11 +6034,11 @@
       }
      ],
      "n_legs": 3,
-     "prob": 0.3888,
+     "prob": 0.3889,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.0042,
+     "edge": 0.0043,
      "edge_unit": "prob",
      "tier": "No Play",
      "units": 0.0,
