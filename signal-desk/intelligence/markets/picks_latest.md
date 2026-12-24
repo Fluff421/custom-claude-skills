@@ -128,7 +128,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +227 | 29% | -1.3% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -155 | 60% | -1.0% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -156 | 60% | -1.1% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 55% | +5.6 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +296 | 33% | +7.9% | Lean | 0.5 |
