@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -122 | 53% | -1.8% | No Play | 0 |
 | Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.9 pts | No Play | 0 |
-| Stanford @ Oregon State | total | Under 65.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
 | Stanford @ Oregon State | moneyline | Oregon State ML -122 | 56% | +1.0% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
@@ -64,13 +64,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 45.5 + Over 43.5: model 29.1%, needs +281 to break even (reference payout +281), edge +2.9%, Lean
-- Over 43.5 + Under 65.5: model 29.1%, needs +281 to break even (reference payout +281), edge +2.9%, Lean
+- Over 46.5 + Over 43.5: model 29.0%, needs +281 to break even (reference payout +281), edge +2.8%, Lean
 
 ### NCAAF Best 6-point teasers
 
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 66.5 -> 72.5: model 39.0%, needs +160 to break even (reference payout +160), edge +0.5%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.3%, No Play
-- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 65.5 -> 71.5: model 38.7%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
 
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +148 | 41% | +0.3% | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +174 | 39% | +2.6% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +176 | 39% | +2.9% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +1.0 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +219 | 30% | -1.3% | No Play | 0 |
