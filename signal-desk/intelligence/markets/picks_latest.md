@@ -12,18 +12,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 42% | +1.2% | No Play | 0 |
-| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
-| Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | SMU @ UCLA | total | Under 49.5 | 50% | +0.2 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +164 | 39% | +0.8% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 51% | +3.3 pts | No Play | 0 |
-| Florida @ Nebraska | total | Under 47.5 | 50% | +0.1 pts | No Play | 0 |
+| Florida @ Nebraska | total | Under 46.5 | 50% | +0.1 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Nebraska ML +124 | 43% | -1.8% | No Play | 0 |
-| San Diego State @ UNLV | spread | San Diego State +3 (spread) | 50% | +0.4 pts | No Play | 0 |
-| San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
-| San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.3% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 52% | +7.9 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +114 | 45% | -1.4% | No Play | 0 |
@@ -33,6 +27,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.5 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 61.5 | 50% | +0.1 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 53% | -1.3% | No Play | 0 |
+| Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.6 pts | No Play | 0 |
+| Houston @ Oregon | total | Under 56.5 | 50% | +0.3 pts | No Play | 0 |
+| Houston @ Oregon | moneyline | Houston ML +140 | 40% | -2.0% | No Play | 0 |
+| San Diego State @ UNLV | spread | San Diego State +3 (spread) | 50% | +0.4 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
+| San Diego State @ UNLV | moneyline | San Diego State ML +130 | 42% | -1.3% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.2 pts | No Play | 0 |
 | Baylor @ Missouri | total | Under 42.5 | 50% | +0.1 pts | No Play | 0 |
 | Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.1% | No Play | 0 |
@@ -49,7 +49,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +170 | 36% | -0.6% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
+| Wyoming @ Tulane | total | Over 45.5 | 53% | +2.2 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -118 | 53% | -0.9% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
@@ -62,7 +62,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.2% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
-| Illinois @ North Carolina | moneyline | Illinois ML +195 | 34% | +0.2% | No Play | 0 |
+| Illinois @ North Carolina | moneyline | Illinois ML +205 | 34% | +1.3% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +165 | 43% | +5.5% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -149 | 64% | +3.9% | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -153 | 64% | +3.2% | Lean | 0.5 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 52% | +1.3 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.8 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 42% | +1.8% | No Play | 0 |
@@ -108,12 +108,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.5 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +266 | 28% | +0.9% | No Play | 0 |
-| New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.1 pts | Lean | 0.5 |
+| New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 45% | +0.0% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 52% | +0.6 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -0.9% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -173 | 62% | -1.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +132 | 44% | +0.8% | No Play | 0 |
@@ -138,11 +138,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Tampa Bay Buccaneers ML -149 + Under 53.5: model 37.6%, needs +233 to break even (reference payout +233), edge +7.6%, Strong Play
+- Tampa Bay Buccaneers ML -153 + Under 53.5: model 37.6%, needs +229 to break even (reference payout +229), edge +7.2%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +296: model 19.7%, needs +688 to break even (reference payout +688), edge +7.0%, Strong Play
 - Dallas Cowboys ML +165 + Under 53.5: model 25.5%, needs +427 to break even (reference payout +427), edge +6.6%, Strong Play
-- Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +294 to break even (reference payout +294), edge +6.2%, Strong Play
-- Tampa Bay Buccaneers ML -149 + Indianapolis Colts ML +296: model 21.1%, needs +562 to break even (reference payout +562), edge +6.0%, Strong Play
+- Tampa Bay Buccaneers -3 (spread) + Under 53.5: model 31.6%, needs +296 to break even (reference payout +296), edge +6.3%, Strong Play
+- Dallas Cowboys +3.5 (spread) + Under 53.5: model 31.6%, needs +289 to break even (reference payout +289), edge +5.9%, Strong Play
 
 ### NFL Best 6-point teasers
 
