@@ -44,7 +44,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.3% | No Play | 0 |
 | San Diego State @ UNLV | spread | UNLV -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
-| San Diego State @ UNLV | moneyline | San Diego State ML +150 | 41% | +0.8% | No Play | 0 |
+| San Diego State @ UNLV | moneyline | San Diego State ML +160 | 40% | +1.1% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.0 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | +3.1 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +145 | 41% | +0.7% | No Play | 0 |

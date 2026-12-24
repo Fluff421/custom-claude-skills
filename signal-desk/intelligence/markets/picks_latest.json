@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:38:59+00:00",
+ "generated_at": "2026-12-24T17:40:36+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -3239,10 +3239,10 @@
    "league": "NCAAF",
    "date": "2026-12-24",
    "frozen": false,
-   "line": 3.5,
+   "line": 4.0,
    "total_line": 50.5,
    "model_margin": 3.0,
-   "blend_margin": 3.4788,
+   "blend_margin": 3.9523,
    "proj_total": 51.193,
    "factors": [
     "weather -0.1 to home",
@@ -3259,7 +3259,7 @@
      "side": "home",
      "team": "UNLV",
      "line": -3.0,
-     "price": -112.0,
+     "price": -110.0,
      "proj": 3.0,
      "prob": 0.5001,
      "edge": 0.1,
@@ -3294,18 +3294,18 @@
      "side": "away",
      "team": "San Diego State",
      "line": 0.0,
-     "price": 150.0,
+     "price": 160.0,
      "price_estimated": false,
-     "proj": 3.48,
-     "prob": 0.4084,
-     "edge": 0.0084,
+     "proj": 3.95,
+     "prob": 0.3962,
+     "edge": 0.0115,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "San Diego State ML +150",
+     "selection": "San Diego State ML +160",
      "game_id": "rec_c0e8b9fcb3df45",
      "game": "San Diego State @ UNLV",
      "priority": "primary",
@@ -3318,15 +3318,15 @@
      "kind": "spread",
      "side": "away",
      "team": "San Diego State",
-     "base_line": 3.5,
-     "line": 9.5,
+     "base_line": 4.0,
+     "line": 10.0,
      "price": 0.0,
-     "prob": 0.6401,
-     "push": 0,
+     "prob": 0.6304,
+     "push": 0.0269,
      "crosses": [
       7
      ],
-     "selection": "San Diego State +3.5 -> +9.5 (crosses 7)",
+     "selection": "San Diego State +4 -> +10 (crosses 7)",
      "game_id": "rec_c0e8b9fcb3df45",
      "game": "San Diego State @ UNLV",
      "priority": "secondary",
@@ -3354,23 +3354,23 @@
    "alt_spreads": [
     {
      "team": "UNLV",
-     "line": -6.5,
-     "prob": 0.4151
+     "line": -7.0,
+     "prob": 0.3949
     },
     {
      "team": "San Diego State",
-     "line": 0.5,
-     "prob": 0.4226
+     "line": 1.0,
+     "prob": 0.4105
     },
     {
      "team": "UNLV",
-     "line": -0.5,
-     "prob": 0.5774
+     "line": -1.0,
+     "prob": 0.5647
     },
     {
      "team": "San Diego State",
-     "line": 6.5,
-     "prob": 0.5849
+     "line": 7.0,
+     "prob": 0.5728
     }
    ]
   },
