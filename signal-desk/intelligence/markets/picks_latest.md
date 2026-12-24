@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +152 | 41% | +1.7% | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +7 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Houston Texans @ Philadelphia Eagles | total | Over 35.5 | 54% | +1.1 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +287 | 30% | +4.5% | Lean | 0.5 |
+| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +285 | 30% | +4.4% | Lean | 0.5 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.4% | No Play | 0 |
