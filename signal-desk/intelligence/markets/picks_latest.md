@@ -37,7 +37,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Penn State @ Kentucky | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Penn State @ Kentucky | moneyline | Penn State ML +136 | 43% | +0.3% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 50% | +2.7 pts | No Play | 0 |
-| James Madison @ Pittsburgh | total | Over 51.5 | 51% | +0.5 pts | No Play | 0 |
+| James Madison @ Pittsburgh | total | Over 50.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +179 | 36% | +0.2% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
@@ -109,7 +109,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +124 | 46% | +1.2% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3 (spread) | 51% | +0.9 pts | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | total | Under 47.5 | 58% | +2.2 pts | Lean | 0.5 |
+| Green Bay Packers @ Chicago Bears | total | Under 48.5 | 58% | +2.5 pts | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +151 | 38% | -1.4% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
@@ -135,17 +135,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 47.5 + Under 53.5: model 34.1%, needs +290 to break even (reference payout +290), edge +8.5%, Max Play
-- Under 52.5 + Under 53.5: model 34.0%, needs +278 to break even (reference payout +278), edge +7.6%, Strong Play
-- Dallas Cowboys ML +174 + Under 53.5: model 25.6%, needs +445 to break even (reference payout +445), edge +7.2%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +302: model 19.7%, needs +700 to break even (reference payout +700), edge +7.2%, Strong Play
-- Indianapolis Colts +7.5 (spread) + Under 53.5: model 32.7%, needs +290 to break even (reference payout +290), edge +7.1%, Strong Play
+- Under 48.5 + Under 53.5: model 34.6%, needs +270 to break even (reference payout +270), edge +7.6%, Strong Play
+- Under 52.5 + Under 53.5: model 34.0%, needs +273 to break even (reference payout +273), edge +7.2%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +302: model 19.7%, needs +689 to break even (reference payout +689), edge +7.1%, Strong Play
+- Dallas Cowboys ML +174 + Under 53.5: model 25.6%, needs +437 to break even (reference payout +437), edge +7.0%, Strong Play
+- Indianapolis Colts +7.5 (spread) + Under 53.5: model 32.7%, needs +285 to break even (reference payout +285), edge +6.7%, Strong Play
 
 ### NFL Best 6-point teasers
 
-- Under 53.5 -> 59.5 + Under 47.5 -> 53.5 + Under 52.5 -> 58.5: model 51.1%, needs +160 to break even (reference payout +160), edge +12.6%, Max Play
-- Under 53.5 -> 59.5 + Under 47.5 -> 53.5 + Under 50.5 -> 56.5: model 49.8%, needs +160 to break even (reference payout +160), edge +11.3%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5: model 51.6%, needs +160 to break even (reference payout +160), edge +13.2%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5: model 50.3%, needs +160 to break even (reference payout +160), edge +11.9%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5: model 50.1%, needs +160 to break even (reference payout +160), edge +11.6%, Max Play
 - Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5: model 49.8%, needs +160 to break even (reference payout +160), edge +11.3%, Max Play
-- Under 53.5 -> 59.5 + Under 47.5 -> 53.5 + Under 54.5 -> 60.5: model 49.6%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
-- Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5: model 49.5%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
+- Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 42.5 -> 48.5: model 49.6%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
 

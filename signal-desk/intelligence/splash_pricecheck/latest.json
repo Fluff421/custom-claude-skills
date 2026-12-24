@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T21:39:35.516206+00:00",
- "snapshot_age_hours": 1.1,
+ "generated_at": "2026-12-24T22:39:35.730799+00:00",
+ "snapshot_age_hours": 2.1,
  "games": [
   {
    "game": "San Diego State @ UNLV",
@@ -112,7 +112,7 @@
    "splash_home_margin": -6.5,
    "splash_total": 35.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 35.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_f26652006a2340",
    "model_status": "",
@@ -137,8 +137,8 @@
     "prob": 0.5161,
     "edge": 0.47,
     "proj": 35.97,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 29.5 (teased)",
      "prob": 0.7413
