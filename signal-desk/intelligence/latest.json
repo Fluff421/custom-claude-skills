@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-24T00:39:02+00:00",
+ "generated_at": "2026-12-24T00:48:52+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
@@ -9519,7 +9519,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-24T00:38:53+00:00",
+   "generated_at": "2026-12-24T00:48:41+00:00",
    "date": "2026-12-23",
    "games": [
     {
@@ -12898,10 +12898,10 @@
      "date": "2026-12-23",
      "frozen": false,
      "line": 1.5,
-     "total_line": 66.5,
+     "total_line": 65.5,
      "model_margin": 9.2,
      "blend_margin": 2.2426,
-     "proj_total": 63.304,
+     "proj_total": 62.604,
      "factors": [
       "injuries: home -0.0, away -0.23",
       "weather: 56F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
@@ -12931,15 +12931,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 66.5,
-       "price": -115.0,
-       "proj": 63.3,
-       "prob": 0.5388,
-       "edge": 3.2,
+       "line": 65.5,
+       "price": -105.0,
+       "proj": 62.6,
+       "prob": 0.5353,
+       "edge": 2.9,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Under 66.5",
+       "selection": "Under 65.5",
        "game_id": "rec_3c7a3f1e7dfa40",
        "game": "Stanford @ Oregon State",
        "priority": "primary",
@@ -12993,13 +12993,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 66.5,
-       "line": 72.5,
+       "base_line": 65.5,
+       "line": 71.5,
        "price": 0.0,
-       "prob": 0.7213,
+       "prob": 0.7151,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 66.5 -> 72.5",
+       "selection": "Under 65.5 -> 71.5",
        "game_id": "rec_3c7a3f1e7dfa40",
        "game": "Stanford @ Oregon State",
        "priority": "secondary",
@@ -13791,18 +13791,18 @@
        "side": "away",
        "team": "Arizona Cardinals",
        "line": 0.0,
-       "price": 219.0,
+       "price": 220.0,
        "price_estimated": false,
        "proj": 6.49,
        "prob": 0.3002,
-       "edge": -0.0133,
+       "edge": -0.0123,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Arizona Cardinals ML +219",
+       "selection": "Arizona Cardinals ML +220",
        "game_id": "rec_57845f5855a44d",
        "game": "Arizona Cardinals @ New Orleans Saints",
        "priority": "primary",
@@ -14320,7 +14320,7 @@
        "side": "away",
        "team": "Los Angeles Rams",
        "line": 3.5,
-       "price": -113.0,
+       "price": -109.0,
        "proj": 2.8,
        "prob": 0.5024,
        "edge": 0.2,
@@ -14355,18 +14355,18 @@
        "side": "away",
        "team": "Los Angeles Rams",
        "line": 0.0,
-       "price": 168.0,
+       "price": 178.0,
        "price_estimated": false,
        "proj": 3.43,
        "prob": 0.391,
-       "edge": 0.0179,
+       "edge": 0.0313,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
-       "tier": "No Play",
-       "units": 0.0,
-       "selection": "Los Angeles Rams ML +168",
+       "tier": "Lean",
+       "units": 0.5,
+       "selection": "Los Angeles Rams ML +178",
        "game_id": "rec_4a2998c036ec46",
        "game": "Los Angeles Rams @ Seattle Seahawks",
        "priority": "primary",
@@ -14521,6 +14521,45 @@
        "market": "parlay",
        "legs": [
         {
+         "game_id": "rec_3137fc8a32df43",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5432,
+         "price": -102.0,
+         "pro_favorite": false,
+         "selection": "Over 43.5",
+         "game": "Virginia @ Northwestern",
+         "line": 43.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_3c7a3f1e7dfa40",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.5353,
+         "price": -105.0,
+         "pro_favorite": false,
+         "selection": "Under 65.5",
+         "game": "Stanford @ Oregon State",
+         "line": 65.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2908,
+       "price": 287,
+       "break_even_prob": 0.2586,
+       "break_even_price": 287,
+       "edge": 0.0321,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
          "game_id": "rec_f282266700214c",
          "market_kind": "total",
          "side": "over",
@@ -14594,105 +14633,9 @@
        "tier": "Lean",
        "units": 0.25,
        "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_f7029d1410ff43",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5343,
-         "price": -108.0,
-         "pro_favorite": false,
-         "selection": "Over 46.5",
-         "game": "Marshall @ Central Michigan",
-         "line": 46.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_3137fc8a32df43",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5432,
-         "price": -102.0,
-         "pro_favorite": false,
-         "selection": "Over 43.5",
-         "game": "Virginia @ Northwestern",
-         "line": 43.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.2902,
-       "price": 281,
-       "break_even_prob": 0.2622,
-       "break_even_price": 281,
-       "edge": 0.028,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
       }
      ],
      "teaser": [
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "rec_5c9fc26697d94a",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7422,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 41.5 -> 35.5",
-         "game": "Minnesota @ UCF",
-         "line": 35.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 41.5
-        },
-        {
-         "game_id": "rec_3137fc8a32df43",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7287,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 43.5 -> 37.5",
-         "game": "Virginia @ Northwestern",
-         "line": 37.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 43.5
-        },
-        {
-         "game_id": "rec_3c7a3f1e7dfa40",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.7213,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Under 66.5 -> 72.5",
-         "game": "Stanford @ Oregon State",
-         "line": 72.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 66.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.3901,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.0055,
-       "edge_unit": "prob",
-       "tier": "No Play",
-       "units": 0.0,
-       "same_game": false
-      },
       {
        "market": "teaser",
        "legs": [
@@ -14802,6 +14745,63 @@
        "break_even_prob": 0.3846,
        "break_even_price": 160,
        "edge": 0.0033,
+       "edge_unit": "prob",
+       "tier": "No Play",
+       "units": 0.0,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "rec_5c9fc26697d94a",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7422,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 41.5 -> 35.5",
+         "game": "Minnesota @ UCF",
+         "line": 35.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 41.5
+        },
+        {
+         "game_id": "rec_3137fc8a32df43",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7287,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 43.5 -> 37.5",
+         "game": "Virginia @ Northwestern",
+         "line": 37.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        },
+        {
+         "game_id": "rec_3c7a3f1e7dfa40",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.7151,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Under 65.5 -> 71.5",
+         "game": "Stanford @ Oregon State",
+         "line": 71.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 65.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.3868,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0021,
        "edge_unit": "prob",
        "tier": "No Play",
        "units": 0.0,
@@ -17362,5 +17362,5 @@
    "NFL teaser_leg: n=191, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "70151cf58b49c13067f452864e36ebb331ef6cd3e68c36d8948c2e3569e30ba1"
+ "narrative_sha256": "75b6c4f5aa5dc7bd3bdd5a49595931bf6963971f3f031b4789d260f536b3d04d"
 }

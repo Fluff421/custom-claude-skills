@@ -156,16 +156,17 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +285 | 30% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
-| Stanford @ Oregon State | total | Under 66.5 | 54% | Lean | 0.5 |
+| Stanford @ Oregon State | total | Under 65.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +271 | 34% | Lean | 0.5 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +178 | 39% | Lean | 0.5 |
 - NCAAF parlay: Over 43.5 + Over 45.5 | model 29.2%, needs +292 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
-- NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 66.5 -> 72.5 | model 39.0%, needs +160 to break even, edge +0.5%, No Play
+- NCAAF parlay: Over 43.5 + Under 65.5 | model 29.1%, needs +287 to break even, edge +3.2%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 38.8%, needs +160 to break even, edge +0.3%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 65.5 -> 71.5 | model 38.7%, needs +160 to break even, edge +0.2%, No Play
 - NFL parlay: Tampa Bay Buccaneers ML -150 + Under 53.5 | model 37.6%, needs +232 to break even, edge +7.5%, Strong Play
 - NFL parlay: Dallas Cowboys ML +168 + Under 53.5 | model 25.5%, needs +433 to break even, edge +6.8%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +271 | model 20.2%, needs +638 to break even, edge +6.7%, Strong Play
