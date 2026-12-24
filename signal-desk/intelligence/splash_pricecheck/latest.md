@@ -1,12 +1,11 @@
-# Pick-time check at the newest Splash lines, 2026-12-24 22:40Z
+# Pick-time check at the newest Splash lines, 2026-12-24 23:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-14 Lean-or-better plays at the current Splash lines (25 games checked).
+13 Lean-or-better plays at the current Splash lines (24 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Wyoming @ Tulane | 2026-12-24 | total | Over 45.5 | Lean | 53.7% | 3.05 |  |
 | Buffalo Bills @ Denver Broncos | 2026-12-25 | total | Under 52.5 | Lean | 57.4% | 2.21 |  |
 | Green Bay Packers @ Chicago Bears | 2026-12-25 | total | Under 48.5 | Lean | 58.5% | 2.53 |  |
 | Marshall @ Central Michigan | 2026-12-26 | total | Over 45.5 | Lean | 53.8% | 3.12 |  |
