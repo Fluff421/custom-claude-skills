@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T17:40:52.146387+00:00",
- "snapshot_age_hours": 72.7,
+ "generated_at": "2026-12-24T18:39:22.533747+00:00",
+ "snapshot_age_hours": 73.6,
  "games": [
   {
    "game": "San Diego State @ UNLV",
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "UNLV ML -130",
     "tier": "No Play",
-    "prob": 0.58,
-    "edge": 0.0148,
+    "prob": 0.6072,
+    "edge": 0.042,
     "model_ml_side": "away"
    }
   },
@@ -170,35 +170,35 @@
     "pick": "Denver Broncos +3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.07,
+    "prob": 0.5012,
+    "edge": 0.04,
     "proj": -1.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Denver Broncos +9 (teased)",
-     "prob": 0.6989
+     "prob": 0.6978
     }
    },
    "total": {
     "pick": "Under 51.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5384,
-    "edge": 1.13,
-    "proj": 50.37,
+    "prob": 0.5393,
+    "edge": 1.16,
+    "proj": 50.34,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
-     "prob": 0.7622
+     "prob": 0.7631
     }
    },
    "moneyline": {
     "pick": "Denver Broncos ML +142",
     "tier": "No Play",
-    "prob": 0.407,
-    "edge": -0.0062,
+    "prob": 0.4061,
+    "edge": -0.0071,
     "model_ml_side": "home"
    }
   },
@@ -397,8 +397,8 @@
    "moneyline": {
     "pick": "Pittsburgh ML +164",
     "tier": "No Play",
-    "prob": 0.3943,
-    "edge": 0.0156,
+    "prob": 0.3765,
+    "edge": -0.0023,
     "model_ml_side": "home"
    }
   },
@@ -620,36 +620,36 @@
     "pick": "Minnesota Vikings -6.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5108,
-    "edge": 0.34,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": 6.9,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Minnesota Vikings -0.5 (teased)",
-     "prob": 0.6883
+     "prob": 0.6954
     }
    },
    "total": {
     "pick": "Under 42.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.517,
-    "edge": 0.5,
-    "proj": 42.0,
+    "prob": 0.5211,
+    "edge": 0.62,
+    "proj": 41.88,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 48.5 (teased)",
-     "prob": 0.7422
+     "prob": 0.7461
     }
    },
    "moneyline": {
     "pick": "Minnesota Vikings ML -260",
     "tier": "No Play",
-    "prob": 0.7155,
-    "edge": -0.0067,
-    "model_ml_side": "away"
+    "prob": 0.7212,
+    "edge": -0.001,
+    "model_ml_side": "home"
    }
   },
   {
@@ -870,35 +870,35 @@
     "pick": "Miami Dolphins +4.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5281,
-    "edge": 1.08,
+    "prob": 0.5262,
+    "edge": 1.01,
     "proj": -1.7999999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +10.5 (teased)",
-     "prob": 0.7424
+     "prob": 0.7405
     }
    },
    "total": {
     "pick": "Over 41.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5103,
-    "edge": 0.3,
-    "proj": 41.8,
+    "prob": 0.5091,
+    "edge": 0.27,
+    "proj": 41.77,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 35.5 (teased)",
-     "prob": 0.7358
+     "prob": 0.7346
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +180",
     "tier": "No Play",
-    "prob": 0.3858,
-    "edge": 0.0286,
+    "prob": 0.3839,
+    "edge": 0.0268,
     "model_ml_side": "home"
    }
   },
@@ -1020,35 +1020,35 @@
     "pick": "Tampa Bay Buccaneers -3",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5349,
-    "edge": 1.35,
+    "prob": 0.5339,
+    "edge": 1.31,
     "proj": -6.300000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers +3 (teased)",
-     "prob": 0.697
+     "prob": 0.696
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5178,
-    "edge": 0.52,
-    "proj": 43.02,
+    "prob": 0.5185,
+    "edge": 0.55,
+    "proj": 43.05,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7429
+     "prob": 0.7437
     }
    },
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML -162",
     "tier": "No Play",
-    "prob": 0.6279,
-    "edge": 0.0096,
+    "prob": 0.627,
+    "edge": 0.0087,
     "model_ml_side": "away"
    }
   },
