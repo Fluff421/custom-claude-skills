@@ -40,7 +40,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +180 | 36% | +0.4% | No Play | 0 |
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 50% | +2.9 pts | No Play | 0 |
-| Wyoming @ Tulane | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Wyoming @ Tulane | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -112 | 54% | +0.7% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
@@ -55,7 +55,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.9% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
-| USC @ Ole Miss | total | Under 61.5 | 52% | +1.8 pts | No Play | 0 |
+| USC @ Ole Miss | total | Under 62.5 | 52% | +2.0 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 53% | -0.8% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 42.5 + Over 45.5: model 29.4%, needs +275 to break even (reference payout +275), edge +2.7%, Lean
 - Over 42.5 + Over 41.5: model 30.2%, needs +261 to break even (reference payout +261), edge +2.5%, Lean
-- Over 42.5 + Over 42.5: model 29.9%, needs +261 to break even (reference payout +261), edge +2.3%, Lean
+- Over 45.5 + Over 46.5: model 28.6%, needs +281 to break even (reference payout +281), edge +2.4%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -78,7 +78,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.3%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
-- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
+- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.1%, needs +160 to break even (reference payout +160), edge +0.7%, No Play
 
 ## NFL
 
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +264 | 29% | +1.6% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.6 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 27% | +0.1% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +268 | 27% | +0.3% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +125 | 45% | +0.2% | No Play | 0 |
