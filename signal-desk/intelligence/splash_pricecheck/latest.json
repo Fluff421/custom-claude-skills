@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:41:37.242444+00:00",
- "snapshot_age_hours": 65.7,
+ "generated_at": "2026-12-24T11:39:36.546419+00:00",
+ "snapshot_age_hours": 66.6,
  "games": [
   {
    "game": "San Diego State @ UNLV",
@@ -20,14 +20,14 @@
     "pick": "UNLV -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5002,
-    "edge": 0.01,
-    "proj": 2.5,
+    "prob": 0.5015,
+    "edge": 0.06,
+    "proj": 3.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "UNLV +3.5 (teased)",
-     "prob": 0.6583
+     "prob": 0.6594
     }
    },
    "total": {
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "UNLV ML -130",
     "tier": "No Play",
-    "prob": 0.5761,
-    "edge": 0.0109,
+    "prob": 0.58,
+    "edge": 0.0148,
     "model_ml_side": "away"
    }
   },
@@ -70,14 +70,14 @@
     "pick": "Tulane +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5105,
-    "edge": 0.39,
-    "proj": 1.5,
+    "prob": 0.5095,
+    "edge": 0.36,
+    "proj": 1.0999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tulane +8.5 (teased)",
-     "prob": 0.6741
+     "prob": 0.6732
     }
    },
    "total": {
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Tulane ML +112",
     "tier": "No Play",
-    "prob": 0.4856,
-    "edge": 0.0139,
+    "prob": 0.4825,
+    "edge": 0.0108,
     "model_ml_side": "home"
    }
   },
@@ -320,14 +320,14 @@
     "pick": "Illinois +6.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.509,
-    "edge": 0.34,
-    "proj": 2.5999999999999996,
+    "prob": 0.5087,
+    "edge": 0.33,
+    "proj": 2.6999999999999993,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Illinois +12.5 (teased)",
-     "prob": 0.6745
+     "prob": 0.6743
     }
    },
    "total": {
@@ -347,8 +347,8 @@
    "moneyline": {
     "pick": "Illinois ML +190",
     "tier": "No Play",
-    "prob": 0.3589,
-    "edge": 0.0141,
+    "prob": 0.3582,
+    "edge": 0.0134,
     "model_ml_side": "away"
    }
   },
@@ -370,14 +370,14 @@
     "pick": "Pittsburgh +4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5042,
-    "edge": 0.16,
-    "proj": -2.9,
+    "prob": 0.5045,
+    "edge": 0.17,
+    "proj": -2.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh +10.5 (teased)",
-     "prob": 0.6712
+     "prob": 0.6714
     }
    },
    "total": {
@@ -397,8 +397,8 @@
    "moneyline": {
     "pick": "Pittsburgh ML +164",
     "tier": "No Play",
-    "prob": 0.3951,
-    "edge": 0.0163,
+    "prob": 0.3959,
+    "edge": 0.0171,
     "model_ml_side": "home"
    }
   },
@@ -497,8 +497,8 @@
    "moneyline": {
     "pick": "Minnesota ML +130",
     "tier": "No Play",
-    "prob": 0.4247,
-    "edge": -0.0101,
+    "prob": 0.4155,
+    "edge": -0.0192,
     "model_ml_side": "away"
    }
   },
@@ -1120,14 +1120,14 @@
     "pick": "Virginia Tech -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5015,
-    "edge": 0.06,
-    "proj": 3.6,
+    "prob": 0.5017,
+    "edge": 0.07,
+    "proj": 3.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Virginia Tech +3.5 (teased)",
-     "prob": 0.6594
+     "prob": 0.6596
     }
    },
    "total": {
@@ -1147,8 +1147,8 @@
    "moneyline": {
     "pick": "Army ML +116",
     "tier": "No Play",
-    "prob": 0.4475,
-    "edge": -0.0155,
+    "prob": 0.4467,
+    "edge": -0.0163,
     "model_ml_side": "home"
    }
   },
@@ -1170,14 +1170,14 @@
     "pick": "Duke +5.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5075,
-    "edge": 0.28,
-    "proj": 2.700000000000001,
+    "prob": 0.5077,
+    "edge": 0.29,
+    "proj": 2.6000000000000014,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Duke +11.5 (teased)",
-     "prob": 0.6737
+     "prob": 0.6739
     }
    },
    "total": {
@@ -1197,8 +1197,8 @@
    "moneyline": {
     "pick": "Duke ML +168",
     "tier": "No Play",
-    "prob": 0.3795,
-    "edge": 0.0064,
+    "prob": 0.3803,
+    "edge": 0.0072,
     "model_ml_side": "away"
    }
   },

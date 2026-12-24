@@ -9,7 +9,7 @@ Overall graded picks: 217-225 (Brier 0.2544).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 53.5% | 3.6 |
-| Louisville @ Auburn | 2026-12-30 | Lean | Louisville +7.5 (spread) | 0.5 | 52.3% | 10.9 |
+| Louisville @ Auburn | 2026-12-30 | Lean | Louisville +7.5 (spread) | 0.5 | 52.4% | 11.0 |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.4% | 5.6 |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.8% | 2.9 |
 | New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +3 (spread) | 0.5 | 53.5% | 3.6 |
@@ -141,7 +141,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Marshall @ Central Michigan; Tampa Bay Buccaneers @ Atlanta Falcons; San Francisco 49ers @ Kansas City Chiefs; Houston Texans @ Philadelphia Eagles; SMU @ UCLA
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Florida @ Nebraska; Baylor @ Missouri; New York Giants @ Detroit Lions; San Diego State @ UNLV; Jacksonville Jaguars @ Dallas Cowboys; East Carolina @ South Carolina; Marshall @ Central Michigan; Tampa Bay Buccaneers @ Atlanta Falcons
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -160,18 +160,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +296 | 33% | Lean | 0.5 |
-- NFL parlay: Tampa Bay Buccaneers ML -153 + Under 53.5 | model 37.6%, needs +229 to break even, edge +7.2%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +296 | model 19.7%, needs +688 to break even, edge +7.0%, Strong Play
-- NFL parlay: Dallas Cowboys ML +165 + Under 53.5 | model 25.5%, needs +427 to break even, edge +6.6%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 50.5 -> 56.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 - NCAAF parlay: Over 43.5 + Over 45.5 | model 29.2%, needs +292 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 43.5 + Over 41.5 | model 29.9%, needs +275 to break even, edge +3.3%, Lean
 - NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5 | model 38.8%, needs +160 to break even, edge +0.4%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.6%, needs +160 to break even, edge +0.1%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5 | model 38.5%, needs +160 to break even, edge +0.1%, No Play
+- NFL parlay: Tampa Bay Buccaneers ML -153 + Under 53.5 | model 37.6%, needs +229 to break even, edge +7.2%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +296 | model 19.7%, needs +688 to break even, edge +7.0%, Strong Play
+- NFL parlay: Dallas Cowboys ML +165 + Under 53.5 | model 25.5%, needs +427 to break even, edge +6.6%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 54.5 -> 60.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5 | model 47.5%, needs +160 to break even, edge +9.0%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 54.5 -> 60.5 + Under 50.5 -> 56.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 
 ## Results and learning by market
 
