@@ -8,6 +8,8 @@ splash_pricecheck) can switch backends without changing business logic.
 """
 from __future__ import annotations
 
+import copy
+import gzip
 import datetime as dt
 import json
 import os
@@ -30,6 +32,31 @@ TABLE_MAP = {
     "calibration_log": "calibration_log",
 }
 
+_CACHE: dict[tuple[str, tuple[tuple[str, str], ...]], list[dict]] = {}
+
+_ALLOWED_SERVER_FILTER_KEYS = {
+    "id",
+    "league",
+    "game_date",
+    "record_type",
+    "espn_event_id",
+    "fields->>Date",
+    "fields->>League",
+    "fields->>Record Type",
+    "fields->>ESPN Event ID",
+    "fields->>Status",
+}
+
+
+def clear_cache(table: str | None = None) -> None:
+    if table is None:
+        _CACHE.clear()
+        return
+    pg = table_name(table)
+    for k in [key for key in _CACHE if key[0] == pg]:
+        _CACHE.pop(k, None)
+
+
 
 def backend() -> str:
     return (os.environ.get("STORAGE_BACKEND") or "supabase").strip().lower()
@@ -44,7 +71,11 @@ def _http(url: str, headers: dict, method: str = "GET", payload=None) -> str:
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
-            return resp.read().decode("utf-8", "replace")
+            raw_bytes = resp.read()
+            enc = (resp.headers.get("Content-Encoding") or "").lower()
+            if "gzip" in enc:
+                raw_bytes = gzip.decompress(raw_bytes)
+            return raw_bytes.decode("utf-8", "replace")
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", "replace")[:500]
         raise RuntimeError(f"HTTP {exc.code} from {urllib.parse.urlparse(url).netloc}: {body}") from exc
@@ -99,23 +130,40 @@ def list_records(
     token: str | None = None,
     airtable_formula: str | None = None,
     filter_fn: Callable[[dict], bool] | None = None,
+    server_filters: dict[str, str] | None = None,
 ) -> list[dict]:
     if backend() == "supabase":
         url, key = _sb_config()
         pg = table_name(table)
+        filter_items: list[tuple[str, str]] = []
+        if server_filters is not None:
+            for k, v in sorted(server_filters.items()):
+                if k not in _ALLOWED_SERVER_FILTER_KEYS:
+                    raise ValueError(f"Disallowed server_filters key: {k!r}")
+                filter_items.append((k, str(v)))
+        cache_key = (pg, tuple(filter_items))
+        if cache_key in _CACHE:
+            cached = copy.deepcopy(_CACHE[cache_key])
+            return [r for r in cached if filter_fn(r)] if filter_fn else cached
+        qs = ["select=id,fields", "order=id.asc"]
+        for k, v in filter_items:
+            qs.append(urllib.parse.quote(k, safe="->") + "=" + urllib.parse.quote(v, safe="(),.*:-_"))
+        query_str = "&".join(qs)
         out: list[dict] = []
         page_size = 1000
         start = 0
         while True:
-            hdrs = _sb_headers(key, {"Range": f"{start}-{start + page_size - 1}"})
-            raw = _http(f"{url}/rest/v1/{pg}?select=id,fields", hdrs)
+            hdrs = _sb_headers(key, {"Range": f"{start}-{start + page_size - 1}", "Accept-Encoding": "gzip"})
+            raw = _http(f"{url}/rest/v1/{pg}?{query_str}", hdrs)
             batch = json.loads(raw) if raw.strip() else []
             for r in batch:
                 out.append({"id": r["id"], "fields": r.get("fields") or {}})
             if len(batch) < page_size:
                 break
             start += page_size
-        return [r for r in out if filter_fn(r)] if filter_fn else out
+        _CACHE[cache_key] = copy.deepcopy(out)
+        result = copy.deepcopy(out)
+        return [r for r in result if filter_fn(r)] if filter_fn else result
 
     # Default: Airtable
     b = base or os.environ.get("AIRTABLE_BASE_ID", "").strip()
@@ -146,6 +194,7 @@ def upsert_records(table: str, records: list[dict], *, base: str | None = None, 
         rows = [_to_sb_row(pg, r) for r in records]
         for i in range(0, len(rows), 100):
             _http(f"{url}/rest/v1/{pg}", hdrs, "POST", rows[i : i + 100])
+        clear_cache(pg)
         return len(rows)
     patch_records(table, records, base=base, token=token)
     return len(records)
