@@ -50,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.3% | No Play | 0 |
 | San Diego State @ UNLV | spread | San Diego State +4.5 (spread) | 50% | +1.4 pts | No Play | 0 |
 | San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
-| San Diego State @ UNLV | moneyline | San Diego State ML +170 | 38% | +1.4% | No Play | 0 |
+| San Diego State @ UNLV | moneyline | San Diego State ML +170 | 36% | -1.0% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +8.0 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.9% | No Play | 0 |
@@ -70,7 +70,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
 - Over 42.5 + Over 41.5: model 30.2%, needs +261 to break even (reference payout +261), edge +2.5%, Lean
 - Over 42.5 + Over 45.5 + Over 41.5: model 16.2%, needs +616 to break even (reference payout +616), edge +2.2%, Lean
-- Over 42.5 + Over 45.5: model 28.8%, needs +275 to break even (reference payout +275), edge +2.1%, Lean
+- Over 45.5 + Over 45.5: model 28.8%, needs +275 to break even (reference payout +275), edge +2.2%, Lean
 
 ### NCAAF Best 6-point teasers
 

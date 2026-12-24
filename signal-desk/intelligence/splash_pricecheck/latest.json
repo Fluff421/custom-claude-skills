@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T18:39:56.764832+00:00",
- "snapshot_age_hours": 73.6,
+ "generated_at": "2026-12-24T18:58:44.345477+00:00",
+ "snapshot_age_hours": 74.0,
  "games": [
   {
    "game": "San Diego State @ UNLV",
@@ -120,35 +120,35 @@
     "pick": "Philadelphia Eagles +7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5205,
-    "edge": 0.64,
+    "prob": 0.5217,
+    "edge": 0.67,
     "proj": -5.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +13 (teased)",
-     "prob": 0.7156
+     "prob": 0.7166
     }
    },
    "total": {
-    "pick": "Over 37.5",
-    "side": "over",
+    "pick": "Under 37.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5161,
-    "edge": 0.47,
-    "proj": 37.97,
+    "prob": 0.5042,
+    "edge": 0.13,
+    "proj": 37.37,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 31.5 (teased)",
-     "prob": 0.7413
+     "pick": "Under 43.5 (teased)",
+     "prob": 0.7299
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +290",
     "tier": "No Play",
-    "prob": 0.3116,
-    "edge": 0.0552,
+    "prob": 0.3125,
+    "edge": 0.0561,
     "model_ml_side": "home"
    }
   },
@@ -183,15 +183,15 @@
    "total": {
     "pick": "Under 51.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5393,
-    "edge": 1.16,
-    "proj": 50.34,
+    "tier": "Lean",
+    "prob": 0.5644,
+    "edge": 1.91,
+    "proj": 49.59,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 57.5 (teased)",
-     "prob": 0.7631
+     "prob": 0.7856
     }
    },
    "moneyline": {
@@ -370,35 +370,35 @@
     "pick": "Pittsburgh +4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5023,
-    "edge": 0.08,
+    "prob": 0.5024,
+    "edge": 0.09,
     "proj": -2.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh +10.5 (teased)",
-     "prob": 0.6694
+     "prob": 0.6695
     }
    },
    "total": {
     "pick": "Over 51.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5162,
-    "edge": 1.33,
-    "proj": 52.83,
+    "prob": 0.5055,
+    "edge": 0.45,
+    "proj": 51.95,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 45.5 (teased)",
-     "prob": 0.7135
+     "prob": 0.6901
     }
    },
    "moneyline": {
     "pick": "Pittsburgh ML +164",
     "tier": "No Play",
-    "prob": 0.3765,
-    "edge": -0.0023,
+    "prob": 0.3773,
+    "edge": -0.0015,
     "model_ml_side": "home"
    }
   },
@@ -520,35 +520,35 @@
     "pick": "Northwestern -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5051,
-    "edge": 0.19,
+    "prob": 0.5048,
+    "edge": 0.18,
     "proj": 5.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Northwestern +3.5 (teased)",
-     "prob": 0.6626
+     "prob": 0.6624
     }
    },
    "total": {
     "pick": "Over 43.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.5432,
-    "edge": 3.56,
-    "proj": 47.06,
+    "prob": 0.5328,
+    "edge": 2.69,
+    "proj": 46.19,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 37.5 (teased)",
-     "prob": 0.769
+     "prob": 0.7481
     }
    },
    "moneyline": {
     "pick": "Northwestern ML -134",
     "tier": "No Play",
-    "prob": 0.5943,
-    "edge": 0.0217,
+    "prob": 0.5928,
+    "edge": 0.0201,
     "model_ml_side": "home"
    }
   },
@@ -770,36 +770,36 @@
     "pick": "Baltimore Ravens -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5072,
-    "edge": 0.22,
+    "prob": 0.5084,
+    "edge": 0.26,
     "proj": 3.0999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Baltimore Ravens +3.5 (teased)",
-     "prob": 0.7011
+     "prob": 0.7021
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5019,
-    "edge": 0.05,
-    "proj": 40.55,
+    "prob": 0.5273,
+    "edge": 0.8,
+    "proj": 41.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7276
+     "prob": 0.7519
     }
    },
    "moneyline": {
     "pick": "Baltimore Ravens ML -144",
     "tier": "No Play",
-    "prob": 0.5958,
-    "edge": 0.0056,
-    "model_ml_side": "away"
+    "prob": 0.5967,
+    "edge": 0.0065,
+    "model_ml_side": "home"
    }
   },
   {
