@@ -11,10 +11,6 @@ on:
         required: false
         default: ""
         type: string
-  workflow_run:
-    workflows: ["Snapshot (Signal Desk)"]
-    types: [completed]
-    branches: [main]
 
 permissions:
   contents: write
