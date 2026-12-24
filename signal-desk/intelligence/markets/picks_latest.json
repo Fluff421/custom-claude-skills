@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:30:21+00:00",
+ "generated_at": "2026-12-24T09:33:41+00:00",
  "date": "2026-12-24",
  "games": [
   {
@@ -3925,10 +3925,10 @@
    "league": "NCAAF",
    "date": "2026-12-26",
    "frozen": false,
-   "line": 3.0,
+   "line": 3.5,
    "total_line": 41.5,
    "model_margin": 2.7,
-   "blend_margin": 2.953,
+   "blend_margin": 3.406,
    "proj_total": 45.756,
    "factors": [
     "injuries: home -0.33, away -0.14",
@@ -3943,7 +3943,7 @@
      "side": "away",
      "team": "Minnesota",
      "line": 3.0,
-     "price": -105.0,
+     "price": -118.0,
      "proj": 2.7,
      "prob": 0.5012,
      "edge": 0.5,
@@ -3980,9 +3980,9 @@
      "line": 0.0,
      "price": 136.0,
      "price_estimated": false,
-     "proj": 2.95,
-     "prob": 0.422,
-     "edge": -0.0017,
+     "proj": 3.41,
+     "prob": 0.4102,
+     "edge": -0.0135,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -4002,15 +4002,15 @@
      "kind": "spread",
      "side": "away",
      "team": "Minnesota",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 3.5,
+     "line": 9.5,
      "price": 0.0,
-     "prob": 0.6308,
-     "push": 0.0233,
+     "prob": 0.6416,
+     "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Minnesota +3 -> +9 (crosses 7)",
+     "selection": "Minnesota +3.5 -> +9.5 (crosses 7)",
      "game_id": "rec_5c9fc26697d94a",
      "game": "Minnesota @ UCF",
      "priority": "secondary",
@@ -4038,23 +4038,23 @@
    "alt_spreads": [
     {
      "team": "UCF",
-     "line": -6.0,
-     "prob": 0.4018
+     "line": -6.5,
+     "prob": 0.4132
     },
     {
      "team": "Minnesota",
-     "line": 0.0,
-     "prob": 0.4112
+     "line": 0.5,
+     "prob": 0.4244
     },
     {
      "team": "UCF",
-     "line": 0.0,
-     "prob": 0.564
+     "line": -0.5,
+     "prob": 0.5756
     },
     {
      "team": "Minnesota",
-     "line": 6.0,
-     "prob": 0.5709
+     "line": 6.5,
+     "prob": 0.5868
     }
    ]
   },

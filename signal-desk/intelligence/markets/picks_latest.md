@@ -59,7 +59,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 33% | +2.1% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
-| Minnesota @ UCF | moneyline | Minnesota ML +136 | 42% | -0.2% | No Play | 0 |
+| Minnesota @ UCF | moneyline | Minnesota ML +136 | 41% | -1.4% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +6.5 (spread) | 51% | +3.6 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
 | Illinois @ North Carolina | moneyline | Illinois ML +205 | 34% | +1.3% | No Play | 0 |
