@@ -39,6 +39,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Wyoming @ Tulane | spread | Tulane +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Wyoming @ Tulane | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | Wyoming @ Tulane | moneyline | Wyoming ML -122 | 53% | -1.8% | No Play | 0 |
+| Stanford @ Oregon State | spread | Oregon State -1.5 (spread) | 52% | +7.9 pts | No Play | 0 |
+| Stanford @ Oregon State | total | Under 65.5 | 54% | +2.9 pts | Lean | 0.5 |
+| Stanford @ Oregon State | moneyline | Oregon State ML -122 | 56% | +1.0% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.9 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.1% | No Play | 0 |
@@ -56,17 +59,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Over 43.5 + Over 45.5: model 29.2%, needs +292 to break even (reference payout +292), edge +3.7%, Lean
 - Over 43.5 + Over 41.5: model 29.9%, needs +275 to break even (reference payout +275), edge +3.3%, Lean
+- Over 43.5 + Under 65.5: model 29.1%, needs +287 to break even (reference payout +287), edge +3.2%, Lean
 - Over 45.5 + Over 41.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
-- Over 46.5 + Over 43.5: model 29.0%, needs +281 to break even (reference payout +281), edge +2.8%, Lean
-- Over 43.5 + Over 45.5 + Over 41.5: model 16.1%, needs +642 to break even (reference payout +642), edge +2.6%, Lean
+- Over 45.5 + Under 65.5: model 28.7%, needs +287 to break even (reference payout +287), edge +2.9%, Lean
 
 ### NCAAF Best 6-point teasers
 
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 38.8%, needs +160 to break even (reference payout +160), edge +0.4%, No Play
+- Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Under 65.5 -> 71.5: model 38.7%, needs +160 to break even (reference payout +160), edge +0.2%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.6%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 46.5 -> 40.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.1%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 47.5 -> 41.5: model 38.1%, needs +160 to break even (reference payout +160), edge -0.3%, No Play
-- Over 41.5 -> 35.5 + Over 45.5 -> 39.5 + Over 46.5 -> 40.5: model 38.0%, needs +160 to break even (reference payout +160), edge -0.4%, No Play
 
 ## NFL
 
@@ -92,7 +95,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -157 | 60% | -1.4% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +264 | 28% | +0.7% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +272 | 28% | +1.3% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +119 | 46% | +0.0% | No Play | 0 |

@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-24 02:39Z
+# Pick-time check at the newest Splash lines, 2026-12-24 03:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 58 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 59 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 10 Lean-or-better plays at the current Splash lines (27 games checked).
 
@@ -36,8 +36,8 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Cincinnati Bengals @ Indianapolis Colts | Indianapolis Colts +13.5 (teased) | 76.4% |
 | Liberty @ New Mexico | Over 38.5 (teased) | 76.3% |
 | Buffalo Bills @ Denver Broncos | Under 57.5 (teased) | 76.2% |
+| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 76.1% |
 | New England Patriots @ New York Jets | Over 34.5 (teased) | 75.9% |
-| San Francisco 49ers @ Kansas City Chiefs | Under 54.5 (teased) | 75.9% |
 | Arizona Cardinals @ New Orleans Saints | Over 38.5 (teased) | 75.7% |
 
 All games and markets are in latest.json.

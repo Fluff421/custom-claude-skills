@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T02:39:50.409343+00:00",
- "snapshot_age_hours": 57.6,
+ "generated_at": "2026-12-24T03:39:21.903482+00:00",
+ "snapshot_age_hours": 58.6,
  "games": [
   {
    "game": "Liberty @ New Mexico",
@@ -1070,35 +1070,35 @@
     "pick": "Kansas City Chiefs +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5072,
-    "edge": 0.22,
+    "prob": 0.5096,
+    "edge": 0.3,
     "proj": -1.8999999999999995,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +8.5 (teased)",
-     "prob": 0.7162
+     "prob": 0.7181
     }
    },
    "total": {
     "pick": "Under 48.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5354,
-    "edge": 1.05,
-    "proj": 47.45,
+    "prob": 0.5369,
+    "edge": 1.09,
+    "proj": 47.41,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 54.5 (teased)",
-     "prob": 0.7595
+     "prob": 0.7609
     }
    },
    "moneyline": {
     "pick": "San Francisco 49ers ML -144",
     "tier": "No Play",
-    "prob": 0.5846,
-    "edge": -0.0056,
+    "prob": 0.5827,
+    "edge": -0.0075,
     "model_ml_side": "home"
    }
   },
