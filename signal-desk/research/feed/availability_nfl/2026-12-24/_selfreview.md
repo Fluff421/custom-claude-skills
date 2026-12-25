@@ -1,0 +1,1 @@
+$(cat /tmp/nfl_selfreview.md)
