@@ -23,7 +23,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | moneyline | Northwestern ML -135 | 57% | -0.5% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7 (spread) | 50% | +4.0 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
-| Illinois @ North Carolina | moneyline | Illinois ML +210 | 32% | +0.1% | No Play | 0 |
+| Illinois @ North Carolina | moneyline | Illinois ML +220 | 32% | +1.2% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +142 | 41% | -0.4% | No Play | 0 |
@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +152 | 41% | +1.3% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -160 | 60% | -1.8% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -161 | 60% | -2.0% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 54% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +126 | 45% | +0.5% | No Play | 0 |
@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -180 | 62% | -1.9% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +166 | 39% | +1.7% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +168 | 39% | +2.0% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 60% | -0.4% | No Play | 0 |
