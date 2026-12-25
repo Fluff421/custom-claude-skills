@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-25T02:38:58+00:00",
+ "generated_at": "2026-12-25T03:39:19+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
@@ -240,16 +240,6 @@
    ]
   },
   {
-   "game": "San Diego State @ UNLV",
-   "pick": "San Diego State +5.5 (spread)",
-   "prob": 0.5034,
-   "why": [
-    "injuries: home loses 0.14 pts, away loses 0.27 pts",
-    "weather -0.1 pts to home",
-    "weather: 77F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
-   ]
-  },
-  {
    "game": "Los Angeles Rams @ Seattle Seahawks",
    "pick": "Los Angeles Rams +3.5 (spread)",
    "prob": 0.5048,
@@ -386,6 +376,36 @@
   }
  ],
  "recent_closed": [
+  {
+   "game": "San Diego State @ UNLV",
+   "date": "2026-12-24",
+   "league": "NCAAF",
+   "tier": "No Play",
+   "pick": "San Diego State +5.5 (spread)",
+   "grade": "Loss",
+   "units": 0.0,
+   "prob": 0.5034,
+   "clv": 0.0,
+   "actual_home_margin": 22.0,
+   "model_margin": 3.0,
+   "line_margin": null,
+   "closing_spread_home": -5.5,
+   "notes": [
+    "adjusted margin +3.0 (closer than base model)",
+    "factors that pointed the right way: injuries +0.1",
+    "factors that pointed the wrong way: weather -0.1",
+    "pick covered by -16.5 points"
+   ],
+   "model_error": 19.0,
+   "adjusted_margin": 3.0,
+   "factors_helped": [
+    "injuries +0.1"
+   ],
+   "factors_hurt": [
+    "weather -0.1"
+   ],
+   "cover_margin": -16.5
+  },
   {
    "game": "Wyoming @ Tulane",
    "date": "2026-12-24",
@@ -1339,12 +1359,12 @@
    "league": "NCAAF",
    "tier": "No Play",
    "wins": 144,
-   "losses": 137,
+   "losses": 138,
    "pushes": 4,
-   "hit": 0.512,
+   "hit": 0.511,
    "brier": 0.2502,
    "avg_clv": 0.4,
-   "n": 285
+   "n": 286
   },
   {
    "league": "NFL",
@@ -1427,12 +1447,12 @@
    "league": "ALL",
    "tier": "No Play",
    "wins": 163,
-   "losses": 156,
+   "losses": 157,
    "pushes": 6,
-   "hit": 0.511,
+   "hit": 0.509,
    "brier": 0.25,
    "avg_clv": 0.36,
-   "n": 325
+   "n": 326
   }
  ],
  "edge_buckets": [
@@ -1451,8 +1471,8 @@
   {
    "edge": "2.5-4",
    "wins": 14,
-   "losses": 27,
-   "hit": 0.341
+   "losses": 28,
+   "hit": 0.333
   },
   {
    "edge": "4-6",
@@ -1482,8 +1502,8 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 346,
-   "graded_with_factor_record": 20,
+   "graded": 347,
+   "graded_with_factor_record": 21,
    "brier": 0.254,
    "last_calibrated": "2026-12-24T18:56:34.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-24 (shadow; picks unchanged)\nmarket blend: k=0.053 (raw -0.471 +/- 0.437, n=128); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 19\nmargin RMSE base 17.86 vs adjusted 18.01 vs line 16.1 (n=19); ATS base 0.421 vs adjusted 0.421 (n=19)"
@@ -1515,7 +1535,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "346/30",
+   "progress": "347/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1539,7 +1559,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.053,
    "gate": ">= 30 graded with scores",
-   "progress": "129/30",
+   "progress": "130/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1554,7 +1574,7 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "20/30",
+   "progress": "21/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   },
   {
@@ -1606,13 +1626,13 @@
   }
  ],
  "data_gaps": [
-  "35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Buffalo Bills @ Denver Broncos; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets; Green Bay Packers @ Chicago Bears",
-  "NCAAF quarterback checks cover 0 of 18 games (comes from the Grok feed only)"
+  "34 of 34 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Buffalo Bills @ Denver Broncos; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets; Green Bay Packers @ Chicago Bears",
+  "NCAAF quarterback checks cover 0 of 17 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 450,
+  "graded": 451,
   "wins": 217,
-  "losses": 226,
+  "losses": 227,
   "brier": 0.2544
  },
  "splash_vs_model": [
@@ -9600,7 +9620,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-25T02:38:48+00:00",
+   "generated_at": "2026-12-25T03:39:07+00:00",
    "date": "2026-12-24",
    "games": [
     {
@@ -9668,7 +9688,7 @@
        "prob": 0.3225,
        "edge": 0.01,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9810,7 +9830,7 @@
        "prob": 0.4113,
        "edge": 0.0097,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9952,7 +9972,7 @@
        "prob": 0.5981,
        "edge": -0.0173,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10091,7 +10111,7 @@
        "prob": 0.4136,
        "edge": -0.003,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10230,7 +10250,7 @@
        "prob": 0.1652,
        "edge": -0.0103,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10369,7 +10389,7 @@
        "prob": 0.5709,
        "edge": -0.0036,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10510,7 +10530,7 @@
        "prob": 0.4469,
        "edge": 0.0044,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10654,7 +10674,7 @@
        "prob": 0.3891,
        "edge": -0.019,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10796,7 +10816,7 @@
        "prob": 0.3933,
        "edge": 0.027,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10935,7 +10955,7 @@
        "prob": 0.3256,
        "edge": 0.003,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11076,7 +11096,7 @@
        "prob": 0.5922,
        "edge": -0.0078,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11218,7 +11238,7 @@
        "prob": 0.2914,
        "edge": -0.0089,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11357,7 +11377,7 @@
        "prob": 0.4092,
        "edge": -0.0145,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11496,7 +11516,7 @@
        "prob": 0.3611,
        "edge": 0.004,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11637,7 +11657,7 @@
        "prob": 0.3323,
        "edge": 0.0907,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -11774,7 +11794,7 @@
        "prob": 0.5426,
        "edge": -0.0029,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11914,7 +11934,7 @@
        "prob": 0.385,
        "edge": 0.0062,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12053,7 +12073,7 @@
        "prob": 0.555,
        "edge": -0.0195,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12195,7 +12215,7 @@
        "prob": 0.3606,
        "edge": 0.0034,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12334,7 +12354,7 @@
        "prob": 0.4254,
        "edge": -0.0211,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12473,7 +12493,7 @@
        "prob": 0.5336,
        "edge": -0.0077,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12616,7 +12636,7 @@
        "prob": 0.29,
        "edge": 0.0145,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12756,7 +12776,7 @@
        "prob": 0.2777,
        "edge": 0.0038,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12834,10 +12854,10 @@
      "league": "NCAAF",
      "date": "2026-12-24",
      "frozen": true,
-     "line": 7.0,
+     "line": 5.5,
      "total_line": 50.5,
      "model_margin": 3.0,
-     "blend_margin": 6.7933,
+     "blend_margin": 5.3728,
      "proj_total": 51.193,
      "factors": [
       "weather -0.1 to home",
@@ -12871,7 +12891,7 @@
        "market": "total",
        "side": "over",
        "line": 50.5,
-       "price": -112.0,
+       "price": -110.0,
        "proj": 51.19,
        "prob": 0.5085,
        "edge": 0.69,
@@ -12889,18 +12909,18 @@
        "side": "away",
        "team": "San Diego State",
        "line": 0.0,
-       "price": 225.0,
-       "price_estimated": false,
-       "proj": 6.79,
-       "prob": 0.3254,
-       "edge": 0.0177,
+       "price": 174,
+       "price_estimated": true,
+       "proj": 5.37,
+       "prob": 0.3602,
+       "edge": -0.0048,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "San Diego State ML +225",
+       "selection": "San Diego State ML +174 (price estimated from the line)",
        "game_id": "rec_c0e8b9fcb3df45",
        "game": "San Diego State @ UNLV",
        "priority": "primary",
@@ -12913,13 +12933,15 @@
        "kind": "spread",
        "side": "away",
        "team": "San Diego State",
-       "base_line": 7.0,
-       "line": 13.0,
+       "base_line": 5.5,
+       "line": 11.5,
        "price": 0.0,
-       "prob": 0.6355,
-       "push": 0.0233,
-       "crosses": [],
-       "selection": "San Diego State +7 -> +13",
+       "prob": 0.6445,
+       "push": 0,
+       "crosses": [
+        7
+       ],
+       "selection": "San Diego State +5.5 -> +11.5 (crosses 7)",
        "game_id": "rec_c0e8b9fcb3df45",
        "game": "San Diego State @ UNLV",
        "priority": "secondary",
@@ -12947,23 +12969,23 @@
      "alt_spreads": [
       {
        "team": "UNLV",
-       "line": -10.0,
-       "prob": 0.3889
+       "line": -8.5,
+       "prob": 0.4061
       },
       {
        "team": "San Diego State",
-       "line": 4.0,
-       "prob": 0.4211
+       "line": 2.5,
+       "prob": 0.4239
       },
       {
        "team": "UNLV",
-       "line": -4.0,
-       "prob": 0.5539
+       "line": -2.5,
+       "prob": 0.5761
       },
       {
        "team": "San Diego State",
-       "line": 10.0,
-       "prob": 0.5826
+       "line": 8.5,
+       "prob": 0.5939
       }
      ]
     },
@@ -13034,7 +13056,7 @@
        "prob": 0.4195,
        "edge": 0.0179,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13175,7 +13197,7 @@
        "prob": 0.3129,
        "edge": 0.0042,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13318,7 +13340,7 @@
        "prob": 0.4385,
        "edge": 0.0037,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13460,7 +13482,7 @@
        "prob": 0.635,
        "edge": 0.0318,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -13601,7 +13623,7 @@
        "prob": 0.4321,
        "edge": 0.0631,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
@@ -13742,7 +13764,7 @@
        "prob": 0.4577,
        "edge": -0.0185,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14025,7 +14047,7 @@
        "prob": 0.3878,
        "edge": 0.0242,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14169,7 +14191,7 @@
        "prob": 0.3136,
        "edge": 0.0229,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14308,7 +14330,7 @@
        "prob": 0.4272,
        "edge": 0.0034,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14447,7 +14469,7 @@
        "prob": 0.4225,
        "edge": -0.0123,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14586,7 +14608,7 @@
        "prob": 0.4147,
        "edge": 0.0065,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -17599,5 +17621,5 @@
    "NFL teaser_leg: n=191, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "9fb6e5acf7d8132770096dc418fd02ffdab6ec473acdc05f37b94ef78cdf895e"
+ "narrative_sha256": "dd364d54c6020a06dcef8b0f4b71b04ca4ac145216bc8baa7f5b7a31b4fe6c96"
 }
