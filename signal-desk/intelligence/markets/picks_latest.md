@@ -1,4 +1,4 @@
-# Signal Desk: every bet, every game (2026-12-24)
+# Signal Desk: every bet, every game (2026-12-25)
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
@@ -9,6 +9,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +11.0 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 32% | +1.0% | No Play | 0 |
+| Iowa @ Notre Dame | spread | Notre Dame -10 (spread) | 50% | +0.5 pts | No Play | 0 |
+| Iowa @ Notre Dame | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
+| Iowa @ Notre Dame | moneyline | Iowa ML +300 | 25% | +0.2% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.2 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 41% | -0.3% | No Play | 0 |
@@ -24,6 +27,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +142 | 41% | -0.4% | No Play | 0 |
+| BYU @ Georgia | spread | BYU +17.5 (spread) | 51% | +4.3 pts | No Play | 0 |
+| BYU @ Georgia | total | Over 49.5 | 50% | +0.0 pts | No Play | 0 |
+| BYU @ Georgia | moneyline | BYU ML +600 | 12% | -1.9% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +180 | 36% | +0.4% | No Play | 0 |
@@ -45,6 +51,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 62.5 | 52% | +2.0 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 53% | -0.8% | No Play | 0 |
+| Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.3 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
+| Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.4% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 48.5 | 52% | +1.2 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.8% | No Play | 0 |
@@ -92,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -167 | 61% | -1.5% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +174 | 39% | +2.8% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +173 | 39% | +2.7% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -149 | 59% | -0.6% | No Play | 0 |
@@ -101,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +233 | 29% | -0.9% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 56% | +5.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.8 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 33% | +9.0% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +308 | 33% | +8.7% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | +1.5 pts | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +263 | 29% | +1.5% | No Play | 0 |
@@ -130,8 +139,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 47.5 + Under 53.5: model 33.9%, needs +283 to break even (reference payout +283), edge +7.8%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +313: model 19.7%, needs +710 to break even (reference payout +710), edge +7.4%, Strong Play
 - Under 52.5 + Under 53.5: model 34.1%, needs +273 to break even (reference payout +273), edge +7.3%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +308: model 19.7%, needs +700 to break even (reference payout +700), edge +7.2%, Strong Play
 - Under 53.5 + Tampa Bay Buccaneers ML -152: model 37.6%, needs +225 to break even (reference payout +225), edge +6.9%, Strong Play
 - Under 53.5 + Dallas Cowboys ML +170: model 25.6%, needs +430 to break even (reference payout +430), edge +6.7%, Strong Play
 
