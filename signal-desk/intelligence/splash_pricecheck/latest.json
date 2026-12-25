@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T08:39:17.206317+00:00",
- "snapshot_age_hours": 12.1,
+ "generated_at": "2026-12-25T09:31:11.582928+00:00",
+ "snapshot_age_hours": 13.0,
  "games": [
   {
    "game": "Buffalo Bills @ Denver Broncos",
@@ -70,14 +70,14 @@
     "pick": "Chicago Bears -3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.3,
-    "proj": 3.8999999999999995,
+    "prob": 0.5108,
+    "edge": 0.34,
+    "proj": 3.9999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Chicago Bears +2.5 (teased)",
-     "prob": 0.6822
+     "prob": 0.6832
     }
    },
    "total": {
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Green Bay Packers ML +151",
     "tier": "No Play",
-    "prob": 0.3931,
-    "edge": -0.0053,
+    "prob": 0.3815,
+    "edge": -0.0169,
     "model_ml_side": "home"
    }
   },
@@ -420,14 +420,14 @@
     "pick": "Indianapolis Colts +7.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5551,
-    "edge": 2.13,
-    "proj": -3.5999999999999996,
+    "prob": 0.5541,
+    "edge": 2.09,
+    "proj": -3.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Indianapolis Colts +13.5 (teased)",
-     "prob": 0.7655
+     "prob": 0.7645
     }
    },
    "total": {
@@ -447,8 +447,8 @@
    "moneyline": {
     "pick": "Indianapolis Colts ML +302",
     "tier": "No Play",
-    "prob": 0.3216,
-    "edge": 0.0729,
+    "prob": 0.301,
+    "edge": 0.0522,
     "model_ml_side": "home"
    }
   },
@@ -470,14 +470,14 @@
     "pick": "Minnesota Vikings -7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.3,
-    "proj": 6.9,
+    "prob": 0.5084,
+    "edge": 0.26,
+    "proj": 6.8,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Minnesota Vikings -1 (teased)",
-     "prob": 0.6742
+     "prob": 0.6731
     }
    },
    "total": {
@@ -497,8 +497,8 @@
    "moneyline": {
     "pick": "Washington Commanders ML +265",
     "tier": "No Play",
-    "prob": 0.2812,
-    "edge": 0.0073,
+    "prob": 0.282,
+    "edge": 0.0081,
     "model_ml_side": "home"
    }
   },
@@ -520,14 +520,14 @@
     "pick": "New Orleans Saints -6.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5096,
-    "edge": 0.3,
-    "proj": 7.700000000000001,
+    "prob": 0.5084,
+    "edge": 0.26,
+    "proj": 7.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New Orleans Saints -0.5 (teased)",
-     "prob": 0.6873
+     "prob": 0.6863
     }
    },
    "total": {
@@ -547,8 +547,8 @@
    "moneyline": {
     "pick": "Arizona Cardinals ML +229",
     "tier": "No Play",
-    "prob": 0.2949,
-    "edge": -0.0091,
+    "prob": 0.2957,
+    "edge": -0.0082,
     "model_ml_side": "home"
    }
   },
@@ -570,14 +570,14 @@
     "pick": "Carolina Panthers -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.07,
-    "proj": -3.3,
+    "prob": 0.5036,
+    "edge": 0.11,
+    "proj": -3.4000000000000004,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Carolina Panthers +3.5 (teased)",
-     "prob": 0.6971
+     "prob": 0.6981
     }
    },
    "total": {
@@ -597,8 +597,8 @@
    "moneyline": {
     "pick": "Carolina Panthers ML -155",
     "tier": "No Play",
-    "prob": 0.592,
-    "edge": -0.0158,
+    "prob": 0.593,
+    "edge": -0.0149,
     "model_ml_side": "home"
    }
   },
@@ -620,36 +620,36 @@
     "pick": "Baltimore Ravens -3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.07,
-    "proj": 3.0999999999999996,
+    "prob": 0.5012,
+    "edge": 0.04,
+    "proj": 3.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Baltimore Ravens +3 (teased)",
-     "prob": 0.6621
+     "prob": 0.661
     }
    },
    "total": {
     "pick": "Over 41.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5171,
-    "edge": 0.5,
-    "proj": 42.0,
+    "prob": 0.5174,
+    "edge": 0.51,
+    "proj": 42.01,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 35.5 (teased)",
-     "prob": 0.7423
+     "prob": 0.7426
     }
    },
    "moneyline": {
     "pick": "Baltimore Ravens ML -156",
     "tier": "No Play",
-    "prob": 0.5967,
-    "edge": -0.0127,
-    "model_ml_side": "home"
+    "prob": 0.5958,
+    "edge": -0.0136,
+    "model_ml_side": "away"
    }
   },
   {
@@ -820,14 +820,14 @@
     "pick": "Kansas City Chiefs +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5217,
-    "edge": 0.67,
-    "proj": -1.8999999999999995,
+    "prob": 0.5229,
+    "edge": 0.71,
+    "proj": -1.7999999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +9.5 (teased)",
-     "prob": 0.7268
+     "prob": 0.7277
     }
    },
    "total": {
@@ -847,8 +847,8 @@
    "moneyline": {
     "pick": "Kansas City Chiefs ML +152",
     "tier": "No Play",
-    "prob": 0.4173,
-    "edge": 0.0205,
+    "prob": 0.4182,
+    "edge": 0.0214,
     "model_ml_side": "home"
    }
   },
@@ -920,35 +920,35 @@
     "pick": "Tennessee Titans +3",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5281,
-    "edge": 1.08,
-    "proj": 0.1999999999999993,
+    "prob": 0.5262,
+    "edge": 1.01,
+    "proj": 0.39999999999999947,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +9 (teased)",
-     "prob": 0.7255
+     "prob": 0.7236
     }
    },
    "total": {
     "pick": "Under 52.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5294,
+    "prob": 0.5296,
     "edge": 0.87,
     "proj": 51.63,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 58.5 (teased)",
-     "prob": 0.7539
+     "prob": 0.7541
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +127",
     "tier": "No Play",
-    "prob": 0.4323,
-    "edge": -0.0082,
+    "prob": 0.4305,
+    "edge": -0.0101,
     "model_ml_side": "away"
    }
   },
