@@ -156,7 +156,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -152 | 64% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +170 | 43% | Strong Play | 1.0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | Strong Play | 1.0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
