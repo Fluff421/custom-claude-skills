@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T18:39:23.252710+00:00",
- "snapshot_age_hours": 22.1,
+ "generated_at": "2026-12-25T18:58:25.107507+00:00",
+ "snapshot_age_hours": 22.4,
  "games": [
   {
    "game": "Buffalo Bills @ Denver Broncos",
@@ -220,35 +220,35 @@
     "pick": "Pittsburgh +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5027,
-    "edge": 0.1,
+    "prob": 0.5028,
+    "edge": 0.11,
     "proj": -2.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh +11.5 (teased)",
-     "prob": 0.6694
+     "prob": 0.6695
     }
    },
    "total": {
     "pick": "Over 51.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5162,
-    "edge": 1.33,
-    "proj": 52.83,
+    "prob": 0.5055,
+    "edge": 0.45,
+    "proj": 51.95,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 45.5 (teased)",
-     "prob": 0.7135
+     "prob": 0.6901
     }
    },
    "moneyline": {
     "pick": "Pittsburgh ML +179",
     "tier": "No Play",
-    "prob": 0.3773,
-    "edge": 0.0188,
+    "prob": 0.378,
+    "edge": 0.0196,
     "model_ml_side": "home"
    }
   },
