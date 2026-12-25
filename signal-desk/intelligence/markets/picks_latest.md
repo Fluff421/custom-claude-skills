@@ -42,8 +42,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +7.8 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
-| James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 50% | +2.7 pts | No Play | 0 |
-| James Madison @ Pittsburgh | total | Over 50.5 | 52% | +1.6 pts | No Play | 0 |
+| James Madison @ Pittsburgh | spread | Pittsburgh +5.5 (spread) | 50% | +2.8 pts | No Play | 0 |
+| James Madison @ Pittsburgh | total | Over 50.5 | 51% | +0.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | moneyline | Pittsburgh ML +180 | 36% | +0.2% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 50% | +3.2 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
