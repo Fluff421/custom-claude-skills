@@ -172,8 +172,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 53.5 + Tampa Bay Buccaneers ML -153 | model 36.5%, needs +224 to break even, edge +5.7%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +319 | model 17.6%, needs +722 to break even, edge +5.4%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 55.5 -> 61.5 | model 48.5%, needs +160 to break even, edge +10.0%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Over 37.5 -> 31.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 37.5 -> 31.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 44.5 -> 50.5 | model 47.3%, needs +160 to break even, edge +8.9%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 
 ## Results and learning by market
 

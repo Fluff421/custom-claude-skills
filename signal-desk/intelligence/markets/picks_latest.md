@@ -97,14 +97,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +128 | 45% | +0.9% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | total | Over 37.5 | 54% | +1.2 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +162 | 39% | +1.2% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +164 | 39% | +1.5% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 60% | -0.4% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +6.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +234 | 33% | +2.9% | No Play | 0 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +222 | 33% | +1.8% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +8.5 (spread) | 56% | +5.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 58% | +2.2 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +319 | 30% | +6.5% | Strong Play | 1 |
@@ -144,8 +144,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best 6-point teasers
 
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 55.5 -> 61.5: model 48.5%, needs +160 to break even (reference payout +160), edge +10.0%, Max Play
-- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Over 37.5 -> 31.5: model 47.6%, needs +160 to break even (reference payout +160), edge +9.2%, Max Play
-- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 37.5 -> 31.5: model 47.4%, needs +160 to break even (reference payout +160), edge +8.9%, Max Play
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 44.5 -> 50.5: model 47.3%, needs +160 to break even (reference payout +160), edge +8.9%, Max Play
 - Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5: model 47.3%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
+- Under 53.5 -> 59.5 + Under 53.5 -> 59.5 + Under 50.5 -> 56.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 44.5 -> 50.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
 
