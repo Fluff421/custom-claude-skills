@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T22:12:49.484625+00:00",
- "snapshot_age_hours": 25.7,
+ "generated_at": "2026-12-25T22:38:56.731332+00:00",
+ "snapshot_age_hours": 26.1,
  "games": [
   {
    "game": "Buffalo Bills @ Denver Broncos",
@@ -62,7 +62,7 @@
    "splash_home_margin": 3.5,
    "splash_total": 39.0,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 38.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_4a2998c036ec46",
    "model_status": "",
@@ -87,8 +87,8 @@
     "prob": 0.5265,
     "edge": 0.78,
     "proj": 39.78,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 33 (teased)",
      "prob": 0.7512
