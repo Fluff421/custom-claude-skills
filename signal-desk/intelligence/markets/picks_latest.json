@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:38:58+00:00",
+ "generated_at": "2026-12-25T10:55:52+00:00",
  "date": "2026-12-25",
  "games": [
   {
@@ -67,7 +67,7 @@
      "prob": 0.3225,
      "edge": 0.01,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -209,7 +209,7 @@
      "prob": 0.4113,
      "edge": 0.0097,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -347,7 +347,7 @@
      "prob": 0.2522,
      "edge": 0.0022,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -487,7 +487,7 @@
      "prob": 0.5969,
      "edge": -0.0185,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -569,8 +569,8 @@
    "frozen": false,
    "line": 3.0,
    "total_line": 57.5,
-   "model_margin": 8.3,
-   "blend_margin": 3.2756,
+   "model_margin": 8.2,
+   "blend_margin": 3.2702999999999998,
    "proj_total": 56.918,
    "factors": [
     "injuries: home -0.38, away -0.28",
@@ -586,9 +586,9 @@
      "team": "Oregon",
      "line": -3.0,
      "price": -115.0,
-     "proj": 8.3,
-     "prob": 0.5073,
-     "edge": 5.2,
+     "proj": 8.2,
+     "prob": 0.5072,
+     "edge": 5.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -622,11 +622,11 @@
      "line": 0.0,
      "price": 140.0,
      "price_estimated": false,
-     "proj": 3.28,
-     "prob": 0.4136,
-     "edge": -0.003,
+     "proj": 3.27,
+     "prob": 0.4138,
+     "edge": -0.0029,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -647,7 +647,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6242,
+     "prob": 0.6243,
      "push": 0.0235,
      "crosses": [
       7
@@ -681,22 +681,22 @@
     {
      "team": "Oregon",
      "line": -6.0,
-     "prob": 0.4099
+     "prob": 0.4098
     },
     {
      "team": "Houston",
      "line": 0.0,
-     "prob": 0.403
+     "prob": 0.4032
     },
     {
      "team": "Oregon",
      "line": 0.0,
-     "prob": 0.5722
+     "prob": 0.5721
     },
     {
      "team": "Houston",
      "line": 6.0,
-     "prob": 0.5627
+     "prob": 0.5628
     }
    ]
   },
@@ -765,7 +765,7 @@
      "prob": 0.8501,
      "edge": -0.0166,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -904,7 +904,7 @@
      "prob": 0.5709,
      "edge": -0.0036,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1045,7 +1045,7 @@
      "prob": 0.4469,
      "edge": 0.0044,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1189,7 +1189,7 @@
      "prob": 0.6217,
      "edge": -0.0173,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1331,7 +1331,7 @@
      "prob": 0.3933,
      "edge": 0.027,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1470,7 +1470,7 @@
      "prob": 0.3256,
      "edge": 0.003,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1611,7 +1611,7 @@
      "prob": 0.5934,
      "edge": -0.0066,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1753,7 +1753,7 @@
      "prob": 0.2925,
      "edge": -0.0078,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1892,7 +1892,7 @@
      "prob": 0.4092,
      "edge": -0.004,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2026,7 +2026,7 @@
      "prob": 0.1237,
      "edge": -0.0191,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2163,7 +2163,7 @@
      "prob": 0.3611,
      "edge": 0.004,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2262,15 +2262,15 @@
      "market": "spread",
      "side": "home",
      "team": "Indianapolis Colts",
-     "line": 8.5,
+     "line": 7.5,
      "price": -104.0,
      "proj": -3.7,
-     "prob": 0.5637,
-     "edge": 6.6,
+     "prob": 0.5541,
+     "edge": 5.6,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Indianapolis Colts +8.5 (spread)",
+     "selection": "Indianapolis Colts +7.5 (spread)",
      "game_id": "rec_8cbe9d9a06ca4e",
      "game": "Cincinnati Bengals @ Indianapolis Colts",
      "priority": "primary",
@@ -2298,18 +2298,18 @@
      "side": "home",
      "team": "Indianapolis Colts",
      "line": 0.0,
-     "price": 307.0,
+     "price": 306.0,
      "price_estimated": false,
      "proj": -5.41,
      "prob": 0.3312,
-     "edge": 0.0855,
+     "edge": 0.0849,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Indianapolis Colts ML +307",
+     "selection": "Indianapolis Colts ML +306",
      "game_id": "rec_8cbe9d9a06ca4e",
      "game": "Cincinnati Bengals @ Indianapolis Colts",
      "priority": "primary",
@@ -2441,7 +2441,7 @@
      "prob": 0.5426,
      "edge": -0.0029,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2581,7 +2581,7 @@
      "prob": 0.385,
      "edge": 0.0062,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2720,7 +2720,7 @@
      "prob": 0.555,
      "edge": -0.0195,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2803,8 +2803,8 @@
    "frozen": false,
    "line": -5.5,
    "total_line": 50.5,
-   "model_margin": -2.8,
-   "blend_margin": -5.3568999999999996,
+   "model_margin": -2.7,
+   "blend_margin": -5.3516,
    "proj_total": 51.251,
    "factors": [
     "weather +0.1 to home",
@@ -2822,9 +2822,9 @@
      "team": "Pittsburgh",
      "line": 5.5,
      "price": -110.0,
-     "proj": -2.8,
-     "prob": 0.5038,
-     "edge": 2.7,
+     "proj": -2.7,
+     "prob": 0.5039,
+     "edge": 2.8,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2858,11 +2858,11 @@
      "line": 0.0,
      "price": 180.0,
      "price_estimated": false,
-     "proj": -5.36,
-     "prob": 0.3606,
-     "edge": 0.0034,
+     "proj": -5.35,
+     "prob": 0.3607,
+     "edge": 0.0036,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -2883,7 +2883,7 @@
      "base_line": 5.5,
      "line": 11.5,
      "price": 0.0,
-     "prob": 0.6448,
+     "prob": 0.6449,
      "push": 0,
      "crosses": [
       7
@@ -2917,22 +2917,22 @@
     {
      "team": "Pittsburgh",
      "line": 2.5,
-     "prob": 0.4243
+     "prob": 0.4244
     },
     {
      "team": "James Madison",
      "line": -8.5,
-     "prob": 0.4057
+     "prob": 0.4056
     },
     {
      "team": "Pittsburgh",
      "line": 8.5,
-     "prob": 0.5943
+     "prob": 0.5944
     },
     {
      "team": "James Madison",
      "line": -2.5,
-     "prob": 0.5757
+     "prob": 0.5756
     }
    ]
   },
@@ -2944,8 +2944,8 @@
    "frozen": false,
    "line": -3.0,
    "total_line": 46.5,
-   "model_margin": 0.40000000000000036,
-   "blend_margin": -2.8251,
+   "model_margin": 0.3000000000000007,
+   "blend_margin": -2.8304,
    "proj_total": 49.238,
    "factors": [
     "injuries: home -0.32, away -0.24",
@@ -2961,9 +2961,9 @@
      "team": "Nebraska",
      "line": 3.0,
      "price": -120.0,
-     "proj": 0.40000000000000036,
-     "prob": 0.5046,
-     "edge": 3.3,
+     "proj": 0.3000000000000007,
+     "prob": 0.5045,
+     "edge": 3.2,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2998,10 +2998,10 @@
      "price": 124.0,
      "price_estimated": false,
      "proj": -2.83,
-     "prob": 0.4254,
-     "edge": -0.0211,
+     "prob": 0.4252,
+     "edge": -0.0212,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3022,7 +3022,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6334,
+     "prob": 0.6333,
      "push": 0.0233,
      "crosses": [
       7
@@ -3056,22 +3056,22 @@
     {
      "team": "Nebraska",
      "line": 0.0,
-     "prob": 0.4145
+     "prob": 0.4143
     },
     {
      "team": "Florida",
      "line": -6.0,
-     "prob": 0.3985
+     "prob": 0.3987
     },
     {
      "team": "Nebraska",
      "line": 6.0,
-     "prob": 0.5742
+     "prob": 0.5741
     },
     {
      "team": "Florida",
      "line": 0.0,
-     "prob": 0.5607
+     "prob": 0.5608
     }
    ]
   },
@@ -3140,7 +3140,7 @@
      "prob": 0.5336,
      "edge": -0.0077,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3283,7 +3283,7 @@
      "prob": 0.29,
      "edge": 0.0145,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3423,7 +3423,7 @@
      "prob": 0.2787,
      "edge": 0.0048,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3562,7 +3562,7 @@
      "prob": 0.4207,
      "edge": 0.0191,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3703,7 +3703,7 @@
      "prob": 0.3129,
      "edge": 0.0042,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3846,7 +3846,7 @@
      "prob": 0.4361,
      "edge": 0.0014,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -3988,7 +3988,7 @@
      "prob": 0.635,
      "edge": 0.0318,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Lean",
@@ -4129,7 +4129,7 @@
      "prob": 0.4321,
      "edge": 0.0631,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "Strong Play",
@@ -4267,7 +4267,7 @@
      "prob": 0.4207,
      "edge": 0.004,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4349,8 +4349,8 @@
    "frozen": false,
    "line": 1.5,
    "total_line": 48.5,
-   "model_margin": 3.7,
-   "blend_margin": 1.5954,
+   "model_margin": 3.8000000000000003,
+   "blend_margin": 1.6007,
    "proj_total": 49.737,
    "factors": [
     "weather -0.1 to home",
@@ -4368,9 +4368,9 @@
      "team": "Virginia Tech",
      "line": -1.5,
      "price": -118.0,
-     "proj": 3.7,
-     "prob": 0.5025,
-     "edge": 1.8,
+     "proj": 3.8000000000000003,
+     "prob": 0.5027,
+     "edge": 1.9,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4405,10 +4405,10 @@
      "price": 110.0,
      "price_estimated": false,
      "proj": 1.6,
-     "prob": 0.4577,
-     "edge": -0.0185,
+     "prob": 0.4575,
+     "edge": -0.0187,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4429,7 +4429,7 @@
      "base_line": 1.5,
      "line": 7.5,
      "price": 0.0,
-     "prob": 0.6385,
+     "prob": 0.6384,
      "push": 0,
      "crosses": [
       3,
@@ -4464,22 +4464,22 @@
     {
      "team": "Virginia Tech",
      "line": -4.5,
-     "prob": 0.4193
+     "prob": 0.4194
     },
     {
      "team": "Army",
      "line": -1.5,
-     "prob": 0.421
+     "prob": 0.4209
     },
     {
      "team": "Virginia Tech",
      "line": 1.5,
-     "prob": 0.579
+     "prob": 0.5791
     },
     {
      "team": "Army",
      "line": 4.5,
-     "prob": 0.5807
+     "prob": 0.5806
     }
    ]
   },
@@ -4551,7 +4551,7 @@
      "prob": 0.3878,
      "edge": 0.0229,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4690,7 +4690,7 @@
      "prob": 0.4272,
      "edge": 0.0034,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4772,8 +4772,8 @@
    "frozen": false,
    "line": 3.0,
    "total_line": 42.5,
-   "model_margin": 2.0,
-   "blend_margin": 2.9364,
+   "model_margin": 1.9000000000000004,
+   "blend_margin": 2.9311,
    "proj_total": 46.425999999999995,
    "factors": [
     "injuries: home -0.42, away -0.2",
@@ -4789,9 +4789,9 @@
      "team": "Baylor",
      "line": 3.0,
      "price": -112.0,
-     "proj": 2.0,
-     "prob": 0.5017,
-     "edge": 1.2,
+     "proj": 1.9000000000000004,
+     "prob": 0.5018,
+     "edge": 1.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4825,11 +4825,11 @@
      "line": 0.0,
      "price": 130.0,
      "price_estimated": false,
-     "proj": 2.94,
-     "prob": 0.4225,
-     "edge": -0.0123,
+     "proj": 2.93,
+     "prob": 0.4226,
+     "edge": -0.0122,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4850,7 +4850,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6312,
+     "prob": 0.6313,
      "push": 0.0233,
      "crosses": [
       7
@@ -4884,22 +4884,22 @@
     {
      "team": "Missouri",
      "line": -6.0,
-     "prob": 0.4014
+     "prob": 0.4012
     },
     {
      "team": "Baylor",
      "line": 0.0,
-     "prob": 0.4116
+     "prob": 0.4118
     },
     {
      "team": "Missouri",
      "line": 0.0,
-     "prob": 0.5635
+     "prob": 0.5634
     },
     {
      "team": "Baylor",
      "line": 6.0,
-     "prob": 0.5714
+     "prob": 0.5715
     }
    ]
   },
@@ -4911,8 +4911,8 @@
    "frozen": false,
    "line": -3.5,
    "total_line": 45.5,
-   "model_margin": 1.6999999999999993,
-   "blend_margin": -3.235,
+   "model_margin": 1.799999999999999,
+   "blend_margin": -3.2297000000000002,
    "proj_total": 48.62,
    "factors": [
     "injuries: home -0.15, away -0.0",
@@ -4928,9 +4928,9 @@
      "team": "Central Michigan",
      "line": 3.5,
      "price": -110.0,
-     "proj": 1.6999999999999993,
-     "prob": 0.507,
-     "edge": 5.0,
+     "proj": 1.799999999999999,
+     "prob": 0.5072,
+     "edge": 5.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4965,10 +4965,10 @@
      "price": 145.0,
      "price_estimated": false,
      "proj": -3.23,
-     "prob": 0.4147,
-     "edge": 0.0065,
+     "prob": 0.4148,
+     "edge": 0.0067,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -4989,7 +4989,7 @@
      "base_line": 3.5,
      "line": 9.5,
      "price": 0.0,
-     "prob": 0.645,
+     "prob": 0.6451,
      "push": 0,
      "crosses": [
       7
@@ -5023,22 +5023,22 @@
     {
      "team": "Central Michigan",
      "line": 0.5,
-     "prob": 0.4288
+     "prob": 0.4289
     },
     {
      "team": "Marshall",
      "line": -6.5,
-     "prob": 0.4089
+     "prob": 0.4088
     },
     {
      "team": "Central Michigan",
      "line": 6.5,
-     "prob": 0.5911
+     "prob": 0.5912
     },
     {
      "team": "Marshall",
      "line": -0.5,
-     "prob": 0.5712
+     "prob": 0.5711
     }
    ]
   }
@@ -5627,45 +5627,6 @@
      "legs": [
       {
        "game_id": "rec_8cbe9d9a06ca4e",
-       "market_kind": "spread",
-       "side": "home",
-       "prob": 0.5637,
-       "price": -104.0,
-       "pro_favorite": false,
-       "selection": "Indianapolis Colts +8.5 (spread)",
-       "game": "Cincinnati Bengals @ Indianapolis Colts",
-       "line": 8.5,
-       "grade_market": "spread"
-      },
-      {
-       "game_id": "rec_8cbe9d9a06ca4e",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.5923,
-       "price": -104.0,
-       "pro_favorite": false,
-       "selection": "Under 53.5",
-       "game": "Cincinnati Bengals @ Indianapolis Colts",
-       "line": 53.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3321,
-     "price": 285,
-     "break_even_prob": 0.2599,
-     "break_even_price": 285,
-     "edge": 0.0721,
-     "edge_unit": "prob",
-     "tier": "Strong Play",
-     "units": 0.5,
-     "same_game": true
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_8cbe9d9a06ca4e",
        "market_kind": "total",
        "side": "under",
        "prob": 0.5923,
@@ -5681,9 +5642,9 @@
        "market_kind": "moneyline",
        "side": "home",
        "prob": 0.3312,
-       "price": 307.0,
+       "price": 306.0,
        "pro_favorite": false,
-       "selection": "Indianapolis Colts ML +307",
+       "selection": "Indianapolis Colts ML +306",
        "game": "Cincinnati Bengals @ Indianapolis Colts",
        "line": 0.0,
        "grade_market": "moneyline"
@@ -5691,10 +5652,10 @@
      ],
      "n_legs": 2,
      "prob": 0.1971,
-     "price": 698,
-     "break_even_prob": 0.1253,
-     "break_even_price": 698,
-     "edge": 0.0718,
+     "price": 696,
+     "break_even_prob": 0.1256,
+     "break_even_price": 696,
+     "edge": 0.0715,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
@@ -5734,6 +5695,45 @@
      "break_even_prob": 0.3075,
      "break_even_price": 225,
      "edge": 0.0686,
+     "edge_unit": "prob",
+     "tier": "Strong Play",
+     "units": 0.5,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_8cbe9d9a06ca4e",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5923,
+       "price": -104.0,
+       "pro_favorite": false,
+       "selection": "Under 53.5",
+       "game": "Cincinnati Bengals @ Indianapolis Colts",
+       "line": 53.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_d227b62e83bf4c",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.4321,
+       "price": 171.0,
+       "pro_favorite": false,
+       "selection": "Dallas Cowboys ML +171",
+       "game": "Jacksonville Jaguars @ Dallas Cowboys",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2559,
+     "price": 432,
+     "break_even_prob": 0.1881,
+     "break_even_price": 432,
+     "edge": 0.0678,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
