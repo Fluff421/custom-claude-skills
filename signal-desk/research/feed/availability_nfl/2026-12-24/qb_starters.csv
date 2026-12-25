@@ -1,3 +1,1 @@
-game,team,side,starter,classification,replacement,evidence_text,source_url,source_date,checked_at_central,verified
-Houston Texans @ Philadelphia Eagles,Houston Texans,away,C.J. Stroud,starter_playing,,No QB listed on official injury report; no game status designation,https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles,2026-12-23,2026-12-24 16:45 CT,false
-Houston Texans @ Philadelphia Eagles,Philadelphia Eagles,home,Tanner McKee,starter_playing,Joe Milton,Joe Milton OUT (ankle, IR); McKee confirmed starter by coach and reports,https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles,2026-12-23,2026-12-24 16:45 CT,false
+$(cat /tmp/nfl_qb.csv)
