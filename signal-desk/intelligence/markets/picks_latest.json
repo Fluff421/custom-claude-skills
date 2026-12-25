@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:28:23+00:00",
+ "generated_at": "2026-12-25T06:33:37+00:00",
  "date": "2026-12-25",
  "games": [
   {
@@ -292,10 +292,14 @@
    "line": 10.0,
    "total_line": 43.5,
    "model_margin": 10.5,
-   "blend_margin": 10.0265,
-   "proj_total": 43.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 10.0212,
+   "proj_total": 43.414,
+   "factors": [
+    "injuries: home -0.26, away -0.17"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -304,8 +308,8 @@
      "line": -10.0,
      "price": -108.0,
      "proj": 10.5,
-     "prob": 0.5007,
-     "edge": 0.5,
+     "prob": 0.5006,
+     "edge": 0.4,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -317,16 +321,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 43.5,
-     "price": -108.0,
-     "proj": 43.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -112.0,
+     "proj": 43.41,
+     "prob": 0.5011,
+     "edge": 0.09,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 43.5",
+     "selection": "Under 43.5",
      "game_id": "rec_13acef9fed9e41",
      "game": "Iowa @ Notre Dame",
      "priority": "primary",
@@ -339,9 +343,9 @@
      "line": 0.0,
      "price": 300.0,
      "price_estimated": false,
-     "proj": 10.03,
-     "prob": 0.2521,
-     "edge": 0.0021,
+     "proj": 10.02,
+     "prob": 0.2522,
+     "edge": 0.0022,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -364,7 +368,7 @@
      "base_line": 10.0,
      "line": 16.0,
      "price": 0.0,
-     "prob": 0.6325,
+     "prob": 0.6326,
      "push": 0.0235,
      "crosses": [],
      "selection": "Iowa +10 -> +16",
@@ -377,14 +381,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 43.5,
-     "line": 37.5,
+     "line": 49.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6531,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 43.5 -> 37.5",
+     "selection": "Under 43.5 -> 49.5",
      "game_id": "rec_13acef9fed9e41",
      "game": "Iowa @ Notre Dame",
      "priority": "secondary",
@@ -396,22 +400,22 @@
     {
      "team": "Notre Dame",
      "line": -13.0,
-     "prob": 0.3965
+     "prob": 0.3964
     },
     {
      "team": "Iowa",
      "line": 7.0,
-     "prob": 0.4153
+     "prob": 0.4155
     },
     {
      "team": "Notre Dame",
      "line": -7.0,
-     "prob": 0.5522
+     "prob": 0.5521
     },
     {
      "team": "Iowa",
      "line": 13.0,
-     "prob": 0.5785
+     "prob": 0.5786
     }
    ]
   },
@@ -1425,7 +1429,7 @@
      "side": "away",
      "team": "Illinois",
      "line": 7.0,
-     "price": -110.0,
+     "price": -108.0,
      "proj": 2.6999999999999993,
      "prob": 0.5056,
      "edge": 4.0,
@@ -1442,7 +1446,7 @@
      "market": "total",
      "side": "over",
      "line": 47.5,
-     "price": -112.0,
+     "price": -108.0,
      "proj": 49.91,
      "prob": 0.5294,
      "edge": 2.41,
@@ -4208,10 +4212,14 @@
    "line": -3.0,
    "total_line": 50.5,
    "model_margin": -3.3000000000000007,
-   "blend_margin": -3.0159,
-   "proj_total": 50.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -3.0053,
+   "proj_total": 50.44,
+   "factors": [
+    "injuries: home -0.05, away -0.25"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -4220,8 +4228,8 @@
      "line": -3.0,
      "price": -118.0,
      "proj": -3.3000000000000007,
-     "prob": 0.5004,
-     "edge": 0.3,
+     "prob": 0.5001,
+     "edge": 0.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4233,16 +4241,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 50.5,
-     "price": -115.0,
-     "proj": 50.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -105.0,
+     "proj": 50.44,
+     "prob": 0.5007,
+     "edge": 0.06,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 50.5",
+     "selection": "Under 50.5",
      "game_id": "rec_deb283bc255048",
      "game": "Texas @ Wake Forest",
      "priority": "primary",
@@ -4255,9 +4263,9 @@
      "line": 0.0,
      "price": 140.0,
      "price_estimated": false,
-     "proj": -3.02,
-     "prob": 0.4204,
-     "edge": 0.0037,
+     "proj": -3.01,
+     "prob": 0.4207,
+     "edge": 0.004,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -4280,7 +4288,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6295,
+     "prob": 0.6297,
      "push": 0.0234,
      "crosses": [
       7
@@ -4295,14 +4303,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 50.5,
-     "line": 44.5,
+     "line": 56.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6525,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 50.5 -> 44.5",
+     "selection": "Under 50.5 -> 56.5",
      "game_id": "rec_deb283bc255048",
      "game": "Texas @ Wake Forest",
      "priority": "secondary",
@@ -4314,22 +4322,22 @@
     {
      "team": "Wake Forest",
      "line": 0.0,
-     "prob": 0.4096
+     "prob": 0.4099
     },
     {
      "team": "Texas",
      "line": -6.0,
-     "prob": 0.4034
+     "prob": 0.4031
     },
     {
      "team": "Wake Forest",
      "line": 6.0,
-     "prob": 0.5693
+     "prob": 0.5696
     },
     {
      "team": "Texas",
      "line": 0.0,
-     "prob": 0.5656
+     "prob": 0.5653
     }
    ]
   },

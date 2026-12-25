@@ -9,8 +9,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | spread | Louisville +7.5 (spread) | 52% | +11.0 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Louisville @ Auburn | moneyline | Louisville ML +220 | 32% | +1.0% | No Play | 0 |
-| Iowa @ Notre Dame | spread | Notre Dame -10 (spread) | 50% | +0.5 pts | No Play | 0 |
-| Iowa @ Notre Dame | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
+| Iowa @ Notre Dame | spread | Notre Dame -10 (spread) | 50% | +0.4 pts | No Play | 0 |
+| Iowa @ Notre Dame | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +300 | 25% | +0.2% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.2 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
@@ -51,8 +51,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 62.5 | 52% | +2.0 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 53% | -0.8% | No Play | 0 |
-| Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.3 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 50.5 | 50% | +0.0 pts | No Play | 0 |
+| Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Under 50.5 | 50% | +0.1 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.4% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 48.5 | 52% | +1.2 pts | No Play | 0 |
