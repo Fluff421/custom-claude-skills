@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +233 | 29% | -0.9% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 56% | +5.7 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.8 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +314 | 33% | +9.1% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 33% | +9.0% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | +1.5 pts | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +263 | 29% | +1.5% | No Play | 0 |
@@ -133,7 +133,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 48.5 + Under 53.5: model 34.5%, needs +270 to break even (reference payout +270), edge +7.5%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +314: model 19.7%, needs +712 to break even (reference payout +712), edge +7.4%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +313: model 19.7%, needs +710 to break even (reference payout +710), edge +7.4%, Strong Play
 - Under 52.5 + Under 53.5: model 34.1%, needs +273 to break even (reference payout +273), edge +7.3%, Strong Play
 - Under 53.5 + Tampa Bay Buccaneers ML -152: model 37.6%, needs +225 to break even (reference payout +225), edge +6.9%, Strong Play
 - Under 53.5 + Dallas Cowboys ML +171: model 25.6%, needs +432 to break even (reference payout +432), edge +6.8%, Strong Play
