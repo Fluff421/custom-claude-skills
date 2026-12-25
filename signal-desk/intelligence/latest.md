@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-24
+# Signal Desk intelligence report, 2026-12-25
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -19,7 +19,7 @@ Overall graded picks: 218-227 (Brier 0.2544).
 - Tennessee Titans @ Las Vegas Raiders: injuries: home loses 0.48 pts, away loses 0.36 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.35 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-24] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-24] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 28. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +7 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
+Tracking picks (paper, 0u): 31. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Iowa @ Notre Dame -> Notre Dame -10 (spread); Houston @ Oregon -> Oregon -3 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +7 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -137,8 +137,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Buffalo Bills @ Denver Broncos; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets; Green Bay Packers @ Chicago Bears
-- NCAAF quarterback checks cover 0 of 17 games (comes from the Grok feed only)
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Buffalo Bills @ Denver Broncos; Iowa @ Notre Dame; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets
+- NCAAF quarterback checks cover 0 of 20 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -152,7 +152,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Green Bay Packers @ Chicago Bears | total | Under 47.5 | 57% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +313 | 33% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +308 | 33% | Lean | 0.5 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -152 | 64% | Lean | 0.5 |
@@ -167,8 +167,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.2%, needs +160 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 39.2%, needs +160 to break even, edge +0.7%, No Play
 - NFL parlay: Under 47.5 + Under 53.5 | model 33.9%, needs +283 to break even, edge +7.8%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +313 | model 19.7%, needs +710 to break even, edge +7.4%, Strong Play
 - NFL parlay: Under 52.5 + Under 53.5 | model 34.1%, needs +273 to break even, edge +7.3%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +308 | model 19.7%, needs +700 to break even, edge +7.2%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 47.5 -> 53.5 | model 51.1%, needs +160 to break even, edge +12.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 50.5 -> 56.5 | model 49.9%, needs +160 to break even, edge +11.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 47.5 -> 53.5 + Under 50.5 -> 56.5 | model 49.7%, needs +160 to break even, edge +11.2%, Max Play
