@@ -45,6 +45,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 62.5 | 52% | +2.0 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 53% | -0.8% | No Play | 0 |
+| San Diego State @ UNLV | spread | San Diego State +5.5 (spread) | 50% | +2.4 pts | No Play | 0 |
+| San Diego State @ UNLV | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
+| San Diego State @ UNLV | moneyline | San Diego State ML +225 | 33% | +1.8% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 48.5 | 52% | +1.2 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.8% | No Play | 0 |
