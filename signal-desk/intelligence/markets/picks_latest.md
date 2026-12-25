@@ -15,9 +15,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.2 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 41% | -0.3% | No Play | 0 |
-| East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.7 pts | No Play | 0 |
+| East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
-| East Carolina @ South Carolina | moneyline | East Carolina ML +470 | 17% | -1.0% | No Play | 0 |
+| East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -2.5 (spread) | 50% | +3.4 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -135 | 57% | -0.4% | No Play | 0 |
@@ -90,42 +90,42 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 52.5 | 58% | +2.3 pts | Lean | 0.5 |
 | Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +149 | 41% | +1.0% | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.2 pts | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | spread | Baltimore Ravens -3 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -160 | 60% | -1.7% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -160 | 60% | -1.8% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +126 | 45% | +0.4% | No Play | 0 |
-| Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3 (spread) | 52% | +1.3 pts | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 47.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -1.2% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -172 | 62% | -1.1% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +173 | 39% | +2.7% | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.3 pts | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +174 | 39% | +2.8% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.1 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -149 | 59% | -0.6% | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6.5 (spread) | 51% | +0.8 pts | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 59% | -0.7% | No Play | 0 |
+| Arizona Cardinals @ New Orleans Saints | spread | New Orleans Saints -6.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | total | Over 44.5 | 53% | +1.0 pts | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +233 | 29% | -0.9% | No Play | 0 |
-| Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +7.5 (spread) | 56% | +5.7 pts | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +233 | 29% | -0.8% | No Play | 0 |
+| Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +8.5 (spread) | 56% | +6.6 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | +2.8 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +308 | 33% | +8.7% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +307 | 31% | +6.7% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +7 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | +1.5 pts | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +263 | 29% | +1.5% | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.8 pts | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.6 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.4% | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 52% | +1.3 pts | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +265 | 28% | +0.5% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +3 (spread) | 52% | +1.4 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 53% | +0.8 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 42% | +1.8% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +149 | 42% | +1.9% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 50% | +0.1 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.1 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +224 | 31% | +0.4% | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.9 pts | Lean | 0.5 |
+| Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 52% | +0.6 pts | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 44% | +0.4% | No Play | 0 |
+| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 44% | +0.1% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 42.5 | 52% | +0.5 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -152 | 64% | +3.2% | Lean | 0.5 |
@@ -134,15 +134,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | +6.3% | Strong Play | 1 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 42.5 | 50% | +0.0 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.4% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +174 | 39% | +2.3% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Under 47.5 + Under 53.5: model 33.9%, needs +283 to break even (reference payout +283), edge +7.8%, Strong Play
 - Under 52.5 + Under 53.5: model 34.1%, needs +273 to break even (reference payout +273), edge +7.3%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +308: model 19.7%, needs +700 to break even (reference payout +700), edge +7.2%, Strong Play
 - Under 53.5 + Tampa Bay Buccaneers ML -152: model 37.6%, needs +225 to break even (reference payout +225), edge +6.9%, Strong Play
 - Under 53.5 + Dallas Cowboys ML +171: model 25.6%, needs +432 to break even (reference payout +432), edge +6.8%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +307: model 18.7%, needs +698 to break even (reference payout +698), edge +6.2%, Strong Play
 
 ### NFL Best 6-point teasers
 
