@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +126 | 45% | +0.4% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 47.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -167 | 61% | -1.5% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -165 | 61% | -1.2% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +173 | 39% | +2.7% | No Play | 0 |
