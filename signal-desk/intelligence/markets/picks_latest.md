@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Buffalo Bills @ Denver Broncos | spread | Denver Broncos +3 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Buffalo Bills @ Denver Broncos | total | Under 53.5 | 56% | +1.8 pts | Lean | 0.5 |
-| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +141 | 41% | -0.5% | No Play | 0 |
+| Buffalo Bills @ Denver Broncos | moneyline | Denver Broncos ML +144 | 41% | +0.0% | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 51% | +0.4 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | moneyline | Cleveland Browns ML +136 | 41% | -1.6% | No Play | 0 |
