@@ -10,18 +10,16 @@ Overall graded picks: 217-226 (Brier 0.2544).
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 53.3% | 3.4 |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +7.5 (spread) | 0.5 | 55.5% | 5.7 |
-| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.6% | 2.7 |
-| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +3 (spread) | 0.5 | 53.6% | 3.7 |
+| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +3 (spread) | 0.5 | 53.5% | 3.6 |
 | Tennessee Titans @ Las Vegas Raiders | 2026-12-27 | Lean | Tennessee Titans +3 (spread) | 0.5 | 52.8% | 2.9 |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 53.6% | 3.7 |
 - Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 0.63 pts, away loses 0.49 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 0.36 pts, away loses 2.4 pts; QB: HOME QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-24] | AWAY QB QUESTIONABLE Joe Burrow -> Joe Flacco [auto espn 2026-12-24]; weather: indoor | sev=0.00
-- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 0.9 pts, away loses 0.9 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 77F, wind 8mph, precip 40% | sev=0.00 | open-meteo
-- New England Patriots @ New York Jets: injuries: home loses 0.85 pts, away loses 0.42 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-24] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-24] [priced: Drake Maye led passing 2026-11-08]; weather: 46F, wind 8mph, precip 9% | sev=0.00 | open-meteo
+- New England Patriots @ New York Jets: injuries: home loses 0.73 pts, away loses 0.42 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-24] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-24] [priced: Drake Maye led passing 2026-11-08]; weather: 46F, wind 8mph, precip 9% | sev=0.00 | open-meteo
 - Tennessee Titans @ Las Vegas Raiders: injuries: home loses 0.48 pts, away loses 0.36 pts; travel +0.5 pts to home; revenge -0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.26 pts, away loses 0.35 pts; travel +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-24] | AWAY QB QUESTIONABLE Trevor Lawrence -> Quinn Ewers [auto espn 2026-12-24] [priced: Quinn Ewers led passing 2026-12-20]; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 29. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +7 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
+Tracking picks (paper, 0u): 30. Examples: East Carolina @ South Carolina -> South Carolina -14.5 (spread); Houston @ Oregon -> Oregon -3 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +7 (spread); Arizona Cardinals @ New Orleans Saints -> New Orleans Saints -6.5 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread); Washington Commanders @ Minnesota Vikings -> Minnesota Vikings -7 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -29,65 +27,65 @@ Tracking picks (paper, 0u): 29. Examples: East Carolina @ South Carolina -> Sout
 |---|---|---|---|---|---|---|---|
 | Wyoming @ Tulane | No Play | Tulane +1.5 (spread) | Loss | -8.0 | 1.1 |  | 0.0 |
 | Louisiana @ Jacksonville State | No Play | Jacksonville State +3.5 (spread) | Loss | -6.0 | -1.0 |  | -0.5 |
-| Liberty @ New Mexico | No Play | New Mexico +3 (spread) | Win | 14.0 | 2.9 |  | 0.0 |
-| UTSA @ Air Force | No Play | UTSA +9.5 (spread) | Loss | 24.0 | 0.4 |  | 0.0 |
 | Stanford @ Oregon State | No Play | Oregon State -1.5 (spread) | Loss | -15.0 | 9.2 |  | 0.0 |
+| UTSA @ Air Force | No Play | UTSA +9.5 (spread) | Loss | 24.0 | 0.4 |  | 0.0 |
+| Liberty @ New Mexico | No Play | New Mexico +3 (spread) | Win | 14.0 | 2.9 |  | 0.0 |
 | Toledo @ Georgia Southern | No Play | Toledo +10.5 (spread) | Win | 8.0 | 7.5 |  | 0.0 |
 | Delaware @ Miami (OH) | No Play | Miami (OH) +3 (spread) | Win | 19.0 | 1.4 |  | 0.0 |
 | Arizona State @ Washington | No Play | Arizona State +9.5 (spread) | Loss | 18.0 | 6.3 |  | 0.0 |
-| Western Michigan @ Texas State | No Play | Western Michigan +14 (spread) | Loss | 48.0 | 8.1 |  | 0.5 |
 | App State @ Middle Tennessee | No Play | Middle Tennessee +7 (spread) | Loss | -35.0 | -2.6 |  | 0.0 |
+| Western Michigan @ Texas State | No Play | Western Michigan +14 (spread) | Loss | 48.0 | 8.1 |  | 0.5 |
 | New England Patriots @ Kansas City Chiefs | No Play | Kansas City Chiefs -10.5 (spread) | Loss | -3.0 | 10.9 |  | 0.0 |
-| Miami Dolphins @ Green Bay Packers | No Play | Miami Dolphins +13.5 (spread) | Loss | 21.0 | 12.9 |  | 0.0 |
-| New Orleans Saints @ Tampa Bay Buccaneers | Lean | Tampa Bay Buccaneers -6.5 (spread) | Loss | -12.0 | 8.7 |  | 0.0 |
-| Detroit Lions @ Minnesota Vikings | No Play | Minnesota Vikings -3.5 (spread) | Loss | -3.0 | 0.8 |  | 0.0 |
 | Cincinnati Bengals @ Carolina Panthers | No Play | Cincinnati Bengals -3 (spread) | Loss | 25.0 | -2.3 |  | 0.0 |
-| Jacksonville Jaguars @ Houston Texans | Lean | Houston Texans -3.5 (spread) | Loss | -6.0 | 4.5 |  | 0.0 |
-| Indianapolis Colts @ Tennessee Titans | Lean | Indianapolis Colts +1.5 (spread) | Loss | 6.0 | -1.4 |  | 0.0 |
-| New York Jets @ Arizona Cardinals | Lean | Arizona Cardinals +4.5 (spread) | Loss | -21.0 | -2.6 |  | 0.0 |
-| Atlanta Falcons @ Washington Commanders | Lean | Washington Commanders -5.5 (spread) | Loss | -1.0 | 8.1 |  | 0.0 |
-| Baltimore Ravens @ Pittsburgh Steelers | Lean | Pittsburgh Steelers -2.5 (spread) | Loss | 0.0 | 5.4 |  | 0.0 |
-| Denver Broncos @ Las Vegas Raiders | No Play | Denver Broncos -6.5 (spread) | Loss | -1.0 | -8.6 |  | 0.0 |
-| Dallas Cowboys @ Los Angeles Rams | No Play | Los Angeles Rams -3.5 (spread) | Win | 7.0 | 5.3 |  | 0.0 |
+| Miami Dolphins @ Green Bay Packers | No Play | Miami Dolphins +13.5 (spread) | Loss | 21.0 | 12.9 |  | 0.0 |
 | Cleveland Browns @ New York Giants | No Play | New York Giants -2.5 (spread) | Win | 8.0 | 4.2 |  | 0.0 |
-| Seattle Seahawks @ Philadelphia Eagles | No Play | Philadelphia Eagles +11.5 (spread) | Win | -8.0 | -11.3 |  | 0.0 |
-| Chicago Bears @ Buffalo Bills | No Play | Buffalo Bills -3 (spread) | Win | 6.0 | 3.2 |  | 0.0 |
-| Boise State @ Texas | No Play | Boise State +17.5 (spread) | Loss | 26.0 | 17.6 |  | 0.0 |
+| Baltimore Ravens @ Pittsburgh Steelers | Lean | Pittsburgh Steelers -2.5 (spread) | Loss | 0.0 | 5.4 |  | 0.0 |
+| Detroit Lions @ Minnesota Vikings | No Play | Minnesota Vikings -3.5 (spread) | Loss | -3.0 | 0.8 |  | 0.0 |
+| New York Jets @ Arizona Cardinals | Lean | Arizona Cardinals +4.5 (spread) | Loss | -21.0 | -2.6 |  | 0.0 |
+| New Orleans Saints @ Tampa Bay Buccaneers | Lean | Tampa Bay Buccaneers -6.5 (spread) | Loss | -12.0 | 8.7 |  | 0.0 |
+| Denver Broncos @ Las Vegas Raiders | No Play | Denver Broncos -6.5 (spread) | Loss | -1.0 | -8.6 |  | 0.0 |
+| Indianapolis Colts @ Tennessee Titans | Lean | Indianapolis Colts +1.5 (spread) | Loss | 6.0 | -1.4 |  | 0.0 |
+| Dallas Cowboys @ Los Angeles Rams | No Play | Los Angeles Rams -3.5 (spread) | Win | 7.0 | 5.3 |  | 0.0 |
+| Jacksonville Jaguars @ Houston Texans | Lean | Houston Texans -3.5 (spread) | Loss | -6.0 | 4.5 |  | 0.0 |
+| Atlanta Falcons @ Washington Commanders | Lean | Washington Commanders -5.5 (spread) | Loss | -1.0 | 8.1 |  | 0.0 |
 | Texas Tech @ Miami | No Play | Miami -7.5 (spread) | Loss | 2.0 | 8.6 |  | 0.0 |
+| Boise State @ Texas | No Play | Boise State +17.5 (spread) | Loss | 26.0 | 17.6 |  | 0.0 |
+| Chicago Bears @ Buffalo Bills | No Play | Buffalo Bills -3 (spread) | Win | 6.0 | 3.2 |  | 0.0 |
 | Iowa @ Tennessee | No Play | Tennessee -4 (spread) | Loss | -1.0 | 4.1 |  | -0.5 |
-| Cincinnati @ Alabama | Lean | Alabama -15.5 (spread) | Loss | 10.0 | 21.2 |  | 0.0 |
+| Seattle Seahawks @ Philadelphia Eagles | No Play | Philadelphia Eagles +11.5 (spread) | Win | -8.0 | -11.3 |  | 0.0 |
+| UConn @ Florida Atlantic | No Play | Florida Atlantic +1.5 (spread) | Loss | -25.0 | 1.6 |  | 0.0 |
 | Indiana @ BYU | No Play | Indiana +1.5 (spread) | Loss | 10.0 | -1.8 |  | 0.0 |
 
 ### Why each result happened
 - Wyoming @ Tulane (Loss): adjusted margin +1.4 (farther than base model); factors that pointed the wrong way: injuries +0.3; pick covered by -6.5 points
 - Louisiana @ Jacksonville State (Loss): adjusted margin -1.3 (closer than base model); factors that pointed the right way: injuries -0.3; pick covered by -2.5 points
-- Liberty @ New Mexico (Win): adjusted margin +2.4 (farther than base model); factors that pointed the wrong way: injuries -0.5; pick covered by +17.0 points
-- UTSA @ Air Force (Loss): adjusted margin +0.2 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by -14.5 points
 - Stanford @ Oregon State (Loss): adjusted margin +9.4 (farther than base model); factors that pointed the wrong way: injuries +0.2; pick covered by -16.5 points
+- UTSA @ Air Force (Loss): adjusted margin +0.2 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by -14.5 points
+- Liberty @ New Mexico (Win): adjusted margin +2.4 (farther than base model); factors that pointed the wrong way: injuries -0.5; pick covered by +17.0 points
 - Toledo @ Georgia Southern (Win): adjusted margin +7.6 (closer than base model); factors that pointed the right way: injuries +0.1; pick covered by +2.5 points
 - Delaware @ Miami (OH) (Win): adjusted margin +1.0 (farther than base model); factors that pointed the wrong way: injuries -0.4; pick covered by +22.0 points
 - Arizona State @ Washington (Loss): adjusted margin +6.3 (farther than base model); factors that pointed the right way: injuries +0.1; factors that pointed the wrong way: weather -0.2; pick covered by -8.5 points
-- Western Michigan @ Texas State (Loss): adjusted margin +7.8 (farther than base model); factors that pointed the wrong way: injuries -0.1, weather -0.2; pick covered by -34.0 points
 - App State @ Middle Tennessee (Loss): adjusted margin -2.4 (farther than base model); factors that pointed the wrong way: injuries +0.2; pick covered by -28.0 points
+- Western Michigan @ Texas State (Loss): adjusted margin +7.8 (farther than base model); factors that pointed the wrong way: injuries -0.1, weather -0.2; pick covered by -34.0 points
 - New England Patriots @ Kansas City Chiefs (Loss): adjusted margin +10.3 (closer than base model); factors that pointed the right way: injuries -0.2, lookahead -0.5, weather -0.3; factors that pointed the wrong way: travel +0.3; pick covered by -13.5 points
-- Miami Dolphins @ Green Bay Packers (Loss): adjusted margin +12.1 (farther than base model); factors that pointed the right way: travel +0.3; factors that pointed the wrong way: injuries -0.3, lookahead -0.5, weather -0.3; pick covered by -7.5 points
-- New Orleans Saints @ Tampa Bay Buccaneers (Loss): adjusted margin +9.0 (farther than base model); factors that pointed the wrong way: revenge +0.3; pick covered by -18.5 points
-- Detroit Lions @ Minnesota Vikings (Loss): adjusted margin +4.1 (farther than base model); factors that pointed the wrong way: injuries +3.0, revenge +0.3; pick covered by -6.5 points
 - Cincinnati Bengals @ Carolina Panthers (Loss): adjusted margin -3.5 (farther than base model); factors that pointed the wrong way: injuries -1.2; pick covered by -28.0 points
-- Jacksonville Jaguars @ Houston Texans (Loss): adjusted margin +7.5 (farther than base model); factors that pointed the right way: revenge -0.3; factors that pointed the wrong way: injuries +3.0, travel +0.3; pick covered by -9.5 points
-- Indianapolis Colts @ Tennessee Titans (Loss): adjusted margin -1.0 (closer than base model); factors that pointed the right way: injuries +0.2, lookahead +0.5; factors that pointed the wrong way: revenge -0.3; pick covered by -4.5 points
-- New York Jets @ Arizona Cardinals (Loss): adjusted margin -0.9 (farther than base model); factors that pointed the wrong way: injuries +0.5, rest +0.5, travel +0.7; pick covered by -16.5 points
-- Atlanta Falcons @ Washington Commanders (Loss): adjusted margin +7.8 (closer than base model); factors that pointed the right way: injuries -0.1, lookahead -0.5; factors that pointed the wrong way: revenge +0.3; pick covered by -6.5 points
-- Baltimore Ravens @ Pittsburgh Steelers (Loss): adjusted margin +4.9 (closer than base model); factors that pointed the right way: injuries -0.2, revenge -0.3; pick covered by -2.5 points
-- Denver Broncos @ Las Vegas Raiders (Loss): adjusted margin -8.1 (closer than base model); factors that pointed the right way: lookahead +0.5, revenge +0.3; factors that pointed the wrong way: injuries -0.3; pick covered by -5.5 points
-- Dallas Cowboys @ Los Angeles Rams (Win): adjusted margin +4.8 (farther than base model); factors that pointed the right way: travel +0.5; factors that pointed the wrong way: injuries -0.5, rest -0.5; pick covered by +3.5 points
+- Miami Dolphins @ Green Bay Packers (Loss): adjusted margin +12.1 (farther than base model); factors that pointed the right way: travel +0.3; factors that pointed the wrong way: injuries -0.3, lookahead -0.5, weather -0.3; pick covered by -7.5 points
 - Cleveland Browns @ New York Giants (Win): adjusted margin +3.6 (farther than base model); factors that pointed the wrong way: injuries -0.1, lookahead -0.5; pick covered by +5.5 points
-- Seattle Seahawks @ Philadelphia Eagles (Win): adjusted margin -10.7 (closer than base model); factors that pointed the right way: lookahead +0.5, travel +0.7; factors that pointed the wrong way: injuries -0.6; pick covered by +3.5 points
-- Chicago Bears @ Buffalo Bills (Win): adjusted margin +4.0 (closer than base model); factors that pointed the right way: injuries +0.8; factors that pointed the wrong way: weather -0.1; pick covered by +3.0 points
-- Boise State @ Texas (Loss): adjusted margin +17.4 (farther than base model); factors that pointed the wrong way: injuries -0.2; pick covered by -8.5 points
+- Baltimore Ravens @ Pittsburgh Steelers (Loss): adjusted margin +4.9 (closer than base model); factors that pointed the right way: injuries -0.2, revenge -0.3; pick covered by -2.5 points
+- Detroit Lions @ Minnesota Vikings (Loss): adjusted margin +4.1 (farther than base model); factors that pointed the wrong way: injuries +3.0, revenge +0.3; pick covered by -6.5 points
+- New York Jets @ Arizona Cardinals (Loss): adjusted margin -0.9 (farther than base model); factors that pointed the wrong way: injuries +0.5, rest +0.5, travel +0.7; pick covered by -16.5 points
+- New Orleans Saints @ Tampa Bay Buccaneers (Loss): adjusted margin +9.0 (farther than base model); factors that pointed the wrong way: revenge +0.3; pick covered by -18.5 points
+- Denver Broncos @ Las Vegas Raiders (Loss): adjusted margin -8.1 (closer than base model); factors that pointed the right way: lookahead +0.5, revenge +0.3; factors that pointed the wrong way: injuries -0.3; pick covered by -5.5 points
+- Indianapolis Colts @ Tennessee Titans (Loss): adjusted margin -1.0 (closer than base model); factors that pointed the right way: injuries +0.2, lookahead +0.5; factors that pointed the wrong way: revenge -0.3; pick covered by -4.5 points
+- Dallas Cowboys @ Los Angeles Rams (Win): adjusted margin +4.8 (farther than base model); factors that pointed the right way: travel +0.5; factors that pointed the wrong way: injuries -0.5, rest -0.5; pick covered by +3.5 points
+- Jacksonville Jaguars @ Houston Texans (Loss): adjusted margin +7.5 (farther than base model); factors that pointed the right way: revenge -0.3; factors that pointed the wrong way: injuries +3.0, travel +0.3; pick covered by -9.5 points
+- Atlanta Falcons @ Washington Commanders (Loss): adjusted margin +7.8 (closer than base model); factors that pointed the right way: injuries -0.1, lookahead -0.5; factors that pointed the wrong way: revenge +0.3; pick covered by -6.5 points
 - Texas Tech @ Miami (Loss): adjusted margin +8.5 (closer than base model); factors that pointed the right way: injuries -0.1; pick covered by -5.5 points
+- Boise State @ Texas (Loss): adjusted margin +17.4 (farther than base model); factors that pointed the wrong way: injuries -0.2; pick covered by -8.5 points
+- Chicago Bears @ Buffalo Bills (Win): adjusted margin +4.0 (closer than base model); factors that pointed the right way: injuries +0.8; factors that pointed the wrong way: weather -0.1; pick covered by +3.0 points
 - Iowa @ Tennessee (Loss): adjusted margin +4.1 (closer than base model); pick covered by -5.0 points
-- Cincinnati @ Alabama (Loss): adjusted margin +21.0 (closer than base model); factors that pointed the right way: injuries -0.2; pick covered by -5.5 points
+- Seattle Seahawks @ Philadelphia Eagles (Win): adjusted margin -10.7 (closer than base model); factors that pointed the right way: lookahead +0.5, travel +0.7; factors that pointed the wrong way: injuries -0.6; pick covered by +3.5 points
+- UConn @ Florida Atlantic (Loss): adjusted margin +1.9 (farther than base model); factors that pointed the right way: weather -0.1; factors that pointed the wrong way: injuries +0.1, revenge +0.3; pick covered by -23.5 points
 - Indiana @ BYU (Loss): adjusted margin -2.0 (farther than base model); factors that pointed the wrong way: injuries -0.2; pick covered by -8.5 points
 
 ## How accurate the system has been
@@ -139,7 +137,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): New York Giants @ Detroit Lions; Jacksonville Jaguars @ Dallas Cowboys; SMU @ UCLA; Florida @ Nebraska; East Carolina @ South Carolina; Baylor @ Missouri; Virginia @ Northwestern; Tampa Bay Buccaneers @ Atlanta Falcons
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Buffalo Bills @ Denver Broncos; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets; Green Bay Packers @ Chicago Bears
 - NCAAF quarterback checks cover 0 of 18 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -148,32 +146,32 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +174 | 43% | Strong Play | 1.0 |
-| Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
+| Buffalo Bills @ Denver Broncos | total | Under 52.5 | 58% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
-| Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | Lean | 0.5 |
 | Green Bay Packers @ Chicago Bears | total | Under 48.5 | 58% | Lean | 0.5 |
-| Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Buffalo Bills @ Denver Broncos | total | Under 52.5 | 57% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +182 | 39% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 59% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +302 | 33% | Lean | 0.5 |
-- NFL parlay: Under 48.5 + Under 53.5 | model 34.6%, needs +270 to break even, edge +7.6%, Strong Play
-- NFL parlay: Under 52.5 + Under 53.5 | model 34.0%, needs +273 to break even, edge +7.2%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +302 | model 19.7%, needs +689 to break even, edge +7.1%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 51.6%, needs +160 to break even, edge +13.2%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 50.3%, needs +160 to break even, edge +11.9%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5 | model 50.1%, needs +160 to break even, edge +11.6%, Max Play
-- NCAAF parlay: Over 42.5 + Over 45.5 | model 29.4%, needs +278 to break even, edge +2.9%, Lean
-- NCAAF parlay: Over 45.5 + Over 41.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
-- NCAAF parlay: Over 42.5 + Over 41.5 | model 30.2%, needs +261 to break even, edge +2.5%, Lean
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +314 | 33% | Lean | 0.5 |
+| Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | Lean | 0.5 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -152 | 64% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +171 | 43% | Strong Play | 1.0 |
+| Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
+| Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
+| Marshall @ Central Michigan | total | Over 45.5 | 54% | Lean | 0.5 |
+- NCAAF parlay: Over 45.5 + Over 42.5 | model 29.4%, needs +278 to break even, edge +2.9%, Lean
+- NCAAF parlay: Over 41.5 + Over 45.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
+- NCAAF parlay: Over 41.5 + Over 42.5 | model 30.2%, needs +261 to break even, edge +2.5%, Lean
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.3%, needs +160 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.2%, needs +160 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 39.2%, needs +160 to break even, edge +0.7%, No Play
+- NFL parlay: Under 48.5 + Under 53.5 | model 34.5%, needs +270 to break even, edge +7.5%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +314 | model 19.7%, needs +712 to break even, edge +7.4%, Strong Play
+- NFL parlay: Under 52.5 + Under 53.5 | model 34.1%, needs +273 to break even, edge +7.3%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 52.5 -> 58.5 | model 51.6%, needs +160 to break even, edge +13.2%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 50.5 -> 56.5 | model 50.2%, needs +160 to break even, edge +11.8%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 48.5 -> 54.5 + Under 54.5 -> 60.5 | model 50.0%, needs +160 to break even, edge +11.5%, Max Play
 
 ## Results and learning by market
 
