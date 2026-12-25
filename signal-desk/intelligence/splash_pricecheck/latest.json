@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T10:39:11.259908+00:00",
- "snapshot_age_hours": 14.1,
+ "generated_at": "2026-12-25T11:39:22.133868+00:00",
+ "snapshot_age_hours": 15.1,
  "games": [
   {
    "game": "Buffalo Bills @ Denver Broncos",
@@ -220,14 +220,14 @@
     "pick": "Pittsburgh +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5038,
-    "edge": 0.14,
-    "proj": -2.8,
+    "prob": 0.5039,
+    "edge": 0.15,
+    "proj": -2.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh +11.5 (teased)",
-     "prob": 0.6704
+     "prob": 0.6705
     }
    },
    "total": {
@@ -247,8 +247,8 @@
    "moneyline": {
     "pick": "Pittsburgh ML +179",
     "tier": "No Play",
-    "prob": 0.3773,
-    "edge": 0.0188,
+    "prob": 0.378,
+    "edge": 0.0196,
     "model_ml_side": "home"
    }
   },
@@ -270,14 +270,14 @@
     "pick": "Central Michigan +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.507,
+    "prob": 0.5072,
     "edge": 0.27,
-    "proj": 1.6999999999999993,
+    "proj": 1.799999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Central Michigan +9.5 (teased)",
-     "prob": 0.6706
+     "prob": 0.6707
     }
    },
    "total": {
@@ -297,8 +297,8 @@
    "moneyline": {
     "pick": "Central Michigan ML +142",
     "tier": "No Play",
-    "prob": 0.447,
-    "edge": 0.0337,
+    "prob": 0.4478,
+    "edge": 0.0345,
     "model_ml_side": "home"
    }
   },
@@ -447,8 +447,8 @@
    "moneyline": {
     "pick": "Indianapolis Colts ML +302",
     "tier": "No Play",
-    "prob": 0.301,
-    "edge": 0.0522,
+    "prob": 0.3208,
+    "edge": 0.072,
     "model_ml_side": "home"
    }
   },
@@ -970,14 +970,14 @@
     "pick": "Virginia Tech -1.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5025,
+    "prob": 0.5027,
     "edge": 0.1,
-    "proj": 3.7,
+    "proj": 3.8000000000000003,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Virginia Tech +4.5 (teased)",
-     "prob": 0.6598
+     "prob": 0.6599
     }
    },
    "total": {
@@ -997,8 +997,8 @@
    "moneyline": {
     "pick": "Virginia Tech ML -129",
     "tier": "No Play",
-    "prob": 0.5541,
-    "edge": -0.0092,
+    "prob": 0.5549,
+    "edge": -0.0084,
     "model_ml_side": "home"
    }
   },

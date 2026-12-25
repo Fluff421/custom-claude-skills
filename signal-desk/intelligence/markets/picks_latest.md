@@ -98,10 +98,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +126 | 45% | +0.4% | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | spread | Chicago Bears -3.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Green Bay Packers @ Chicago Bears | total | Under 47.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Green Bay Packers @ Chicago Bears | moneyline | Chicago Bears ML -177 | 62% | -1.7% | No Play | 0 |
+| Green Bay Packers @ Chicago Bears | moneyline | Green Bay Packers ML +155 | 38% | -1.4% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +173 | 39% | +2.7% | No Play | 0 |
+| Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +169 | 39% | +2.2% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Pittsburgh Steelers +3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Under 42.5 | 54% | +1.1 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 59% | -0.7% | No Play | 0 |
@@ -139,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 47.5 + Under 53.5: model 33.9%, needs +283 to break even (reference payout +283), edge +7.8%, Strong Play
-- Under 52.5 + Under 53.5: model 34.1%, needs +273 to break even (reference payout +273), edge +7.3%, Strong Play
+- Under 52.5 + Under 53.5: model 34.1%, needs +276 to break even (reference payout +276), edge +7.5%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +306: model 19.7%, needs +696 to break even (reference payout +696), edge +7.1%, Strong Play
 - Under 53.5 + Tampa Bay Buccaneers ML -152: model 37.6%, needs +225 to break even (reference payout +225), edge +6.9%, Strong Play
 - Under 53.5 + Dallas Cowboys ML +171: model 25.6%, needs +432 to break even (reference payout +432), edge +6.8%, Strong Play
