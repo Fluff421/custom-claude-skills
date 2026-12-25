@@ -126,9 +126,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 42.5 | 50% | +0.0 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +175 | 39% | +2.4% | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | spread | Philadelphia Eagles +6.5 (spread) | 52% | +1.3 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | total | Over 35.5 | 52% | +0.5 pts | No Play | 0 |
-| Houston Texans @ Philadelphia Eagles | moneyline | Philadelphia Eagles ML +235 | 31% | +1.5% | No Play | 0 |
 
 ### NFL Best parlays
 
