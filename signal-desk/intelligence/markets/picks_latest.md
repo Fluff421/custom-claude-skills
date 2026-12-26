@@ -15,11 +15,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.1 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 57.5 | 51% | +0.6 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 42% | -0.1% | No Play | 0 |
-| East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.3 pts | No Play | 0 |
-| East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
+| East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.7 pts | No Play | 0 |
+| East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
-| Illinois @ North Carolina | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Illinois @ North Carolina | moneyline | Illinois ML +245 | 31% | +2.3% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -33,8 +33,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +8.5 (spread) | 51% | +6.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +260 | 29% | +1.3% | No Play | 0 |
-| Duke @ Arizona | spread | Duke +6.5 (spread) | 50% | +4.1 pts | No Play | 0 |
-| Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
+| Duke @ Arizona | spread | Duke +6.5 (spread) | 50% | +4.2 pts | No Play | 0 |
+| Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +190 | 34% | -0.9% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
@@ -42,8 +42,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | spread | SMU +6 (spread) | 50% | +3.6 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +180 | 35% | -0.9% | No Play | 0 |
-| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +7.8 pts | No Play | 0 |
-| Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
+| Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +8.0 pts | No Play | 0 |
+| Oklahoma State @ Clemson | total | Over 51.5 | 51% | +1.2 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +8.5 (spread) | 51% | +5.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
@@ -61,7 +61,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | total | Over 50.5 | 52% | +1.8 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
-| Army @ Virginia Tech | total | Under 46.5 | 51% | +0.8 pts | No Play | 0 |
+| Army @ Virginia Tech | total | Under 45.5 | 51% | +0.5 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Virginia Tech ML -125 | 54% | -1.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
