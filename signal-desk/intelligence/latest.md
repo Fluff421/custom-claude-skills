@@ -151,12 +151,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| Virginia @ Northwestern | total | Over 43.5 | 54% | Lean | 0.5 |
+| Virginia @ Northwestern | total | Over 44.5 | 54% | Lean | 0.5 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +362 | 28% | Strong Play | 1.0 |
+| Cincinnati Bengals @ Indianapolis Colts | total | Under 54.5 | 58% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +358 | 28% | Strong Play | 1.0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
@@ -166,17 +166,17 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 43.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
+- NCAAF parlay: Over 44.5 + Over 37.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
-- NCAAF parlay: Over 41.5 + Over 37.5 | model 31.2%, needs +261 to break even, edge +3.5%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 41.5%, needs +160 to break even, edge +3.1%, Lean
-- NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 41.4%, needs +160 to break even, edge +2.9%, Lean
-- NFL parlay: Under 53.5 + Dallas Cowboys ML +177 | model 24.8%, needs +443 to break even, edge +6.4%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +362 | model 16.5%, needs +806 to break even, edge +5.5%, Strong Play
-- NFL parlay: Indianapolis Colts +9.5 (spread) + Under 53.5 | model 32.3%, needs +271 to break even, edge +5.3%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.1%, needs +160 to break even, edge +8.7%, Max Play
+- NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 41.2%, needs +160 to break even, edge +2.7%, Lean
+- NFL parlay: Under 54.5 + Dallas Cowboys ML +177 | model 25.2%, needs +422 to break even, edge +6.1%, Strong Play
+- NFL parlay: Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +177 | model 24.3%, needs +424 to break even, edge +5.3%, Strong Play
+- NFL parlay: Under 54.5 + Indianapolis Colts ML +358 | model 16.8%, needs +763 to break even, edge +5.2%, Strong Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 48.4%, needs +160 to break even, edge +10.0%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.7%, needs +160 to break even, edge +9.2%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 
 ## Results and learning by market
 
