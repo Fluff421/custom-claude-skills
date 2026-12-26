@@ -33,13 +33,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +8.5 (spread) | 51% | +6.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Over 55.5 | 50% | +0.1 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +260 | 29% | +1.3% | No Play | 0 |
-| Duke @ Arizona | spread | Duke +6 (spread) | 50% | +3.6 pts | No Play | 0 |
+| Duke @ Arizona | spread | Duke +6.5 (spread) | 50% | +4.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
 | Duke @ Arizona | moneyline | Duke ML +190 | 34% | -0.9% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.4% | No Play | 0 |
-| SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +2.1 pts | No Play | 0 |
+| SMU @ UCLA | spread | SMU +6 (spread) | 50% | +3.6 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +180 | 35% | -0.9% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +7.8 pts | No Play | 0 |
@@ -105,9 +105,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.2 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 46% | -0.3% | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.1 pts | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +0.9 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 60% | -0.5% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 60% | -0.2% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +6.5 (spread) | 53% | +2.8 pts | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | total | Under 45.5 | 55% | +1.5 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +225 | 33% | +2.2% | No Play | 0 |
