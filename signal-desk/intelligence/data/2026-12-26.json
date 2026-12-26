@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T17:39:32+00:00",
+ "generated_at": "2026-12-26T17:56:53+00:00",
  "upcoming_best": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -62,7 +62,7 @@
     "injuries: home loses 1.41 pts, away loses 1.44 pts",
     "travel +0.7 pts to home",
     "revenge +0.3 pts to home",
-    "weather: 73F, wind 4mph, precip 28% | sev=0.00 | open-meteo"
+    "weather: 77F, wind 8mph, precip 14% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -110,10 +110,11 @@
   {
    "game": "East Carolina @ South Carolina",
    "pick": "East Carolina +15.5 (spread)",
-   "prob": 0.5003,
+   "prob": 0.5007,
    "why": [
     "injuries: home loses 0.45 pts, away loses 0.0 pts",
-    "weather: 43F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
+    "weather -0.4 pts to home",
+    "weather: 51F, wind 11mph, precip 0% | sev=0.25 | open-meteo"
    ]
   },
   {
@@ -161,7 +162,7 @@
    "why": [
     "injuries: home loses 1.09 pts, away loses 1.35 pts",
     "revenge -0.3 pts to home",
-    "weather: 39F, wind 6mph, precip 6% | sev=0.00 | open-meteo"
+    "weather: 36F, wind 5mph, precip 4% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -209,17 +210,16 @@
    "prob": 0.5031,
    "why": [
     "injuries: home loses 0.27 pts, away loses 0.66 pts",
-    "weather: 40F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
+    "weather: 40F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
    ]
   },
   {
    "game": "Oklahoma State @ Clemson",
    "pick": "Oklahoma State +2.5 (spread)",
-   "prob": 0.5079,
+   "prob": 0.5081,
    "why": [
     "injuries: home loses 0.47 pts, away loses 0.2 pts",
-    "weather +0.1 pts to home",
-    "weather: 57F, wind 12mph, precip 0% | sev=0.25 | open-meteo"
+    "weather: 60F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -237,7 +237,7 @@
    "prob": 0.5111,
    "why": [
     "injuries: home loses 0.2 pts, away loses 0.5 pts",
-    "weather: 51F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 54F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -247,7 +247,7 @@
    "why": [
     "injuries: home loses 0.49 pts, away loses 0.2 pts",
     "weather -0.4 pts to home",
-    "weather: 42F, wind 26mph, precip 58% | sev=1.00 | open-meteo"
+    "weather: 44F, wind 24mph, precip 71% | sev=1.00 | open-meteo"
    ]
   },
   {
@@ -266,17 +266,17 @@
    "why": [
     "injuries: home loses 0.05 pts, away loses 0.25 pts",
     "rest -0.6 pts to home",
-    "weather: 57F, Rain | no severity"
+    "weather: 56F, Rain | no severity"
    ]
   },
   {
    "game": "Carolina Panthers @ Pittsburgh Steelers",
    "pick": "Carolina Panthers -3 (spread)",
-   "prob": 0.5012,
+   "prob": 0.5036,
    "why": [
-    "injuries: home loses 0.89 pts, away loses 1.06 pts",
+    "injuries: home loses 1.08 pts, away loses 1.06 pts",
     "look-ahead +0.5 pts to home",
-    "weather: 48F, wind 7mph, precip 5% | sev=0.00 | open-meteo"
+    "weather: 46F, wind 6mph, precip 28% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -287,7 +287,7 @@
     "injuries: home loses 1.35 pts, away loses 1.02 pts",
     "revenge +0.3 pts to home",
     "look-ahead -0.5 pts to home",
-    "weather: 45F, wind 5mph, precip 15% | sev=0.00 | open-meteo"
+    "weather: 44F, wind 4mph, precip 13% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -296,7 +296,7 @@
    "prob": 0.501,
    "why": [
     "injuries: home loses 0.33 pts, away loses 0.14 pts",
-    "weather: 53F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 53F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -314,25 +314,26 @@
    "prob": 0.5045,
    "why": [
     "injuries: home loses 0.2 pts, away loses 0.5 pts",
-    "weather: 42F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 44F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
    "game": "Duke @ Arizona",
-   "pick": "Duke +6 (spread)",
-   "prob": 0.5036,
+   "pick": "Duke +6.5 (spread)",
+   "prob": 0.5042,
    "why": [
     "injuries: home loses 0.3 pts, away loses 0.11 pts",
-    "weather: 66F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
+    "weather -0.1 pts to home",
+    "weather: 66F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
    ]
   },
   {
    "game": "SMU @ UCLA",
-   "pick": "SMU +4.5 (spread)",
-   "prob": 0.5021,
+   "pick": "SMU +6 (spread)",
+   "prob": 0.5036,
    "why": [
     "injuries: home loses 0.52 pts, away loses 0.39 pts",
-    "weather: 59F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 58F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -368,7 +369,7 @@
    "prob": 0.5046,
    "why": [
     "injuries: home loses 0.18 pts, away loses 0.36 pts",
-    "weather: 46F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 46F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -378,7 +379,7 @@
    "why": [
     "injuries: home loses 1.08 pts, away loses 2.16 pts",
     "travel +0.5 pts to home",
-    "weather: 42F, wind 2mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 41F, wind 2mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -387,7 +388,7 @@
    "prob": 0.5062,
    "why": [
     "injuries: home loses 0.15 pts, away loses 0.0 pts",
-    "weather: 46F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 48F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -396,7 +397,7 @@
    "prob": 0.5032,
    "why": [
     "injuries: home loses 0.32 pts, away loses 0.24 pts",
-    "weather: 63F, wind 6mph, precip 7% | sev=0.00 | open-meteo"
+    "weather: 63F, wind 7mph, precip 4% | sev=0.00 | open-meteo"
    ]
   },
   {
@@ -1551,7 +1552,7 @@
    "graded": 347,
    "graded_with_factor_record": 21,
    "brier": 0.254,
-   "last_calibrated": "2026-12-26T12:28:19.000Z",
+   "last_calibrated": "2026-12-26T17:54:42.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-26 (shadow; picks unchanged)\nmarket blend: k=0.038 (raw -0.507 +/- 0.433, n=130); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 21\nmargin RMSE base 17.6 vs adjusted 17.74 vs line 15.8 (n=21); ATS base 0.381 vs adjusted 0.381 (n=21)"
   },
   {
@@ -1571,7 +1572,7 @@
    "graded": 108,
    "graded_with_factor_record": 35,
    "brier": 0.2558,
-   "last_calibrated": "2026-12-26T12:28:19.000Z",
+   "last_calibrated": "2026-12-26T17:54:42.000Z",
    "scorecard": "NFL factor scorecard 2026-12-26 (shadow; picks unchanged)\nmarket blend: k=0.375 (raw 0.79 +/- 0.707, n=64); 0 = line already has what the model knows\nfactor scales: inj 0.848 (sd 0.488), lookahead 0.037 (sd 0.498), travel 0.004 (sd 0.499), revenge 0.0 (sd 0.499), weather 0.003 (sd 0.499), n=35; not enough non-zero games yet: rest\nmargin RMSE base 11.4 vs adjusted 11.56 vs line 11.6 (n=35); ATS base 0.5 vs adjusted 0.5 (n=34)"
   }
  ],
@@ -9666,7 +9667,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-26T17:39:15+00:00",
+   "generated_at": "2026-12-26T17:56:38+00:00",
    "date": "2026-12-26",
    "games": [
     {
@@ -9682,7 +9683,7 @@
      "proj_total": 52.01,
      "factors": [
       "injuries: home -0.2, away -0.5",
-      "weather: 51F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 54F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -9734,7 +9735,7 @@
        "prob": 0.3185,
        "edge": 0.006,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9872,7 +9873,7 @@
        "prob": 0.2528,
        "edge": 0.0028,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -9960,7 +9961,7 @@
       "look-ahead -0.5 to home",
       "injuries: home -1.35, away -1.02",
       "QB: HOME QB PLAYING Jacoby Brissett [auto espn 2026-12-26] | AWAY QB PLAYING Shedeur Sanders [auto espn 2026-12-26]",
-      "weather: 45F, wind 5mph, precip 15% | sev=0.00 | open-meteo"
+      "weather: 44F, wind 4mph, precip 13% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.4"
@@ -10012,7 +10013,7 @@
        "prob": 0.5922,
        "edge": -0.0187,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10152,7 +10153,7 @@
        "prob": 0.2643,
        "edge": 0.0371,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -10289,7 +10290,7 @@
        "prob": 0.4158,
        "edge": -0.0009,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10372,13 +10373,15 @@
      "line": 15.5,
      "total_line": 46.5,
      "model_margin": 15.6,
-     "blend_margin": 15.4886,
-     "proj_total": 49.26,
+     "blend_margin": 15.4734,
+     "proj_total": 48.385,
      "factors": [
+      "weather -0.4 to home",
       "injuries: home -0.45, away -0.0",
-      "weather: 43F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 51F, wind 11mph, precip 0% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -0.9",
       "injuries -0.1"
      ],
      "picks": [
@@ -10389,8 +10392,8 @@
        "line": 15.5,
        "price": -112.0,
        "proj": 15.6,
-       "prob": 0.5003,
-       "edge": 0.3,
+       "prob": 0.5007,
+       "edge": 0.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10405,12 +10408,12 @@
        "side": "over",
        "line": 46.5,
        "price": -112.0,
-       "proj": 49.26,
-       "prob": 0.5336,
-       "edge": 2.76,
+       "proj": 48.38,
+       "prob": 0.5231,
+       "edge": 1.88,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
+       "tier": "No Play",
+       "units": 0.0,
        "selection": "Over 46.5",
        "game_id": "rec_2b062a0663fb42",
        "game": "East Carolina @ South Carolina",
@@ -10424,11 +10427,11 @@
        "line": 0.0,
        "price": -650.0,
        "price_estimated": false,
-       "proj": 15.49,
-       "prob": 0.8501,
-       "edge": -0.0165,
+       "proj": 15.47,
+       "prob": 0.8499,
+       "edge": -0.0168,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10449,7 +10452,7 @@
        "base_line": 15.5,
        "line": 21.5,
        "price": 0.0,
-       "prob": 0.6426,
+       "prob": 0.6429,
        "push": 0,
        "crosses": [],
        "selection": "East Carolina +15.5 -> +21.5",
@@ -10466,7 +10469,7 @@
        "base_line": 46.5,
        "line": 40.5,
        "price": 0.0,
-       "prob": 0.7123,
+       "prob": 0.6937,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 46.5 -> 40.5",
@@ -10481,22 +10484,22 @@
       {
        "team": "South Carolina",
        "line": -18.5,
-       "prob": 0.4061
+       "prob": 0.4058
       },
       {
        "team": "East Carolina",
        "line": 12.5,
-       "prob": 0.4347
+       "prob": 0.4351
       },
       {
        "team": "South Carolina",
        "line": -12.5,
-       "prob": 0.5653
+       "prob": 0.5649
       },
       {
        "team": "East Carolina",
        "line": 18.5,
-       "prob": 0.5939
+       "prob": 0.5942
       }
      ]
     },
@@ -10510,12 +10513,13 @@
      "total_line": 46.5,
      "model_margin": 5.699999999999999,
      "blend_margin": -1.2112,
-     "proj_total": 49.164,
+     "proj_total": 48.289,
      "factors": [
       "injuries: home -0.27, away -0.66",
-      "weather: 40F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
+      "weather: 40F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -0.9",
       "injuries -0.2"
      ],
      "picks": [
@@ -10542,12 +10546,12 @@
        "side": "over",
        "line": 46.5,
        "price": -112.0,
-       "proj": 49.16,
-       "prob": 0.5325,
-       "edge": 2.66,
+       "proj": 48.29,
+       "prob": 0.5219,
+       "edge": 1.79,
        "edge_unit": "pts",
-       "tier": "Lean",
-       "units": 0.5,
+       "tier": "No Play",
+       "units": 0.0,
        "selection": "Over 46.5",
        "game_id": "rec_3137fc8a32df43",
        "game": "Virginia @ Northwestern",
@@ -10565,7 +10569,7 @@
        "prob": 0.5322,
        "edge": -0.0133,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10606,7 +10610,7 @@
        "base_line": 46.5,
        "line": 40.5,
        "price": 0.0,
-       "prob": 0.7103,
+       "prob": 0.6916,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 46.5 -> 40.5",
@@ -10707,7 +10711,7 @@
        "prob": 0.4582,
        "edge": -0.0026,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10789,13 +10793,13 @@
      "date": "2026-12-26",
      "frozen": false,
      "line": 7.5,
-     "total_line": 45.5,
+     "total_line": 46.5,
      "model_margin": 2.6999999999999993,
      "blend_margin": 7.329,
-     "proj_total": 48.51,
+     "proj_total": 49.21,
      "factors": [
       "injuries: home -0.2, away -0.5",
-      "weather: 42F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 44F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -10822,15 +10826,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 45.5,
-       "price": -112.0,
-       "proj": 48.51,
-       "prob": 0.5366,
-       "edge": 3.01,
+       "line": 46.5,
+       "price": -108.0,
+       "proj": 49.21,
+       "prob": 0.533,
+       "edge": 2.71,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Over 45.5",
+       "selection": "Over 46.5",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "primary",
@@ -10847,7 +10851,7 @@
        "prob": 0.3127,
        "edge": 0.0228,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -10882,13 +10886,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 45.5,
-       "line": 39.5,
+       "base_line": 46.5,
+       "line": 40.5,
        "price": 0.0,
-       "prob": 0.7175,
+       "prob": 0.7113,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 45.5 -> 39.5",
+       "selection": "Over 46.5 -> 40.5",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "secondary",
@@ -10928,13 +10932,13 @@
      "line": -3.0,
      "total_line": 42.5,
      "model_margin": -3.3,
-     "blend_margin": -3.0375,
-     "proj_total": 43.41579411764706,
+     "blend_margin": -3.1125,
+     "proj_total": 43.38729411764706,
      "factors": [
       "look-ahead +0.5 to home",
-      "injuries: home -0.89, away -1.06",
+      "injuries: home -1.08, away -1.06",
       "QB: HOME QB PLAYING Will Howard [auto espn 2026-12-26] | AWAY QB PLAYING Bryce Young [auto espn 2026-12-26]",
-      "weather: 48F, wind 7mph, precip 5% | sev=0.00 | open-meteo"
+      "weather: 46F, wind 6mph, precip 28% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.3"
@@ -10947,8 +10951,8 @@
        "line": -3.0,
        "price": -102.0,
        "proj": -3.3,
-       "prob": 0.5012,
-       "edge": 0.1,
+       "prob": 0.5036,
+       "edge": 0.3,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10963,9 +10967,9 @@
        "side": "over",
        "line": 42.5,
        "price": -119.0,
-       "proj": 43.42,
-       "prob": 0.531,
-       "edge": 0.92,
+       "proj": 43.39,
+       "prob": 0.53,
+       "edge": 0.89,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10982,11 +10986,11 @@
        "line": 0.0,
        "price": -151.0,
        "price_estimated": false,
-       "proj": -3.04,
-       "prob": 0.5969,
-       "edge": -0.0047,
+       "proj": -3.11,
+       "prob": 0.5993,
+       "edge": -0.0023,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11007,8 +11011,8 @@
        "base_line": 3.0,
        "line": 9.0,
        "price": 0.0,
-       "prob": 0.6958,
-       "push": 0.0255,
+       "prob": 0.6938,
+       "push": 0.0256,
        "crosses": [
         7
        ],
@@ -11026,7 +11030,7 @@
        "base_line": 42.5,
        "line": 36.5,
        "price": 0.0,
-       "prob": 0.7554,
+       "prob": 0.7545,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 42.5 -> 36.5",
@@ -11041,22 +11045,22 @@
       {
        "team": "Pittsburgh Steelers",
        "line": 0.0,
-       "prob": 0.3938
+       "prob": 0.3916
       },
       {
        "team": "Carolina Panthers",
        "line": -6.0,
-       "prob": 0.3714
+       "prob": 0.3736
       },
       {
        "team": "Pittsburgh Steelers",
        "line": 6.0,
-       "prob": 0.5938
+       "prob": 0.5916
       },
       {
        "team": "Carolina Panthers",
        "line": 0.0,
-       "prob": 0.5784
+       "prob": 0.5807
       }
      ]
     },
@@ -11129,7 +11133,7 @@
        "prob": 0.3299,
        "edge": 0.0222,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11216,7 +11220,7 @@
      "proj_total": 45.756,
      "factors": [
       "injuries: home -0.33, away -0.14",
-      "weather: 53F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 53F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -11268,7 +11272,7 @@
        "prob": 0.4088,
        "edge": 0.0151,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11408,7 +11412,7 @@
        "prob": 0.2814,
        "edge": 0.0562,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
@@ -11545,7 +11549,7 @@
        "prob": 0.3116,
        "edge": 0.0039,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11685,7 +11689,7 @@
        "prob": 0.1232,
        "edge": -0.0197,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11822,7 +11826,7 @@
        "prob": 0.2908,
        "edge": 0.013,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11903,13 +11907,15 @@
      "line": 6.5,
      "total_line": 51.5,
      "model_margin": 2.6000000000000014,
-     "blend_margin": 6.3442,
-     "proj_total": 52.768,
+     "blend_margin": 6.3404,
+     "proj_total": 51.893,
      "factors": [
+      "weather -0.1 to home",
       "injuries: home -0.3, away -0.11",
-      "weather: 66F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
+      "weather: 66F, wind 10mph, precip 0% | sev=0.25 | open-meteo"
      ],
      "total_factor_why": [
+      "weather -0.9",
       "injuries -0.1"
      ],
      "picks": [
@@ -11917,15 +11923,15 @@
        "market": "spread",
        "side": "away",
        "team": "Duke",
-       "line": 6.0,
+       "line": 6.5,
        "price": -110.0,
        "proj": 2.6000000000000014,
-       "prob": 0.5036,
-       "edge": 3.6,
+       "prob": 0.5042,
+       "edge": 4.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Duke +6 (spread)",
+       "selection": "Duke +6.5 (spread)",
        "game_id": "rec_7dda3eb708524b",
        "game": "Duke @ Arizona",
        "priority": "primary",
@@ -11936,9 +11942,9 @@
        "side": "over",
        "line": 51.5,
        "price": -108.0,
-       "proj": 52.77,
-       "prob": 0.5155,
-       "edge": 1.27,
+       "proj": 51.89,
+       "prob": 0.5048,
+       "edge": 0.39,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -11956,10 +11962,10 @@
        "price": 190.0,
        "price_estimated": false,
        "proj": 6.34,
-       "prob": 0.3363,
-       "edge": -0.0086,
+       "prob": 0.3364,
+       "edge": -0.0085,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11980,7 +11986,7 @@
        "base_line": 6.5,
        "line": 12.5,
        "price": 0.0,
-       "prob": 0.6447,
+       "prob": 0.6448,
        "push": 0,
        "crosses": [
         7
@@ -11999,7 +12005,7 @@
        "base_line": 51.5,
        "line": 45.5,
        "price": 0.0,
-       "prob": 0.6802,
+       "prob": 0.6603,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 51.5 -> 45.5",
@@ -12014,22 +12020,22 @@
       {
        "team": "Arizona",
        "line": -9.5,
-       "prob": 0.406
+       "prob": 0.4059
       },
       {
        "team": "Duke",
        "line": 3.5,
-       "prob": 0.4326
+       "prob": 0.4327
       },
       {
        "team": "Arizona",
        "line": -3.5,
-       "prob": 0.5674
+       "prob": 0.5673
       },
       {
        "team": "Duke",
        "line": 9.5,
-       "prob": 0.594
+       "prob": 0.5941
       }
      ]
     },
@@ -12093,18 +12099,18 @@
        "side": "home",
        "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": 358.0,
+       "price": 362.0,
        "price_estimated": false,
        "proj": -7.06,
        "prob": 0.2842,
-       "edge": 0.0658,
+       "edge": 0.0677,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
        "units": 1.0,
-       "selection": "Indianapolis Colts ML +358",
+       "selection": "Indianapolis Colts ML +362",
        "game_id": "rec_8cbe9d9a06ca4e",
        "game": "Cincinnati Bengals @ Indianapolis Colts",
        "priority": "primary",
@@ -12236,7 +12242,7 @@
        "prob": 0.5418,
        "edge": -0.0036,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12324,7 +12330,7 @@
      "proj_total": 51.268,
      "factors": [
       "injuries: home -0.52, away -0.39",
-      "weather: 59F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 58F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.2"
@@ -12334,15 +12340,15 @@
        "market": "spread",
        "side": "away",
        "team": "SMU",
-       "line": 4.5,
+       "line": 6.0,
        "price": -110.0,
        "proj": 2.5,
-       "prob": 0.5021,
-       "edge": 2.1,
+       "prob": 0.5036,
+       "edge": 3.6,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "SMU +4.5 (spread)",
+       "selection": "SMU +6 (spread)",
        "game_id": "rec_a554acdf009b48",
        "game": "SMU @ UCLA",
        "priority": "primary",
@@ -12376,7 +12382,7 @@
        "prob": 0.348,
        "edge": -0.0091,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12459,15 +12465,13 @@
      "line": 2.5,
      "total_line": 51.5,
      "model_margin": -5.199999999999999,
-     "blend_margin": 2.2036,
-     "proj_total": 51.841,
+     "blend_margin": 2.196,
+     "proj_total": 52.716,
      "factors": [
-      "weather +0.1 to home",
       "injuries: home -0.47, away -0.2",
-      "weather: 57F, wind 12mph, precip 0% | sev=0.25 | open-meteo"
+      "weather: 60F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
-      "weather -0.9",
       "injuries -0.1"
      ],
      "picks": [
@@ -12478,8 +12482,8 @@
        "line": 2.5,
        "price": -112.0,
        "proj": -5.199999999999999,
-       "prob": 0.5079,
-       "edge": 7.8,
+       "prob": 0.5081,
+       "edge": 8.0,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -12494,9 +12498,9 @@
        "side": "over",
        "line": 51.5,
        "price": -110.0,
-       "proj": 51.84,
-       "prob": 0.5042,
-       "edge": 0.34,
+       "proj": 52.72,
+       "prob": 0.5149,
+       "edge": 1.22,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -12514,10 +12518,10 @@
        "price": -135.0,
        "price_estimated": false,
        "proj": 2.2,
-       "prob": 0.5584,
-       "edge": -0.0161,
+       "prob": 0.5582,
+       "edge": -0.0163,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12538,7 +12542,7 @@
        "base_line": 2.5,
        "line": 8.5,
        "price": 0.0,
-       "prob": 0.646,
+       "prob": 0.6462,
        "push": 0,
        "crosses": [
         3,
@@ -12558,7 +12562,7 @@
        "base_line": 51.5,
        "line": 45.5,
        "price": 0.0,
-       "prob": 0.6591,
+       "prob": 0.679,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 51.5 -> 45.5",
@@ -12573,22 +12577,22 @@
       {
        "team": "Clemson",
        "line": -5.5,
-       "prob": 0.41
+       "prob": 0.4098
       },
       {
        "team": "Oklahoma State",
        "line": -0.5,
-       "prob": 0.4303
+       "prob": 0.4305
       },
       {
        "team": "Clemson",
        "line": 0.5,
-       "prob": 0.5697
+       "prob": 0.5695
       },
       {
        "team": "Oklahoma State",
        "line": 5.5,
-       "prob": 0.59
+       "prob": 0.5902
       }
      ]
     },
@@ -12651,18 +12655,18 @@
        "side": "home",
        "team": "Pittsburgh",
        "line": 0.0,
-       "price": 285.0,
+       "price": 300.0,
        "price_estimated": false,
        "proj": -9.73,
        "prob": 0.2585,
-       "edge": -0.0012,
+       "edge": 0.0085,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Pittsburgh ML +285",
+       "selection": "Pittsburgh ML +300",
        "game_id": "rec_aac0c7b85eaf45",
        "game": "James Madison @ Pittsburgh",
        "priority": "primary",
@@ -12742,7 +12746,7 @@
      "proj_total": 49.238,
      "factors": [
       "injuries: home -0.32, away -0.24",
-      "weather: 63F, wind 6mph, precip 7% | sev=0.00 | open-meteo"
+      "weather: 63F, wind 7mph, precip 4% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -12794,7 +12798,7 @@
        "prob": 0.576,
        "edge": -0.0207,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -12933,7 +12937,7 @@
        "prob": 0.5354,
        "edge": -0.0142,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13023,7 +13027,7 @@
       "revenge -0.3 to home",
       "injuries: home -1.09, away -1.35",
       "QB: HOME QB PLAYING Joe Burrow [auto espn 2026-12-26] | AWAY QB PLAYING Jacoby Brissett [auto espn 2026-12-26]",
-      "weather: 39F, wind 6mph, precip 6% | sev=0.00 | open-meteo"
+      "weather: 36F, wind 5mph, precip 4% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.4"
@@ -13075,7 +13079,7 @@
        "prob": 0.2727,
        "edge": -0.0006,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13154,10 +13158,10 @@
      "date": "2026-12-26",
      "frozen": false,
      "line": 7.0,
-     "total_line": 42.5,
+     "total_line": 41.5,
      "model_margin": 7.0,
      "blend_margin": 7.3375,
-     "proj_total": 41.953382352941176,
+     "proj_total": 41.25338235294117,
      "factors": [
       "travel +0.3 to home",
       "revenge -0.3 to home",
@@ -13174,7 +13178,7 @@
        "side": "home",
        "team": "Minnesota Vikings",
        "line": -7.0,
-       "price": -114.0,
+       "price": -115.0,
        "proj": 7.0,
        "prob": 0.5109,
        "edge": 0.9,
@@ -13190,15 +13194,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 42.5,
-       "price": -103.0,
-       "proj": 41.95,
-       "prob": 0.5185,
-       "edge": 0.55,
+       "line": 41.5,
+       "price": -104.0,
+       "proj": 41.25,
+       "prob": 0.5084,
+       "edge": 0.25,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 42.5",
+       "selection": "Under 41.5",
        "game_id": "rec_b814bf8accfb4f",
        "game": "Washington Commanders @ Minnesota Vikings",
        "priority": "primary",
@@ -13209,18 +13213,18 @@
        "side": "away",
        "team": "Washington Commanders",
        "line": 0.0,
-       "price": 278.0,
+       "price": 276.0,
        "price_estimated": false,
        "proj": 7.34,
        "prob": 0.2767,
-       "edge": 0.0121,
+       "edge": 0.0107,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Washington Commanders ML +278",
+       "selection": "Washington Commanders ML +276",
        "game_id": "rec_b814bf8accfb4f",
        "game": "Washington Commanders @ Minnesota Vikings",
        "priority": "primary",
@@ -13250,13 +13254,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 42.5,
-       "line": 48.5,
+       "base_line": 41.5,
+       "line": 47.5,
        "price": 0.0,
-       "prob": 0.7437,
+       "prob": 0.7339,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 42.5 -> 48.5",
+       "selection": "Under 41.5 -> 47.5",
        "game_id": "rec_b814bf8accfb4f",
        "game": "Washington Commanders @ Minnesota Vikings",
        "priority": "secondary",
@@ -13302,7 +13306,7 @@
       "travel +0.5 to home",
       "injuries: home -1.08, away -2.16",
       "QB: HOME QB PLAYING Patrick Mahomes [auto espn 2026-12-26] | AWAY QB PLAYING Brock Purdy [auto espn 2026-12-26]",
-      "weather: 42F, wind 2mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 41F, wind 2mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.5"
@@ -13354,7 +13358,7 @@
        "prob": 0.439,
        "edge": 0.008,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13494,7 +13498,7 @@
        "prob": 0.4197,
        "edge": -0.0151,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13635,7 +13639,7 @@
        "prob": 0.3097,
        "edge": 0.0001,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13778,7 +13782,7 @@
        "prob": 0.4291,
        "edge": -0.002,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -13920,7 +13924,7 @@
        "prob": 0.6385,
        "edge": 0.0048,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14061,7 +14065,7 @@
        "prob": 0.4323,
        "edge": 0.0699,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
@@ -14149,7 +14153,7 @@
      "factors": [
       "rest -0.6 to home",
       "injuries: home -0.05, away -0.25",
-      "weather: 57F, Rain | no severity"
+      "weather: 56F, Rain | no severity"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -14201,7 +14205,7 @@
        "prob": 0.4201,
        "edge": 0.0034,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14282,14 +14286,14 @@
      "date": "2026-12-28",
      "frozen": false,
      "line": 1.5,
-     "total_line": 46.5,
+     "total_line": 45.5,
      "model_margin": 3.8000000000000003,
      "blend_margin": 1.5608,
-     "proj_total": 45.712,
+     "proj_total": 45.012,
      "factors": [
       "weather -0.4 to home",
       "injuries: home -0.49, away -0.2",
-      "weather: 42F, wind 26mph, precip 58% | sev=1.00 | open-meteo"
+      "weather: 44F, wind 24mph, precip 71% | sev=1.00 | open-meteo"
      ],
      "total_factor_why": [
       "weather -3.5",
@@ -14317,15 +14321,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 46.5,
-       "price": -112.0,
-       "proj": 45.71,
-       "prob": 0.5097,
-       "edge": 0.79,
+       "line": 45.5,
+       "price": -108.0,
+       "proj": 45.01,
+       "prob": 0.506,
+       "edge": 0.49,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 46.5",
+       "selection": "Under 45.5",
        "game_id": "rec_e422231038834e",
        "game": "Army @ Virginia Tech",
        "priority": "primary",
@@ -14342,7 +14346,7 @@
        "prob": 0.5414,
        "edge": -0.0141,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14380,13 +14384,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 46.5,
-       "line": 52.5,
+       "base_line": 45.5,
+       "line": 51.5,
        "price": 0.0,
-       "prob": 0.6693,
+       "prob": 0.6625,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 46.5 -> 52.5",
+       "selection": "Under 45.5 -> 51.5",
        "game_id": "rec_e422231038834e",
        "game": "Army @ Virginia Tech",
        "priority": "secondary",
@@ -14482,7 +14486,7 @@
        "prob": 0.2526,
        "edge": 0.0087,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14570,7 +14574,7 @@
       "revenge +0.3 to home",
       "injuries: home -1.41, away -1.44",
       "QB: HOME QB PLAYING Malik Willis [auto espn 2026-12-26] | AWAY QB PLAYING Justin Herbert [auto espn 2026-12-26]",
-      "weather: 73F, wind 4mph, precip 28% | sev=0.00 | open-meteo"
+      "weather: 77F, wind 8mph, precip 14% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.4"
@@ -14622,7 +14626,7 @@
        "prob": 0.3891,
        "edge": 0.0294,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14709,7 +14713,7 @@
      "proj_total": 48.542,
      "factors": [
       "injuries: home -0.18, away -0.36",
-      "weather: 46F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 46F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.1"
@@ -14761,7 +14765,7 @@
        "prob": 0.4254,
        "edge": 0.0016,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14900,7 +14904,7 @@
        "prob": 0.4221,
        "edge": -0.0127,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -14987,7 +14991,7 @@
      "proj_total": 46.519999999999996,
      "factors": [
       "injuries: home -0.15, away -0.0",
-      "weather: 46F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+      "weather: 48F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
       "injuries -0.0"
@@ -15039,7 +15043,7 @@
        "prob": 0.3881,
        "edge": 0.0093,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -15701,9 +15705,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.2842,
-         "price": 358.0,
+         "price": 362.0,
          "pro_favorite": false,
-         "selection": "Indianapolis Colts ML +358",
+         "selection": "Indianapolis Colts ML +362",
          "game": "Cincinnati Bengals @ Indianapolis Colts",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -15711,10 +15715,10 @@
        ],
        "n_legs": 2,
        "prob": 0.1649,
-       "price": 821,
-       "break_even_prob": 0.1086,
-       "break_even_price": 821,
-       "edge": 0.0563,
+       "price": 829,
+       "break_even_prob": 0.1077,
+       "break_even_price": 829,
+       "edge": 0.0572,
        "edge_unit": "prob",
        "tier": "Strong Play",
        "units": 0.5,
@@ -18052,5 +18056,5 @@
    "NFL teaser_leg: n=199, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "7c4e18229c5e3ddd78d9fe93cb35c6680ffe17d3986e2abdb79525f8988a0197"
+ "narrative_sha256": "fae893f9048087313f1e4827777209d67c0b4859b524035a85648fb3c7a037cd"
 }

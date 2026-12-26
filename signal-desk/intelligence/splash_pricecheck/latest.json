@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:39:30.888299+00:00",
- "snapshot_age_hours": 45.1,
+ "generated_at": "2026-12-26T17:56:53.039504+00:00",
+ "snapshot_age_hours": 45.4,
  "games": [
   {
    "game": "Illinois @ North Carolina",
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "James Madison ML -222",
     "tier": "No Play",
-    "prob": 0.6746,
-    "edge": -0.0148,
+    "prob": 0.6994,
+    "edge": 0.01,
     "model_ml_side": "home"
    }
   },
@@ -220,8 +220,8 @@
     "pick": "Northwestern -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5036,
-    "edge": 0.14,
+    "prob": 0.5034,
+    "edge": 0.13,
     "proj": 5.699999999999999,
     "import_side": "",
     "import_tier": "",
@@ -234,14 +234,14 @@
     "pick": "Over 42.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.5467,
-    "edge": 3.86,
-    "proj": 46.36,
+    "prob": 0.5364,
+    "edge": 2.99,
+    "proj": 45.49,
     "import_side": "over",
-    "import_tier": "Lean",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.776
+     "prob": 0.7554
     }
    },
    "moneyline": {
@@ -420,36 +420,36 @@
     "pick": "Carolina Panthers -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5073,
-    "edge": 0.22,
+    "prob": 0.5097,
+    "edge": 0.3,
     "proj": -3.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Carolina Panthers +3.5 (teased)",
-     "prob": 0.7011
+     "prob": 0.7031
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.531,
-    "edge": 0.92,
-    "proj": 43.42,
+    "prob": 0.53,
+    "edge": 0.89,
+    "proj": 43.39,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7554
+     "prob": 0.7545
     }
    },
    "moneyline": {
     "pick": "Carolina Panthers ML -155",
     "tier": "No Play",
-    "prob": 0.5958,
-    "edge": -0.0121,
-    "model_ml_side": "home"
+    "prob": 0.5976,
+    "edge": -0.0102,
+    "model_ml_side": "away"
    }
   },
   {
@@ -870,7 +870,7 @@
     "pick": "Duke +5.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5031,
+    "prob": 0.5032,
     "edge": 0.12,
     "proj": 2.6000000000000014,
     "import_side": "",
@@ -884,21 +884,21 @@
     "pick": "Over 51.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5155,
-    "edge": 1.27,
-    "proj": 52.77,
+    "prob": 0.5048,
+    "edge": 0.39,
+    "proj": 51.89,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 45.5 (teased)",
-     "prob": 0.7119
+     "prob": 0.6886
     }
    },
    "moneyline": {
     "pick": "Duke ML +178",
     "tier": "No Play",
-    "prob": 0.3715,
-    "edge": 0.0117,
+    "prob": 0.3634,
+    "edge": 0.0037,
     "model_ml_side": "away"
    }
   },

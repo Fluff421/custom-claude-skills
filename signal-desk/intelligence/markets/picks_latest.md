@@ -47,7 +47,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +8.5 (spread) | 51% | +5.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 48.5 | 53% | +2.2 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +285 | 26% | -0.1% | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +300 | 26% | +0.9% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 50% | +3.2 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Florida @ Nebraska | moneyline | Florida ML -148 | 58% | -2.1% | No Play | 0 |
@@ -116,12 +116,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | +5.6% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +9.5 (spread) | 56% | +6.5 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +363 | 28% | +6.8% | Strong Play | 1 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +362 | 28% | +6.8% | Strong Play | 1 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 54% | +1.1 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +266 | 27% | -0.1% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | total | Under 42.5 | 52% | +0.6 pts | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +276 | 28% | +1.1% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
@@ -146,7 +146,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 + Dallas Cowboys ML +176: model 24.8%, needs +455 to break even (reference payout +455), edge +6.8%, Strong Play
 - Indianapolis Colts +9.5 (spread) + Under 53.5: model 32.3%, needs +287 to break even (reference payout +287), edge +6.4%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +363: model 16.5%, needs +831 to break even (reference payout +831), edge +5.7%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +362: model 16.5%, needs +829 to break even (reference payout +829), edge +5.7%, Strong Play
 - Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +176: model 24.3%, needs +432 to break even (reference payout +432), edge +5.5%, Strong Play
 - Under 53.5 + Dallas Cowboys +3.5 (spread): model 30.7%, needs +292 to break even (reference payout +292), edge +5.3%, Strong Play
 

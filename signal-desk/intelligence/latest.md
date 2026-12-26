@@ -17,7 +17,7 @@ Overall graded picks: 218-230 (Brier 0.2544).
 - Arizona Cardinals @ New Orleans Saints: injuries: home loses 5.08 pts, away loses 0.45 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-26] | AWAY QB PLAYING Carson Beck [auto espn 2026-12-26]; weather: indoor | sev=0.00
 - Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 1.23 pts, away loses 0.84 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
 - Cincinnati Bengals @ Indianapolis Colts: injuries: home loses 0.36 pts, away loses 1.09 pts; weather: indoor | sev=0.00
-- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 1.41 pts, away loses 1.44 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 73F, wind 4mph, precip 28% | sev=0.00 | open-meteo
+- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 1.41 pts, away loses 1.44 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 77F, wind 8mph, precip 14% | sev=0.00 | open-meteo
 - New England Patriots @ New York Jets: injuries: home loses 0.73 pts, away loses 0.38 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-26] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-26] [priced: Drake Maye led passing 2026-10-22]; weather: 46F, wind 4mph, precip 3% | sev=0.00 | open-meteo
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.6 pts, away loses 0.54 pts; travel +0.3 pts to home; weather: indoor | sev=0.00
 
@@ -119,8 +119,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.038, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 347 (21 with factor records); last calibrated 2026-12-26T12:28:19.000Z
-- NFL: sigma 12.38, market k 0.375, scales injury 0.848 / look-ahead 0.037 / rest None / travel 0.004 / revenge 0.0 / weather 0.003; graded 108 (35 with factor records); last calibrated 2026-12-26T12:28:19.000Z
+- NCAAF: sigma 15.01, market k 0.038, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 347 (21 with factor records); last calibrated 2026-12-26T17:54:42.000Z
+- NFL: sigma 12.38, market k 0.375, scales injury 0.848 / look-ahead 0.037 / rest None / travel 0.004 / revenge 0.0 / weather 0.003; graded 108 (35 with factor records); last calibrated 2026-12-26T17:54:42.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -150,12 +150,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
-| East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| Illinois @ North Carolina | total | Over 45.5 | 54% | Lean | 0.5 |
+| Illinois @ North Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +358 | 28% | Strong Play | 1.0 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +362 | 28% | Strong Play | 1.0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
@@ -172,7 +171,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 41.5%, needs +160 to break even, edge +3.0%, Lean
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +176 | model 24.8%, needs +455 to break even, edge +6.8%, Strong Play
 - NFL parlay: Indianapolis Colts +9.5 (spread) + Under 53.5 | model 32.3%, needs +287 to break even, edge +6.4%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +358 | model 16.5%, needs +821 to break even, edge +5.6%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +362 | model 16.5%, needs +829 to break even, edge +5.7%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 40.5 -> 34.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
