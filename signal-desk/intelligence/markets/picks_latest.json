@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:28:44+00:00",
+ "generated_at": "2026-12-26T06:33:45+00:00",
  "date": "2026-12-26",
  "games": [
   {
@@ -1820,10 +1820,14 @@
    "line": 7.0,
    "total_line": 52.5,
    "model_margin": 16.799999999999997,
-   "blend_margin": 7.3724,
-   "proj_total": 52.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 7.3762,
+   "proj_total": 52.376,
+   "factors": [
+    "injuries: home -0.27, away -0.35"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -1832,8 +1836,8 @@
      "line": -7.0,
      "price": -110.0,
      "proj": 16.799999999999997,
-     "prob": 0.5099,
-     "edge": 9.8,
+     "prob": 0.51,
+     "edge": 9.9,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1845,16 +1849,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 52.5,
-     "price": -108.0,
-     "proj": 52.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -112.0,
+     "proj": 52.38,
+     "prob": 0.5015,
+     "edge": 0.12,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 52.5",
+     "selection": "Under 52.5",
      "game_id": "rec_62df4b88438643",
      "game": "Iowa State @ LSU",
      "priority": "primary",
@@ -1867,9 +1871,9 @@
      "line": 0.0,
      "price": 225.0,
      "price_estimated": false,
-     "proj": 7.37,
-     "prob": 0.3117,
-     "edge": 0.004,
+     "proj": 7.38,
+     "prob": 0.3116,
+     "edge": 0.0039,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -1892,7 +1896,7 @@
      "base_line": -7.0,
      "line": -1.0,
      "price": 0.0,
-     "prob": 0.6278,
+     "prob": 0.6279,
      "push": 0.0232,
      "crosses": [
       3
@@ -1907,14 +1911,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 52.5,
-     "line": 46.5,
+     "line": 58.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.654,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 52.5 -> 46.5",
+     "selection": "Under 52.5 -> 58.5",
      "game_id": "rec_62df4b88438643",
      "game": "Iowa State @ LSU",
      "priority": "secondary",
@@ -1926,22 +1930,22 @@
     {
      "team": "LSU",
      "line": -10.0,
-     "prob": 0.4035
+     "prob": 0.4036
     },
     {
      "team": "Iowa State",
      "line": 4.0,
-     "prob": 0.4064
+     "prob": 0.4063
     },
     {
      "team": "LSU",
      "line": -4.0,
-     "prob": 0.5689
+     "prob": 0.569
     },
     {
      "team": "Iowa State",
      "line": 10.0,
-     "prob": 0.5677
+     "prob": 0.5676
     }
    ]
   },
@@ -2092,10 +2096,14 @@
    "line": -8.5,
    "total_line": 55.5,
    "model_margin": -2.3,
-   "blend_margin": -8.2644,
-   "proj_total": 55.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -8.272,
+   "proj_total": 55.458,
+   "factors": [
+    "injuries: home -0.18, away -0.03"
+   ],
+   "total_factor_why": [
+    "injuries -0.0"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -2104,8 +2112,8 @@
      "line": 8.5,
      "price": -112.0,
      "proj": -2.3,
-     "prob": 0.5063,
-     "edge": 6.2,
+     "prob": 0.5061,
+     "edge": 6.0,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2117,16 +2125,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 55.5,
-     "price": -112.0,
-     "proj": 55.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "price": -108.0,
+     "proj": 55.46,
+     "prob": 0.5005,
+     "edge": 0.04,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 55.5",
+     "selection": "Under 55.5",
      "game_id": "rec_75eebe028ec248",
      "game": "Memphis @ Louisiana Tech",
      "priority": "primary",
@@ -2139,9 +2147,9 @@
      "line": 0.0,
      "price": 260.0,
      "price_estimated": false,
-     "proj": -8.26,
-     "prob": 0.291,
-     "edge": 0.0132,
+     "proj": -8.27,
+     "prob": 0.2908,
+     "edge": 0.013,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -2164,7 +2172,7 @@
      "base_line": 8.5,
      "line": 14.5,
      "price": 0.0,
-     "prob": 0.6485,
+     "prob": 0.6483,
      "push": 0,
      "crosses": [],
      "selection": "Louisiana Tech +8.5 -> +14.5",
@@ -2177,14 +2185,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 55.5,
-     "line": 49.5,
+     "line": 61.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6521,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 55.5 -> 49.5",
+     "selection": "Under 55.5 -> 61.5",
      "game_id": "rec_75eebe028ec248",
      "game": "Memphis @ Louisiana Tech",
      "priority": "secondary",
@@ -2196,22 +2204,22 @@
     {
      "team": "Louisiana Tech",
      "line": 5.5,
-     "prob": 0.4332
+     "prob": 0.433
     },
     {
      "team": "Memphis",
      "line": -11.5,
-     "prob": 0.4014
+     "prob": 0.4015
     },
     {
      "team": "Louisiana Tech",
      "line": 11.5,
-     "prob": 0.5986
+     "prob": 0.5985
     },
     {
      "team": "Memphis",
      "line": -5.5,
-     "prob": 0.5668
+     "prob": 0.567
     }
    ]
   },
@@ -3763,10 +3771,14 @@
    "line": -3.0,
    "total_line": 37.5,
    "model_margin": -4.0,
-   "blend_margin": -3.038,
-   "proj_total": 37.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": -3.0418,
+   "proj_total": 37.434,
+   "factors": [
+    "injuries: home -0.19, away -0.14"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -3775,8 +3787,8 @@
      "line": -3.0,
      "price": -105.0,
      "proj": -4.0,
-     "prob": 0.501,
-     "edge": 1.0,
+     "prob": 0.5011,
+     "edge": 1.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -3788,16 +3800,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 37.5,
      "price": -110.0,
-     "proj": 37.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "proj": 37.43,
+     "prob": 0.5008,
+     "edge": 0.07,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 37.5",
+     "selection": "Under 37.5",
      "game_id": "rec_c5e364c50d394f",
      "game": "Oklahoma @ Wisconsin",
      "priority": "primary",
@@ -3811,8 +3823,8 @@
      "price": 130.0,
      "price_estimated": false,
      "proj": -3.04,
-     "prob": 0.4198,
-     "edge": -0.015,
+     "prob": 0.4197,
+     "edge": -0.0151,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -3835,7 +3847,7 @@
      "base_line": 3.0,
      "line": 9.0,
      "price": 0.0,
-     "prob": 0.6291,
+     "prob": 0.629,
      "push": 0.0234,
      "crosses": [
       7
@@ -3850,14 +3862,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 37.5,
-     "line": 31.5,
+     "line": 43.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6527,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 37.5 -> 31.5",
+     "selection": "Under 37.5 -> 43.5",
      "game_id": "rec_c5e364c50d394f",
      "game": "Oklahoma @ Wisconsin",
      "priority": "secondary",
@@ -3874,17 +3886,17 @@
     {
      "team": "Oklahoma",
      "line": -6.0,
-     "prob": 0.4039
+     "prob": 0.404
     },
     {
      "team": "Wisconsin",
      "line": 6.0,
-     "prob": 0.5688
+     "prob": 0.5687
     },
     {
      "team": "Oklahoma",
      "line": 0.0,
-     "prob": 0.5661
+     "prob": 0.5662
     }
    ]
   },
@@ -4746,10 +4758,14 @@
    "line": 10.0,
    "total_line": 44.5,
    "model_margin": 10.4,
-   "blend_margin": 10.0152,
-   "proj_total": 44.5,
-   "factors": [],
-   "total_factor_why": [],
+   "blend_margin": 10.0,
+   "proj_total": 44.356,
+   "factors": [
+    "injuries: home -0.55, away -0.17"
+   ],
+   "total_factor_why": [
+    "injuries -0.1"
+   ],
    "picks": [
     {
      "market": "spread",
@@ -4758,8 +4774,8 @@
      "line": -10.0,
      "price": -112.0,
      "proj": 10.4,
-     "prob": 0.5004,
-     "edge": 0.4,
+     "prob": 0.5,
+     "edge": 0.0,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4771,16 +4787,16 @@
     },
     {
      "market": "total",
-     "side": "over",
+     "side": "under",
      "line": 44.5,
      "price": -110.0,
-     "proj": 44.5,
-     "prob": 0.5,
-     "edge": 0.0,
+     "proj": 44.36,
+     "prob": 0.5018,
+     "edge": 0.14,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Over 44.5",
+     "selection": "Under 44.5",
      "game_id": "rec_e85fd8b2f69146",
      "game": "Ohio @ North Dakota State",
      "priority": "primary",
@@ -4793,9 +4809,9 @@
      "line": 0.0,
      "price": 310.0,
      "price_estimated": false,
-     "proj": 10.02,
-     "prob": 0.2523,
-     "edge": 0.0084,
+     "proj": 10.0,
+     "prob": 0.2526,
+     "edge": 0.0087,
      "edge_unit": "prob",
      "price_source": "Draft Kings",
      "quote_captured_at": null,
@@ -4818,7 +4834,7 @@
      "base_line": 10.0,
      "line": 16.0,
      "price": 0.0,
-     "prob": 0.6328,
+     "prob": 0.6331,
      "push": 0.0235,
      "crosses": [],
      "selection": "Ohio +10 -> +16",
@@ -4831,14 +4847,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "over",
+     "side": "under",
      "base_line": 44.5,
-     "line": 38.5,
+     "line": 50.5,
      "price": 0.0,
-     "prob": 0.6511,
+     "prob": 0.6545,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 44.5 -> 38.5",
+     "selection": "Under 44.5 -> 50.5",
      "game_id": "rec_e85fd8b2f69146",
      "game": "Ohio @ North Dakota State",
      "priority": "secondary",
@@ -4850,22 +4866,22 @@
     {
      "team": "North Dakota State",
      "line": -13.0,
-     "prob": 0.3962
+     "prob": 0.3959
     },
     {
      "team": "Ohio",
      "line": 7.0,
-     "prob": 0.4156
+     "prob": 0.416
     },
     {
      "team": "North Dakota State",
      "line": -7.0,
-     "prob": 0.5519
+     "prob": 0.5515
     },
     {
      "team": "Ohio",
      "line": 13.0,
-     "prob": 0.5788
+     "prob": 0.5792
     }
    ]
   },

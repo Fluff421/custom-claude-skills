@@ -27,14 +27,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +150 | 41% | +0.9% | No Play | 0 |
-| Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.8 pts | No Play | 0 |
-| Iowa State @ LSU | total | Over 52.5 | 50% | +0.0 pts | No Play | 0 |
+| Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.9 pts | No Play | 0 |
+| Iowa State @ LSU | total | Under 52.5 | 50% | +0.1 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 31% | +0.4% | No Play | 0 |
 | BYU @ Georgia | spread | BYU +17.5 (spread) | 50% | +4.9 pts | No Play | 0 |
 | BYU @ Georgia | total | Over 49.5 | 52% | +1.7 pts | No Play | 0 |
 | BYU @ Georgia | moneyline | BYU ML +600 | 12% | -2.0% | No Play | 0 |
-| Memphis @ Louisiana Tech | spread | Louisiana Tech +8.5 (spread) | 51% | +6.2 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | total | Over 55.5 | 50% | +0.0 pts | No Play | 0 |
+| Memphis @ Louisiana Tech | spread | Louisiana Tech +8.5 (spread) | 51% | +6.0 pts | No Play | 0 |
+| Memphis @ Louisiana Tech | total | Under 55.5 | 50% | +0.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +260 | 29% | +1.3% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +5.5 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 52% | +1.3 pts | No Play | 0 |
@@ -57,8 +57,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | spread | Ole Miss +1.5 (spread) | 50% | +4.4 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 62.5 | 52% | +2.0 pts | No Play | 0 |
 | USC @ Ole Miss | moneyline | USC ML -118 | 54% | -0.6% | No Play | 0 |
-| Oklahoma @ Wisconsin | spread | Oklahoma -3 (spread) | 50% | +1.0 pts | No Play | 0 |
-| Oklahoma @ Wisconsin | total | Over 37.5 | 50% | +0.0 pts | No Play | 0 |
+| Oklahoma @ Wisconsin | spread | Oklahoma -3 (spread) | 50% | +1.1 pts | No Play | 0 |
+| Oklahoma @ Wisconsin | total | Under 37.5 | 50% | +0.1 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +130 | 42% | -1.5% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.7 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 50.5 | 52% | +1.8 pts | No Play | 0 |
@@ -66,9 +66,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 48.5 | 52% | +1.4 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.8% | No Play | 0 |
-| Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.4 pts | No Play | 0 |
-| Ohio @ North Dakota State | total | Over 44.5 | 50% | +0.0 pts | No Play | 0 |
-| Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.8% | No Play | 0 |
+| Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.0 pts | No Play | 0 |
+| Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.1 pts | No Play | 0 |
+| Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +3 (spread) | 50% | +4.6 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Penn State @ Kentucky | moneyline | Penn State ML +136 | 43% | +0.2% | No Play | 0 |
