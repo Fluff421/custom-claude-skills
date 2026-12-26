@@ -148,9 +148,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Dallas Cowboys ML +177: model 24.7%, needs +443 to break even (reference payout +443), edge +6.3%, Strong Play
+- Indianapolis Colts +8.5 (spread) + Under 53.5: model 31.7%, needs +288 to break even (reference payout +288), edge +6.0%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +340: model 17.5%, needs +763 to break even (reference payout +763), edge +5.9%, Strong Play
-- Indianapolis Colts +8.5 (spread) + Under 53.5: model 31.7%, needs +281 to break even (reference payout +281), edge +5.5%, Strong Play
-- Indianapolis Colts +8.5 (spread) + Dallas Cowboys ML +177: model 23.9%, needs +438 to break even (reference payout +438), edge +5.3%, Strong Play
+- Indianapolis Colts +8.5 (spread) + Dallas Cowboys ML +177: model 23.9%, needs +449 to break even (reference payout +449), edge +5.6%, Strong Play
 - Indianapolis Colts ML +340 + Dallas Cowboys ML +177: model 13.0%, needs +1119 to break even (reference payout +1119), edge +4.8%, Lean
 
 ### NFL Best 6-point teasers

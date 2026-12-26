@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:27:58+00:00",
+ "generated_at": "2026-12-26T10:39:01+00:00",
  "date": "2026-12-26",
  "games": [
   {
@@ -2386,7 +2386,7 @@
      "side": "home",
      "team": "Indianapolis Colts",
      "line": 8.5,
-     "price": -106.0,
+     "price": -102.0,
      "proj": -3.5999999999999996,
      "prob": 0.5535,
      "edge": 5.5,
@@ -5975,6 +5975,45 @@
      "legs": [
       {
        "game_id": "rec_8cbe9d9a06ca4e",
+       "market_kind": "spread",
+       "side": "home",
+       "prob": 0.5535,
+       "price": -102.0,
+       "pro_favorite": false,
+       "selection": "Indianapolis Colts +8.5 (spread)",
+       "game": "Cincinnati Bengals @ Indianapolis Colts",
+       "line": 8.5,
+       "grade_market": "spread"
+      },
+      {
+       "game_id": "rec_8cbe9d9a06ca4e",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.5735,
+       "price": -104.0,
+       "pro_favorite": false,
+       "selection": "Under 53.5",
+       "game": "Cincinnati Bengals @ Indianapolis Colts",
+       "line": 53.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3174,
+     "price": 288,
+     "break_even_prob": 0.2574,
+     "break_even_price": 288,
+     "edge": 0.0599,
+     "edge_unit": "prob",
+     "tier": "Strong Play",
+     "units": 0.5,
+     "same_game": true
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_8cbe9d9a06ca4e",
        "market_kind": "total",
        "side": "under",
        "prob": 0.5735,
@@ -6017,46 +6056,7 @@
        "market_kind": "spread",
        "side": "home",
        "prob": 0.5535,
-       "price": -106.0,
-       "pro_favorite": false,
-       "selection": "Indianapolis Colts +8.5 (spread)",
-       "game": "Cincinnati Bengals @ Indianapolis Colts",
-       "line": 8.5,
-       "grade_market": "spread"
-      },
-      {
-       "game_id": "rec_8cbe9d9a06ca4e",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.5735,
-       "price": -104.0,
-       "pro_favorite": false,
-       "selection": "Under 53.5",
-       "game": "Cincinnati Bengals @ Indianapolis Colts",
-       "line": 53.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3174,
-     "price": 281,
-     "break_even_prob": 0.2623,
-     "break_even_price": 281,
-     "edge": 0.055,
-     "edge_unit": "prob",
-     "tier": "Strong Play",
-     "units": 0.5,
-     "same_game": true
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_8cbe9d9a06ca4e",
-       "market_kind": "spread",
-       "side": "home",
-       "prob": 0.5535,
-       "price": -106.0,
+       "price": -102.0,
        "pro_favorite": false,
        "selection": "Indianapolis Colts +8.5 (spread)",
        "game": "Cincinnati Bengals @ Indianapolis Colts",
@@ -6078,10 +6078,10 @@
      ],
      "n_legs": 2,
      "prob": 0.2387,
-     "price": 438,
-     "break_even_prob": 0.1858,
-     "break_even_price": 438,
-     "edge": 0.0529,
+     "price": 449,
+     "break_even_prob": 0.1823,
+     "break_even_price": 449,
+     "edge": 0.0564,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
