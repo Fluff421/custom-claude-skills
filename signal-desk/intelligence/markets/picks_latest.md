@@ -18,9 +18,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
-| Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
-| Illinois @ North Carolina | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Illinois @ North Carolina | moneyline | Illinois ML +275 | 27% | +0.2% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +140 | 42% | +0.5% | No Play | 0 |
@@ -77,9 +74,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Over 37.5 + Over 45.5: model 30.4%, needs +278 to break even (reference payout +278), edge +3.9%, Lean
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
-- Over 45.5 + Over 37.5: model 30.3%, needs +273 to break even (reference payout +273), edge +3.5%, Lean
 - Over 41.5 + Over 37.5: model 31.2%, needs +261 to break even (reference payout +261), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
+- Over 37.5 + Over 44.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -119,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +263 | 27% | -0.3% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +264 | 28% | +0.2% | No Play | 0 |
+| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +263 | 28% | +0.1% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +131 | 44% | +0.6% | No Play | 0 |
@@ -137,7 +134,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +176 | 43% | +7.0% | Strong Play | 1 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.7 pts | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 42.5 | 51% | +0.2 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +174 | 39% | +2.4% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +173 | 39% | +2.3% | No Play | 0 |
 
 ### NFL Best parlays
 

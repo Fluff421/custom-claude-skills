@@ -150,12 +150,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
-| Illinois @ North Carolina | total | Over 45.5 | 54% | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +234 | 33% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +363 | 28% | Strong Play | 1.0 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +364 | 28% | Strong Play | 1.0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +176 | 43% | Strong Play | 1.0 |
@@ -165,7 +164,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Marshall @ Central Michigan | total | Over 42.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
-- NCAAF parlay: Over 45.5 + Over 37.5 | model 30.3%, needs +273 to break even, edge +3.5%, Lean
+- NCAAF parlay: Over 41.5 + Over 37.5 | model 31.2%, needs +261 to break even, edge +3.5%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.9%, needs +160 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 41.5%, needs +160 to break even, edge +3.0%, Lean
