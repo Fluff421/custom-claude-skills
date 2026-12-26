@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cleveland Browns @ Baltimore Ravens | moneyline | Cleveland Browns ML +136 | 41% | -1.6% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +3 (spread) | 54% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +127 | 45% | +0.7% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +128 | 45% | +0.9% | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | spread | Los Angeles Rams +4.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | total | Over 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Los Angeles Rams @ Seattle Seahawks | moneyline | Los Angeles Rams ML +170 | 39% | +2.3% | No Play | 0 |
