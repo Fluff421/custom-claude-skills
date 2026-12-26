@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T11:39:01.875796+00:00",
- "snapshot_age_hours": 39.1,
+ "generated_at": "2026-12-26T12:30:37.768652+00:00",
+ "snapshot_age_hours": 40.0,
  "games": [
   {
    "game": "Illinois @ North Carolina",
@@ -70,35 +70,35 @@
     "pick": "Pittsburgh +5.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5028,
-    "edge": 0.11,
+    "prob": 0.5027,
+    "edge": 0.1,
     "proj": -2.7,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Pittsburgh +11.5 (teased)",
-     "prob": 0.6695
+     "prob": 0.6694
     }
    },
    "total": {
     "pick": "Over 51.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5055,
-    "edge": 0.45,
-    "proj": 51.95,
+    "prob": 0.5162,
+    "edge": 1.33,
+    "proj": 52.83,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 45.5 (teased)",
-     "prob": 0.6901
+     "prob": 0.7135
     }
    },
    "moneyline": {
     "pick": "Pittsburgh ML +179",
     "tier": "No Play",
-    "prob": 0.3517,
-    "edge": -0.0067,
+    "prob": 0.351,
+    "edge": -0.0074,
     "model_ml_side": "home"
    }
   },
@@ -220,35 +220,35 @@
     "pick": "Northwestern -2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5034,
-    "edge": 0.13,
+    "prob": 0.5036,
+    "edge": 0.14,
     "proj": 5.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Northwestern +3.5 (teased)",
-     "prob": 0.6611
+     "prob": 0.6613
     }
    },
    "total": {
     "pick": "Over 42.5",
     "side": "over",
     "tier": "Lean",
-    "prob": 0.5364,
-    "edge": 2.99,
-    "proj": 45.49,
+    "prob": 0.5467,
+    "edge": 3.86,
+    "proj": 46.36,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 36.5 (teased)",
-     "prob": 0.7554
+     "prob": 0.776
     }
    },
    "moneyline": {
     "pick": "Northwestern ML -142",
     "tier": "No Play",
-    "prob": 0.6018,
-    "edge": 0.015,
+    "prob": 0.6033,
+    "edge": 0.0166,
     "model_ml_side": "home"
    }
   },
@@ -270,14 +270,14 @@
     "pick": "Indianapolis Colts +7.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5438,
+    "prob": 0.5437,
     "edge": 1.69,
     "proj": -3.5999999999999996,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Indianapolis Colts +13.5 (teased)",
-     "prob": 0.7547
+     "prob": 0.7546
     }
    },
    "total": {
@@ -297,8 +297,8 @@
    "moneyline": {
     "pick": "Indianapolis Colts ML +302",
     "tier": "No Play",
-    "prob": 0.2918,
-    "edge": 0.0431,
+    "prob": 0.2729,
+    "edge": 0.0242,
     "model_ml_side": "home"
    }
   },
@@ -327,7 +327,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Minnesota Vikings -1 (teased)",
-     "prob": 0.6753
+     "prob": 0.6752
     }
    },
    "total": {
@@ -370,14 +370,14 @@
     "pick": "Arizona Cardinals +6.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5283,
-    "edge": 1.09,
+    "prob": 0.5272,
+    "edge": 1.05,
     "proj": 7.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Arizona Cardinals +12.5 (teased)",
-     "prob": 0.7406
+     "prob": 0.7396
     }
    },
    "total": {
@@ -397,8 +397,8 @@
    "moneyline": {
     "pick": "Arizona Cardinals ML +229",
     "tier": "No Play",
-    "prob": 0.3262,
-    "edge": 0.0223,
+    "prob": 0.3253,
+    "edge": 0.0214,
     "model_ml_side": "away"
    }
   },
@@ -421,7 +421,7 @@
     "side": "away",
     "tier": "No Play",
     "prob": 0.5073,
-    "edge": 0.23,
+    "edge": 0.22,
     "proj": -3.3,
     "import_side": "",
     "import_tier": "",
@@ -445,11 +445,11 @@
     }
    },
    "moneyline": {
-    "pick": "Pittsburgh Steelers ML +131",
+    "pick": "Carolina Panthers ML -155",
     "tier": "No Play",
-    "prob": 0.4151,
-    "edge": -0.0178,
-    "model_ml_side": "away"
+    "prob": 0.5958,
+    "edge": -0.0121,
+    "model_ml_side": "home"
    }
   },
   {
@@ -520,14 +520,14 @@
     "pick": "Dallas Cowboys +3.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5351,
-    "edge": 1.35,
+    "prob": 0.536,
+    "edge": 1.39,
     "proj": 0.20000000000000018,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Dallas Cowboys +9.5 (teased)",
-     "prob": 0.7441
+     "prob": 0.7449
     }
    },
    "total": {
@@ -547,8 +547,8 @@
    "moneyline": {
     "pick": "Dallas Cowboys ML +174",
     "tier": "No Play",
-    "prob": 0.4232,
-    "edge": 0.0583,
+    "prob": 0.4242,
+    "edge": 0.0592,
     "model_ml_side": "home"
    }
   },
@@ -571,13 +571,13 @@
     "side": "home",
     "tier": "Lean",
     "prob": 0.5263,
-    "edge": 1.02,
+    "edge": 1.01,
     "proj": -1.7999999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +10.5 (teased)",
-     "prob": 0.7407
+     "prob": 0.7406
     }
    },
    "total": {
@@ -620,14 +620,14 @@
     "pick": "New England Patriots +2.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5312,
+    "prob": 0.5311,
     "edge": 1.2,
     "proj": -0.3999999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New England Patriots +8.5 (teased)",
-     "prob": 0.7413
+     "prob": 0.7412
     }
    },
    "total": {
@@ -670,14 +670,14 @@
     "pick": "Kansas City Chiefs +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5315,
+    "prob": 0.5314,
     "edge": 0.98,
     "proj": -1.7999999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Kansas City Chiefs +9.5 (teased)",
-     "prob": 0.7346
+     "prob": 0.7345
     }
    },
    "total": {
@@ -720,14 +720,14 @@
     "pick": "Tampa Bay Buccaneers -3",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5361,
+    "prob": 0.536,
     "edge": 1.39,
     "proj": -6.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers +3 (teased)",
-     "prob": 0.6982
+     "prob": 0.6981
     }
    },
    "total": {
@@ -777,7 +777,7 @@
     "import_tier": "",
     "teaser_leg": {
      "pick": "Tennessee Titans +9 (teased)",
-     "prob": 0.7179
+     "prob": 0.7178
     }
    },
    "total": {
