@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:39:20+00:00",
+ "generated_at": "2026-12-26T08:39:13+00:00",
  "upcoming_best": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -9662,7 +9662,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-26T07:39:05+00:00",
+   "generated_at": "2026-12-26T08:38:58+00:00",
    "date": "2026-12-26",
    "games": [
     {
@@ -10500,10 +10500,10 @@
      "league": "NCAAF",
      "date": "2026-12-26",
      "frozen": false,
-     "line": 2.5,
+     "line": 3.0,
      "total_line": 42.5,
      "model_margin": 5.699999999999999,
-     "blend_margin": 2.6292,
+     "blend_margin": 3.1102,
      "proj_total": 45.489,
      "factors": [
       "weather -0.1 to home",
@@ -10520,7 +10520,7 @@
        "side": "home",
        "team": "Northwestern",
        "line": -2.5,
-       "price": -122.0,
+       "price": -105.0,
        "proj": 5.699999999999999,
        "prob": 0.5034,
        "edge": 3.4,
@@ -10555,18 +10555,18 @@
        "side": "home",
        "team": "Northwestern",
        "line": 0.0,
-       "price": -142.0,
+       "price": -148.0,
        "price_estimated": false,
-       "proj": 2.63,
-       "prob": 0.5695,
-       "edge": -0.0173,
+       "proj": 3.11,
+       "prob": 0.5821,
+       "edge": -0.0147,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Northwestern ML -142",
+       "selection": "Northwestern ML -148",
        "game_id": "rec_3137fc8a32df43",
        "game": "Virginia @ Northwestern",
        "priority": "primary",
@@ -10579,16 +10579,15 @@
        "kind": "spread",
        "side": "away",
        "team": "Virginia",
-       "base_line": 2.5,
-       "line": 8.5,
+       "base_line": 3.0,
+       "line": 9.0,
        "price": 0.0,
-       "prob": 0.6374,
-       "push": 0,
+       "prob": 0.6276,
+       "push": 0.0234,
        "crosses": [
-        3,
         7
        ],
-       "selection": "Virginia +2.5 -> +8.5 (crosses 3 and 7)",
+       "selection": "Virginia +3 -> +9 (crosses 7)",
        "game_id": "rec_3137fc8a32df43",
        "game": "Virginia @ Northwestern",
        "priority": "secondary",
@@ -10616,23 +10615,23 @@
      "alt_spreads": [
       {
        "team": "Northwestern",
-       "line": -5.5,
-       "prob": 0.4208
+       "line": -6.0,
+       "prob": 0.4057
       },
       {
        "team": "Virginia",
-       "line": -0.5,
-       "prob": 0.4194
+       "line": 0.0,
+       "prob": 0.4072
       },
       {
        "team": "Northwestern",
-       "line": 0.5,
-       "prob": 0.5806
+       "line": 0.0,
+       "prob": 0.568
       },
       {
        "team": "Virginia",
-       "line": 5.5,
-       "prob": 0.5792
+       "line": 6.0,
+       "prob": 0.5669
       }
      ]
     },
@@ -12050,7 +12049,7 @@
        "side": "home",
        "team": "Indianapolis Colts",
        "line": 8.5,
-       "price": -110.0,
+       "price": -106.0,
        "proj": -3.7,
        "prob": 0.5525,
        "edge": 5.4,
@@ -12085,18 +12084,18 @@
        "side": "home",
        "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": 338.0,
+       "price": 339.0,
        "price_estimated": false,
        "proj": -6.47,
        "prob": 0.3006,
-       "edge": 0.0723,
+       "edge": 0.0728,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
        "units": 1.0,
-       "selection": "Indianapolis Colts ML +338",
+       "selection": "Indianapolis Colts ML +339",
        "game_id": "rec_8cbe9d9a06ca4e",
        "game": "Cincinnati Bengals @ Indianapolis Colts",
        "priority": "primary",
@@ -12590,10 +12589,10 @@
      "league": "NCAAF",
      "date": "2026-12-26",
      "frozen": false,
-     "line": -6.5,
+     "line": -7.0,
      "total_line": 50.5,
      "model_margin": -2.7,
-     "blend_margin": -6.3556,
+     "blend_margin": -6.8366,
      "proj_total": 51.251,
      "factors": [
       "weather +0.1 to home",
@@ -12610,7 +12609,7 @@
        "side": "home",
        "team": "Pittsburgh",
        "line": 6.5,
-       "price": 102.0,
+       "price": -112.0,
        "proj": -2.7,
        "prob": 0.5038,
        "edge": 3.8,
@@ -12645,18 +12644,18 @@
        "side": "home",
        "team": "Pittsburgh",
        "line": 0.0,
-       "price": 215.0,
+       "price": 225.0,
        "price_estimated": false,
-       "proj": -6.36,
-       "prob": 0.336,
-       "edge": 0.0185,
+       "proj": -6.84,
+       "prob": 0.3244,
+       "edge": 0.0167,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Pittsburgh ML +215",
+       "selection": "Pittsburgh ML +225",
        "game_id": "rec_aac0c7b85eaf45",
        "game": "James Madison @ Pittsburgh",
        "priority": "primary",
@@ -12669,15 +12668,13 @@
        "kind": "spread",
        "side": "home",
        "team": "Pittsburgh",
-       "base_line": 6.5,
-       "line": 12.5,
+       "base_line": 7.0,
+       "line": 13.0,
        "price": 0.0,
-       "prob": 0.6445,
-       "push": 0,
-       "crosses": [
-        7
-       ],
-       "selection": "Pittsburgh +6.5 -> +12.5 (crosses 7)",
+       "prob": 0.6346,
+       "push": 0.0233,
+       "crosses": [],
+       "selection": "Pittsburgh +7 -> +13",
        "game_id": "rec_aac0c7b85eaf45",
        "game": "James Madison @ Pittsburgh",
        "priority": "secondary",
@@ -12705,23 +12702,23 @@
      "alt_spreads": [
       {
        "team": "Pittsburgh",
-       "line": 3.5,
-       "prob": 0.4323
+       "line": 4.0,
+       "prob": 0.42
       },
       {
        "team": "James Madison",
-       "line": -9.5,
-       "prob": 0.4062
+       "line": -10.0,
+       "prob": 0.39
       },
       {
        "team": "Pittsburgh",
-       "line": 9.5,
-       "prob": 0.5938
+       "line": 10.0,
+       "prob": 0.5815
       },
       {
        "team": "James Madison",
-       "line": -3.5,
-       "prob": 0.5677
+       "line": -4.0,
+       "prob": 0.5551
       }
      ]
     },
@@ -13909,18 +13906,18 @@
        "side": "away",
        "team": "Tampa Bay Buccaneers",
        "line": 0.0,
-       "price": -171.0,
+       "price": -172.0,
        "price_estimated": false,
        "proj": -4.35,
        "prob": 0.6375,
-       "edge": 0.0065,
+       "edge": 0.0051,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Tampa Bay Buccaneers ML -171",
+       "selection": "Tampa Bay Buccaneers ML -172",
        "game_id": "rec_d03101cbf62f4b",
        "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
        "priority": "primary",
@@ -15656,9 +15653,9 @@
          "market_kind": "moneyline",
          "side": "home",
          "prob": 0.3006,
-         "price": 338.0,
+         "price": 339.0,
          "pro_favorite": false,
-         "selection": "Indianapolis Colts ML +338",
+         "selection": "Indianapolis Colts ML +339",
          "game": "Cincinnati Bengals @ Indianapolis Colts",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -15666,10 +15663,10 @@
        ],
        "n_legs": 2,
        "prob": 0.1741,
-       "price": 759,
-       "break_even_prob": 0.1164,
-       "break_even_price": 759,
-       "edge": 0.0577,
+       "price": 761,
+       "break_even_prob": 0.1161,
+       "break_even_price": 761,
+       "edge": 0.0579,
        "edge_unit": "prob",
        "tier": "Strong Play",
        "units": 0.5,
@@ -15683,7 +15680,7 @@
          "market_kind": "spread",
          "side": "home",
          "prob": 0.5525,
-         "price": -110.0,
+         "price": -106.0,
          "pro_favorite": false,
          "selection": "Indianapolis Colts +8.5 (spread)",
          "game": "Cincinnati Bengals @ Indianapolis Colts",
@@ -15705,14 +15702,53 @@
        ],
        "n_legs": 2,
        "prob": 0.3166,
-       "price": 274,
-       "break_even_prob": 0.267,
-       "break_even_price": 274,
-       "edge": 0.0496,
+       "price": 281,
+       "break_even_prob": 0.2623,
+       "break_even_price": 281,
+       "edge": 0.0543,
+       "edge_unit": "prob",
+       "tier": "Strong Play",
+       "units": 0.5,
+       "same_game": true
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_8cbe9d9a06ca4e",
+         "market_kind": "spread",
+         "side": "home",
+         "prob": 0.5525,
+         "price": -106.0,
+         "pro_favorite": false,
+         "selection": "Indianapolis Colts +8.5 (spread)",
+         "game": "Cincinnati Bengals @ Indianapolis Colts",
+         "line": 8.5,
+         "grade_market": "spread"
+        },
+        {
+         "game_id": "rec_d227b62e83bf4c",
+         "market_kind": "moneyline",
+         "side": "home",
+         "prob": 0.43,
+         "price": 173.0,
+         "pro_favorite": false,
+         "selection": "Dallas Cowboys ML +173",
+         "game": "Jacksonville Jaguars @ Dallas Cowboys",
+         "line": 0.0,
+         "grade_market": "moneyline"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2376,
+       "price": 431,
+       "break_even_prob": 0.1885,
+       "break_even_price": 431,
+       "edge": 0.0491,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
-       "same_game": true
+       "same_game": false
       },
       {
        "market": "parlay",
@@ -15748,45 +15784,6 @@
        "break_even_prob": 0.1148,
        "break_even_price": 771,
        "edge": 0.0466,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
-         "game_id": "rec_8cbe9d9a06ca4e",
-         "market_kind": "spread",
-         "side": "home",
-         "prob": 0.5525,
-         "price": -110.0,
-         "pro_favorite": false,
-         "selection": "Indianapolis Colts +8.5 (spread)",
-         "game": "Cincinnati Bengals @ Indianapolis Colts",
-         "line": 8.5,
-         "grade_market": "spread"
-        },
-        {
-         "game_id": "rec_d227b62e83bf4c",
-         "market_kind": "moneyline",
-         "side": "home",
-         "prob": 0.43,
-         "price": 173.0,
-         "pro_favorite": false,
-         "selection": "Dallas Cowboys ML +173",
-         "game": "Jacksonville Jaguars @ Dallas Cowboys",
-         "line": 0.0,
-         "grade_market": "moneyline"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.2376,
-       "price": 421,
-       "break_even_prob": 0.1919,
-       "break_even_price": 421,
-       "edge": 0.0457,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -18034,5 +18031,5 @@
    "NFL teaser_leg: n=193, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "b2273b8ba897f4c46f7d3050c1cb0afa6e0f839dd5c57addfc755a681de6e2ba"
+ "narrative_sha256": "66d94abf9530a2de278a7791147f1ebaa8a7c2e7d8c347fa5bba9a118d7db4b6"
 }
