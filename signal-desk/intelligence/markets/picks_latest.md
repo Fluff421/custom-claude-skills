@@ -66,7 +66,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
-| Penn State @ Kentucky | spread | Penn State +3 (spread) | 50% | +4.6 pts | No Play | 0 |
+| Penn State @ Kentucky | spread | Penn State +3.5 (spread) | 51% | +5.1 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Penn State @ Kentucky | moneyline | Penn State ML +136 | 41% | -1.1% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.3 pts | No Play | 0 |
@@ -102,9 +102,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7.5 (spread) | 51% | +0.8 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 46.5 | 53% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | +3.7% | Lean | 0.5 |
-| New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.2 pts | Lean | 0.5 |
+| New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 46% | -0.3% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 46% | -0.4% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +0.9 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -151 | 60% | -0.2% | No Play | 0 |
