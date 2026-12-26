@@ -74,3 +74,4 @@ date,league,market,setting,old,new,evidence,sample_size,source
 2026-12-24,NCAAF,spread,Market Blend K,0.094,0.053,345 graded spread picks; Brier-based fit,128,calibrate.py
 2026-12-25,NCAAF,spread,Market Blend K,0.053,0.038,347 graded spread picks; Brier-based fit,130,calibrate.py
 2026-12-25,NFL,spread,Factor Scale Weather,,0.002,105 graded spread picks; Brier-based fit,32,calibrate.py
+2026-12-26,NFL,spread,Factor Scale Injury,0.865,0.848,108 graded spread picks; Brier-based fit,35,calibrate.py
