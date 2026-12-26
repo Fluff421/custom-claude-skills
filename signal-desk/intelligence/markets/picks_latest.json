@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:14:00+00:00",
+ "generated_at": "2026-12-26T22:38:55+00:00",
  "date": "2026-12-26",
  "games": [
   {
@@ -5316,10 +5316,10 @@
    "date": "2026-12-26",
    "frozen": false,
    "line": -7.0,
-   "total_line": 43.5,
+   "total_line": 42.5,
    "model_margin": 1.799999999999999,
    "blend_margin": -6.6732,
-   "proj_total": 47.22,
+   "proj_total": 46.519999999999996,
    "factors": [
     "injuries: home -0.15, away -0.0",
     "weather: 48F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
@@ -5333,7 +5333,7 @@
      "side": "home",
      "team": "Central Michigan",
      "line": 4.5,
-     "price": -112.0,
+     "price": -108.0,
      "proj": 1.799999999999999,
      "prob": 0.5062,
      "edge": 6.1,
@@ -5349,15 +5349,15 @@
     {
      "market": "total",
      "side": "over",
-     "line": 43.5,
-     "price": -105.0,
-     "proj": 47.22,
-     "prob": 0.545,
-     "edge": 3.72,
+     "line": 42.5,
+     "price": -115.0,
+     "proj": 46.52,
+     "prob": 0.5486,
+     "edge": 4.02,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Over 43.5",
+     "selection": "Over 42.5",
      "game_id": "rec_f7029d1410ff43",
      "game": "Marshall @ Central Michigan",
      "priority": "primary",
@@ -5374,9 +5374,9 @@
      "prob": 0.3283,
      "edge": 0.0004,
      "edge_unit": "prob",
-     "price_source": "Splash File 1",
-     "quote_captured_at": "2026-12-26T21:59:00Z",
-     "quote_snapshot_id": "SPL-L-20261226-1559",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
      "selection": "Central Michigan ML +205",
@@ -5409,13 +5409,13 @@
      "market": "teaser_leg",
      "kind": "total",
      "side": "over",
-     "base_line": 43.5,
-     "line": 37.5,
+     "base_line": 42.5,
+     "line": 36.5,
      "price": 0.0,
-     "prob": 0.7318,
+     "prob": 0.7376,
      "push": 0.0,
      "crosses": [],
-     "selection": "Over 43.5 -> 37.5",
+     "selection": "Over 42.5 -> 36.5",
      "game_id": "rec_f7029d1410ff43",
      "game": "Marshall @ Central Michigan",
      "priority": "secondary",
@@ -5450,45 +5450,6 @@
  "combos": {
   "NCAAF": {
    "parlay": [
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_c5e364c50d394f",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5654,
-       "price": -110.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Oklahoma @ Wisconsin",
-       "line": 37.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.545,
-       "price": -105.0,
-       "pro_favorite": false,
-       "selection": "Over 43.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 43.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3081,
-     "price": 273,
-     "break_even_prob": 0.2683,
-     "break_even_price": 273,
-     "edge": 0.0399,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
     {
      "market": "parlay",
      "legs": [
@@ -5644,9 +5605,105 @@
      "tier": "Lean",
      "units": 0.25,
      "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5654,
+       "price": -110.0,
+       "pro_favorite": false,
+       "selection": "Over 37.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 37.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_e85fd8b2f69146",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5401,
+       "price": -110.0,
+       "pro_favorite": false,
+       "selection": "Over 44.5",
+       "game": "Ohio @ North Dakota State",
+       "line": 44.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3054,
+     "price": 264,
+     "break_even_prob": 0.2744,
+     "break_even_price": 264,
+     "edge": 0.031,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
     }
    ],
    "teaser": [
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7648,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 37.5 -> 31.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 31.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 37.5
+      },
+      {
+       "game_id": "rec_5c9fc26697d94a",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7422,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 41.5 -> 35.5",
+       "game": "Minnesota @ UCF",
+       "line": 35.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 41.5
+      },
+      {
+       "game_id": "rec_f7029d1410ff43",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7376,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 42.5 -> 36.5",
+       "game": "Marshall @ Central Michigan",
+       "line": 36.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 42.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.4187,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0341,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
     {
      "market": "teaser",
      "legs": [
@@ -5722,61 +5779,18 @@
        "base_line": 37.5
       },
       {
-       "game_id": "rec_5c9fc26697d94a",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7422,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 41.5 -> 35.5",
-       "game": "Minnesota @ UCF",
-       "line": 35.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 41.5
-      },
-      {
        "game_id": "rec_f7029d1410ff43",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.7318,
+       "prob": 0.7376,
        "price": null,
        "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
+       "selection": "Over 42.5 -> 36.5",
        "game": "Marshall @ Central Michigan",
-       "line": 37.5,
+       "line": 36.5,
        "grade_market": "teaser_leg",
        "kind": "total",
-       "base_line": 43.5
-      }
-     ],
-     "n_legs": 3,
-     "prob": 0.4154,
-     "price": 160.0,
-     "break_even_prob": 0.3846,
-     "break_even_price": 160,
-     "edge": 0.0308,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "teaser",
-     "legs": [
-      {
-       "game_id": "rec_c5e364c50d394f",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7648,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 37.5 -> 31.5",
-       "game": "Oklahoma @ Wisconsin",
-       "line": 31.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 37.5
+       "base_line": 42.5
       },
       {
        "game_id": "rec_f6de102354f742",
@@ -5791,28 +5805,14 @@
        "grade_market": "teaser_leg",
        "kind": "total",
        "base_line": 42.5
-      },
-      {
-       "game_id": "rec_f7029d1410ff43",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.7318,
-       "price": null,
-       "pro_favorite": false,
-       "selection": "Over 43.5 -> 37.5",
-       "game": "Marshall @ Central Michigan",
-       "line": 37.5,
-       "grade_market": "teaser_leg",
-       "kind": "total",
-       "base_line": 43.5
       }
      ],
      "n_legs": 3,
-     "prob": 0.4118,
+     "prob": 0.4151,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.0272,
+     "edge": 0.0305,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,

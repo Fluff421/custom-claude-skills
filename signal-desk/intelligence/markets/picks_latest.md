@@ -67,22 +67,22 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +126 | 43% | -0.8% | No Play | 0 |
 | Marshall @ Central Michigan | spread | Central Michigan +4.5 (spread) | 51% | +6.1 pts | No Play | 0 |
-| Marshall @ Central Michigan | total | Over 43.5 | 55% | +3.7 pts | Lean | 0.5 |
+| Marshall @ Central Michigan | total | Over 42.5 | 55% | +4.0 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +205 | 33% | +0.0% | No Play | 0 |
 
 ### NCAAF Best parlays
 
-- Over 37.5 + Over 43.5: model 30.8%, needs +273 to break even (reference payout +273), edge +4.0%, Lean
 - Over 37.5 + Over 45.5: model 30.4%, needs +278 to break even (reference payout +278), edge +3.9%, Lean
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
 - Over 41.5 + Over 37.5: model 31.2%, needs +261 to break even (reference payout +261), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
+- Over 37.5 + Over 44.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
 
 ### NCAAF Best 6-point teasers
 
+- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5: model 41.9%, needs +160 to break even (reference payout +160), edge +3.4%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5: model 41.8%, needs +160 to break even (reference payout +160), edge +3.3%, Lean
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.5%, needs +160 to break even (reference payout +160), edge +3.1%, Lean
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 41.2%, needs +160 to break even (reference payout +160), edge +2.7%, Lean
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5: model 41.5%, needs +160 to break even (reference payout +160), edge +3.0%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.2%, needs +160 to break even (reference payout +160), edge +2.7%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 44.5 -> 38.5: model 41.1%, needs +160 to break even (reference payout +160), edge +2.6%, Lean
 

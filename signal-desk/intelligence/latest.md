@@ -147,13 +147,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +344 | 26% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +345 | 28% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +177 | 44% | Strong Play | 1.0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +176 | 44% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | Lean | 0.5 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +181 | 41% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 42.5 | 55% | Lean | 0.5 |
@@ -163,9 +164,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.9%, needs +160 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 41.5%, needs +160 to break even, edge +3.0%, Lean
-- NFL parlay: Tampa Bay Buccaneers -3.5 (spread) + Dallas Cowboys ML +177 | model 23.2%, needs +451 to break even, edge +5.0%, Strong Play
-- NFL parlay: Under 55.5 + Dallas Cowboys ML +177 | model 24.4%, needs +412 to break even, edge +4.9%, Lean
-- NFL parlay: New England Patriots +2.5 (spread) + Dallas Cowboys ML +177 | model 23.2%, needs +438 to break even, edge +4.7%, Lean
+- NFL parlay: Tampa Bay Buccaneers -3.5 (spread) + Dallas Cowboys ML +176 | model 23.2%, needs +449 to break even, edge +4.9%, Lean
+- NFL parlay: Dallas Cowboys ML +176 + Miami Dolphins ML +181 | model 17.8%, needs +676 to break even, edge +4.9%, Lean
+- NFL parlay: Under 55.5 + Dallas Cowboys ML +176 | model 24.4%, needs +410 to break even, edge +4.8%, Lean
 - NFL teaser: Under 55.5 -> 61.5 + Under 45.5 -> 51.5 + Under 50.5 -> 56.5 | model 46.3%, needs +160 to break even, edge +7.8%, Strong Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 45.5 -> 51.5 + Under 50.5 -> 56.5 | model 46.0%, needs +160 to break even, edge +7.6%, Strong Play
 - NFL teaser: Under 55.5 -> 61.5 + Under 50.5 -> 56.5 + Under 50.5 -> 56.5 | model 45.9%, needs +160 to break even, edge +7.5%, Strong Play
