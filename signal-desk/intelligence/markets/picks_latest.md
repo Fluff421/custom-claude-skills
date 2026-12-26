@@ -22,7 +22,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -148 | 58% | -1.5% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
-| Illinois @ North Carolina | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
+| Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Illinois @ North Carolina | moneyline | Illinois ML +225 | 31% | +0.5% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
@@ -75,7 +75,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.3 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.3% | No Play | 0 |
-| Marshall @ Central Michigan | spread | Central Michigan +3.5 (spread) | 51% | +5.1 pts | No Play | 0 |
+| Marshall @ Central Michigan | spread | Central Michigan +4 (spread) | 51% | +5.6 pts | No Play | 0 |
 | Marshall @ Central Michigan | total | Over 43.5 | 55% | +3.7 pts | Lean | 0.5 |
 | Marshall @ Central Michigan | moneyline | Central Michigan ML +150 | 40% | +0.0% | No Play | 0 |
 
