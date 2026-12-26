@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:27:11.932125+00:00",
- "snapshot_age_hours": 45.9,
+ "generated_at": "2026-12-26T18:39:29.771591+00:00",
+ "snapshot_age_hours": 46.1,
  "games": [
   {
    "game": "Illinois @ North Carolina",
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "James Madison ML -222",
     "tier": "No Play",
-    "prob": 0.6994,
-    "edge": 0.01,
+    "prob": 0.7075,
+    "edge": 0.018,
     "model_ml_side": "home"
    }
   },
@@ -262,7 +262,7 @@
    "splash_home_margin": -7.5,
    "splash_total": 53.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 53.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_8cbe9d9a06ca4e",
    "model_status": "",
@@ -287,8 +287,8 @@
     "prob": 0.5735,
     "edge": 2.19,
     "proj": 51.31,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 59.5 (teased)",
      "prob": 0.7935
@@ -620,35 +620,35 @@
     "pick": "New England Patriots +2.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5311,
-    "edge": 1.2,
+    "prob": 0.5301,
+    "edge": 1.16,
     "proj": -0.3999999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "New England Patriots +8.5 (teased)",
-     "prob": 0.7412
+     "prob": 0.7402
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5368,
-    "edge": 1.09,
-    "proj": 41.59,
+    "prob": 0.5363,
+    "edge": 1.07,
+    "proj": 41.57,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7607
+     "prob": 0.7603
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +124",
     "tier": "No Play",
-    "prob": 0.451,
-    "edge": 0.0045,
+    "prob": 0.45,
+    "edge": 0.0036,
     "model_ml_side": "away"
    }
   },

@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-26 18:27Z
+# Pick-time check at the newest Splash lines, 2026-12-26 18:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -17,7 +17,7 @@ Warning: the newest Splash snapshot is 46 hours old. Paste a fresh File 1 dump b
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.6% | 1.39 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.5% | 1.64 |  |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | spread | Miami Dolphins +4.5 | Lean | 52.6% | 1.01 |  |
-| New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +2.5 | Lean | 53.1% | 1.2 |  |
+| New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +2.5 | Lean | 53.0% | 1.16 |  |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | spread | Tampa Bay Buccaneers -3 | Lean | 53.6% | 1.39 |  |
 
 Tier or side changed since the early-week line:
@@ -35,7 +35,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Minnesota @ UCF | Over 35.5 (teased) | 78.5% |
 | Jacksonville Jaguars @ Dallas Cowboys | Under 61 (teased) | 77.7% |
 | Arizona Cardinals @ New Orleans Saints | Under 50.5 (teased) | 76.3% |
-| New England Patriots @ New York Jets | Over 34.5 (teased) | 76.1% |
+| New England Patriots @ New York Jets | Over 34.5 (teased) | 76.0% |
 | Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.0% |
 | San Francisco 49ers @ Kansas City Chiefs | Under 53.5 (teased) | 75.9% |
 | Marshall @ Central Michigan | Over 39.5 (teased) | 75.8% |
