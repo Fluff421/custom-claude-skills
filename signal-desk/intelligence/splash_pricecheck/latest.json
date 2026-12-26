@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:39:29.771591+00:00",
- "snapshot_age_hours": 46.1,
+ "generated_at": "2026-12-26T19:39:21.305793+00:00",
+ "snapshot_age_hours": 47.1,
  "games": [
   {
    "game": "Illinois @ North Carolina",
@@ -112,7 +112,7 @@
    "splash_home_margin": -3.5,
    "splash_total": 45.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 42.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_f7029d1410ff43",
    "model_status": "",
@@ -137,8 +137,8 @@
     "prob": 0.5379,
     "edge": 3.12,
     "proj": 48.62,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Over 39.5 (teased)",
      "prob": 0.7585

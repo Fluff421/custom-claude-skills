@@ -150,12 +150,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
-| Illinois @ North Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
+| Illinois @ North Carolina | total | Over 45.5 | 54% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +375 | 28% | Strong Play | 1.0 |
-| Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +366 | 28% | Strong Play | 1.0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +176 | 43% | Strong Play | 1.0 |
@@ -170,8 +169,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5 | model 41.5%, needs +160 to break even, edge +3.0%, Lean
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +176 | model 24.8%, needs +432 to break even, edge +6.0%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +375 | model 16.5%, needs +815 to break even, edge +5.6%, Strong Play
 - NFL parlay: Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +176 | model 24.3%, needs +432 to break even, edge +5.5%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +366 | model 16.5%, needs +797 to break even, edge +5.3%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 40.5 -> 34.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
