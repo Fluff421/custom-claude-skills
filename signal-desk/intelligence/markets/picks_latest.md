@@ -20,7 +20,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -3 (spread) | 50% | +3.1 pts | No Play | 0 |
 | Virginia @ Northwestern | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Virginia @ Northwestern | moneyline | Northwestern ML -122 | 54% | -0.5% | No Play | 0 |
+| Virginia @ Northwestern | moneyline | Northwestern ML -118 | 54% | +0.3% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Illinois @ North Carolina | moneyline | Illinois ML +235 | 31% | +1.4% | No Play | 0 |
@@ -65,7 +65,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 47.5 | 51% | +1.1 pts | No Play | 0 |
-| Army @ Virginia Tech | moneyline | Army ML +110 | 46% | -1.8% | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML -125 | 54% | -1.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |

@@ -12,7 +12,7 @@ Overall graded picks: 218-230 (Brier 0.2544).
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 53.6% | 3.7 |
 | Cincinnati Bengals @ Indianapolis Colts | 2026-12-26 | Lean | Indianapolis Colts +9.5 (spread) | 0.5 | 56.3% | 6.5 |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.6% | 2.7 |
-| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +3 (spread) | 0.5 | 53.6% | 3.7 |
+| New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +2.5 (spread) | 0.5 | 53.1% | 3.2 |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 53.6% | 3.7 |
 - Arizona Cardinals @ New Orleans Saints: injuries: home loses 5.08 pts, away loses 0.45 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-26] | AWAY QB PLAYING Carson Beck [auto espn 2026-12-26]; weather: indoor | sev=0.00
 - Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 1.23 pts, away loses 0.84 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
@@ -166,8 +166,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Marshall @ Central Michigan | total | Over 43.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
-- NCAAF parlay: Over 44.5 + Over 37.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
+- NCAAF parlay: Over 41.5 + Over 37.5 | model 31.2%, needs +261 to break even, edge +3.5%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5 | model 41.8%, needs +160 to break even, edge +3.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 41.5%, needs +160 to break even, edge +3.1%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 41.2%, needs +160 to break even, edge +2.7%, Lean
@@ -175,8 +175,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +177 | model 24.3%, needs +424 to break even, edge +5.3%, Strong Play
 - NFL parlay: Under 54.5 + Indianapolis Colts ML +358 | model 16.8%, needs +763 to break even, edge +5.2%, Strong Play
 - NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 48.4%, needs +160 to break even, edge +10.0%, Max Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Over 40.5 -> 34.5 | model 47.7%, needs +160 to break even, edge +9.2%, Max Play
 - NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.7%, needs +160 to break even, edge +9.2%, Max Play
-- NFL teaser: Under 54.5 -> 60.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 
 ## Results and learning by market
 
