@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +366 | 28% | +7.0% | Strong Play | 1 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +7 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | +1.4 pts | No Play | 0 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +263 | 29% | +1.1% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +264 | 29% | +1.2% | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +262 | 28% | +0.1% | No Play | 0 |
