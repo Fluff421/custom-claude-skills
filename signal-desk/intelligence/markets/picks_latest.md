@@ -19,8 +19,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -3 (spread) | 50% | +3.1 pts | No Play | 0 |
-| Virginia @ Northwestern | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Virginia @ Northwestern | moneyline | Virginia ML -112 | 53% | +0.4% | No Play | 0 |
+| Virginia @ Northwestern | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
+| Virginia @ Northwestern | moneyline | Virginia ML -115 | 53% | -0.3% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Illinois @ North Carolina | moneyline | Illinois ML +245 | 31% | +2.3% | No Play | 0 |
@@ -50,7 +50,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +8.5 (spread) | 51% | +5.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +270 | 27% | -0.1% | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +275 | 27% | +0.2% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 50% | +3.2 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Florida @ Nebraska | moneyline | Florida ML -148 | 58% | -2.1% | No Play | 0 |
