@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -650 | 85% | -1.7% | No Play | 0 |
 | Virginia @ Northwestern | spread | Northwestern -3 (spread) | 50% | +2.9 pts | No Play | 0 |
-| Virginia @ Northwestern | total | Over 42.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Virginia @ Northwestern | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Virginia @ Northwestern | moneyline | Northwestern ML -148 | 58% | -1.5% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
@@ -93,7 +93,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 39.6%, needs +160 to break even (reference payout +160), edge +1.1%, No Play
 - Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 39.4%, needs +160 to break even (reference payout +160), edge +0.9%, No Play
 - Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.8%, No Play
-- Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5: model 39.2%, needs +160 to break even (reference payout +160), edge +0.7%, No Play
+- Over 42.5 -> 36.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 39.1%, needs +160 to break even (reference payout +160), edge +0.6%, No Play
 
 ## NFL
 
@@ -110,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New England Patriots @ New York Jets | moneyline | New England Patriots ML +128 | 45% | +1.0% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -2.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +0.9 pts | No Play | 0 |
-| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 59% | -1.3% | No Play | 0 |
+| Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -150 | 60% | -0.3% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +6.5 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | total | Under 45.5 | 55% | +1.5 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +225 | 33% | +2.3% | No Play | 0 |

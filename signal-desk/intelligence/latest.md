@@ -151,7 +151,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
+| Virginia @ Northwestern | total | Over 43.5 | 53% | Lean | 0.5 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |

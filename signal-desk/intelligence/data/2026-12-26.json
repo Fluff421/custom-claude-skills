@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T10:39:13+00:00",
+ "generated_at": "2026-12-26T11:39:02+00:00",
  "upcoming_best": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -9662,7 +9662,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-26T10:39:01+00:00",
+   "generated_at": "2026-12-26T11:38:50+00:00",
    "date": "2026-12-26",
    "games": [
     {
@@ -10501,10 +10501,10 @@
      "date": "2026-12-26",
      "frozen": false,
      "line": 3.0,
-     "total_line": 42.5,
+     "total_line": 43.5,
      "model_margin": 5.699999999999999,
      "blend_margin": 3.1102,
-     "proj_total": 45.489,
+     "proj_total": 46.189,
      "factors": [
       "weather -0.1 to home",
       "injuries: home -0.27, away -0.66",
@@ -10520,7 +10520,7 @@
        "side": "home",
        "team": "Northwestern",
        "line": -3.0,
-       "price": -105.0,
+       "price": -108.0,
        "proj": 5.699999999999999,
        "prob": 0.5029,
        "edge": 2.9,
@@ -10536,15 +10536,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 42.5,
-       "price": -112.0,
-       "proj": 45.49,
-       "prob": 0.5364,
-       "edge": 2.99,
+       "line": 43.5,
+       "price": -110.0,
+       "proj": 46.19,
+       "prob": 0.5328,
+       "edge": 2.69,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Over 42.5",
+       "selection": "Over 43.5",
        "game_id": "rec_3137fc8a32df43",
        "game": "Virginia @ Northwestern",
        "priority": "primary",
@@ -10598,13 +10598,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 42.5,
-       "line": 36.5,
+       "base_line": 43.5,
+       "line": 37.5,
        "price": 0.0,
-       "prob": 0.7171,
+       "prob": 0.7108,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 42.5 -> 36.5",
+       "selection": "Over 43.5 -> 37.5",
        "game_id": "rec_3137fc8a32df43",
        "game": "Virginia @ Northwestern",
        "priority": "secondary",
@@ -10919,10 +10919,10 @@
      "league": "NFL",
      "date": "2026-12-27",
      "frozen": false,
-     "line": -2.5,
+     "line": -3.0,
      "total_line": 42.5,
      "model_margin": -3.3,
-     "blend_margin": -2.7256,
+     "blend_margin": -3.0376,
      "proj_total": 43.41579411764706,
      "factors": [
       "look-ahead +0.5 to home",
@@ -10939,7 +10939,7 @@
        "side": "away",
        "team": "Carolina Panthers",
        "line": -2.5,
-       "price": -118.0,
+       "price": -102.0,
        "proj": -3.3,
        "prob": 0.5073,
        "edge": 0.6,
@@ -10976,9 +10976,9 @@
        "line": 0.0,
        "price": -150.0,
        "price_estimated": false,
-       "proj": -2.73,
-       "prob": 0.5871,
-       "edge": -0.0129,
+       "proj": -3.04,
+       "prob": 0.5969,
+       "edge": -0.0031,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
@@ -10998,16 +10998,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Pittsburgh Steelers",
-       "base_line": 2.5,
-       "line": 8.5,
+       "base_line": 3.0,
+       "line": 9.0,
        "price": 0.0,
-       "prob": 0.7042,
-       "push": 0,
+       "prob": 0.6958,
+       "push": 0.0255,
        "crosses": [
-        3,
         7
        ],
-       "selection": "Pittsburgh Steelers +2.5 -> +8.5 (crosses 3 and 7)",
+       "selection": "Pittsburgh Steelers +3 -> +9 (crosses 7)",
        "game_id": "rec_4ddbff127c854e",
        "game": "Carolina Panthers @ Pittsburgh Steelers",
        "priority": "secondary",
@@ -11035,23 +11034,23 @@
      "alt_spreads": [
       {
        "team": "Pittsburgh Steelers",
-       "line": -0.5,
-       "prob": 0.4031
+       "line": 0.0,
+       "prob": 0.3938
       },
       {
        "team": "Carolina Panthers",
-       "line": -5.5,
-       "prob": 0.3969
+       "line": -6.0,
+       "prob": 0.3714
       },
       {
        "team": "Pittsburgh Steelers",
-       "line": 5.5,
-       "prob": 0.6031
+       "line": 6.0,
+       "prob": 0.5938
       },
       {
        "team": "Carolina Panthers",
-       "line": 0.5,
-       "prob": 0.5969
+       "line": 0.0,
+       "prob": 0.5784
       }
      ]
     },
@@ -15537,20 +15536,6 @@
        "market": "teaser",
        "legs": [
         {
-         "game_id": "rec_5c9fc26697d94a",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7422,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 41.5 -> 35.5",
-         "game": "Minnesota @ UCF",
-         "line": 35.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 41.5
-        },
-        {
          "game_id": "rec_f6de102354f742",
          "market_kind": "total",
          "side": "over",
@@ -15565,26 +15550,40 @@
          "base_line": 42.5
         },
         {
-         "game_id": "rec_3137fc8a32df43",
+         "game_id": "rec_f7029d1410ff43",
          "market_kind": "total",
          "side": "over",
-         "prob": 0.7171,
+         "prob": 0.7318,
          "price": null,
          "pro_favorite": false,
-         "selection": "Over 42.5 -> 36.5",
-         "game": "Virginia @ Northwestern",
-         "line": 36.5,
+         "selection": "Over 43.5 -> 37.5",
+         "game": "Marshall @ Central Michigan",
+         "line": 37.5,
          "grade_market": "teaser_leg",
          "kind": "total",
-         "base_line": 42.5
+         "base_line": 43.5
+        },
+        {
+         "game_id": "rec_13acef9fed9e41",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7254,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 43.5 -> 37.5",
+         "game": "Iowa @ Notre Dame",
+         "line": 37.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
         }
        ],
        "n_legs": 3,
-       "prob": 0.3916,
+       "prob": 0.3906,
        "price": 160.0,
        "break_even_prob": 0.3846,
        "break_even_price": 160,
-       "edge": 0.007,
+       "edge": 0.006,
        "edge_unit": "prob",
        "tier": "No Play",
        "units": 0.0,
@@ -18031,5 +18030,5 @@
    "NFL teaser_leg: n=193, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "90ddf8c93d99e7e345605eb7424aecb8f469d6c8d862db2ab3e72e95b53cee39"
+ "narrative_sha256": "3de845d59f6435f93f8c19a2d30620256e26687412bd1ccbd9766cc0f17ef6a7"
 }
