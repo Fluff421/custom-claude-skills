@@ -1,14 +1,13 @@
-# Pick-time check at the newest Splash lines, 2026-12-26 00:39Z
+# Pick-time check at the newest Splash lines, 2026-12-26 01:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 28 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 29 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-12 Lean-or-better plays at the current Splash lines (21 games checked).
+11 Lean-or-better plays at the current Splash lines (20 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
-| Buffalo Bills @ Denver Broncos | 2026-12-25 | total | Under 52.5 | Lean | 55.1% | 1.52 |  |
 | Marshall @ Central Michigan | 2026-12-26 | total | Over 45.5 | Lean | 53.8% | 3.12 |  |
 | Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
 | Virginia @ Northwestern | 2026-12-26 | total | Over 42.5 | Lean | 53.6% | 2.99 |  |
@@ -28,12 +27,12 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Cincinnati Bengals @ Indianapolis Colts | Under 59.5 (teased) | 79.3% |
 | Minnesota @ UCF | Over 35.5 (teased) | 78.5% |
 | Jacksonville Jaguars @ Dallas Cowboys | Under 61 (teased) | 77.7% |
-| Buffalo Bills @ Denver Broncos | Under 58.5 (teased) | 77.4% |
 | Arizona Cardinals @ New Orleans Saints | Under 50.5 (teased) | 76.3% |
 | New England Patriots @ New York Jets | Over 34.5 (teased) | 76.1% |
-| Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.1% |
+| Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.0% |
 | San Francisco 49ers @ Kansas City Chiefs | Under 53.5 (teased) | 75.9% |
 | Marshall @ Central Michigan | Over 39.5 (teased) | 75.8% |
 | Virginia @ Northwestern | Over 36.5 (teased) | 75.5% |
+| Carolina Panthers @ Pittsburgh Steelers | Over 36.5 (teased) | 75.5% |
 
 All games and markets are in latest.json.
