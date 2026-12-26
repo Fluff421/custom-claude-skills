@@ -23,10 +23,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Virginia @ Northwestern | moneyline | Northwestern ML -118 | 54% | +0.3% | No Play | 0 |
 | Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
-| Illinois @ North Carolina | moneyline | Illinois ML +235 | 31% | +1.4% | No Play | 0 |
+| Illinois @ North Carolina | moneyline | Illinois ML +245 | 31% | +2.3% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3.5 (spread) | 50% | +1.0 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
-| Minnesota @ UCF | moneyline | Minnesota ML +150 | 41% | +0.9% | No Play | 0 |
+| Minnesota @ UCF | moneyline | Minnesota ML +154 | 41% | +1.5% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.9 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 31% | +0.4% | No Play | 0 |
@@ -44,13 +44,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | moneyline | Miami ML -120 | 54% | -0.4% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +4.5 (spread) | 50% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| SMU @ UCLA | moneyline | SMU ML +164 | 38% | +0.5% | No Play | 0 |
+| SMU @ UCLA | moneyline | SMU ML +164 | 36% | -1.9% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +2.5 (spread) | 51% | +7.8 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 51.5 | 50% | +0.3 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +8.5 (spread) | 51% | +5.7 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 49.5 | 52% | +1.9 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +260 | 29% | +1.3% | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +270 | 29% | +2.0% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 50% | +3.2 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Florida @ Nebraska | moneyline | Florida ML -148 | 58% | -2.1% | No Play | 0 |
@@ -64,7 +64,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | total | Over 50.5 | 52% | +1.8 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.6 pts | No Play | 0 |
-| Army @ Virginia Tech | total | Under 47.5 | 51% | +1.1 pts | No Play | 0 |
+| Army @ Virginia Tech | total | Under 46.5 | 51% | +0.8 pts | No Play | 0 |
 | Army @ Virginia Tech | moneyline | Virginia Tech ML -125 | 54% | -1.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
@@ -85,7 +85,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
 - Over 41.5 + Over 37.5: model 31.2%, needs +261 to break even (reference payout +261), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
-- Over 37.5 + Over 44.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
+- Over 37.5 + Over 43.5: model 30.8%, needs +261 to break even (reference payout +261), edge +3.1%, Lean
 
 ### NCAAF Best 6-point teasers
 
