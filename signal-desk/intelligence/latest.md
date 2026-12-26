@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-25
+# Signal Desk intelligence report, 2026-12-26
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -21,7 +21,7 @@ Overall graded picks: 218-230 (Brier 0.2544).
 - New England Patriots @ New York Jets: injuries: home loses 0.73 pts, away loses 0.42 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-25] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-25] [priced: Drake Maye led passing 2026-10-22]; weather: 44F, wind 5mph, precip 11% | sev=0.00 | open-meteo
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.6 pts, away loses 0.54 pts; travel +0.3 pts to home; weather: indoor | sev=0.00
 
-Tracking picks (paper, 0u): 27. Examples: East Carolina @ South Carolina -> East Carolina +15.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Iowa @ Notre Dame -> Iowa +10 (spread); Houston @ Oregon -> Oregon -3 (spread); Baltimore Ravens @ Cincinnati Bengals -> Cincinnati Bengals -7 (spread); New York Giants @ Detroit Lions -> Detroit Lions -6 (spread)
+Tracking picks (paper, 0u): 33. Examples: Iowa State @ LSU -> LSU -7 (spread); East Carolina @ South Carolina -> East Carolina +15.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Iowa @ Notre Dame -> Iowa +10 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Houston @ Oregon -> Oregon -3 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -139,8 +139,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 33 of 33 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Iowa @ Notre Dame; Cleveland Browns @ Baltimore Ravens; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets; Illinois @ North Carolina
-- NCAAF quarterback checks cover 0 of 20 games (comes from the Grok feed only)
+- 39 of 39 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Iowa @ Notre Dame; Cleveland Browns @ Baltimore Ravens; Washington Commanders @ Jacksonville Jaguars; Houston @ Oregon; East Carolina @ South Carolina; Virginia @ Northwestern; New England Patriots @ New York Jets
+- NCAAF quarterback checks cover 0 of 24 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -149,10 +149,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +340 | 26% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Virginia @ Northwestern | total | Over 42.5 | 54% | Lean | 0.5 |
 | Illinois @ North Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +337 | 30% | Strong Play | 1.0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
@@ -160,13 +162,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +172 | 43% | Strong Play | 1.0 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Marshall @ Central Michigan | total | Over 44.5 | 54% | Lean | 0.5 |
+| Marshall @ Central Michigan | total | Over 43.5 | 55% | Lean | 0.5 |
 - NCAAF parlay: Over 45.5 + Over 42.5 | model 29.4%, needs +278 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 41.5 + Over 45.5 | model 29.6%, needs +275 to break even, edge +2.9%, Lean
-- NCAAF parlay: Over 45.5 + Over 44.5 | model 29.1%, needs +281 to break even, edge +2.9%, Lean
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5 | model 39.6%, needs +160 to break even, edge +1.2%, No Play
+- NCAAF parlay: Over 43.5 + Over 45.5 | model 29.1%, needs +281 to break even, edge +2.9%, Lean
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.0%, needs +160 to break even, edge +1.5%, No Play
 - NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 39.6%, needs +160 to break even, edge +1.1%, No Play
-- NCAAF teaser: Over 41.5 -> 35.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 39.2%, needs +160 to break even, edge +0.8%, No Play
+- NCAAF teaser: Over 41.5 -> 35.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5 | model 39.4%, needs +160 to break even, edge +0.9%, No Play
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +172 | model 24.7%, needs +434 to break even, edge +5.9%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +337 | model 17.4%, needs +757 to break even, edge +5.7%, Strong Play
 - NFL parlay: Indianapolis Colts +8.5 (spread) + Under 53.5 | model 31.7%, needs +274 to break even, edge +5.0%, Lean
