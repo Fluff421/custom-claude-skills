@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-26T03:39:20.889269+00:00",
- "snapshot_age_hours": 31.1,
+ "generated_at": "2026-12-26T04:39:27.335883+00:00",
+ "snapshot_age_hours": 32.1,
  "games": [
-  {
-   "game": "Los Angeles Rams @ Seattle Seahawks",
-   "record_id": "rec_4a2998c036ec46",
-   "league": "NFL",
-   "date": "2026-12-25",
-   "snapshot_id": "SPL-L-20261224-1432",
-   "captured_at_central": "2026-12-24 14:32:00 CST",
-   "splash_home_margin": 3.5,
-   "splash_total": 39.0,
-   "import_home_margin": null,
-   "import_total": 38.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_4a2998c036ec46",
-   "model_status": "",
-   "spread": {
-    "pick": "Los Angeles Rams +3.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5048,
-    "edge": 0.15,
-    "proj": 2.8,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Los Angeles Rams +9.5 (teased)",
-     "prob": 0.7131
-    }
-   },
-   "total": {
-    "pick": "Over 39",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5265,
-    "edge": 0.78,
-    "proj": 39.78,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 33 (teased)",
-     "prob": 0.7512
-    }
-   },
-   "moneyline": {
-    "pick": "Los Angeles Rams ML +169",
-    "tier": "No Play",
-    "prob": 0.3721,
-    "edge": 0.0003,
-    "model_ml_side": "away"
-   }
-  },
   {
    "game": "Illinois @ North Carolina",
    "record_id": "rec_4b9e4ed66fbc45",

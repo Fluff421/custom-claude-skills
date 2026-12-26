@@ -44,7 +44,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma State @ Clemson | moneyline | Clemson ML -135 | 56% | -1.6% | No Play | 0 |
 | James Madison @ Pittsburgh | spread | Pittsburgh +6.5 (spread) | 50% | +3.8 pts | No Play | 0 |
 | James Madison @ Pittsburgh | total | Over 50.5 | 51% | +0.8 pts | No Play | 0 |
-| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +200 | 34% | +0.3% | No Play | 0 |
+| James Madison @ Pittsburgh | moneyline | Pittsburgh ML +210 | 34% | +1.3% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +3 (spread) | 50% | +3.2 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Florida @ Nebraska | moneyline | Florida ML -148 | 58% | -2.1% | No Play | 0 |
@@ -71,9 +71,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Over 45.5 + Over 42.5: model 29.4%, needs +278 to break even (reference payout +278), edge +2.9%, Lean
 - Over 41.5 + Over 45.5: model 29.6%, needs +275 to break even (reference payout +275), edge +2.9%, Lean
+- Over 45.5 + Over 44.5: model 29.1%, needs +281 to break even (reference payout +281), edge +2.9%, Lean
 - Over 43.5 + Over 45.5: model 29.1%, needs +281 to break even (reference payout +281), edge +2.9%, Lean
 - Over 41.5 + Over 42.5: model 30.2%, needs +261 to break even (reference payout +261), edge +2.5%, Lean
-- Over 43.5 + Over 42.5: model 29.6%, needs +268 to break even (reference payout +268), edge +2.4%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -100,8 +100,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.2 pts | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +223 | 33% | +2.1% | No Play | 0 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +8.5 (spread) | 55% | +5.4 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | total | Under 52.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +323 | 30% | +6.4% | Strong Play | 1 |
+| Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +346 | 30% | +7.6% | Strong Play | 1 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 54% | +1.1 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +266 | 27% | -0.1% | No Play | 0 |
@@ -129,17 +129,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
-- Under 52.5 + Dallas Cowboys ML +172: model 24.2%, needs +429 to break even (reference payout +429), edge +5.3%, Strong Play
-- Under 52.5 + Indianapolis Colts ML +323: model 17.1%, needs +722 to break even (reference payout +722), edge +4.9%, Lean
-- Indianapolis Colts +8.5 (spread) + Dallas Cowboys ML +172: model 23.8%, needs +419 to break even (reference payout +419), edge +4.5%, Lean
-- Under 55.5 + Dallas Cowboys ML +172: model 24.2%, needs +403 to break even (reference payout +403), edge +4.3%, Lean
-- Indianapolis Colts ML +323 + Dallas Cowboys ML +172: model 12.9%, needs +1051 to break even (reference payout +1051), edge +4.2%, Lean
+- Under 53.5 + Indianapolis Colts ML +346: model 17.4%, needs +755 to break even (reference payout +755), edge +5.7%, Strong Play
+- Under 53.5 + Dallas Cowboys ML +172: model 24.7%, needs +422 to break even (reference payout +422), edge +5.5%, Strong Play
+- Indianapolis Colts ML +346 + Under 55.5: model 16.8%, needs +724 to break even (reference payout +724), edge +4.7%, Lean
+- Indianapolis Colts ML +346 + Dallas Cowboys ML +172: model 12.9%, needs +1113 to break even (reference payout +1113), edge +4.7%, Lean
+- Indianapolis Colts ML +346 + Dallas Cowboys +3.5 (spread): model 16.1%, needs +771 to break even (reference payout +771), edge +4.6%, Lean
 
 ### NFL Best 6-point teasers
 
-- Under 52.5 -> 58.5 + Under 55.5 -> 61.5 + Under 44.5 -> 50.5: model 46.8%, needs +160 to break even (reference payout +160), edge +8.3%, Max Play
-- Under 52.5 -> 58.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5: model 46.6%, needs +160 to break even (reference payout +160), edge +8.2%, Max Play
-- Under 52.5 -> 58.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5: model 46.6%, needs +160 to break even (reference payout +160), edge +8.2%, Max Play
-- Under 52.5 -> 58.5 + Under 55.5 -> 61.5 + Over 42.5 -> 36.5: model 46.4%, needs +160 to break even (reference payout +160), edge +7.9%, Strong Play
-- Under 55.5 -> 61.5 + Indianapolis Colts +8.5 -> +14.5 + Under 44.5 -> 50.5: model 45.7%, needs +160 to break even (reference payout +160), edge +7.3%, Strong Play
+- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 44.5 -> 50.5: model 47.3%, needs +160 to break even (reference payout +160), edge +8.9%, Max Play
+- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5: model 47.1%, needs +160 to break even (reference payout +160), edge +8.7%, Max Play
+- Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Over 42.5 -> 36.5: model 46.9%, needs +160 to break even (reference payout +160), edge +8.4%, Max Play
+- Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 50.5 -> 56.5: model 46.0%, needs +160 to break even (reference payout +160), edge +7.5%, Strong Play
 

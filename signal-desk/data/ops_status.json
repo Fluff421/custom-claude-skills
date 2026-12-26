@@ -1,7 +1,7 @@
 {
- "generated_at_utc": "2026-12-26T03:38:40Z",
+ "generated_at_utc": "2026-12-26T04:38:35Z",
  "generated_for_central_date": "2026-12-25",
- "graded_picks_csv_rows": 454,
+ "graded_picks_csv_rows": 455,
  "ledger_health": {
   "games_today_or_later": 36,
   "games_before_today": 30,
@@ -59,9 +59,9 @@
    "upcoming_espn_data_stale": {
     "count": 3,
     "games": [
-     "Buffalo Bills @ Denver Broncos (NFL, 2026-12-25) (6 h)",
-     "Green Bay Packers @ Chicago Bears (NFL, 2026-12-25) (6 h)",
-     "Los Angeles Rams @ Seattle Seahawks (NFL, 2026-12-25) (6 h)"
+     "Buffalo Bills @ Denver Broncos (NFL, 2026-12-25) (7 h)",
+     "Green Bay Packers @ Chicago Bears (NFL, 2026-12-25) (7 h)",
+     "Los Angeles Rams @ Seattle Seahawks (NFL, 2026-12-25) (7 h)"
     ]
    },
    "past_date_no_closing_line": {
@@ -235,6 +235,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 51897687687,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51897687687",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-26T04:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 1,
+      "leg_patches": 0,
+      "calibration_upserts": 41,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 51891394045,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51891394045",
      "event": "workflow_dispatch",
@@ -277,22 +293,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 41,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 51878504125,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/51878504125",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-26T01:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 1,
       "leg_patches": 0,
       "calibration_upserts": 41,
       "fpi_missing": 0
@@ -603,7 +603,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-26T03:27:02Z",
-   "age_h": 0.2,
+   "age_h": 1.2,
    "status": "ok"
   },
   {
@@ -612,7 +612,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-26T03:33:20Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -620,7 +620,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-26T03:37:02Z",
+   "last_scheduled_run_utc": "2026-12-26T04:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -630,7 +630,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-25T18:40:58Z",
-   "age_h": 9.0,
+   "age_h": 10.0,
    "status": "ok"
   },
   {
@@ -639,7 +639,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-25T19:28:12Z",
-   "age_h": 8.2,
+   "age_h": 9.2,
    "status": "ok"
   },
   {
@@ -648,7 +648,7 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2026-12-26T00:23:40Z",
-   "age_h": 3.3,
+   "age_h": 4.2,
    "status": "ok"
   },
   {
@@ -657,7 +657,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-26T03:33:02Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   }
  ],
