@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-26 22:39Z
+# Pick-time check at the newest Splash lines, 2026-12-26 23:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -20,7 +20,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Vikings @ Jets | 2027-01-03 | repo-game:fd10a3b3451fbc6e4d727309 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-13 Lean-or-better plays at the current Splash lines (51 games checked).
+13 Lean-or-better plays at the current Splash lines (50 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|

@@ -18,6 +18,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -690 | 85% | -2.4% | No Play | 0 |
+| Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
+| Illinois @ North Carolina | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Illinois @ North Carolina | moneyline | Illinois ML +285 | 27% | +0.9% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +137 | 41% | -1.3% | No Play | 0 |
@@ -66,9 +69,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.3 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +126 | 43% | -0.8% | No Play | 0 |
-| Marshall @ Central Michigan | spread | Central Michigan +4.5 (spread) | 51% | +6.1 pts | No Play | 0 |
-| Marshall @ Central Michigan | total | Over 42.5 | 55% | +4.0 pts | Lean | 0.5 |
-| Marshall @ Central Michigan | moneyline | Central Michigan ML +205 | 33% | +0.0% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -80,11 +80,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best 6-point teasers
 
-- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5: model 41.9%, needs +160 to break even (reference payout +160), edge +3.4%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 42.5 -> 36.5: model 41.8%, needs +160 to break even (reference payout +160), edge +3.3%, Lean
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5: model 41.5%, needs +160 to break even (reference payout +160), edge +3.0%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5: model 41.2%, needs +160 to break even (reference payout +160), edge +2.7%, Lean
 - Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 44.5 -> 38.5: model 41.1%, needs +160 to break even (reference payout +160), edge +2.6%, Lean
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 40.8%, needs +160 to break even (reference payout +160), edge +2.4%, Lean
+- Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 45.5 -> 39.5: model 40.8%, needs +160 to break even (reference payout +160), edge +2.3%, Lean
 
 ## NFL
 
