@@ -119,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | +5.6% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | spread | Indianapolis Colts +9.5 (spread) | 56% | +6.5 pts | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | +2.2 pts | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +341 | 28% | +5.7% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +362 | 28% | +6.8% | Strong Play | 1 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7 (spread) | 52% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 54% | +1.1 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +266 | 27% | -0.1% | No Play | 0 |
@@ -137,7 +137,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +132 | 43% | -0.2% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 54% | +3.7 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 41.5 | 52% | +0.7 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -172 | 64% | +0.6% | No Play | 0 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -173 | 64% | +0.5% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 54% | +3.7 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | +1.8 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +177 | 43% | +7.1% | Strong Play | 1 |
@@ -148,9 +148,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Dallas Cowboys ML +177: model 24.8%, needs +443 to break even (reference payout +443), edge +6.4%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +362: model 16.5%, needs +806 to break even (reference payout +806), edge +5.5%, Strong Play
 - Indianapolis Colts +9.5 (spread) + Under 53.5: model 32.3%, needs +271 to break even (reference payout +271), edge +5.3%, Strong Play
 - Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +177: model 24.3%, needs +424 to break even (reference payout +424), edge +5.3%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +341: model 16.5%, needs +765 to break even (reference payout +765), edge +4.9%, Lean
 - Under 55.5 + Dallas Cowboys ML +177: model 24.3%, needs +412 to break even (reference payout +412), edge +4.8%, Lean
 
 ### NFL Best 6-point teasers

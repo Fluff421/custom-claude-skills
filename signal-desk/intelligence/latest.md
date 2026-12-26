@@ -156,7 +156,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Minnesota @ UCF | total | Over 41.5 | 55% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +344 | 28% | Lean | 0.5 |
 | Cincinnati Bengals @ Indianapolis Colts | total | Under 53.5 | 57% | Lean | 0.5 |
-| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +341 | 28% | Lean | 0.5 |
+| Cincinnati Bengals @ Indianapolis Colts | moneyline | Indianapolis Colts ML +362 | 28% | Strong Play | 1.0 |
 | Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
@@ -172,8 +172,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 41.5%, needs +160 to break even, edge +3.1%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 41.5 -> 35.5 + Over 43.5 -> 37.5 | model 41.4%, needs +160 to break even, edge +2.9%, Lean
 - NFL parlay: Under 53.5 + Dallas Cowboys ML +177 | model 24.8%, needs +443 to break even, edge +6.4%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +362 | model 16.5%, needs +806 to break even, edge +5.5%, Strong Play
 - NFL parlay: Indianapolis Colts +9.5 (spread) + Under 53.5 | model 32.3%, needs +271 to break even, edge +5.3%, Strong Play
-- NFL parlay: Indianapolis Colts +9.5 (spread) + Dallas Cowboys ML +177 | model 24.3%, needs +424 to break even, edge +5.3%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 45.5 -> 51.5 | model 47.2%, needs +160 to break even, edge +8.7%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.1%, needs +160 to break even, edge +8.7%, Max Play
