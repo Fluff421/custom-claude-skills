@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +295 | 27% | +1.6% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 51% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +236 | 30% | +0.5% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +238 | 30% | +0.7% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 56.5 | 57% | +2.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +147 | 41% | +0.6% | No Play | 0 |
