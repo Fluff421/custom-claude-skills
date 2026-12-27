@@ -146,22 +146,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Detroit Lions @ Chicago Bears | total | Under 52.5 | 55% | Lean | 0.5 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +213 | 40% | Strong Play | 1.0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
-| New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 58% | Lean | 0.5 |
+| New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 57% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +348 | 28% | Strong Play | 1.0 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 56.5 | 57% | Lean | 0.5 |
 | Army @ Virginia Tech | total | Over 44.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 14% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-- NFL parlay: Under 45.5 + Under 56.5 | model 33.2%, needs +273 to break even, edge +6.3%, Strong Play
-- NFL parlay: Under 52.5 + Under 45.5 | model 32.3%, needs +264 to break even, edge +4.9%, Lean
-- NFL parlay: Under 45.5 + Miami Dolphins +15.5 (spread) | model 32.1%, needs +264 to break even, edge +4.7%, Lean
-- NFL teaser: Under 45.5 -> 51.5 + Under 56.5 -> 62.5 + Under 52.5 -> 58.5 | model 49.1%, needs +160 to break even, edge +10.7%, Max Play
-- NFL teaser: Under 45.5 -> 51.5 + Under 56.5 -> 62.5 + Under 45.5 -> 51.5 | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
-- NFL teaser: Under 45.5 -> 51.5 + Under 56.5 -> 62.5 + Under 50.5 -> 56.5 | model 48.7%, needs +160 to break even, edge +10.2%, Max Play
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +223 | 36% | Lean | 0.5 |
+- NFL parlay: Arizona Cardinals ML +213 + Under 56.5 | model 22.9%, needs +511 to break even, edge +6.5%, Strong Play
+- NFL parlay: Arizona Cardinals ML +213 + Under 44.5 | model 23.1%, needs +498 to break even, edge +6.3%, Strong Play
+- NFL parlay: Under 44.5 + Under 56.5 | model 32.6%, needs +273 to break even, edge +5.8%, Strong Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 56.5 -> 62.5 + Under 45.5 -> 51.5 | model 48.3%, needs +160 to break even, edge +9.8%, Max Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 56.5 -> 62.5 + Under 50.5 -> 56.5 | model 48.2%, needs +160 to break even, edge +9.7%, Max Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 56.5 -> 62.5 + Under 51.5 -> 57.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
