@@ -154,20 +154,21 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -135 | 62% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | Lean | 0.5 |
-| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 41% | Lean | 0.5 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +287 | 30% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | Lean | 0.5 |
+| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +162 | 41% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +294 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +348 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +159 | 42% | Lean | 0.5 |
+| Florida @ Nebraska | total | Over 46.5 | 53% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +193 | 39% | Lean | 0.5 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +188 | 39% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 14% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 34% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +234 | 34% | Lean | 0.5 |
 - NFL parlay: Dallas Cowboys ML -135 + Under 45.5 | model 35.3%, needs +227 to break even, edge +4.7%, Lean
-- NFL parlay: Dallas Cowboys ML -135 + Los Angeles Chargers ML +343 | model 17.4%, needs +671 to break even, edge +4.4%, Lean
+- NFL parlay: Dallas Cowboys ML -135 + Los Angeles Chargers ML +348 | model 17.4%, needs +680 to break even, edge +4.6%, Lean
 - NFL parlay: Dallas Cowboys ML -135 + Under 55.5 | model 34.5%, needs +231 to break even, edge +4.3%, Lean
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 52.5 -> 58.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
