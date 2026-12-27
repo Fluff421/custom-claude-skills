@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisville @ Auburn | spread | Louisville +7.5 (spread) | 51% | +11.0 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +220 | 32% | +0.6% | No Play | 0 |
+| Louisville @ Auburn | moneyline | Louisville ML +235 | 32% | +2.0% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +300 | 25% | +0.3% | No Play | 0 |
@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +132 | 43% | -0.2% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 52% | +1.3 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +230 | 30% | -0.3% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +234 | 30% | +0.1% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +133 | 43% | -0.0% | No Play | 0 |
