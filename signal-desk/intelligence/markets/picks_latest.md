@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech -1.5 (spread) | 50% | +1.4 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Under 45.5 | 51% | +0.5 pts | No Play | 0 |
-| Army @ Virginia Tech | moneyline | Virginia Tech ML -115 | 54% | +0.7% | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML -110 | 54% | +1.8% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 51% | +1.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +116 | 46% | -0.5% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 52% | +2.1 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 44% | -1.8% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New York Jets ML -136 | 56% | -1.9% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons -1.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | +2.1 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML -117 | 55% | +1.6% | No Play | 0 |
@@ -128,10 +128,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +271 | 27% | +0.3% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 54% | +1.0 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +126 | 44% | -0.6% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +129 | 44% | -0.1% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 51% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +234 | 30% | +0.3% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +236 | 30% | +0.5% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 52% | +2.1 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +130 | 43% | -0.8% | No Play | 0 |
@@ -163,10 +163,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 45.5 + Los Angeles Chargers ML +343: model 16.1%, needs +732 to break even (reference payout +732), edge +4.1%, Lean
+- Under 45.5 + Under 55.5: model 31.9%, needs +257 to break even (reference payout +257), edge +3.9%, Lean
+- Los Angeles Chargers ML +343 + Under 55.5: model 15.7%, needs +742 to break even (reference payout +742), edge +3.8%, Lean
 - Under 45.5 + Indianapolis Colts ML +238: model 19.6%, needs +534 to break even (reference payout +534), edge +3.8%, Lean
 - Under 52.5 + Los Angeles Chargers ML +343: model 15.6%, needs +746 to break even (reference payout +746), edge +3.8%, Lean
-- Under 45.5 + Arizona Cardinals ML +277: model 17.9%, needs +608 to break even (reference payout +608), edge +3.7%, Lean
-- Under 52.5 + Under 45.5: model 31.6%, needs +258 to break even (reference payout +258), edge +3.7%, Lean
 
 ### NFL Best 6-point teasers
 

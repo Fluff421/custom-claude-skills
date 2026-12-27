@@ -164,8 +164,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 34% | Lean | 0.5 |
 - NFL parlay: Under 45.5 + Los Angeles Chargers ML +343 | model 16.1%, needs +732 to break even, edge +4.1%, Lean
-- NFL parlay: Under 45.5 + Indianapolis Colts ML +238 | model 19.6%, needs +534 to break even, edge +3.8%, Lean
-- NFL parlay: Under 52.5 + Los Angeles Chargers ML +343 | model 15.6%, needs +746 to break even, edge +3.8%, Lean
+- NFL parlay: Under 45.5 + Under 55.5 | model 31.9%, needs +257 to break even, edge +3.9%, Lean
+- NFL parlay: Los Angeles Chargers ML +343 + Under 55.5 | model 15.7%, needs +742 to break even, edge +3.8%, Lean
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 52.5 -> 58.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
