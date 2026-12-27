@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +116 | 47% | +0.4% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 53% | +2.1 pts | No Play | 0 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 44% | -1.6% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +118 | 44% | -1.4% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | New Orleans Saints +1.5 (spread) | 53% | +2.2 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 51% | +0.4 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML -117 | 52% | -1.7% | No Play | 0 |
@@ -137,7 +137,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +133 | 43% | -0.1% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 40.5 | 53% | +1.0 pts | No Play | 0 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -172 | 64% | +0.3% | No Play | 0 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -181 | 64% | +0.0% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 55% | +1.4 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +153 | 40% | +0.6% | No Play | 0 |

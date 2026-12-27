@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:39:03+00:00",
+ "generated_at": "2026-12-27T10:38:57+00:00",
  "date": "2026-12-27",
  "games": [
   {
@@ -1452,18 +1452,18 @@
      "side": "away",
      "team": "New England Patriots",
      "line": 0.0,
-     "price": 117.0,
+     "price": 118.0,
      "price_estimated": false,
      "proj": 1.71,
      "prob": 0.445,
-     "edge": -0.0158,
+     "edge": -0.0137,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "New England Patriots ML +117",
+     "selection": "New England Patriots ML +118",
      "game_id": "rec_407d3f2205e741",
      "game": "New England Patriots @ New York Jets",
      "priority": "primary",
@@ -4332,10 +4332,10 @@
    "league": "NFL",
    "date": "2026-12-27",
    "frozen": false,
-   "line": -3.0,
+   "line": -3.5,
    "total_line": 40.5,
    "model_margin": -6.1,
-   "blend_margin": -4.275,
+   "blend_margin": -4.5875,
    "proj_total": 41.49502941176471,
    "factors": [
     "revenge +0.3 to home",
@@ -4353,7 +4353,7 @@
      "side": "away",
      "team": "Tampa Bay Buccaneers",
      "line": -3.0,
-     "price": -118.0,
+     "price": -104.0,
      "proj": -6.1,
      "prob": 0.5331,
      "edge": 3.4,
@@ -4370,7 +4370,7 @@
      "market": "total",
      "side": "over",
      "line": 40.5,
-     "price": -116.0,
+     "price": -117.0,
      "proj": 41.5,
      "prob": 0.5337,
      "edge": 1.0,
@@ -4388,18 +4388,18 @@
      "side": "away",
      "team": "Tampa Bay Buccaneers",
      "line": 0.0,
-     "price": -172.0,
+     "price": -181.0,
      "price_estimated": false,
-     "proj": -4.28,
-     "prob": 0.6351,
-     "edge": 0.0027,
+     "proj": -4.59,
+     "prob": 0.6445,
+     "edge": 0.0004,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Tampa Bay Buccaneers ML -172",
+     "selection": "Tampa Bay Buccaneers ML -181",
      "game_id": "rec_d03101cbf62f4b",
      "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
      "priority": "primary",
@@ -4412,15 +4412,15 @@
      "kind": "spread",
      "side": "away",
      "team": "Tampa Bay Buccaneers",
-     "base_line": -3.0,
-     "line": 3.0,
+     "base_line": -3.5,
+     "line": 2.5,
      "price": 0.0,
-     "prob": 0.6951,
-     "push": 0.0459,
+     "prob": 0.7034,
+     "push": 0,
      "crosses": [
       3
      ],
-     "selection": "Tampa Bay Buccaneers -3 -> +3 (crosses 3)",
+     "selection": "Tampa Bay Buccaneers -3.5 -> +2.5 (crosses 3)",
      "game_id": "rec_d03101cbf62f4b",
      "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
      "priority": "secondary",
@@ -4448,23 +4448,23 @@
    "alt_spreads": [
     {
      "team": "Atlanta Falcons",
-     "line": 0.0,
-     "prob": 0.3577
+     "line": 0.5,
+     "prob": 0.3755
     },
     {
      "team": "Tampa Bay Buccaneers",
-     "line": -6.0,
-     "prob": 0.4081
+     "line": -6.5,
+     "prob": 0.4175
     },
     {
      "team": "Atlanta Falcons",
-     "line": 6.0,
-     "prob": 0.5564
+     "line": 6.5,
+     "prob": 0.5825
     },
     {
      "team": "Tampa Bay Buccaneers",
-     "line": 0.0,
-     "prob": 0.6153
+     "line": -0.5,
+     "prob": 0.6245
     }
    ]
   },
