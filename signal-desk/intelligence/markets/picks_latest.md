@@ -29,7 +29,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +260 | 29% | +1.4% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +7 (spread) | 51% | +4.6 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
-| Duke @ Arizona | moneyline | Duke ML +235 | 31% | +1.5% | No Play | 0 |
+| Duke @ Arizona | moneyline | Duke ML +260 | 27% | -0.8% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -115 | 54% | +0.7% | No Play | 0 |
@@ -105,6 +105,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Under 46.5 | 51% | +0.4 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +152 (price estimated from the line) | 40% | +0.7% | No Play | 0 |
+| Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +7.5 (spread) | 53% | +3.3 pts | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +293 | 30% | +4.9% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Kansas City Chiefs -7.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 45.5 | 54% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +259 (price estimated from the line) | 27% | -0.7% | No Play | 0 |
