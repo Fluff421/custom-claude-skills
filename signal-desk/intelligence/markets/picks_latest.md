@@ -15,8 +15,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.2 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +140 | 41% | -0.2% | No Play | 0 |
-| East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.2 pts | No Play | 0 |
-| East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
+| East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.6 pts | No Play | 0 |
+| East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +490 | 17% | -0.4% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.8 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
@@ -51,8 +51,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.7 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 50.5 | 51% | +0.4 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
-| Army @ Virginia Tech | spread | Virginia Tech +1.5 (spread) | 51% | +4.4 pts | No Play | 0 |
-| Army @ Virginia Tech | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
+| Army @ Virginia Tech | spread | Virginia Tech +1.5 (spread) | 51% | +4.8 pts | No Play | 0 |
+| Army @ Virginia Tech | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Army @ Virginia Tech | moneyline | Virginia Tech ML +120 | 44% | -1.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 51% | +1.2 pts | No Play | 0 |
@@ -69,16 +69,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 37.5 + Over 45.5: model 30.4%, needs +278 to break even (reference payout +278), edge +3.9%, Lean
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
+- Over 37.5 + Over 44.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
 - Over 45.5 + Over 42.5: model 29.4%, needs +278 to break even (reference payout +278), edge +2.9%, Lean
-- Under 64.5 + Over 37.5: model 30.1%, needs +268 to break even (reference payout +268), edge +2.9%, Lean
 
 ### NCAAF Best 6-point teasers
 
 - Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 40.8%, needs +160 to break even (reference payout +160), edge +2.4%, Lean
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5: model 40.7%, needs +160 to break even (reference payout +160), edge +2.3%, Lean
 - Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 40.4%, needs +160 to break even (reference payout +160), edge +1.9%, No Play
 - Over 37.5 -> 31.5 + Over 42.5 -> 36.5: model 56.3%, needs -120 to break even (reference payout -120), edge +1.7%, No Play
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 46.5 -> 40.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.6%, No Play
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Under 64.5 -> 70.5: model 40.0%, needs +160 to break even (reference payout +160), edge +1.5%, No Play
+- Over 37.5 -> 31.5 + Over 43.5 -> 37.5 + Over 44.5 -> 38.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.7%, No Play
 
 ## NFL
 
@@ -93,9 +93,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -2.5 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 52.5 | 52% | +0.7 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -146 (price estimated from the line) | 62% | +2.5% | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 52% | +2.2 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | total | Over 42.5 | 50% | +0.1 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Cleveland Browns ML +120 | 44% | -1.6% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7.5 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 46.5 | 54% | +1.2 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -291 (price estimated from the line) | 77% | +2.1% | No Play | 0 |
@@ -131,7 +128,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +134 | 43% | -0.1% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 56.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 | 41% | +1.4% | No Play | 0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +151 | 41% | +1.2% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 46.5 | 52% | +0.6 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | San Francisco 49ers ML -1311 (price estimated from the line) | 92% | -1.0% | No Play | 0 |
