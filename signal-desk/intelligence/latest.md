@@ -167,8 +167,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 45.5 -> 51.5 + Under 56.5 -> 62.5 + Under 50.5 -> 56.5 | model 49.0%, needs +160 to break even, edge +10.5%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 56.5 -> 62.5 + Under 45.5 -> 51.5 | model 48.5%, needs +160 to break even, edge +10.0%, Max Play
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
+- NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
-- NCAAF parlay: Over 43.5 + Over 37.5 | model 30.6%, needs +268 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.8%, needs +160 to break even, edge +2.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5 | model 40.7%, needs +160 to break even, edge +2.3%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 40.4%, needs +160 to break even, edge +1.9%, No Play
