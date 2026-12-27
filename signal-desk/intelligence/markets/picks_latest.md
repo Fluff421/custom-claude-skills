@@ -14,7 +14,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.7 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 59.5 | 51% | +1.2 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Houston ML +140 | 40% | -1.4% | No Play | 0 |
+| Houston @ Oregon | moneyline | Houston ML +154 | 40% | +0.9% | No Play | 0 |
 | East Carolina @ South Carolina | spread | South Carolina -14.5 (spread) | 50% | +0.6 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | +2.8 pts | Lean | 0.5 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +490 | 17% | -0.4% | No Play | 0 |
@@ -116,16 +116,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -271 (price estimated from the line) | 74% | +0.8% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 47.5 | 54% | +1.0 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +121 | 44% | -1.6% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | San Francisco 49ers ML -132 | 56% | -0.5% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 51% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +236 | 30% | +0.5% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 52% | +2.1 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 52.5 | 54% | +1.1 pts | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +127 | 43% | -1.4% | No Play | 0 |
+| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +123 | 44% | -1.1% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 56.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +151 | 41% | +1.2% | No Play | 0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +150 | 41% | +1.1% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 46.5 | 52% | +0.6 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | San Francisco 49ers ML -1311 (price estimated from the line) | 92% | -1.0% | No Play | 0 |

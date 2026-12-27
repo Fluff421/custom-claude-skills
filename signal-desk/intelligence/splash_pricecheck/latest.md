@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-27 19:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 20:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 22 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 23 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -24,12 +24,12 @@ Warning: the newest Splash snapshot is 22 hours old. Paste a fresh File 1 dump b
 | Baltimore Ravens @ Cincinnati Bengals | 2026-12-31 | total | Under 50.5 | Lean | 55.2% | 1.53 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -7.5 | Lean | 53.7% | 1.47 |  |
-| Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 54.4% | 1.74 |  |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 54.5% | 1.77 |  |
 | Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 55.4% | 1.6 |  |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.0% | 1.57 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 58.4% | 2.49 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -2.5 | Lean | 53.1% | 1.23 |  |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.9% | 1.53 |  |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 52.6% | 1.02 |  |
 
 Tier or side changed since the early-week line:
 
