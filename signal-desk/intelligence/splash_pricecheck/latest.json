@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T02:39:45.835522+00:00",
- "snapshot_age_hours": 4.6,
+ "generated_at": "2026-12-27T03:39:14.844433+00:00",
+ "snapshot_age_hours": 5.6,
  "games": [
   {
    "game": "Minnesota @ UCF",
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "Arizona Cardinals ML +233",
     "tier": "No Play",
-    "prob": 0.3219,
-    "edge": 0.0216,
+    "prob": 0.3119,
+    "edge": 0.0116,
     "model_ml_side": "away"
    }
   },
@@ -320,35 +320,35 @@
     "pick": "Miami Dolphins +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5205,
-    "edge": 0.64,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": -1.7999999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Miami Dolphins +9.5 (teased)",
-     "prob": 0.7259
+     "prob": 0.7249
     }
    },
    "total": {
     "pick": "Over 41.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5038,
-    "edge": 0.11,
-    "proj": 41.61,
+    "prob": 0.5039,
+    "edge": 0.12,
+    "proj": 41.62,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 35.5 (teased)",
-     "prob": 0.7294
+     "prob": 0.7296
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +181",
     "tier": "No Play",
-    "prob": 0.3839,
-    "edge": 0.028,
+    "prob": 0.383,
+    "edge": 0.0271,
     "model_ml_side": "home"
    }
   },
@@ -497,8 +497,8 @@
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML -170",
     "tier": "No Play",
-    "prob": 0.6288,
-    "edge": -0.0008,
+    "prob": 0.6394,
+    "edge": 0.0097,
     "model_ml_side": "away"
    }
   },
@@ -1620,35 +1620,35 @@
     "pick": "Los Angeles Chargers +7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5109,
-    "edge": 0.34,
+    "prob": 0.5121,
+    "edge": 0.38,
     "proj": -6.300000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +13.5 (teased)",
-     "prob": 0.7198
+     "prob": 0.7208
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5361,
-    "edge": 1.07,
-    "proj": 44.43,
+    "prob": 0.5356,
+    "edge": 1.05,
+    "proj": 44.45,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7601
+     "prob": 0.7597
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +345",
     "tier": "No Play",
-    "prob": 0.2815,
-    "edge": 0.0568,
+    "prob": 0.2823,
+    "edge": 0.0576,
     "model_ml_side": "home"
    }
   },
@@ -1670,35 +1670,35 @@
     "pick": "Jacksonville Jaguars -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5217,
-    "edge": 0.68,
+    "prob": 0.5229,
+    "edge": 0.71,
     "proj": 7.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville Jaguars -1.5 (teased)",
-     "prob": 0.6982
+     "prob": 0.6993
     }
    },
    "total": {
     "pick": "Under 46.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5355,
-    "edge": 1.05,
-    "proj": 45.45,
+    "prob": 0.5362,
+    "edge": 1.07,
+    "proj": 45.43,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 52.5 (teased)",
-     "prob": 0.7596
+     "prob": 0.7602
     }
    },
    "moneyline": {
     "pick": "Washington Commanders ML +344",
     "tier": "No Play",
-    "prob": 0.26,
-    "edge": 0.0348,
+    "prob": 0.2593,
+    "edge": 0.034,
     "model_ml_side": "home"
    }
   },

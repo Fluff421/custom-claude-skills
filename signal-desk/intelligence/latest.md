@@ -8,12 +8,12 @@ Overall graded picks: 220-233 (Brier 0.2545).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3 (spread) | 0.5 | 53.6% | 3.7 |
-| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | Lean | Miami Dolphins +4.5 (spread) | 0.5 | 52.6% | 2.7 |
+| Arizona Cardinals @ New Orleans Saints | 2026-12-27 | Lean | Arizona Cardinals +7 (spread) | 0.5 | 52.8% | 2.9 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27 | Lean | Tampa Bay Buccaneers -3.5 (spread) | 0.5 | 53.1% | 3.2 |
 | New England Patriots @ New York Jets | 2026-12-27 | Lean | New England Patriots +2.5 (spread) | 0.5 | 53.5% | 3.6 |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | Lean | Dallas Cowboys +3.5 (spread) | 0.5 | 53.9% | 4.0 |
+- Arizona Cardinals @ New Orleans Saints: injuries: home loses 4.72 pts, away loses 0.54 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-26] | AWAY QB PLAYING Carson Beck [auto espn 2026-12-26]; weather: indoor | sev=0.00
 - Tampa Bay Buccaneers @ Atlanta Falcons: injuries: home loses 1.23 pts, away loses 0.84 pts; revenge +0.3 pts to home; look-ahead +0.5 pts to home; weather: indoor | sev=0.00
-- Los Angeles Chargers @ Miami Dolphins: injuries: home loses 1.41 pts, away loses 1.44 pts; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 77F, wind 8mph, precip 14% | sev=0.00 | open-meteo
 - New England Patriots @ New York Jets: injuries: home loses 0.98 pts, away loses 0.16 pts; revenge +0.3 pts to home; QB: HOME QB PLAYING Geno Smith [auto espn 2026-12-26] | AWAY QB QUESTIONABLE Tommy DeVito -> Behren Morton [auto espn 2026-12-26] [priced: Drake Maye led passing 2026-10-22]; weather: 46F, wind 4mph, precip 3% | sev=0.00 | open-meteo
 - Jacksonville Jaguars @ Dallas Cowboys: injuries: home loses 0.2 pts, away loses 0.54 pts; travel +0.3 pts to home; weather: indoor | sev=0.00
 
@@ -145,10 +145,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +265 | 32% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +276 | 32% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +151 | 45% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 | 44% | Lean | 0.5 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
@@ -158,12 +158,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.8%, needs +160 to break even, edge +2.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5 | model 40.4%, needs +160 to break even, edge +1.9%, No Play
-- NFL parlay: Los Angeles Chargers ML +343 + Dallas Cowboys +3.5 (spread) | model 15.2%, needs +782 to break even, edge +3.8%, Lean
-- NFL parlay: Los Angeles Chargers ML +343 + Dallas Cowboys ML +151 | model 12.5%, needs +1012 to break even, edge +3.5%, Lean
-- NFL parlay: Los Angeles Chargers ML +343 + Tampa Bay Buccaneers -3 (spread) | model 15.1%, needs +761 to break even, edge +3.5%, Lean
-- NFL teaser: Under 54.5 -> 60.5 + Under 45.5 -> 51.5 + Under 50.5 -> 56.5 | model 45.7%, needs +160 to break even, edge +7.3%, Strong Play
-- NFL teaser: Under 54.5 -> 60.5 + Under 45.5 -> 51.5 + Under 50.5 -> 56.5 | model 45.5%, needs +160 to break even, edge +7.0%, Strong Play
+- NFL parlay: New England Patriots +2.5 (spread) + Los Angeles Chargers ML +343 | model 15.1%, needs +761 to break even, edge +3.5%, Lean
+- NFL parlay: Los Angeles Chargers ML +343 + Tampa Bay Buccaneers -3.5 (spread) | model 15.0%, needs +761 to break even, edge +3.4%, Lean
+- NFL parlay: Arizona Cardinals +7 (spread) + Los Angeles Chargers ML +343 | model 14.9%, needs +765 to break even, edge +3.4%, Lean
 - NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Under 50.5 -> 56.5 | model 45.4%, needs +160 to break even, edge +6.9%, Strong Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Under 44.5 -> 50.5 | model 45.2%, needs +160 to break even, edge +6.7%, Strong Play
+- NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Over 40.5 -> 34.5 | model 45.1%, needs +160 to break even, edge +6.7%, Strong Play
 
 ## Results and learning by market
 
