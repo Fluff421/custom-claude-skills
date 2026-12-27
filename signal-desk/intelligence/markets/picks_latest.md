@@ -86,19 +86,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Cleveland Browns @ Baltimore Ravens | total | Over 41.5 | 51% | +0.3 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -153 | 59% | -1.5% | No Play | 0 |
+| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -154 | 59% | -1.6% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 46.5 | 54% | +1.1 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -291 (price estimated from the line) | 75% | +0.2% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +311 | 25% | +1.0% | No Play | 0 |
 | New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 54% | +3.6 pts | Lean | 0.5 |
 | New England Patriots @ New York Jets | total | Over 40.5 | 54% | +1.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New England Patriots ML +118 | 46% | +0.4% | No Play | 0 |
+| New England Patriots @ New York Jets | moneyline | New England Patriots ML +117 | 46% | +0.2% | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | spread | Carolina Panthers -3 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | total | Over 42.5 | 53% | +1.0 pts | No Play | 0 |
 | Carolina Panthers @ Pittsburgh Steelers | moneyline | Carolina Panthers ML -154 | 60% | -0.8% | No Play | 0 |
 | Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +7 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +278 | 32% | +5.2% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +277 | 32% | +5.1% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | +5.7% | Lean | 0.5 |
@@ -113,24 +113,24 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +230 | 30% | -0.3% | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | spread | Tennessee Titans +3 (spread) | 53% | +2.1 pts | No Play | 0 |
 | Tennessee Titans @ Las Vegas Raiders | total | Under 51.5 | 53% | +0.8 pts | No Play | 0 |
-| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +134 | 43% | +0.2% | No Play | 0 |
+| Tennessee Titans @ Las Vegas Raiders | moneyline | Tennessee Titans ML +132 | 43% | -0.2% | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | spread | Tampa Bay Buccaneers -3.5 (spread) | 53% | +3.2 pts | Lean | 0.5 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | total | Over 40.5 | 53% | +1.0 pts | No Play | 0 |
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -177 | 65% | +0.9% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3.5 (spread) | 54% | +4.0 pts | Lean | 0.5 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 54.5 | 55% | +1.4 pts | No Play | 0 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +152 | 44% | +3.9% | Lean | 0.5 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +153 | 44% | +4.1% | Lean | 0.5 |
 | Los Angeles Chargers @ Miami Dolphins | spread | Miami Dolphins +4.5 (spread) | 53% | +2.6 pts | No Play | 0 |
 | Los Angeles Chargers @ Miami Dolphins | total | Under 42.5 | 51% | +0.2 pts | No Play | 0 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +172 | 39% | +2.0% | No Play | 0 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +176 | 39% | +2.6% | No Play | 0 |
 
 ### NFL Best parlays
 
 - New England Patriots +2.5 (spread) + Los Angeles Chargers ML +343: model 15.1%, needs +761 to break even (reference payout +761), edge +3.5%, Lean
 - Los Angeles Chargers ML +343 + Tampa Bay Buccaneers -3.5 (spread): model 15.0%, needs +761 to break even (reference payout +761), edge +3.4%, Lean
+- Los Angeles Chargers ML +343 + Dallas Cowboys ML +153: model 12.3%, needs +1021 to break even (reference payout +1021), edge +3.4%, Lean
 - Arizona Cardinals +7 (spread) + Los Angeles Chargers ML +343: model 14.9%, needs +765 to break even (reference payout +765), edge +3.4%, Lean
-- Los Angeles Chargers ML +343 + Dallas Cowboys ML +152: model 12.3%, needs +1016 to break even (reference payout +1016), edge +3.4%, Lean
-- New England Patriots +2.5 (spread) + Arizona Cardinals ML +278: model 16.9%, needs +635 to break even (reference payout +635), edge +3.3%, Lean
+- Arizona Cardinals ML +277 + Dallas Cowboys ML +153: model 13.8%, needs +854 to break even (reference payout +854), edge +3.3%, Lean
 
 ### NFL Best 6-point teasers
 
