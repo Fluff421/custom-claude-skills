@@ -159,7 +159,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -143 | 62% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 42% | Lean | 0.5 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +279 | 32% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +278 | 32% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +159 | 43% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
@@ -172,7 +172,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 35% | Lean | 0.5 |
 - NFL parlay: Dallas Cowboys ML -143 + Indianapolis Colts ML +238 | model 21.9%, needs +474 to break even, edge +4.5%, Lean
 - NFL parlay: Dallas Cowboys ML -143 + Los Angeles Chargers ML +343 | model 17.6%, needs +653 to break even, edge +4.3%, Lean
-- NFL parlay: Dallas Cowboys ML -143 + Arizona Cardinals ML +279 | model 19.7%, needs +544 to break even, edge +4.2%, Lean
+- NFL parlay: Dallas Cowboys ML -143 + Arizona Cardinals ML +278 | model 19.7%, needs +542 to break even, edge +4.1%, Lean
 - NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Under 50.5 -> 56.5 | model 45.4%, needs +160 to break even, edge +6.9%, Strong Play
 - NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Under 44.5 -> 50.5 | model 45.2%, needs +160 to break even, edge +6.7%, Strong Play
 - NFL teaser: Under 54.5 -> 60.5 + Under 50.5 -> 56.5 + Miami Dolphins +15.5 -> +21.5 | model 45.1%, needs +160 to break even, edge +6.7%, Strong Play

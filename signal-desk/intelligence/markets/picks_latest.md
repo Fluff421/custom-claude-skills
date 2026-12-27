@@ -29,7 +29,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +260 | 29% | +1.3% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +6.5 (spread) | 50% | +4.2 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 51.5 | 50% | +0.4 pts | No Play | 0 |
-| Duke @ Arizona | moneyline | Duke ML +205 | 34% | +0.9% | No Play | 0 |
+| Duke @ Arizona | moneyline | Duke ML +205 | 32% | -0.3% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +2.0 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -115 | 54% | +0.7% | No Play | 0 |
@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 42% | +4.0% | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +7 (spread) | 53% | +2.9 pts | Lean | 0.5 |
 | Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +279 | 32% | +5.3% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +278 | 32% | +5.2% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | +5.7% | Lean | 0.5 |
@@ -128,7 +128,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +271 | 29% | +1.6% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
-| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +131 | 44% | +0.6% | No Play | 0 |
+| San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +132 | 43% | -0.2% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6 (spread) | 52% | +1.3 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +230 | 30% | -0.3% | No Play | 0 |
@@ -164,7 +164,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Dallas Cowboys ML -143 + Indianapolis Colts ML +238: model 21.9%, needs +474 to break even (reference payout +474), edge +4.5%, Lean
 - Dallas Cowboys ML -143 + Los Angeles Chargers ML +343: model 17.6%, needs +653 to break even (reference payout +653), edge +4.3%, Lean
-- Dallas Cowboys ML -143 + Arizona Cardinals ML +279: model 19.7%, needs +544 to break even (reference payout +544), edge +4.2%, Lean
+- Dallas Cowboys ML -143 + Arizona Cardinals ML +278: model 19.7%, needs +542 to break even (reference payout +542), edge +4.1%, Lean
 - Miami Dolphins +15.5 (spread) + Indianapolis Colts ML +238: model 19.4%, needs +545 to break even (reference payout +545), edge +3.9%, Lean
 - Dallas Cowboys ML -143 + Dallas Cowboys ML +153: model 27.1%, needs +330 to break even (reference payout +330), edge +3.9%, Lean
 
