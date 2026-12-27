@@ -63,6 +63,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.3 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +126 | 43% | -0.8% | No Play | 0 |
+| Marshall @ Central Michigan | spread | Central Michigan +4.5 (spread) | 51% | +6.1 pts | No Play | 0 |
+| Marshall @ Central Michigan | total | Over 42.5 | 55% | +4.0 pts | Lean | 0.5 |
+| Marshall @ Central Michigan | moneyline | Central Michigan ML +205 | 33% | +0.0% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -70,15 +73,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
 - Over 37.5 + Over 44.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
-- Over 45.5 + Over 42.5: model 29.4%, needs +278 to break even (reference payout +278), edge +2.9%, Lean
+- Over 37.5 + Over 42.5: model 31.0%, needs +257 to break even (reference payout +257), edge +3.0%, Lean
 
 ### NCAAF Best 6-point teasers
 
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 42.5 -> 36.5: model 41.5%, needs +160 to break even (reference payout +160), edge +3.0%, Lean
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 40.9%, needs +160 to break even (reference payout +160), edge +2.5%, Lean
 - Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 40.8%, needs +160 to break even (reference payout +160), edge +2.4%, Lean
+- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5: model 40.8%, needs +160 to break even (reference payout +160), edge +2.4%, Lean
 - Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5: model 40.7%, needs +160 to break even (reference payout +160), edge +2.2%, Lean
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 40.4%, needs +160 to break even (reference payout +160), edge +1.9%, No Play
-- Over 37.5 -> 31.5 + Over 42.5 -> 36.5: model 56.3%, needs -120 to break even (reference payout -120), edge +1.7%, No Play
-- Over 37.5 -> 31.5 + Over 43.5 -> 37.5 + Over 44.5 -> 38.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.7%, No Play
 
 ## NFL
 
@@ -105,9 +108,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7 (spread) | 50% | +0.0 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 50.5 | 55% | +1.4 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +258 | 29% | +0.7% | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | spread | Minnesota Vikings -7 (spread) | 51% | +0.9 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | total | Under 41.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Minnesota Vikings | moneyline | Washington Commanders ML +268 | 28% | +0.5% | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | spread | Kansas City Chiefs +2.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
 | San Francisco 49ers @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML +133 | 44% | +1.0% | No Play | 0 |
