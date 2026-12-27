@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T05:39:17.026072+00:00",
- "snapshot_age_hours": 7.6,
+ "generated_at": "2026-12-27T06:33:42.851046+00:00",
+ "snapshot_age_hours": 8.5,
  "games": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -95,10 +95,10 @@
     }
    },
    "moneyline": {
-    "pick": "Carolina Panthers ML -155",
+    "pick": "Pittsburgh Steelers ML +131",
     "tier": "No Play",
-    "prob": 0.5967,
-    "edge": -0.0111,
+    "prob": 0.4142,
+    "edge": -0.0187,
     "model_ml_side": "away"
    }
   },
@@ -397,8 +397,8 @@
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML -170",
     "tier": "No Play",
-    "prob": 0.6394,
-    "edge": 0.0097,
+    "prob": 0.6288,
+    "edge": -0.0008,
     "model_ml_side": "away"
    }
   },
@@ -1047,8 +1047,8 @@
    "moneyline": {
     "pick": "SMU ML +185",
     "tier": "No Play",
-    "prob": 0.3715,
-    "edge": 0.0206,
+    "prob": 0.3627,
+    "edge": 0.0118,
     "model_ml_side": "away"
    }
   },
@@ -1570,40 +1570,40 @@
     "pick": "Jacksonville Jaguars -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5229,
-    "edge": 0.71,
+    "prob": 0.5193,
+    "edge": 0.6,
     "proj": 7.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville Jaguars -1.5 (teased)",
-     "prob": 0.6993
+     "prob": 0.6962
     }
    },
    "total": {
     "pick": "Under 46.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5362,
-    "edge": 1.07,
-    "proj": 45.43,
+    "prob": 0.5342,
+    "edge": 1.01,
+    "proj": 45.49,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 52.5 (teased)",
-     "prob": 0.7602
+     "prob": 0.7583
     }
    },
    "moneyline": {
     "pick": "Washington Commanders ML +344",
     "tier": "No Play",
-    "prob": 0.2593,
-    "edge": 0.034,
+    "prob": 0.2616,
+    "edge": 0.0364,
     "model_ml_side": "home"
    }
   },
   {
-   "game": "Bills @ Dolphins",
+   "game": "Buffalo Bills @ Miami Dolphins",
    "record_id": "repo-game:e287acd38a74b5da848480f4",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1614,12 +1614,46 @@
    "import_home_margin": -15.5,
    "import_total": 46.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_f3e2459de20247",
+   "model_status": "available",
+   "spread": {
+    "pick": "Miami Dolphins +15.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5514,
+    "edge": 1.99,
+    "proj": -11.3,
+    "import_side": "home",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Miami Dolphins +21.5 (teased)",
+     "prob": 0.7607
+    }
+   },
+   "total": {
+    "pick": "Under 46.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5216,
+    "edge": 0.64,
+    "proj": 45.86,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 52.5 (teased)",
+     "prob": 0.7465
+    }
+   },
+   "moneyline": {
+    "pick": "Miami Dolphins ML +895",
+    "tier": "No Play",
+    "prob": 0.1329,
+    "edge": 0.0324,
+    "model_ml_side": "home"
+   }
   },
   {
-   "game": "Broncos @ Patriots",
+   "game": "Denver Broncos @ New England Patriots",
    "record_id": "repo-game:4869795a47fba5aab4a8da28",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1630,60 +1664,46 @@
    "import_home_margin": -3.0,
    "import_total": 39.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_f736e7d7d35244",
+   "model_status": "available",
+   "spread": {
+    "pick": "New England Patriots +3",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.535,
+    "edge": 1.35,
+    "proj": -1.0999999999999996,
+    "import_side": "home",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "New England Patriots +9 (teased)",
+     "prob": 0.7323
+    }
+   },
+   "total": {
+    "pick": "Under 39.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5171,
+    "edge": 0.5,
+    "proj": 39.0,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 45.5 (teased)",
+     "prob": 0.7423
+    }
+   },
+   "moneyline": {
+    "pick": "New England Patriots ML +140",
+    "tier": "No Play",
+    "prob": 0.439,
+    "edge": 0.0223,
+    "model_ml_side": "home"
+   }
   },
   {
-   "game": "Colts @ Browns",
-   "record_id": "repo-game:45863f292f314c7e6edaf9a6",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": 5.5,
-   "splash_total": 40.5,
-   "import_home_margin": 5.5,
-   "import_total": 40.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Eagles @ 49ers",
-   "record_id": "repo-game:b383e7bf149c76074476df29",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": 16.5,
-   "splash_total": 45.5,
-   "import_home_margin": 16.5,
-   "import_total": 45.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Giants @ Cowboys",
-   "record_id": "repo-game:263b0d19d4d0b9f5956dfb53",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": 2.5,
-   "splash_total": 52.5,
-   "import_home_margin": 2.5,
-   "import_total": 52.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Lions @ Bears",
+   "game": "Detroit Lions @ Chicago Bears",
    "record_id": "repo-game:0a76f95a5993c1ef55cc2671",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1694,12 +1714,96 @@
    "import_home_margin": 3.5,
    "import_total": 52.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_0ff59189574844",
+   "model_status": "available",
+   "spread": {
+    "pick": "Detroit Lions +3.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5205,
+    "edge": 0.64,
+    "proj": 2.6,
+    "import_side": "away",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Detroit Lions +9.5 (teased)",
+     "prob": 0.7259
+    }
+   },
+   "total": {
+    "pick": "Under 52.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5202,
+    "edge": 0.6,
+    "proj": 51.9,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 58.5 (teased)",
+     "prob": 0.7453
+    }
+   },
+   "moneyline": {
+    "pick": "Detroit Lions ML +158",
+    "tier": "No Play",
+    "prob": 0.4055,
+    "edge": 0.0179,
+    "model_ml_side": "away"
+   }
   },
   {
-   "game": "Raiders @ Cardinals",
+   "game": "Indianapolis Colts @ Cleveland Browns",
+   "record_id": "repo-game:45863f292f314c7e6edaf9a6",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": 5.5,
+   "splash_total": 40.5,
+   "import_home_margin": 5.5,
+   "import_total": 40.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_f80be394203249",
+   "model_status": "available",
+   "spread": {
+    "pick": "Indianapolis Colts +5.5",
+    "side": "away",
+    "tier": "Lean",
+    "prob": 0.5369,
+    "edge": 1.42,
+    "proj": 0.5,
+    "import_side": "away",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Indianapolis Colts +11.5 (teased)",
+     "prob": 0.7501
+    }
+   },
+   "total": {
+    "pick": "Under 40.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5172,
+    "edge": 0.51,
+    "proj": 39.99,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 46.5 (teased)",
+     "prob": 0.7424
+    }
+   },
+   "moneyline": {
+    "pick": "Indianapolis Colts ML +212",
+    "tier": "No Play",
+    "prob": 0.3636,
+    "edge": 0.0431,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Las Vegas Raiders @ Arizona Cardinals",
    "record_id": "repo-game:8b397b47fd1657f28cf30db6",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1710,12 +1814,46 @@
    "import_home_margin": -3.0,
    "import_total": 45.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_08c8bf8a85ee42",
+   "model_status": "available",
+   "spread": {
+    "pick": "Arizona Cardinals +3",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5169,
+    "edge": 0.52,
+    "proj": -1.3999999999999995,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Arizona Cardinals +9 (teased)",
+     "prob": 0.7109
+    }
+   },
+   "total": {
+    "pick": "Under 45.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5093,
+    "edge": 0.27,
+    "proj": 45.23,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 51.5 (teased)",
+     "prob": 0.7348
+    }
+   },
+   "moneyline": {
+    "pick": "Arizona Cardinals ML +142",
+    "tier": "No Play",
+    "prob": 0.4182,
+    "edge": 0.005,
+    "model_ml_side": "home"
+   }
   },
   {
-   "game": "Rams @ Buccaneers",
+   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
    "record_id": "repo-game:4494221170d9ae62e2146f64",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1726,60 +1864,46 @@
    "import_home_margin": -3.5,
    "import_total": 41.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_65bf7be3566341",
+   "model_status": "available",
+   "spread": {
+    "pick": "Tampa Bay Buccaneers +3.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5311,
+    "edge": 1.2,
+    "proj": -1.8000000000000003,
+    "import_side": "home",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Tampa Bay Buccaneers +9.5 (teased)",
+     "prob": 0.7402
+    }
+   },
+   "total": {
+    "pick": "Under 41.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5176,
+    "edge": 0.52,
+    "proj": 40.98,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 47.5 (teased)",
+     "prob": 0.7428
+    }
+   },
+   "moneyline": {
+    "pick": "Tampa Bay Buccaneers ML +147",
+    "tier": "No Play",
+    "prob": 0.4195,
+    "edge": 0.0146,
+    "model_ml_side": "home"
+   }
   },
   {
-   "game": "Saints @ Falcons",
-   "record_id": "repo-game:fca82d76086dbc8e6aee1027",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": 1.5,
-   "splash_total": 45.5,
-   "import_home_margin": 1.5,
-   "import_total": 45.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Seahawks @ Panthers",
-   "record_id": "repo-game:f366ab15d8e7f48efe6e2a1d",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 46.5,
-   "import_home_margin": -3.5,
-   "import_total": 46.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Steelers @ Titans",
-   "record_id": "repo-game:cf6f08ab0d4f7db64323abd5",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": -2.5,
-   "splash_total": 41.5,
-   "import_home_margin": -2.5,
-   "import_total": 41.5,
-   "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
-  },
-  {
-   "game": "Vikings @ Jets",
+   "game": "Minnesota Vikings @ New York Jets",
    "record_id": "repo-game:fd10a3b3451fbc6e4d727309",
    "league": "NFL",
    "date": "2027-01-03",
@@ -1790,9 +1914,293 @@
    "import_home_margin": -3.5,
    "import_total": 42.5,
    "reference_origin": "repository",
-   "ledger_record_id": null,
-   "model_status": "unpriced",
-   "reason": "Repository schedule reference only; verified model inputs are unavailable."
+   "ledger_record_id": "rec_fbb5bb8595604b",
+   "model_status": "available",
+   "spread": {
+    "pick": "New York Jets +3.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5048,
+    "edge": 0.15,
+    "proj": -4.0,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "New York Jets +9.5 (teased)",
+     "prob": 0.7131
+    }
+   },
+   "total": {
+    "pick": "Under 42.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5155,
+    "edge": 0.46,
+    "proj": 42.04,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 48.5 (teased)",
+     "prob": 0.7407
+    }
+   },
+   "moneyline": {
+    "pick": "New York Jets ML +165",
+    "tier": "No Play",
+    "prob": 0.3934,
+    "edge": 0.0161,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "New Orleans Saints @ Atlanta Falcons",
+   "record_id": "repo-game:fca82d76086dbc8e6aee1027",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": 1.5,
+   "splash_total": 45.5,
+   "import_home_margin": 1.5,
+   "import_total": 45.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_477fbd38ce4f4b",
+   "model_status": "available",
+   "spread": {
+    "pick": "New Orleans Saints +1.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.529,
+    "edge": 0.9,
+    "proj": -0.9000000000000004,
+    "import_side": "away",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "New Orleans Saints +7.5 (teased)",
+     "prob": 0.7345
+    }
+   },
+   "total": {
+    "pick": "Under 45.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5125,
+    "edge": 0.37,
+    "proj": 45.13,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 51.5 (teased)",
+     "prob": 0.7379
+    }
+   },
+   "moneyline": {
+    "pick": "New Orleans Saints ML +102",
+    "tier": "No Play",
+    "prob": 0.4751,
+    "edge": -0.0199,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "New York Giants @ Dallas Cowboys",
+   "record_id": "repo-game:263b0d19d4d0b9f5956dfb53",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": 2.5,
+   "splash_total": 52.5,
+   "import_home_margin": 2.5,
+   "import_total": 52.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_1367844b27f442",
+   "model_status": "available",
+   "spread": {
+    "pick": "Dallas Cowboys -2.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.535,
+    "edge": 1.35,
+    "proj": 4.8,
+    "import_side": "home",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Dallas Cowboys +3.5 (teased)",
+     "prob": 0.7303
+    }
+   },
+   "total": {
+    "pick": "Under 52.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5096,
+    "edge": 0.28,
+    "proj": 52.22,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 58.5 (teased)",
+     "prob": 0.7351
+    }
+   },
+   "moneyline": {
+    "pick": "Dallas Cowboys ML -139",
+    "tier": "No Play",
+    "prob": 0.6127,
+    "edge": 0.0311,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Philadelphia Eagles @ San Francisco 49ers",
+   "record_id": "repo-game:b383e7bf149c76074476df29",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": 16.5,
+   "splash_total": 45.5,
+   "import_home_margin": 16.5,
+   "import_total": 45.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_d4af2acaac4e4c",
+   "model_status": "available",
+   "spread": {
+    "pick": "San Francisco 49ers -16.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5229,
+    "edge": 0.71,
+    "proj": 18.2,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "San Francisco 49ers -10.5 (teased)",
+     "prob": 0.6724
+    }
+   },
+   "total": {
+    "pick": "Under 45.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5229,
+    "edge": 0.67,
+    "proj": 44.83,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 51.5 (teased)",
+     "prob": 0.7478
+    }
+   },
+   "moneyline": {
+    "pick": "Philadelphia Eagles ML +907",
+    "tier": "No Play",
+    "prob": 0.086,
+    "edge": -0.0133,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Pittsburgh Steelers @ Tennessee Titans",
+   "record_id": "repo-game:cf6f08ab0d4f7db64323abd5",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": -2.5,
+   "splash_total": 41.5,
+   "import_home_margin": -2.5,
+   "import_total": 41.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_38c17873aac24a",
+   "model_status": "available",
+   "spread": {
+    "pick": "Tennessee Titans +2.5",
+    "side": "home",
+    "tier": "Lean",
+    "prob": 0.5369,
+    "edge": 1.42,
+    "proj": 1.5,
+    "import_side": "home",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Tennessee Titans +8.5 (teased)",
+     "prob": 0.7468
+    }
+   },
+   "total": {
+    "pick": "Under 41.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5132,
+    "edge": 0.39,
+    "proj": 41.11,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 47.5 (teased)",
+     "prob": 0.7386
+    }
+   },
+   "moneyline": {
+    "pick": "Tennessee Titans ML +113",
+    "tier": "No Play",
+    "prob": 0.4567,
+    "edge": -0.0128,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Seattle Seahawks @ Carolina Panthers",
+   "record_id": "repo-game:f366ab15d8e7f48efe6e2a1d",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20261226-1606",
+   "captured_at_central": "2026-12-26 16:06:00 CST",
+   "splash_home_margin": -3.5,
+   "splash_total": 46.5,
+   "import_home_margin": -3.5,
+   "import_total": 46.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_556e75ea56c545",
+   "model_status": "available",
+   "spread": {
+    "pick": "Carolina Panthers +3.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.529,
+    "edge": 0.9,
+    "proj": -3.0999999999999996,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Carolina Panthers +9.5 (teased)",
+     "prob": 0.7326
+    }
+   },
+   "total": {
+    "pick": "Under 46.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5192,
+    "edge": 0.57,
+    "proj": 45.93,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Under 52.5 (teased)",
+     "prob": 0.7443
+    }
+   },
+   "moneyline": {
+    "pick": "Carolina Panthers ML +163",
+    "tier": "No Play",
+    "prob": 0.412,
+    "edge": 0.0318,
+    "model_ml_side": "home"
+   }
   },
   {
    "game": "Texans @ Packers",

@@ -1,26 +1,14 @@
-# Pick-time check at the newest Splash lines, 2026-12-27 05:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 06:33Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-13 games are unpriced; stored owner lines are not model recommendations.
+1 games are unpriced; stored owner lines are not model recommendations.
 
 | Game | Date | Reference | Status |
 |---|---|---|---|
-| Bills @ Dolphins | 2027-01-03 | repo-game:e287acd38a74b5da848480f4 | Repository schedule reference only; verified model inputs are unavailable. |
-| Broncos @ Patriots | 2027-01-03 | repo-game:4869795a47fba5aab4a8da28 | Repository schedule reference only; verified model inputs are unavailable. |
-| Colts @ Browns | 2027-01-03 | repo-game:45863f292f314c7e6edaf9a6 | Repository schedule reference only; verified model inputs are unavailable. |
-| Eagles @ 49ers | 2027-01-03 | repo-game:b383e7bf149c76074476df29 | Repository schedule reference only; verified model inputs are unavailable. |
-| Giants @ Cowboys | 2027-01-03 | repo-game:263b0d19d4d0b9f5956dfb53 | Repository schedule reference only; verified model inputs are unavailable. |
-| Lions @ Bears | 2027-01-03 | repo-game:0a76f95a5993c1ef55cc2671 | Repository schedule reference only; verified model inputs are unavailable. |
-| Raiders @ Cardinals | 2027-01-03 | repo-game:8b397b47fd1657f28cf30db6 | Repository schedule reference only; verified model inputs are unavailable. |
-| Rams @ Buccaneers | 2027-01-03 | repo-game:4494221170d9ae62e2146f64 | Repository schedule reference only; verified model inputs are unavailable. |
-| Saints @ Falcons | 2027-01-03 | repo-game:fca82d76086dbc8e6aee1027 | Repository schedule reference only; verified model inputs are unavailable. |
-| Seahawks @ Panthers | 2027-01-03 | repo-game:f366ab15d8e7f48efe6e2a1d | Repository schedule reference only; verified model inputs are unavailable. |
-| Steelers @ Titans | 2027-01-03 | repo-game:cf6f08ab0d4f7db64323abd5 | Repository schedule reference only; verified model inputs are unavailable. |
-| Vikings @ Jets | 2027-01-03 | repo-game:fd10a3b3451fbc6e4d727309 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-9 Lean-or-better plays at the current Splash lines (45 games checked).
+15 Lean-or-better plays at the current Splash lines (45 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -33,6 +21,12 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Baylor @ Missouri | 2026-12-31 | total | Over 42.5 | Lean | 54.8% | 3.93 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
 | Ohio @ North Dakota State | 2027-01-02 | total | Over 44.5 | Lean | 54.0% | 3.31 |  |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 55.1% | 1.99 |  |
+| Denver Broncos @ New England Patriots | 2027-01-03 | spread | New England Patriots +3 | Lean | 53.5% | 1.35 |  |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 53.7% | 1.42 |  |
+| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | spread | Tampa Bay Buccaneers +3.5 | Lean | 53.1% | 1.2 |  |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -2.5 | Lean | 53.5% | 1.35 |  |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.7% | 1.42 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
@@ -46,7 +40,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
 | Ohio @ North Dakota State | Over 38.5 (teased) | 76.3% |
 | New York Giants @ Detroit Lions | Under 56 (teased) | 76.1% |
+| Buffalo Bills @ Miami Dolphins | Miami Dolphins +21.5 (teased) | 76.1% |
 | Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.0% |
-| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 76.0% |
 
 All games and markets are in latest.json.
