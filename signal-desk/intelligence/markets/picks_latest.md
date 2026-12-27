@@ -140,7 +140,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Tampa Bay Buccaneers @ Atlanta Falcons | moneyline | Tampa Bay Buccaneers ML -182 | 64% | -0.4% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +150 | 41% | +1.1% | No Play | 0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +151 | 41% | +1.2% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 46.5 | 52% | +0.6 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 8% | -1.9% | No Play | 0 |

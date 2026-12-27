@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-27 14:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 15:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 17 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 18 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -21,12 +21,18 @@ Warning: the newest Splash snapshot is 17 hours old. Paste a fresh File 1 dump b
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -7.5 | Lean | 53.7% | 1.47 |  |
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 55.1% | 2.01 |  |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 55.3% | 1.58 |  |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 55.4% | 1.6 |  |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 52.9% | 1.13 |  |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | spread | Tampa Bay Buccaneers +3.5 | Lean | 52.7% | 1.06 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 57.1% | 2.12 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -2.5 | Lean | 53.1% | 1.23 |  |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.0% | 1.19 |  |
+
+Tier or side changed since the early-week line:
+
+| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
+|---|---|---|---|---|---|---|---|
+| Los Angeles Chargers @ Miami Dolphins | 2026-12-27 | total | Over 41.5 | No Play | 50.4% | 0.12 | was under No Play at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 

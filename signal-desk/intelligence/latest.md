@@ -10,18 +10,20 @@ Overall graded picks: 220-235 (Brier 0.2546).
 |---|---|---|---|---|---|---|
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 55.1% | 5.9 |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -7.5 (spread) | 0.5 | 53.7% | 4.3 |
+| Arizona Cardinals @ New Orleans Saints | 2026-12-27 | Lean | Arizona Cardinals +7.5 (spread) | 0.5 | 52.9% | 3.3 |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -2.5 (spread) | 0.5 | 53.1% | 3.6 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | Lean | Tampa Bay Buccaneers +3.5 (spread) | 0.5 | 52.7% | 3.1 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.0% | 3.5 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 53.7% | 4.3 |
 - Buffalo Bills @ Miami Dolphins: injuries: home loses 1.47 pts, away loses 2.77 pts; rest +0.5 pts to home; travel +0.3 pts to home; revenge +0.3 pts to home; weather: 69F, Intermittent clouds | no severity
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.54 pts, away loses 2.31 pts; rest +0.5 pts to home; weather: 64F, wind 4mph, precip 0% | sev=0.00 | open-meteo
+- Arizona Cardinals @ New Orleans Saints: injuries: home loses 4.72 pts, away loses 0.54 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-27] | AWAY QB PLAYING Carson Beck [auto espn 2026-12-27]; weather: indoor | sev=0.00
 - New York Giants @ Dallas Cowboys: injuries: home loses 0.2 pts, away loses 1.68 pts; travel +0.3 pts to home; revenge +0.3 pts to home; weather: indoor | sev=0.00
 - Los Angeles Rams @ Tampa Bay Buccaneers: injuries: home loses 0.84 pts, away loses 2.13 pts; rest +0.5 pts to home; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 63F, Sunny | no severity
 - Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 1.44 pts, away loses 0.66 pts; weather: 53F, Hazy sunshine | no severity
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.96 pts, away loses 1.92 pts; rest +0.5 pts to home; look-ahead +0.5 pts to home; weather: 41F, Sunny | no severity
 
-Tracking picks (paper, 0u): 38. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); East Carolina @ South Carolina -> South Carolina -14.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
+Tracking picks (paper, 0u): 37. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); East Carolina @ South Carolina -> South Carolina -14.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -152,13 +154,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | Lean | 0.5 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +165 | 41% | Lean | 0.5 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +277 | 31% | Lean | 0.5 |
+| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +289 | 30% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +343 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +159 | 42% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 55.5 | 56% | Lean | 0.5 |
-| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +183 | 39% | Lean | 0.5 |
+| Los Angeles Chargers @ Miami Dolphins | moneyline | Miami Dolphins ML +188 | 39% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 14% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
@@ -166,7 +168,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 45.5 + Los Angeles Chargers ML +343 | model 16.1%, needs +732 to break even, edge +4.1%, Lean
 - NFL parlay: Under 45.5 + Under 55.5 | model 31.9%, needs +257 to break even, edge +3.9%, Lean
 - NFL parlay: Los Angeles Chargers ML +343 + Under 55.5 | model 15.7%, needs +742 to break even, edge +3.8%, Lean
-- NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 52.5 -> 58.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
+- NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 52.5 -> 58.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Over 39.5 -> 33.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NFL teaser: Under 45.5 -> 51.5 + Under 55.5 -> 61.5 + Under 50.5 -> 56.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
