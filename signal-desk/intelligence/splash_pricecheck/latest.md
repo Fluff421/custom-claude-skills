@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-27 03:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 04:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -20,12 +20,11 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Vikings @ Jets | 2027-01-03 | repo-game:fd10a3b3451fbc6e4d727309 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-10 Lean-or-better plays at the current Splash lines (47 games checked).
+9 Lean-or-better plays at the current Splash lines (45 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 37.5 | Strong Play | 56.5% | 5.48 |  |
-| Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.9% | 1.5 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.3% | 1.58 |  |
 | New England Patriots @ New York Jets | 2026-12-27 | spread | New England Patriots +2.5 | Lean | 53.5% | 1.35 |  |
@@ -40,7 +39,6 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Game | Teased leg | Model win prob |
 |---|---|---|
 | Oklahoma @ Wisconsin | Over 31.5 (teased) | 81.2% |
-| Minnesota @ UCF | Over 35.5 (teased) | 78.5% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
 | Jacksonville Jaguars @ Dallas Cowboys | Under 61 (teased) | 77.6% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 76.9% |
@@ -49,5 +47,6 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Ohio @ North Dakota State | Over 38.5 (teased) | 76.3% |
 | New York Giants @ Detroit Lions | Under 56 (teased) | 76.1% |
 | Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.0% |
+| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 76.0% |
 
 All games and markets are in latest.json.
