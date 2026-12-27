@@ -1,157 +1,7 @@
 {
- "generated_at": "2026-12-27T20:39:27.676794+00:00",
- "snapshot_age_hours": 22.6,
+ "generated_at": "2026-12-27T21:39:18.669529+00:00",
+ "snapshot_age_hours": 23.6,
  "games": [
-  {
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "record_id": "rec_57845f5855a44d",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 45.0,
-   "import_home_margin": null,
-   "import_total": 44.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_57845f5855a44d",
-   "model_status": "",
-   "spread": {
-    "pick": "Arizona Cardinals +6.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5307,
-    "edge": 0.95,
-    "proj": 7.6,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Arizona Cardinals +12.5 (teased)",
-     "prob": 0.7327
-    }
-   },
-   "total": {
-    "pick": "Under 45",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5429,
-    "edge": 1.27,
-    "proj": 43.73,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Under 51 (teased)",
-     "prob": 0.7663
-    }
-   },
-   "moneyline": {
-    "pick": "Arizona Cardinals ML +233",
-    "tier": "No Play",
-    "prob": 0.3013,
-    "edge": 0.001,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "record_id": "rec_4ddbff127c854e",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": -2.5,
-   "splash_total": 43.0,
-   "import_home_margin": null,
-   "import_total": 42.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_4ddbff127c854e",
-   "model_status": "",
-   "spread": {
-    "pick": "Carolina Panthers -2.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5077,
-    "edge": 0.24,
-    "proj": -3.4000000000000004,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Carolina Panthers +3.5 (teased)",
-     "prob": 0.7024
-    }
-   },
-   "total": {
-    "pick": "Over 43",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5289,
-    "edge": 0.85,
-    "proj": 43.85,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 37 (teased)",
-     "prob": 0.7535
-    }
-   },
-   "moneyline": {
-    "pick": "Carolina Panthers ML -155",
-    "tier": "No Play",
-    "prob": 0.5976,
-    "edge": -0.0102,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "record_id": "rec_16849d1de4d946",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": 3.0,
-   "splash_total": 41.5,
-   "import_home_margin": null,
-   "import_total": 42.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_16849d1de4d946",
-   "model_status": "",
-   "spread": {
-    "pick": "Cleveland Browns +3",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5253,
-    "edge": 0.78,
-    "proj": 1.2999999999999998,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Cleveland Browns +9 (teased)",
-     "prob": 0.7168
-    }
-   },
-   "total": {
-    "pick": "Over 41.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.512,
-    "edge": 0.35,
-    "proj": 41.85,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 35.5 (teased)",
-     "prob": 0.7374
-    }
-   },
-   "moneyline": {
-    "pick": "Cleveland Browns ML +136",
-    "tier": "No Play",
-    "prob": 0.4258,
-    "edge": 0.002,
-    "model_ml_side": "away"
-   }
-  },
   {
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "record_id": "rec_d227b62e83bf4c",
@@ -203,106 +53,6 @@
    }
   },
   {
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "record_id": "rec_e9d4d229145646",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 41.5,
-   "import_home_margin": null,
-   "import_total": 42.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_e9d4d229145646",
-   "model_status": "",
-   "spread": {
-    "pick": "Miami Dolphins +3.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5231,
-    "edge": 0.72,
-    "proj": -1.7999999999999998,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Miami Dolphins +9.5 (teased)",
-     "prob": 0.7235
-    }
-   },
-   "total": {
-    "pick": "Over 41.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5039,
-    "edge": 0.12,
-    "proj": 41.62,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 35.5 (teased)",
-     "prob": 0.7296
-    }
-   },
-   "moneyline": {
-    "pick": "Miami Dolphins ML +181",
-    "tier": "No Play",
-    "prob": 0.383,
-    "edge": 0.0271,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "New England Patriots @ New York Jets",
-   "record_id": "rec_407d3f2205e741",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": 2.5,
-   "splash_total": 41.0,
-   "import_home_margin": null,
-   "import_total": 40.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_407d3f2205e741",
-   "model_status": "",
-   "spread": {
-    "pick": "New England Patriots +2.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5209,
-    "edge": 0.65,
-    "proj": 1.1,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "New England Patriots +8.5 (teased)",
-     "prob": 0.7289
-    }
-   },
-   "total": {
-    "pick": "Over 41",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5316,
-    "edge": 0.93,
-    "proj": 41.93,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 35 (teased)",
-     "prob": 0.7559
-    }
-   },
-   "moneyline": {
-    "pick": "New England Patriots ML +121",
-    "tier": "No Play",
-    "prob": 0.4405,
-    "edge": -0.0119,
-    "model_ml_side": "away"
-   }
-  },
-  {
    "game": "San Francisco 49ers @ Kansas City Chiefs",
    "record_id": "rec_c40fd586209449",
    "league": "NFL",
@@ -320,8 +70,8 @@
     "pick": "Kansas City Chiefs +2.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5165,
-    "edge": 0.51,
+    "prob": 0.5066,
+    "edge": 0.2,
     "proj": -1.8999999999999995,
     "import_side": "",
     "import_tier": "",
@@ -350,56 +100,6 @@
     "prob": 0.4349,
     "edge": 0.0057,
     "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "record_id": "rec_d03101cbf62f4b",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 41.5,
-   "import_home_margin": null,
-   "import_total": 40.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_d03101cbf62f4b",
-   "model_status": "",
-   "spread": {
-    "pick": "Tampa Bay Buccaneers -3.5",
-    "side": "away",
-    "tier": "Lean",
-    "prob": 0.5286,
-    "edge": 1.13,
-    "proj": -6.1,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Tampa Bay Buccaneers +2.5 (teased)",
-     "prob": 0.7008
-    }
-   },
-   "total": {
-    "pick": "Over 41.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5235,
-    "edge": 0.7,
-    "proj": 42.2,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 35.5 (teased)",
-     "prob": 0.7484
-    }
-   },
-   "moneyline": {
-    "pick": "Tampa Bay Buccaneers ML -170",
-    "tier": "No Play",
-    "prob": 0.6367,
-    "edge": 0.0071,
-    "model_ml_side": "away"
    }
   },
   {
@@ -997,8 +697,8 @@
    "moneyline": {
     "pick": "Nebraska ML +123",
     "tier": "No Play",
-    "prob": 0.4567,
-    "edge": 0.0083,
+    "prob": 0.4475,
+    "edge": -0.0009,
     "model_ml_side": "home"
    }
   },
@@ -1120,35 +820,35 @@
     "pick": "Cincinnati Bengals -7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5285,
-    "edge": 0.89,
+    "prob": 0.5198,
+    "edge": 0.61,
     "proj": 10.2,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cincinnati Bengals -1 (teased)",
-     "prob": 0.6904
+     "prob": 0.6829
     }
    },
    "total": {
     "pick": "Under 50.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.5516,
-    "edge": 1.53,
-    "proj": 48.97,
+    "tier": "No Play",
+    "prob": 0.5463,
+    "edge": 1.37,
+    "proj": 49.13,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 56.5 (teased)",
-     "prob": 0.7742
+     "prob": 0.7695
     }
    },
    "moneyline": {
     "pick": "Baltimore Ravens ML +258",
     "tier": "No Play",
-    "prob": 0.2668,
-    "edge": -0.0125,
+    "prob": 0.2732,
+    "edge": -0.0061,
     "model_ml_side": "home"
    }
   },
@@ -1517,38 +1217,38 @@
    "ledger_record_id": "rec_5df5844891dd49",
    "model_status": "",
    "spread": {
-    "pick": "Kansas City Chiefs -7.5",
-    "side": "away",
+    "pick": "Los Angeles Chargers +7.5",
+    "side": "home",
     "tier": "No Play",
-    "prob": 0.5011,
-    "edge": 0.03,
+    "prob": 0.5143,
+    "edge": 0.44,
     "proj": -6.300000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Kansas City Chiefs -1.5 (teased)",
-     "prob": 0.6807
+     "pick": "Los Angeles Chargers +13.5 (teased)",
+     "prob": 0.7226
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5425,
-    "edge": 1.26,
-    "proj": 44.24,
+    "prob": 0.5479,
+    "edge": 1.42,
+    "proj": 44.08,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7659
+     "prob": 0.7709
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +345",
     "tier": "No Play",
-    "prob": 0.2735,
-    "edge": 0.0487,
+    "prob": 0.2847,
+    "edge": 0.06,
     "model_ml_side": "home"
    }
   },
@@ -1620,35 +1320,35 @@
     "pick": "Miami Dolphins +15.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5449,
-    "edge": 1.77,
+    "prob": 0.5501,
+    "edge": 1.98,
     "proj": -11.2,
     "import_side": "home",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Miami Dolphins +21.5 (teased)",
-     "prob": 0.7553
+     "prob": 0.7605
     }
    },
    "total": {
     "pick": "Under 46.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5269,
-    "edge": 0.79,
-    "proj": 45.71,
+    "prob": 0.5231,
+    "edge": 0.68,
+    "proj": 45.82,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 52.5 (teased)",
-     "prob": 0.7516
+     "prob": 0.748
     }
    },
    "moneyline": {
     "pick": "Miami Dolphins ML +895",
     "tier": "No Play",
-    "prob": 0.1324,
-    "edge": 0.0319,
+    "prob": 0.1355,
+    "edge": 0.035,
     "model_ml_side": "home"
    }
   },
@@ -1670,35 +1370,35 @@
     "pick": "New England Patriots +3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5143,
-    "edge": 0.44,
+    "prob": 0.5121,
+    "edge": 0.38,
     "proj": -2.5999999999999996,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "New England Patriots +9 (teased)",
-     "prob": 0.7087
+     "prob": 0.7069
     }
    },
    "total": {
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5346,
-    "edge": 1.02,
-    "proj": 40.52,
+    "prob": 0.5334,
+    "edge": 0.99,
+    "proj": 40.49,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7588
+     "prob": 0.7576
     }
    },
    "moneyline": {
     "pick": "New England Patriots ML +140",
     "tier": "No Play",
-    "prob": 0.4173,
-    "edge": 0.0006,
+    "prob": 0.4154,
+    "edge": -0.0012,
     "model_ml_side": "home"
    }
   },
@@ -1770,35 +1470,35 @@
     "pick": "Indianapolis Colts +5.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.5398,
-    "edge": 1.57,
+    "prob": 0.5381,
+    "edge": 1.5,
     "proj": 0.8999999999999999,
     "import_side": "away",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Indianapolis Colts +11.5 (teased)",
-     "prob": 0.7536
+     "prob": 0.7519
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5048,
-    "edge": 0.14,
-    "proj": 40.64,
+    "prob": 0.5061,
+    "edge": 0.18,
+    "proj": 40.68,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7305
+     "prob": 0.7317
     }
    },
    "moneyline": {
     "pick": "Indianapolis Colts ML +212",
     "tier": "No Play",
-    "prob": 0.3709,
-    "edge": 0.0503,
+    "prob": 0.369,
+    "edge": 0.0485,
     "model_ml_side": "away"
    }
   },
@@ -1820,35 +1520,35 @@
     "pick": "Arizona Cardinals +3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5307,
-    "edge": 0.95,
+    "prob": 0.5296,
+    "edge": 0.92,
     "proj": -1.4999999999999991,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Arizona Cardinals +9 (teased)",
-     "prob": 0.7222
+     "prob": 0.7213
     }
    },
    "total": {
     "pick": "Over 45.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5255,
-    "edge": 0.75,
-    "proj": 46.25,
+    "prob": 0.5246,
+    "edge": 0.73,
+    "proj": 46.23,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 39.5 (teased)",
-     "prob": 0.7503
+     "prob": 0.7494
     }
    },
    "moneyline": {
     "pick": "Arizona Cardinals ML +142",
     "tier": "No Play",
-    "prob": 0.4314,
-    "edge": 0.0182,
+    "prob": 0.4305,
+    "edge": 0.0172,
     "model_ml_side": "home"
    }
   },
@@ -1870,35 +1570,35 @@
     "pick": "Tampa Bay Buccaneers +3.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5285,
-    "edge": 0.89,
+    "prob": 0.5274,
+    "edge": 0.85,
     "proj": -1.9000000000000004,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Tampa Bay Buccaneers +9.5 (teased)",
-     "prob": 0.7323
+     "prob": 0.7314
     }
    },
    "total": {
     "pick": "Over 41.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5058,
-    "edge": 0.17,
-    "proj": 41.67,
+    "prob": 0.5055,
+    "edge": 0.16,
+    "proj": 41.66,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 35.5 (teased)",
-     "prob": 0.7314
+     "prob": 0.7311
     }
    },
    "moneyline": {
     "pick": "Tampa Bay Buccaneers ML +147",
     "tier": "No Play",
-    "prob": 0.4139,
-    "edge": 0.009,
+    "prob": 0.4129,
+    "edge": 0.0081,
     "model_ml_side": "home"
    }
   },
@@ -1917,38 +1617,38 @@
    "ledger_record_id": "rec_fbb5bb8595604b",
    "model_status": "available",
    "spread": {
-    "pick": "New York Jets +3.5",
-    "side": "home",
+    "pick": "Minnesota Vikings -3.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5033,
-    "edge": 0.1,
+    "prob": 0.5,
+    "edge": 0.0,
     "proj": -3.0999999999999996,
-    "import_side": "home",
+    "import_side": "away",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "New York Jets +9.5 (teased)",
-     "prob": 0.7118
+     "pick": "Minnesota Vikings +2.5 (teased)",
+     "prob": 0.6739
     }
    },
    "total": {
     "pick": "Under 42.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5348,
-    "edge": 1.03,
-    "proj": 41.47,
+    "prob": 0.5366,
+    "edge": 1.08,
+    "proj": 41.42,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 48.5 (teased)",
-     "prob": 0.7589
+     "prob": 0.7606
     }
    },
    "moneyline": {
     "pick": "New York Jets ML +165",
     "tier": "No Play",
-    "prob": 0.3925,
-    "edge": 0.0151,
+    "prob": 0.3897,
+    "edge": 0.0124,
     "model_ml_side": "home"
    }
   },
@@ -2070,36 +1770,36 @@
     "pick": "San Francisco 49ers -16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5264,
-    "edge": 0.82,
+    "prob": 0.5231,
+    "edge": 0.72,
     "proj": 18.299999999999997,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "San Francisco 49ers -10.5 (teased)",
-     "prob": 0.6755
+     "prob": 0.6725
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5103,
-    "edge": 0.3,
-    "proj": 45.2,
+    "prob": 0.5125,
+    "edge": 0.37,
+    "proj": 45.13,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7358
+     "prob": 0.7378
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +907",
     "tier": "No Play",
-    "prob": 0.0842,
-    "edge": -0.0151,
-    "model_ml_side": "home"
+    "prob": 0.0853,
+    "edge": -0.014,
+    "model_ml_side": "away"
    }
   },
   {

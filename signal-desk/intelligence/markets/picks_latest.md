@@ -93,27 +93,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -2.5 (spread) | 53% | +3.6 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 52.5 | 52% | +0.7 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -146 (price estimated from the line) | 62% | +2.5% | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | spread | Cleveland Browns +3 (spread) | 52% | +2.2 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | total | Over 42.5 | 50% | +0.1 pts | No Play | 0 |
-| Cleveland Browns @ Baltimore Ravens | moneyline | Baltimore Ravens ML -132 | 56% | -0.7% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7.5 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 46.5 | 54% | +1.2 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -291 (price estimated from the line) | 77% | +2.1% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Under 41.5 | 50% | +0.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +133 (price estimated from the line) | 45% | +2.3% | No Play | 0 |
-| New England Patriots @ New York Jets | spread | New England Patriots +2.5 (spread) | 52% | +2.1 pts | No Play | 0 |
-| New England Patriots @ New York Jets | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
-| New England Patriots @ New York Jets | moneyline | New York Jets ML -136 | 56% | -1.9% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons -1.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 58% | +2.5 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML -128 (price estimated from the line) | 56% | -0.3% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Under 46.5 | 51% | +0.4 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +152 (price estimated from the line) | 40% | +0.6% | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | spread | Arizona Cardinals +7.5 (spread) | 53% | +3.3 pts | Lean | 0.5 |
-| Arizona Cardinals @ New Orleans Saints | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
-| Arizona Cardinals @ New Orleans Saints | moneyline | Arizona Cardinals ML +293 | 30% | +4.9% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 45.5 | 55% | +1.4 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +259 (price estimated from the line) | 28% | +0.6% | No Play | 0 |
