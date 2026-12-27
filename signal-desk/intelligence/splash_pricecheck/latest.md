@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-26 23:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 00:02Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -20,7 +20,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Vikings @ Jets | 2027-01-03 | repo-game:fd10a3b3451fbc6e4d727309 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-13 Lean-or-better plays at the current Splash lines (50 games checked).
+13 Lean-or-better plays at the current Splash lines (49 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -37,12 +37,6 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Baylor @ Missouri | 2026-12-31 | total | Over 42.5 | Lean | 54.8% | 3.93 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
 | Ohio @ North Dakota State | 2027-01-02 | total | Over 44.5 | Lean | 54.0% | 3.31 |  |
-
-Tier or side changed since the early-week line:
-
-| Game | Date | Market | Pick now | Tier now | Win prob | Edge | Before |
-|---|---|---|---|---|---|---|---|
-| Illinois @ North Carolina | 2026-12-26 | total | Over 47.5 | No Play | 52.9% | 2.41 | was over Lean at the early line |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 

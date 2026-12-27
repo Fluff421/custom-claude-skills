@@ -13,14 +13,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 26% | +1.9% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3 (spread) | 51% | +5.1 pts | No Play | 0 |
-| Houston @ Oregon | total | Under 59.5 | 51% | +1.2 pts | No Play | 0 |
+| Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +134 | 42% | -1.2% | No Play | 0 |
 | East Carolina @ South Carolina | spread | East Carolina +15.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | South Carolina ML -690 | 85% | -2.4% | No Play | 0 |
-| Illinois @ North Carolina | spread | Illinois +7.5 (spread) | 50% | +4.5 pts | No Play | 0 |
-| Illinois @ North Carolina | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
-| Illinois @ North Carolina | moneyline | Illinois ML +285 | 27% | +0.9% | No Play | 0 |
 | Minnesota @ UCF | spread | Minnesota +3 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Minnesota @ UCF | total | Over 41.5 | 55% | +4.3 pts | Lean | 0.5 |
 | Minnesota @ UCF | moneyline | Minnesota ML +137 | 41% | -1.3% | No Play | 0 |

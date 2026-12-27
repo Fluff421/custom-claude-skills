@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T23:39:35+00:00",
+ "generated_at": "2026-12-27T00:02:10+00:00",
  "upcoming_best": [
   {
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
@@ -286,15 +286,6 @@
    ]
   },
   {
-   "game": "Illinois @ North Carolina",
-   "pick": "Illinois +7.5 (spread)",
-   "prob": 0.5045,
-   "why": [
-    "injuries: home loses 0.2 pts, away loses 0.5 pts",
-    "weather: 44F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
-   ]
-  },
-  {
    "game": "Duke @ Arizona",
    "pick": "Duke +6.5 (spread)",
    "prob": 0.5042,
@@ -417,6 +408,33 @@
    ],
    "factors_hurt": [],
    "cover_margin": 3.0
+  },
+  {
+   "game": "Illinois @ North Carolina",
+   "date": "2026-12-26",
+   "league": "NCAAF",
+   "tier": "No Play",
+   "pick": "Illinois +7.5 (spread)",
+   "grade": "Win",
+   "units": 0.0,
+   "prob": 0.5045,
+   "clv": 0.0,
+   "actual_home_margin": -21.0,
+   "model_margin": 2.7,
+   "line_margin": null,
+   "closing_spread_home": -7.5,
+   "notes": [
+    "adjusted margin +3.0 (farther than base model)",
+    "factors that pointed the wrong way: injuries +0.3",
+    "pick covered by +28.5 points"
+   ],
+   "model_error": -23.7,
+   "adjusted_margin": 3.0,
+   "factors_helped": [],
+   "factors_hurt": [
+    "injuries +0.3"
+   ],
+   "cover_margin": 28.5
   },
   {
    "game": "James Madison @ Pittsburgh",
@@ -1436,13 +1454,13 @@
   {
    "league": "NCAAF",
    "tier": "No Play",
-   "wins": 145,
+   "wins": 146,
    "losses": 139,
    "pushes": 4,
-   "hit": 0.511,
+   "hit": 0.512,
    "brier": 0.2502,
    "avg_clv": 0.39,
-   "n": 288
+   "n": 289
   },
   {
    "league": "NFL",
@@ -1524,13 +1542,13 @@
   {
    "league": "ALL",
    "tier": "No Play",
-   "wins": 165,
+   "wins": 166,
    "losses": 161,
    "pushes": 6,
-   "hit": 0.506,
+   "hit": 0.508,
    "brier": 0.2501,
    "avg_clv": 0.35,
-   "n": 332
+   "n": 333
   }
  ],
  "edge_buckets": [
@@ -1554,9 +1572,9 @@
   },
   {
    "edge": "4-6",
-   "wins": 14,
+   "wins": 15,
    "losses": 10,
-   "hit": 0.583
+   "hit": 0.6
   },
   {
    "edge": "6-+",
@@ -1580,8 +1598,8 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": null,
-   "graded": 349,
-   "graded_with_factor_record": 23,
+   "graded": 350,
+   "graded_with_factor_record": 24,
    "brier": 0.254,
    "last_calibrated": "2026-12-26T17:54:42.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-26 (shadow; picks unchanged)\nmarket blend: k=0.038 (raw -0.507 +/- 0.433, n=130); 0 = line already has what the model knows\nfactor scales: need 30 games with usable factor records, have 21\nmargin RMSE base 17.6 vs adjusted 17.74 vs line 15.8 (n=21); ATS base 0.381 vs adjusted 0.381 (n=21)"
@@ -1613,7 +1631,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "349/30",
+   "progress": "350/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1637,7 +1655,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.038,
    "gate": ">= 30 graded with scores",
-   "progress": "132/30",
+   "progress": "133/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1652,7 +1670,7 @@
     "scale_weather": null
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "23/30",
+   "progress": "24/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   },
   {
@@ -1704,12 +1722,12 @@
   }
  ],
  "data_gaps": [
-  "37 of 37 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Iowa @ Notre Dame; Cleveland Browns @ Baltimore Ravens; Washington Commanders @ Jacksonville Jaguars; Houston @ Oregon; East Carolina @ South Carolina; New England Patriots @ New York Jets; Illinois @ North Carolina",
-  "NCAAF quarterback checks cover 0 of 22 games (comes from the Grok feed only)"
+  "36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Louisville @ Auburn; Iowa @ Notre Dame; Cleveland Browns @ Baltimore Ravens; Washington Commanders @ Jacksonville Jaguars; Houston @ Oregon; East Carolina @ South Carolina; New England Patriots @ New York Jets; Carolina Panthers @ Pittsburgh Steelers",
+  "NCAAF quarterback checks cover 0 of 21 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 457,
-  "wins": 219,
+  "graded": 458,
+  "wins": 220,
   "losses": 231,
   "brier": 0.2544
  },
@@ -9698,7 +9716,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-26T23:39:22+00:00",
+   "generated_at": "2026-12-27T00:02:01+00:00",
    "date": "2026-12-26",
    "games": [
     {
@@ -10263,10 +10281,10 @@
      "date": "2026-12-29",
      "frozen": false,
      "line": 3.0,
-     "total_line": 59.5,
+     "total_line": 60.5,
      "model_margin": 8.2,
      "blend_margin": 3.1938,
-     "proj_total": 58.318000000000005,
+     "proj_total": 59.018,
      "factors": [
       "injuries: home -0.38, away -0.28",
       "weather: indoor | sev=0.00"
@@ -10280,7 +10298,7 @@
        "side": "home",
        "team": "Oregon",
        "line": -3.0,
-       "price": -115.0,
+       "price": -118.0,
        "proj": 8.2,
        "prob": 0.5052,
        "edge": 5.1,
@@ -10296,15 +10314,15 @@
       {
        "market": "total",
        "side": "under",
-       "line": 59.5,
-       "price": -105.0,
-       "proj": 58.32,
-       "prob": 0.5145,
-       "edge": 1.18,
+       "line": 60.5,
+       "price": -112.0,
+       "proj": 59.02,
+       "prob": 0.5182,
+       "edge": 1.48,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Under 59.5",
+       "selection": "Under 60.5",
        "game_id": "rec_21ac77c7632948",
        "game": "Houston @ Oregon",
        "priority": "primary",
@@ -10358,13 +10376,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "under",
-       "base_line": 59.5,
-       "line": 65.5,
+       "base_line": 60.5,
+       "line": 66.5,
        "price": 0.0,
-       "prob": 0.6782,
+       "prob": 0.6849,
        "push": 0.0,
        "crosses": [],
-       "selection": "Under 59.5 -> 65.5",
+       "selection": "Under 60.5 -> 66.5",
        "game_id": "rec_21ac77c7632948",
        "game": "Houston @ Oregon",
        "priority": "secondary",
@@ -10821,12 +10839,12 @@
      "game": "Illinois @ North Carolina",
      "league": "NCAAF",
      "date": "2026-12-26",
-     "frozen": false,
-     "line": 9.5,
-     "total_line": 45.5,
+     "frozen": true,
+     "line": 7.5,
+     "total_line": 46.5,
      "model_margin": 2.6999999999999993,
-     "blend_margin": 9.253,
-     "proj_total": 48.51,
+     "blend_margin": 7.329,
+     "proj_total": 49.21,
      "factors": [
       "injuries: home -0.2, away -0.5",
       "weather: 44F, wind 4mph, precip 0% | sev=0.00 | open-meteo"
@@ -10840,7 +10858,7 @@
        "side": "away",
        "team": "Illinois",
        "line": 7.5,
-       "price": -108.0,
+       "price": -110.0,
        "proj": 2.6999999999999993,
        "prob": 0.5045,
        "edge": 4.5,
@@ -10856,15 +10874,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 45.5,
+       "line": 46.5,
        "price": -110.0,
-       "proj": 48.51,
-       "prob": 0.5366,
-       "edge": 3.01,
+       "proj": 49.21,
+       "prob": 0.533,
+       "edge": 2.71,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Over 45.5",
+       "selection": "Over 46.5",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "primary",
@@ -10875,18 +10893,18 @@
        "side": "away",
        "team": "Illinois",
        "line": 0.0,
-       "price": 285.0,
-       "price_estimated": false,
-       "proj": 9.25,
-       "prob": 0.2688,
-       "edge": 0.0091,
+       "price": 217,
+       "price_estimated": true,
+       "proj": 7.33,
+       "prob": 0.3127,
+       "edge": -0.0028,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Illinois ML +285",
+       "selection": "Illinois ML +217 (price estimated from the line)",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "primary",
@@ -10899,13 +10917,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Illinois",
-       "base_line": 9.5,
-       "line": 15.5,
+       "base_line": 7.5,
+       "line": 13.5,
        "price": 0.0,
-       "prob": 0.6483,
+       "prob": 0.6446,
        "push": 0,
        "crosses": [],
-       "selection": "Illinois +9.5 -> +15.5",
+       "selection": "Illinois +7.5 -> +13.5",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "secondary",
@@ -10916,13 +10934,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 45.5,
-       "line": 39.5,
+       "base_line": 46.5,
+       "line": 40.5,
        "price": 0.0,
-       "prob": 0.7175,
+       "prob": 0.7113,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 45.5 -> 39.5",
+       "selection": "Over 46.5 -> 40.5",
        "game_id": "rec_4b9e4ed66fbc45",
        "game": "Illinois @ North Carolina",
        "priority": "secondary",
@@ -10933,23 +10951,23 @@
      "alt_spreads": [
       {
        "team": "North Carolina",
-       "line": -12.5,
-       "prob": 0.4017
+       "line": -10.5,
+       "prob": 0.4024
       },
       {
        "team": "Illinois",
-       "line": 6.5,
-       "prob": 0.4352
+       "line": 4.5,
+       "prob": 0.4322
       },
       {
        "team": "North Carolina",
-       "line": -6.5,
-       "prob": 0.5648
+       "line": -4.5,
+       "prob": 0.5678
       },
       {
        "team": "Illinois",
-       "line": 12.5,
-       "prob": 0.5983
+       "line": 10.5,
+       "prob": 0.5976
       }
      ]
     },
@@ -11261,7 +11279,7 @@
        "side": "away",
        "team": "Minnesota",
        "line": 3.0,
-       "price": -105.0,
+       "price": -102.0,
        "proj": 2.7,
        "prob": 0.5005,
        "edge": 0.5,
@@ -12135,7 +12153,7 @@
        "prob": 0.3015,
        "edge": 0.0706,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
@@ -15073,7 +15091,7 @@
        "prob": 0.3283,
        "edge": 0.0004,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -18084,5 +18102,5 @@
    "NFL teaser_leg: n=199, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "a50591732d5733d9e6fc0893e08bb944aefce42a8a53bb104871e58c4e8bbf18"
+ "narrative_sha256": "51d94899bcc5e962591ba0cdc2f8fe598b8f5a569eaa642d6483bf8d354620be"
 }
