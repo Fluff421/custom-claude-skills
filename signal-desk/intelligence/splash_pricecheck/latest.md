@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-27 01:39Z
+# Pick-time check at the newest Splash lines, 2026-12-27 02:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -20,12 +20,11 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | Vikings @ Jets | 2027-01-03 | repo-game:fd10a3b3451fbc6e4d727309 | Repository schedule reference only; verified model inputs are unavailable. |
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-11 Lean-or-better plays at the current Splash lines (48 games checked).
+10 Lean-or-better plays at the current Splash lines (47 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 37.5 | Strong Play | 56.5% | 5.48 |  |
-| Marshall @ Central Michigan | 2026-12-26 | total | Over 43.5 | Lean | 54.5% | 3.72 |  |
 | Minnesota @ UCF | 2026-12-26 | total | Over 41.5 | Lean | 55.1% | 4.26 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | spread | Dallas Cowboys +3.5 | Lean | 53.9% | 1.5 |  |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.3% | 1.58 |  |
@@ -44,11 +43,11 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Minnesota @ UCF | Over 35.5 (teased) | 78.5% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
 | Jacksonville Jaguars @ Dallas Cowboys | Under 61 (teased) | 77.6% |
-| Marshall @ Central Michigan | Over 37.5 (teased) | 77.3% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 76.9% |
 | Arizona Cardinals @ New Orleans Saints | Under 51 (teased) | 76.6% |
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
 | Ohio @ North Dakota State | Over 38.5 (teased) | 76.3% |
 | New York Giants @ Detroit Lions | Under 56 (teased) | 76.1% |
+| Tennessee Titans @ Las Vegas Raiders | Under 58.5 (teased) | 76.0% |
 
 All games and markets are in latest.json.
