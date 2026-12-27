@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T21:39:19+00:00",
+ "generated_at": "2026-12-27T22:39:13+00:00",
  "upcoming_best": [
   {
    "game": "Buffalo Bills @ Miami Dolphins",
@@ -9904,7 +9904,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-27T21:39:04+00:00",
+   "generated_at": "2026-12-27T22:39:03+00:00",
    "date": "2026-12-27",
    "games": [
     {
@@ -12321,7 +12321,7 @@
        "side": "away",
        "team": "BYU",
        "line": 17.5,
-       "price": -115.0,
+       "price": -118.0,
        "proj": 13.099999999999998,
        "prob": 0.5059,
        "edge": 5.0,
@@ -14431,7 +14431,7 @@
        "side": "home",
        "team": "Dallas Cowboys",
        "line": 3.0,
-       "price": -102.0,
+       "price": -101.0,
        "proj": -2.6999999999999993,
        "prob": 0.5066,
        "edge": 0.6,
@@ -14466,18 +14466,18 @@
        "side": "home",
        "team": "Dallas Cowboys",
        "line": 0.0,
-       "price": 146.0,
+       "price": 148.0,
        "price_estimated": false,
        "proj": -2.8,
        "prob": 0.4107,
-       "edge": 0.0042,
+       "edge": 0.0075,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Dallas Cowboys ML +146",
+       "selection": "Dallas Cowboys ML +148",
        "game_id": "rec_d227b62e83bf4c",
        "game": "Jacksonville Jaguars @ Dallas Cowboys",
        "priority": "primary",
@@ -14834,10 +14834,10 @@
      "league": "NCAAF",
      "date": "2026-12-28",
      "frozen": false,
-     "line": -2.5,
+     "line": -3.0,
      "total_line": 44.5,
      "model_margin": 3.6,
-     "blend_margin": -2.2448,
+     "blend_margin": -2.7228,
      "proj_total": 47.812000000000005,
      "factors": [
       "injuries: home -0.49, away -0.2",
@@ -14852,7 +14852,7 @@
        "side": "home",
        "team": "Virginia Tech",
        "line": 2.5,
-       "price": -102.0,
+       "price": -110.0,
        "proj": 3.6,
        "prob": 0.5068,
        "edge": 5.8,
@@ -14887,18 +14887,18 @@
        "side": "home",
        "team": "Virginia Tech",
        "line": 0.0,
-       "price": 124.0,
+       "price": 136.0,
        "price_estimated": false,
-       "proj": -2.24,
-       "prob": 0.4406,
-       "edge": -0.0059,
+       "proj": -2.72,
+       "prob": 0.428,
+       "edge": 0.0043,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Virginia Tech ML +124",
+       "selection": "Virginia Tech ML +136",
        "game_id": "rec_e422231038834e",
        "game": "Army @ Virginia Tech",
        "priority": "primary",
@@ -14911,16 +14911,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Virginia Tech",
-       "base_line": 2.5,
-       "line": 8.5,
+       "base_line": 3.0,
+       "line": 9.0,
        "price": 0.0,
-       "prob": 0.6452,
-       "push": 0,
+       "prob": 0.6355,
+       "push": 0.0232,
        "crosses": [
-        3,
         7
        ],
-       "selection": "Virginia Tech +2.5 -> +8.5 (crosses 3 and 7)",
+       "selection": "Virginia Tech +3 -> +9 (crosses 7)",
        "game_id": "rec_e422231038834e",
        "game": "Army @ Virginia Tech",
        "priority": "secondary",
@@ -14948,23 +14947,23 @@
      "alt_spreads": [
       {
        "team": "Virginia Tech",
-       "line": -0.5,
-       "prob": 0.4293
+       "line": 0.0,
+       "prob": 0.4171
       },
       {
        "team": "Army",
-       "line": -5.5,
-       "prob": 0.411
+       "line": -6.0,
+       "prob": 0.396
       },
       {
        "team": "Virginia Tech",
-       "line": 5.5,
-       "prob": 0.589
+       "line": 6.0,
+       "prob": 0.5768
       },
       {
        "team": "Army",
-       "line": 0.5,
-       "prob": 0.5707
+       "line": 0.0,
+       "prob": 0.558
       }
      ]
     },
@@ -15273,7 +15272,7 @@
        "side": "away",
        "team": "Penn State",
        "line": 3.5,
-       "price": -118.0,
+       "price": -112.0,
        "proj": -1.9000000000000004,
        "prob": 0.5061,
        "edge": 5.2,

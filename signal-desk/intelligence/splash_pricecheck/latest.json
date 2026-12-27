@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T21:39:18.669529+00:00",
- "snapshot_age_hours": 23.6,
+ "generated_at": "2026-12-27T22:39:13.050154+00:00",
+ "snapshot_age_hours": 24.6,
  "games": [
   {
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
@@ -12,7 +12,7 @@
    "splash_home_margin": -3.5,
    "splash_total": 55.0,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 56.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_d227b62e83bf4c",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5532,
     "edge": 1.58,
     "proj": 53.42,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 61 (teased)",
      "prob": 0.7756

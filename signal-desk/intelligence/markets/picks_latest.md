@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech +2.5 (spread) | 51% | +5.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Army @ Virginia Tech | moneyline | Virginia Tech ML +124 | 44% | -0.6% | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML +136 | 43% | +0.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 51% | +1.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
@@ -119,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +236 | 30% | +0.5% | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | spread | Dallas Cowboys +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Jacksonville Jaguars @ Dallas Cowboys | total | Under 56.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +146 | 41% | +0.4% | No Play | 0 |
+| Jacksonville Jaguars @ Dallas Cowboys | moneyline | Dallas Cowboys ML +148 | 41% | +0.8% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 52% | +2.1 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +971 (price estimated from the line) | 8% | -1.1% | No Play | 0 |
