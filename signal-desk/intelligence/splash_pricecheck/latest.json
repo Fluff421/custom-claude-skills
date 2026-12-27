@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T17:39:21.869283+00:00",
- "snapshot_age_hours": 19.6,
+ "generated_at": "2026-12-27T18:21:20.197181+00:00",
+ "snapshot_age_hours": 20.3,
  "games": [
   {
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -470,35 +470,35 @@
     "pick": "Virginia Tech -1.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5016,
-    "edge": 0.06,
+    "prob": 0.5021,
+    "edge": 0.08,
     "proj": 3.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Virginia Tech +4.5 (teased)",
-     "prob": 0.659
+     "prob": 0.6594
     }
    },
    "total": {
-    "pick": "Under 45.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.506,
-    "edge": 0.49,
-    "proj": 45.01,
+    "pick": "Over 45.5",
+    "side": "over",
+    "tier": "Lean",
+    "prob": 0.5366,
+    "edge": 3.01,
+    "proj": 48.51,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 51.5 (teased)",
-     "prob": 0.6911
+     "pick": "Over 39.5 (teased)",
+     "prob": 0.7559
     }
    },
    "moneyline": {
     "pick": "Army ML +105",
     "tier": "No Play",
-    "prob": 0.5048,
-    "edge": 0.017,
+    "prob": 0.5016,
+    "edge": 0.0138,
     "model_ml_side": "home"
    }
   },
@@ -620,35 +620,35 @@
     "pick": "East Carolina +15.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5009,
-    "edge": 0.04,
+    "prob": 0.5005,
+    "edge": 0.02,
     "proj": 15.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "East Carolina +21.5 (teased)",
-     "prob": 0.6677
+     "prob": 0.6672
     }
    },
    "total": {
     "pick": "Over 46.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5231,
-    "edge": 1.88,
-    "proj": 48.38,
+    "tier": "Lean",
+    "prob": 0.5336,
+    "edge": 2.76,
+    "proj": 49.26,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 40.5 (teased)",
-     "prob": 0.7279
+     "prob": 0.7498
     }
    },
    "moneyline": {
     "pick": "East Carolina ML +469",
     "tier": "No Play",
-    "prob": 0.1659,
-    "edge": -0.0099,
+    "prob": 0.1639,
+    "edge": -0.0119,
     "model_ml_side": "away"
    }
   },
