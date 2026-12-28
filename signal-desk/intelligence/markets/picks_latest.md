@@ -11,7 +11,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Louisville @ Auburn | moneyline | Louisville ML +300 | 25% | +0.5% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
-| Iowa @ Notre Dame | moneyline | Iowa ML +295 | 25% | -0.0% | No Play | 0 |
+| Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 51% | +4.7 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +145 | 40% | -0.6% | No Play | 0 |
@@ -29,7 +29,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +295 | 25% | -0.4% | No Play | 0 |
 | Duke @ Arizona | spread | Duke +12.5 (spread) | 51% | +10.1 pts | No Play | 0 |
 | Duke @ Arizona | total | Over 50.5 | 51% | +0.7 pts | No Play | 0 |
-| Duke @ Arizona | moneyline | Duke ML +340 | 21% | -1.6% | No Play | 0 |
+| Duke @ Arizona | moneyline | Duke ML +360 | 21% | -0.7% | No Play | 0 |
 | Miami @ Utah | spread | Miami -1.5 (spread) | 50% | +1.8 pts | No Play | 0 |
 | Miami @ Utah | total | Under 59.5 | 51% | +0.7 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -110 | 54% | +1.8% | No Play | 0 |
@@ -56,7 +56,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +4.5 (spread) | 51% | +6.2 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Penn State ML +160 | 39% | +0.4% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +170 | 39% | +1.9% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.3 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.2% | No Play | 0 |
@@ -88,11 +88,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Chicago Bears | total | Under 50.5 | 56% | +1.8 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +169 | 39% | +1.5% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -2.5 (spread) | 51% | +1.3 pts | No Play | 0 |
-| New York Giants @ Dallas Cowboys | total | Under 52.5 | 54% | +1.1 pts | No Play | 0 |
+| New York Giants @ Dallas Cowboys | total | Under 53.5 | 55% | +1.4 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -138 | 59% | +1.4% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 45.5 | 54% | +1.0 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +267 | 26% | -1.4% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +260 | 26% | -2.0% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 37.5 | 53% | +0.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +102 | 48% | -1.3% | No Play | 0 |
@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 41% | +5.9% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +168 | 37% | +0.1% | No Play | 0 |
+| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +169 | 37% | +0.3% | No Play | 0 |
 
 ### NFL Best parlays
 
@@ -146,6 +146,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 44.5 -> 50.5 + Under 50.5 -> 56.5 + Under 43.5 -> 49.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.7%, Max Play
 - Under 44.5 -> 50.5 + Under 50.5 -> 56.5 + Under 51.5 -> 57.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.7%, Max Play
 - Under 44.5 -> 50.5 + Under 43.5 -> 49.5 + Under 51.5 -> 57.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.6%, Max Play
-- Under 50.5 -> 56.5 + Under 43.5 -> 49.5 + Under 51.5 -> 57.5: model 47.5%, needs +160 to break even (reference payout +160), edge +9.0%, Max Play
-- Under 44.5 -> 50.5 + Under 50.5 -> 56.5 + Under 50.5 -> 56.5: model 47.2%, needs +160 to break even (reference payout +160), edge +8.8%, Max Play
+- Under 44.5 -> 50.5 + Under 50.5 -> 56.5 + Under 53.5 -> 59.5: model 47.5%, needs +160 to break even (reference payout +160), edge +9.1%, Max Play
+- Under 44.5 -> 50.5 + Under 43.5 -> 49.5 + Under 53.5 -> 59.5: model 47.5%, needs +160 to break even (reference payout +160), edge +9.0%, Max Play
 
