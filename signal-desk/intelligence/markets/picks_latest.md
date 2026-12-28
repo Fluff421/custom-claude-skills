@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.3% | No Play | 0 |
 | Army @ Virginia Tech | spread | Virginia Tech +3.5 (spread) | 51% | +6.8 pts | No Play | 0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
-| Army @ Virginia Tech | moneyline | Virginia Tech ML +150 | 42% | +1.6% | No Play | 0 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML +160 | 42% | +3.1% | Lean | 0.5 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 51% | +1.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
@@ -69,8 +69,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Over 37.5 + Over 45.5: model 30.4%, needs +278 to break even (reference payout +278), edge +3.9%, Lean
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
 - Over 43.5 + Over 37.5: model 30.6%, needs +268 to break even (reference payout +268), edge +3.4%, Lean
+- Over 37.5 + Virginia Tech ML +160: model 23.5%, needs +396 to break even (reference payout +396), edge +3.4%, Lean
 - Over 37.5 + Over 43.5: model 30.8%, needs +264 to break even (reference payout +264), edge +3.3%, Lean
-- Over 45.5 + Over 42.5: model 29.4%, needs +278 to break even (reference payout +278), edge +2.9%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -107,13 +107,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +162 | 40% | +2.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 44.5 | 54% | +1.1 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +316 | 29% | +4.5% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +315 | 29% | +4.4% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +4.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.5 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +150 | 42% | +1.5% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +324 | 26% | +2.5% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +323 | 26% | +2.4% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +262 | 29% | +1.7% | No Play | 0 |

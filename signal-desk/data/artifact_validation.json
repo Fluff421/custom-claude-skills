@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-28T05:39:32.773463+00:00",
-  "central_date": "2026-12-27",
+  "checked_at": "2026-12-28T06:39:43.446101+00:00",
+  "central_date": "2026-12-28",
   "ready": true,
   "policy": {
     "narrative_hours": 4,
@@ -10,56 +10,56 @@
   },
   "checks": {
     "narrative": {
-      "age_hours": 0.005,
+      "age_hours": 0.002,
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.018,
+      "age_hours": 0.014,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 31.559,
+      "age_hours": 32.562,
       "max_age_hours": 168
     },
     "pricecheck": {
-      "age_hours": 0.005,
+      "age_hours": 0.002,
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 31.605,
+      "age_hours": 32.602,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.018,
+      "age_hours": 0.014,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.042,
+      "age_hours": 0.045,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 26,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 11.467
+      "age_hours": 12.47
     },
     "espn-sync.yml": {
-      "age_hours": 2.209,
+      "age_hours": 0.212,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 2.192,
+      "age_hours": 0.194,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 11.641,
+      "age_hours": 12.644,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 31.56h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 31.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "splash_board: 32.56h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
+    "pricecheck_underlying_quotes: 32.60h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [

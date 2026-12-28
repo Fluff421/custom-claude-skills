@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-27
+# Signal Desk intelligence report, 2026-12-28
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -8,12 +8,14 @@ Overall graded picks: 224-239 (Brier 0.2545).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 55.0% | 5.8 |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +14.5 (spread) | 0.5 | 54.1% | 4.8 |
+| Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -7 (spread) | 0.5 | 52.9% | 3.4 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | Lean | Tampa Bay Buccaneers +4.5 (spread) | 0.5 | 53.0% | 3.5 |
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 53.9% | 4.5 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +5.5 (spread) | 0.5 | 54.1% | 4.7 |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +3 (spread) | 0.5 | 54.7% | 5.4 |
 - Buffalo Bills @ Miami Dolphins: injuries: home loses 1.5 pts, away loses 2.77 pts; rest +0.5 pts to home; travel +0.3 pts to home; revenge +0.3 pts to home; weather: 69F, Intermittent clouds | no severity
+- Washington Commanders @ Jacksonville Jaguars: injuries: home loses 2.31 pts, away loses 2.31 pts; rest +0.5 pts to home; weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - Los Angeles Rams @ Tampa Bay Buccaneers: injuries: home loses 1.59 pts, away loses 2.13 pts; rest +0.5 pts to home; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 63F, Sunny | no severity
 - Las Vegas Raiders @ Arizona Cardinals: injuries: home loses 1.5 pts, away loses 2.16 pts; weather: indoor | sev=0.00
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 2.64 pts, away loses 1.92 pts; rest +0.5 pts to home; look-ahead +0.5 pts to home; weather: 41F, Sunny | no severity
@@ -137,7 +139,7 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Louisville @ Auburn; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Houston @ Oregon; East Carolina @ South Carolina
+- 36 of 36 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Louisville @ Auburn; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Houston @ Oregon; East Carolina @ South Carolina
 - NCAAF quarterback checks cover 0 of 19 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
@@ -148,24 +150,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +237 | 37% | Strong Play | 1.0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
-| Washington Commanders @ Jacksonville Jaguars | total | Under 46.5 | 55% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 57% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +319 | 29% | Lean | 0.5 |
+| New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +132 | 46% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +315 | 29% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | Lean | 0.5 |
+| Army @ Virginia Tech | moneyline | Virginia Tech ML +160 | 42% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +810 | 15% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +206 | 38% | Lean | 0.5 |
 - NFL parlay: Arizona Cardinals ML +237 + Under 44.5 | model 21.5%, needs +546 to break even, edge +6.0%, Strong Play
-- NFL parlay: Arizona Cardinals ML +237 + Miami Dolphins +15.5 (spread) | model 20.6%, needs +555 to break even, edge +5.3%, Strong Play
-- NFL parlay: Arizona Cardinals ML +237 + Under 46.5 | model 20.6%, needs +543 to break even, edge +5.1%, Strong Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 46.5 -> 52.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
+- NFL parlay: Arizona Cardinals ML +237 + Under 51.5 | model 20.8%, needs +533 to break even, edge +5.0%, Strong Play
+- NFL parlay: Arizona Cardinals ML +237 + Miami Dolphins +14.5 (spread) | model 20.3%, needs +555 to break even, edge +5.0%, Strong Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Over 38.5 -> 32.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play
 - NCAAF parlay: Over 37.5 + Over 45.5 | model 30.4%, needs +278 to break even, edge +3.9%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
 - NCAAF parlay: Over 43.5 + Over 37.5 | model 30.6%, needs +268 to break even, edge +3.4%, Lean
