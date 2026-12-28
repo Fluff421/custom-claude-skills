@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +150 | 42% | +1.5% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +324 | 26% | +2.5% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +332 | 26% | +2.9% | No Play | 0 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +262 | 29% | +1.7% | No Play | 0 |
@@ -139,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Arizona Cardinals ML +237 + Under 44.5: model 21.5%, needs +546 to break even (reference payout +546), edge +6.0%, Strong Play
-- Arizona Cardinals ML +237 + Under 51.5: model 20.8%, needs +533 to break even (reference payout +533), edge +5.0%, Strong Play
+- Arizona Cardinals ML +237 + Under 51.5: model 20.8%, needs +535 to break even (reference payout +535), edge +5.1%, Strong Play
 - Arizona Cardinals ML +237 + Miami Dolphins +14.5 (spread): model 20.3%, needs +555 to break even (reference payout +555), edge +5.0%, Strong Play
 - Arizona Cardinals ML +237 + Indianapolis Colts +5.5 (spread): model 20.2%, needs +549 to break even (reference payout +549), edge +4.8%, Lean
 - Arizona Cardinals ML +237 + Atlanta Falcons +3 (spread): model 20.5%, needs +535 to break even (reference payout +535), edge +4.7%, Lean

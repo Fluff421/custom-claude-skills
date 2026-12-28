@@ -162,9 +162,9 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +810 | 15% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +206 | 38% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +205 | 38% | Lean | 0.5 |
 - NFL parlay: Arizona Cardinals ML +237 + Under 44.5 | model 21.5%, needs +546 to break even, edge +6.0%, Strong Play
-- NFL parlay: Arizona Cardinals ML +237 + Under 51.5 | model 20.8%, needs +533 to break even, edge +5.0%, Strong Play
+- NFL parlay: Arizona Cardinals ML +237 + Under 51.5 | model 20.8%, needs +535 to break even, edge +5.1%, Strong Play
 - NFL parlay: Arizona Cardinals ML +237 + Miami Dolphins +14.5 (spread) | model 20.3%, needs +555 to break even, edge +5.0%, Strong Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Over 38.5 -> 32.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
