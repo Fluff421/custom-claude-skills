@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:27:45+00:00",
+ "generated_at": "2026-12-28T12:28:28+00:00",
  "date": "2026-12-28",
  "games": [
   {
@@ -431,13 +431,13 @@
    "line": 2.5,
    "total_line": 52.5,
    "model_margin": 4.9,
-   "blend_margin": 3.0025,
-   "proj_total": 51.45473529411765,
+   "blend_margin": 2.969,
+   "proj_total": 51.429235294117646,
    "factors": [
     "rest -0.5 to home",
     "travel +0.3 to home",
     "revenge +0.3 to home",
-    "injuries: home -2.33, away -1.68",
+    "injuries: home -2.5, away -1.68",
     "QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-28] | AWAY QB PLAYING J.J. McCarthy [auto espn 2026-12-28]",
     "weather: indoor | sev=0.00"
    ],
@@ -452,8 +452,8 @@
      "line": -2.5,
      "price": -110.0,
      "proj": 4.9,
-     "prob": 0.5162,
-     "edge": 1.5,
+     "prob": 0.5151,
+     "edge": 1.4,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -468,9 +468,9 @@
      "side": "under",
      "line": 52.5,
      "price": -110.0,
-     "proj": 51.45,
-     "prob": 0.5354,
-     "edge": 1.05,
+     "proj": 51.43,
+     "prob": 0.5362,
+     "edge": 1.07,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -487,9 +487,9 @@
      "line": 0.0,
      "price": -138.0,
      "price_estimated": false,
-     "proj": 3.0,
-     "prob": 0.5958,
-     "edge": 0.016,
+     "proj": 2.97,
+     "prob": 0.5948,
+     "edge": 0.0149,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -512,7 +512,7 @@
      "base_line": -2.5,
      "line": 3.5,
      "price": 0.0,
-     "prob": 0.7084,
+     "prob": 0.7075,
      "push": 0,
      "crosses": [
       3
@@ -531,7 +531,7 @@
      "base_line": 52.5,
      "line": 58.5,
      "price": 0.0,
-     "prob": 0.7594,
+     "prob": 0.7602,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 52.5 -> 58.5",
@@ -546,22 +546,22 @@
     {
      "team": "Dallas Cowboys",
      "line": -5.5,
-     "prob": 0.4051
+     "prob": 0.4041
     },
     {
      "team": "New York Giants",
      "line": -0.5,
-     "prob": 0.3948
+     "prob": 0.3958
     },
     {
      "team": "Dallas Cowboys",
      "line": 0.5,
-     "prob": 0.6052
+     "prob": 0.6042
     },
     {
      "team": "New York Giants",
      "line": 5.5,
-     "prob": 0.5949
+     "prob": 0.5959
     }
    ]
   },
@@ -4793,15 +4793,15 @@
      "market": "spread",
      "side": "away",
      "team": "Indianapolis Colts",
-     "line": 4.5,
+     "line": 5.5,
      "price": -112.0,
      "proj": 0.5999999999999996,
-     "prob": 0.5367,
-     "edge": 4.4,
+     "prob": 0.545,
+     "edge": 5.4,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
-     "selection": "Indianapolis Colts +4.5 (spread)",
+     "selection": "Indianapolis Colts +5.5 (spread)",
      "game_id": "rec_f80be394203249",
      "game": "Indianapolis Colts @ Cleveland Browns",
      "priority": "primary",

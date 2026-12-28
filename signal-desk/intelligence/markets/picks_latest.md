@@ -90,9 +90,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +4.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 51.5 | 57% | +2.0 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +160 | 39% | +0.2% | No Play | 0 |
-| New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -2.5 (spread) | 52% | +1.5 pts | No Play | 0 |
+| New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -2.5 (spread) | 52% | +1.4 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 52.5 | 54% | +1.1 pts | No Play | 0 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -138 | 60% | +1.6% | No Play | 0 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -138 | 59% | +1.5% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7 (spread) | 53% | +3.1 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 45.5 | 54% | +1.0 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +277 | 26% | -0.7% | No Play | 0 |
@@ -129,7 +129,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | spread | New England Patriots +3 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Over 38.5 | 54% | +1.2 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -153 | 59% | -1.5% | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +5.5 (spread) | 55% | +5.4 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 38% | +4.5% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
