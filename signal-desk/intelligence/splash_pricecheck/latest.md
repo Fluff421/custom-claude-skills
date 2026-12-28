@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-28 14:39Z
+# Pick-time check at the newest Splash lines, 2026-12-28 15:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 41 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 42 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 12 Lean-or-better plays at the current Splash lines (36 games checked).
 
@@ -15,7 +15,7 @@ Warning: the newest Splash snapshot is 41 hours old. Paste a fresh File 1 dump b
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 57.8% | 2.31 |  |
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 54.2% | 1.68 |  |
 | Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.9% | 2.35 |  |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.5% | 1.81 |  |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.7% | 1.88 |  |
 | Minnesota Vikings @ New York Jets | 2027-01-03 | total | Under 42.5 | Lean | 55.7% | 1.7 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 58.4% | 2.51 |  |
 | Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | total | Under 45.5 | Lean | 55.9% | 1.74 |  |

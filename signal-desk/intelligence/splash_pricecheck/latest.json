@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T14:39:33.229732+00:00",
- "snapshot_age_hours": 40.6,
+ "generated_at": "2026-12-28T15:39:08.769292+00:00",
+ "snapshot_age_hours": 41.6,
  "games": [
   {
    "game": "Army @ Virginia Tech",
@@ -145,11 +145,11 @@
     }
    },
    "moneyline": {
-    "pick": "New York Giants ML +221",
+    "pick": "Detroit Lions ML -270",
     "tier": "No Play",
-    "prob": 0.2932,
-    "edge": -0.0183,
-    "model_ml_side": "home"
+    "prob": 0.7163,
+    "edge": -0.0134,
+    "model_ml_side": "away"
    }
   },
   {
@@ -447,8 +447,8 @@
    "moneyline": {
     "pick": "Penn State ML +134",
     "tier": "No Play",
-    "prob": 0.4485,
-    "edge": 0.0212,
+    "prob": 0.4393,
+    "edge": 0.012,
     "model_ml_side": "away"
    }
   },
@@ -597,8 +597,8 @@
    "moneyline": {
     "pick": "SMU ML +185",
     "tier": "No Play",
-    "prob": 0.3619,
-    "edge": 0.011,
+    "prob": 0.3532,
+    "edge": 0.0023,
     "model_ml_side": "away"
    }
   },
@@ -947,8 +947,8 @@
    "moneyline": {
     "pick": "Louisiana Tech ML +266",
     "tier": "No Play",
-    "prob": 0.3123,
-    "edge": 0.0391,
+    "prob": 0.3041,
+    "edge": 0.0309,
     "model_ml_side": "home"
    }
   },
@@ -1320,35 +1320,35 @@
     "pick": "Indianapolis Colts +5.5",
     "side": "away",
     "tier": "Lean",
-    "prob": 0.545,
-    "edge": 1.81,
+    "prob": 0.5466,
+    "edge": 1.88,
     "proj": 0.5999999999999996,
     "import_side": "away",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Indianapolis Colts +11.5 (teased)",
-     "prob": 0.7595
+     "prob": 0.7611
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.505,
-    "edge": 0.15,
-    "proj": 40.65,
+    "prob": 0.5032,
+    "edge": 0.09,
+    "proj": 40.59,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7307
+     "prob": 0.7289
     }
    },
    "moneyline": {
     "pick": "Indianapolis Colts ML +212",
     "tier": "No Play",
-    "prob": 0.3781,
-    "edge": 0.0576,
+    "prob": 0.38,
+    "edge": 0.0594,
     "model_ml_side": "away"
    }
   },
