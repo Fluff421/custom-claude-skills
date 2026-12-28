@@ -9,12 +9,12 @@ Overall graded picks: 224-238 (Brier 0.2545).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 55.0% | 5.8 |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.9% | 3.4 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | Lean | Tampa Bay Buccaneers +4.5 (spread) | 0.5 | 53.0% | 3.5 |
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03 | Lean | Arizona Cardinals +5.5 (spread) | 0.5 | 53.9% | 4.5 |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6 (spread) | 0.5 | 54.5% | 5.2 |
-| New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +2.5 (spread) | 0.5 | 54.2% | 4.9 |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +5.5 (spread) | 0.5 | 54.1% | 4.7 |
+| New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +3 (spread) | 0.5 | 54.7% | 5.4 |
 - Buffalo Bills @ Miami Dolphins: injuries: home loses 1.5 pts, away loses 2.77 pts; rest +0.5 pts to home; travel +0.3 pts to home; revenge +0.3 pts to home; weather: 69F, Intermittent clouds | no severity
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 2.94 pts, away loses 2.01 pts; weather: 53F, Hazy sunshine | no severity
+- Los Angeles Rams @ Tampa Bay Buccaneers: injuries: home loses 1.59 pts, away loses 2.13 pts; rest +0.5 pts to home; travel +0.7 pts to home; revenge +0.3 pts to home; weather: 63F, Sunny | no severity
 - Las Vegas Raiders @ Arizona Cardinals: injuries: home loses 1.5 pts, away loses 2.16 pts; weather: indoor | sev=0.00
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 2.64 pts, away loses 1.92 pts; rest +0.5 pts to home; look-ahead +0.5 pts to home; weather: 41F, Sunny | no severity
 - New Orleans Saints @ Atlanta Falcons: injuries: home loses 2.37 pts, away loses 6.16 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; QB: HOME QB PLAYING Daniel Jones [auto espn 2026-12-27] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-27]; weather: indoor | sev=0.00

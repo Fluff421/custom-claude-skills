@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:28:16+00:00",
+ "generated_at": "2026-12-28T03:38:52+00:00",
  "date": "2026-12-27",
  "games": [
   {
@@ -2557,7 +2557,7 @@
      "side": "home",
      "team": "Tampa Bay Buccaneers",
      "line": 4.5,
-     "price": -109.0,
+     "price": -116.0,
      "proj": -1.9000000000000004,
      "prob": 0.5303,
      "edge": 3.5,
@@ -2592,18 +2592,18 @@
      "side": "home",
      "team": "Tampa Bay Buccaneers",
      "line": 0.0,
-     "price": 169.0,
+     "price": 158.0,
      "price_estimated": false,
      "proj": -3.31,
      "prob": 0.3947,
-     "edge": 0.023,
+     "edge": 0.0071,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Tampa Bay Buccaneers ML +169",
+     "selection": "Tampa Bay Buccaneers ML +158",
      "game_id": "rec_65bf7be3566341",
      "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
      "priority": "primary",
@@ -4929,10 +4929,10 @@
    "league": "NCAAF",
    "date": "2026-12-28",
    "frozen": false,
-   "line": -3.0,
+   "line": -3.5,
    "total_line": 43.5,
    "model_margin": 3.6,
-   "blend_margin": -2.7228,
+   "blend_margin": -3.2008,
    "proj_total": 47.112,
    "factors": [
     "injuries: home -0.49, away -0.2",
@@ -4947,7 +4947,7 @@
      "side": "home",
      "team": "Virginia Tech",
      "line": 3.0,
-     "price": -102.0,
+     "price": -118.0,
      "proj": 3.6,
      "prob": 0.5074,
      "edge": 6.3,
@@ -4982,18 +4982,18 @@
      "side": "home",
      "team": "Virginia Tech",
      "line": 0.0,
-     "price": 140.0,
+     "price": 145.0,
      "price_estimated": false,
-     "proj": -2.72,
-     "prob": 0.428,
-     "edge": 0.0114,
+     "proj": -3.2,
+     "prob": 0.4156,
+     "edge": 0.0074,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Virginia Tech ML +140",
+     "selection": "Virginia Tech ML +145",
      "game_id": "rec_e422231038834e",
      "game": "Army @ Virginia Tech",
      "priority": "primary",
@@ -5006,15 +5006,15 @@
      "kind": "spread",
      "side": "home",
      "team": "Virginia Tech",
-     "base_line": 3.0,
-     "line": 9.0,
+     "base_line": 3.5,
+     "line": 9.5,
      "price": 0.0,
-     "prob": 0.6355,
-     "push": 0.0232,
+     "prob": 0.6457,
+     "push": 0,
      "crosses": [
       7
      ],
-     "selection": "Virginia Tech +3 -> +9 (crosses 7)",
+     "selection": "Virginia Tech +3.5 -> +9.5 (crosses 7)",
      "game_id": "rec_e422231038834e",
      "game": "Army @ Virginia Tech",
      "priority": "secondary",
@@ -5042,23 +5042,23 @@
    "alt_spreads": [
     {
      "team": "Virginia Tech",
-     "line": 0.0,
-     "prob": 0.4171
+     "line": 0.5,
+     "prob": 0.4297
     },
     {
      "team": "Army",
-     "line": -6.0,
-     "prob": 0.396
+     "line": -6.5,
+     "prob": 0.408
     },
     {
      "team": "Virginia Tech",
-     "line": 6.0,
-     "prob": 0.5768
+     "line": 6.5,
+     "prob": 0.592
     },
     {
      "team": "Army",
-     "line": 0.0,
-     "prob": 0.558
+     "line": -0.5,
+     "prob": 0.5703
     }
    ]
   },
