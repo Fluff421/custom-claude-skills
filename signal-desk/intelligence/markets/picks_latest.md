@@ -92,7 +92,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -305 | 74% | -1.2% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 37.5 | 53% | +0.8 pts | No Play | 0 |
-| Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +104 | 48% | -0.8% | No Play | 0 |
+| Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +105 | 48% | -0.6% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +3 (spread) | 53% | +2.5 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | +1.9 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +134 | 43% | +0.3% | No Play | 0 |
