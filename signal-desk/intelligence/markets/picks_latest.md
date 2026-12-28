@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +151 | 42% | +2.5% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +7.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +332 | 28% | +4.6% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +333 | 28% | +4.7% | Lean | 0.5 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | moneyline | New York Giants ML +261 | 29% | +1.3% | No Play | 0 |
@@ -142,7 +142,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 44.5 + Under 51.5: model 31.9%, needs +261 to break even (reference payout +261), edge +4.3%, Lean
 - Under 44.5 + Miami Dolphins +14.5 (spread): model 31.0%, needs +273 to break even (reference payout +273), edge +4.2%, Lean
 - Under 44.5 + Indianapolis Colts +5.5 (spread): model 31.2%, needs +269 to break even (reference payout +269), edge +4.1%, Lean
-- Arizona Cardinals ML +237 + Under 44.5: model 19.4%, needs +546 to break even (reference payout +546), edge +3.9%, Lean
+- Under 44.5 + Baltimore Ravens ML +333: model 16.0%, needs +730 to break even (reference payout +730), edge +3.9%, Lean
 
 ### NFL Best 6-point teasers
 
