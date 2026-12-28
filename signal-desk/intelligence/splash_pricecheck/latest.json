@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T00:39:16.666659+00:00",
- "snapshot_age_hours": 26.6,
+ "generated_at": "2026-12-28T01:39:22.744782+00:00",
+ "snapshot_age_hours": 27.6,
  "games": [
   {
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
@@ -1120,35 +1120,35 @@
     "pick": "Los Angeles Chargers +7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5143,
-    "edge": 0.44,
+    "prob": 0.5154,
+    "edge": 0.48,
     "proj": -6.300000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +13.5 (teased)",
-     "prob": 0.7226
+     "prob": 0.7235
     }
    },
    "total": {
     "pick": "Under 45.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5479,
-    "edge": 1.42,
-    "proj": 44.08,
+    "prob": 0.5484,
+    "edge": 1.43,
+    "proj": 44.07,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.7709
+     "prob": 0.7713
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +345",
     "tier": "No Play",
-    "prob": 0.2847,
-    "edge": 0.06,
+    "prob": 0.2856,
+    "edge": 0.0608,
     "model_ml_side": "home"
    }
   },
