@@ -152,6 +152,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 57% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +325 | 29% | Lean | 0.5 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +160 | 42% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | Lean | 0.5 |
