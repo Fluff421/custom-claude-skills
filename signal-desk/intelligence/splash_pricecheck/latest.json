@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-28T03:39:05.419624+00:00",
- "snapshot_age_hours": 29.6,
+ "generated_at": "2026-12-28T04:39:11.573903+00:00",
+ "snapshot_age_hours": 30.6,
  "games": [
-  {
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "record_id": "rec_d227b62e83bf4c",
-   "league": "NFL",
-   "date": "2026-12-27",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 55.0,
-   "import_home_margin": null,
-   "import_total": 56.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_d227b62e83bf4c",
-   "model_status": "",
-   "spread": {
-    "pick": "Dallas Cowboys +3.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5121,
-    "edge": 0.38,
-    "proj": -2.6999999999999993,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Dallas Cowboys +9.5 (teased)",
-     "prob": 0.719
-    }
-   },
-   "total": {
-    "pick": "Under 55",
-    "side": "under",
-    "tier": "Lean",
-    "prob": 0.5532,
-    "edge": 1.58,
-    "proj": 53.42,
-    "import_side": "under",
-    "import_tier": "Lean",
-    "teaser_leg": {
-     "pick": "Under 61 (teased)",
-     "prob": 0.7756
-    }
-   },
-   "moneyline": {
-    "pick": "Dallas Cowboys ML +176",
-    "tier": "No Play",
-    "prob": 0.4108,
-    "edge": 0.0484,
-    "model_ml_side": "home"
-   }
-  },
   {
    "game": "Army @ Virginia Tech",
    "record_id": "rec_e422231038834e",

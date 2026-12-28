@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-28 03:39Z
+# Pick-time check at the newest Splash lines, 2026-12-28 04:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 30 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 31 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 1 games are unpriced; stored owner lines are not model recommendations.
 
@@ -10,12 +10,11 @@ Warning: the newest Splash snapshot is 30 hours old. Paste a fresh File 1 dump b
 |---|---|---|---|
 | Texans @ Packers | 2027-01-04 | repo-game:44b4d9a084473508cc73ec45 | Repository schedule reference only; verified model inputs are unavailable. |
 
-13 Lean-or-better plays at the current Splash lines (37 games checked).
+12 Lean-or-better plays at the current Splash lines (36 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 37.5 | Strong Play | 56.5% | 5.48 |  |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-27 | total | Under 55 | Lean | 55.3% | 1.58 |  |
 | Army @ Virginia Tech | 2026-12-28 | total | Over 45.5 | Lean | 53.7% | 3.01 |  |
 | East Carolina @ South Carolina | 2026-12-29 | total | Over 46.5 | Lean | 53.4% | 2.76 |  |
 | Penn State @ Kentucky | 2026-12-30 | total | Over 45.5 | Lean | 53.7% | 3.04 |  |
@@ -35,12 +34,12 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Oklahoma @ Wisconsin | Over 31.5 (teased) | 81.2% |
 | New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 80.2% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
-| Jacksonville Jaguars @ Dallas Cowboys | Under 61 (teased) | 77.6% |
 | Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 77.6% |
 | Washington Commanders @ Jacksonville Jaguars | Under 52.5 (teased) | 77.4% |
 | Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 77.1% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 77.0% |
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
 | New York Giants @ Detroit Lions | Under 56 (teased) | 76.1% |
+| Minnesota Vikings @ New York Jets | Under 48.5 (teased) | 76.1% |
 
 All games and markets are in latest.json.
