@@ -89,7 +89,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -161 | 61% | -0.4% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7 (spread) | 52% | +3.0 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 45.5 | 53% | +0.8 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -309 | 74% | -1.4% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -304 | 74% | -1.1% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 37.5 | 53% | +0.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +104 | 48% | -0.8% | No Play | 0 |
@@ -110,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +329 | 27% | +3.5% | Lean | 0.5 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -7 (spread) | 51% | +0.5 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +261 | 28% | +0.4% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +262 | 28% | +0.5% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 42.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +151 | 39% | -1.3% | No Play | 0 |
@@ -122,7 +122,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +890 | 11% | +1.1% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 51% | +0.4 pts | No Play | 0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -156 | 62% | +0.7% | No Play | 0 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -158 | 62% | +0.4% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 39.5 | 53% | +0.9 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +191 | 40% | +6.0% | Lean | 0.5 |

@@ -8,7 +8,7 @@ Overall graded picks: 224-240 (Brier 0.2545).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +15.5 (spread) | 0.5 | 52.8% | 3.4 |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 53.7% | 4.4 |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -7 (spread) | 0.5 | 52.5% | 3.0 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.7% | 4.4 |
 - Buffalo Bills @ Miami Dolphins: injuries: home loses 1.98 pts, away loses 0.97 pts; travel +0.3 pts to home; revenge +0.3 pts to home; weather +0.3 pts to home; weather: 72F, wind 11mph, precip 2% | sev=0.25 | open-meteo
@@ -152,11 +152,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +191 | 40% | Lean | 0.5 |
 - NFL parlay: Under 44.5 + Indianapolis Colts ML +191 | model 22.7%, needs +468 to break even, edge +5.1%, Strong Play
-- NFL parlay: Miami Dolphins +15.5 (spread) + Indianapolis Colts ML +191 | model 21.3%, needs +476 to break even, edge +4.0%, Lean
-- NFL parlay: Under 44.5 + Miami Dolphins +15.5 (spread) | model 29.8%, needs +287 to break even, edge +3.9%, Lean
+- NFL parlay: Under 44.5 + Miami Dolphins +16.5 (spread) | model 30.2%, needs +287 to break even, edge +4.4%, Lean
+- NFL parlay: Miami Dolphins +16.5 (spread) + Indianapolis Colts ML +191 | model 21.7%, needs +476 to break even, edge +4.3%, Lean
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 43.5 -> 49.5 | model 46.5%, needs +160 to break even, edge +8.1%, Max Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5 | model 46.2%, needs +160 to break even, edge +7.8%, Strong Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 43.5 -> 49.5 + Under 50.5 -> 56.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5 | model 46.3%, needs +160 to break even, edge +7.8%, Strong Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 53.5 -> 59.5 | model 46.2%, needs +160 to break even, edge +7.7%, Strong Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.6%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
