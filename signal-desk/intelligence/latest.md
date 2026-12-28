@@ -12,7 +12,7 @@ Overall graded picks: 224-239 (Brier 0.2545).
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -7 (spread) | 0.5 | 53.1% | 3.6 |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +3 (spread) | 0.5 | 53.0% | 3.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03 | Lean | Tampa Bay Buccaneers +3.5 (spread) | 0.5 | 52.9% | 3.3 |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +5.5 (spread) | 0.5 | 54.3% | 5.0 |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.5% | 4.0 |
 - Buffalo Bills @ Miami Dolphins: injuries: home loses 1.5 pts, away loses 2.77 pts; rest +0.5 pts to home; travel +0.3 pts to home; revenge +0.3 pts to home; weather: 69F, Intermittent clouds | no severity
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 2.31 pts, away loses 2.31 pts; rest +0.5 pts to home; weather: 60F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New Orleans Saints @ Atlanta Falcons: injuries: home loses 2.37 pts, away loses 6.16 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; QB: HOME QB PLAYING Daniel Jones [auto espn 2026-12-27] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-27]; weather: indoor | sev=0.00
@@ -149,20 +149,20 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 57% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 28% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +312 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +156 | 42% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +354 | 26% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +353 | 26% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 15% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +183 | 40% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 38% | Lean | 0.5 |
 - NFL parlay: Under 44.5 + Under 51.5 | model 31.9%, needs +266 to break even, edge +4.6%, Lean
-- NFL parlay: Under 44.5 + Indianapolis Colts ML +183 | model 23.0%, needs +440 to break even, edge +4.5%, Lean
 - NFL parlay: Under 44.5 + Miami Dolphins +14.5 (spread) | model 31.0%, needs +273 to break even, edge +4.2%, Lean
+- NFL parlay: Under 44.5 + Indianapolis Colts ML +196 | model 21.8%, needs +465 to break even, edge +4.1%, Lean
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Over 38.5 -> 32.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5 | model 47.3%, needs +160 to break even, edge +8.8%, Max Play

@@ -113,16 +113,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +156 | 42% | +3.3% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +8.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +352 | 26% | +3.9% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +353 | 26% | +4.0% | Lean | 0.5 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +266 | 29% | +1.7% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +265 | 29% | +1.6% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Houston Texans +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 45.5 | 53% | +0.8 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +156 | 39% | +0.0% | No Play | 0 |
+| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +160 | 39% | +0.6% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -17.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 44.5 | 50% | +0.1 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +1020 | 8% | -1.2% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +1060 | 8% | -0.9% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +14.5 (spread) | 54% | +4.6 pts | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | total | Under 46.5 | 52% | +0.7 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 15% | +4.8% | Lean | 0.5 |
@@ -131,7 +131,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | moneyline | New England Patriots ML +129 | 42% | -2.1% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 39.5 | 51% | +0.4 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +183 | 40% | +4.7% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 38% | +4.2% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +3.5 (spread) | 52% | +1.6 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Over 37.5 | 51% | +0.4 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +157 | 41% | +1.7% | No Play | 0 |
@@ -139,10 +139,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 44.5 + Under 51.5: model 31.9%, needs +266 to break even (reference payout +266), edge +4.6%, Lean
-- Under 44.5 + Indianapolis Colts ML +183: model 23.0%, needs +440 to break even (reference payout +440), edge +4.5%, Lean
 - Under 44.5 + Miami Dolphins +14.5 (spread): model 31.0%, needs +273 to break even (reference payout +273), edge +4.2%, Lean
+- Under 44.5 + Indianapolis Colts ML +196: model 21.8%, needs +465 to break even (reference payout +465), edge +4.1%, Lean
 - Under 44.5 + Tampa Bay Buccaneers ML +156: model 24.3%, needs +389 to break even (reference payout +389), edge +3.9%, Lean
-- Under 51.5 + Indianapolis Colts ML +183: model 22.3%, needs +443 to break even (reference payout +443), edge +3.8%, Lean
+- Under 44.5 + Tampa Bay Buccaneers +3.5 (spread): model 30.3%, needs +276 to break even (reference payout +276), edge +3.8%, Lean
 
 ### NFL Best 6-point teasers
 
