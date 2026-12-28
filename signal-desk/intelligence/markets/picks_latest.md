@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +353 | 25% | +3.2% | Lean | 0.5 |
 | New York Giants @ Detroit Lions | spread | Detroit Lions -6.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +265 | 29% | +1.7% | No Play | 0 |
+| New York Giants @ Detroit Lions | moneyline | New York Giants ML +266 | 29% | +1.7% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Houston Texans +3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 45.5 | 54% | +1.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +160 | 39% | +0.7% | No Play | 0 |
@@ -134,7 +134,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 38% | +4.5% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 37.5 | 51% | +0.2 pts | No Play | 0 |
-| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +157 | 39% | +0.6% | No Play | 0 |
+| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +173 | 37% | +0.8% | No Play | 0 |
 
 ### NFL Best parlays
 
