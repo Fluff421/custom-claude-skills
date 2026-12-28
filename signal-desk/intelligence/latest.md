@@ -146,22 +146,22 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +237 | 34% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | East Carolina @ South Carolina | total | Over 46.5 | 53% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 57% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +315 | 28% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 28% | Lean | 0.5 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +156 | 42% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +333 | 28% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +358 | 26% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +840 | 15% | Lean | 0.5 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 15% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +205 | 38% | Lean | 0.5 |
-- NFL parlay: Under 44.5 + Indianapolis Colts ML +205 | model 21.8%, needs +485 to break even, edge +4.7%, Lean
-- NFL parlay: Under 44.5 + Under 51.5 | model 31.9%, needs +261 to break even, edge +4.3%, Lean
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +183 | 40% | Lean | 0.5 |
+- NFL parlay: Under 44.5 + Under 51.5 | model 31.9%, needs +266 to break even, edge +4.6%, Lean
+- NFL parlay: Under 44.5 + Indianapolis Colts ML +183 | model 23.0%, needs +440 to break even, edge +4.5%, Lean
 - NFL parlay: Under 44.5 + Miami Dolphins +14.5 (spread) | model 31.0%, needs +273 to break even, edge +4.2%, Lean
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5 | model 47.4%, needs +160 to break even, edge +9.0%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Over 38.5 -> 32.5 | model 47.4%, needs +160 to break even, edge +8.9%, Max Play
