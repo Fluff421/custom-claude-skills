@@ -153,7 +153,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +156 | 42% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 64.5 | 53% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +358 | 26% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +354 | 26% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Army @ Virginia Tech | total | Over 43.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 45.5 | 54% | Lean | 0.5 |
