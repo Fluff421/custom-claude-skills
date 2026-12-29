@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-29 16:39Z
+# Pick-time check at the newest Splash lines, 2026-12-29 17:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 67 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 68 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 11 Lean-or-better plays at the current Splash lines (33 games checked).
 
@@ -13,7 +13,7 @@ Warning: the newest Splash snapshot is 67 hours old. Paste a fresh File 1 dump b
 | Baylor @ Missouri | 2026-12-31 | total | Over 42.5 | Lean | 54.8% | 3.93 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 59.5% | 2.83 |  |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.8% | 2.33 |  |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.9% | 2.35 |  |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.4% | 1.78 |  |
 | Minnesota Vikings @ New York Jets | 2027-01-03 | total | Under 42.5 | Lean | 56.6% | 1.98 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 56.6% | 1.96 |  |
@@ -31,8 +31,8 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 78.7% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
 | New York Giants @ Dallas Cowboys | Under 58.5 (teased) | 76.8% |
+| Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 76.8% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 76.7% |
-| Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 76.7% |
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
 
 All games and markets are in latest.json.
