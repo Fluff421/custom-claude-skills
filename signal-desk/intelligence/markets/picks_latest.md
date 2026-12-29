@@ -109,7 +109,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | +1.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +360 | 25% | +3.0% | Lean | 0.5 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 51% | +0.5 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
+| Houston Texans @ Green Bay Packers | total | Over 42.5 | 51% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +150 | 38% | -1.7% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | Philadelphia Eagles +17.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 41.5 | 52% | +0.5 pts | No Play | 0 |
