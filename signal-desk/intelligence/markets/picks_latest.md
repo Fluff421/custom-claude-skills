@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisville @ Auburn | spread | Louisville +11.5 (spread) | 51% | +14.7 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +320 | 23% | -0.8% | No Play | 0 |
+| Louisville @ Auburn | moneyline | Louisville ML +330 | 23% | -0.2% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
@@ -83,7 +83,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +223 | 33% | +2.5% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +4.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 51.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +175 | 37% | +1.0% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +177 | 37% | +1.2% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 53% | +2.9 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | +1.6 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -160 | 63% | +1.1% | No Play | 0 |
@@ -110,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +360 | 25% | +3.1% | Lean | 0.5 |
 | Houston Texans @ Green Bay Packers | spread | Houston Texans +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 42.5 | 52% | +0.6 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +148 | 39% | -1.2% | No Play | 0 |
+| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +150 | 39% | -0.9% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | Philadelphia Eagles +17.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 41.5 | 50% | +0.1 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 8% | -1.9% | No Play | 0 |
