@@ -9,13 +9,15 @@ Overall graded picks: 225-240 (Brier 0.2545).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 52.8% | 3.3 |
+| New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +3 (spread) | 0.5 | 52.5% | 3.0 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +1.5 (spread) | 0.5 | 52.8% | 3.4 |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.6% | 4.3 |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.3% | 4.0 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.71 pts, away loses 0.42 pts; weather: 62F, wind 5mph, precip 0% | sev=0.00 | open-meteo
+- New Orleans Saints @ Atlanta Falcons: injuries: home loses 0.38 pts, away loses 4.42 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; QB: HOME QB PLAYING Daniel Jones [auto espn 2026-12-29] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-29]; weather: indoor | sev=0.00
 - Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.54 pts, away loses 0.52 pts; weather: 54F, wind 6mph, precip 7% | sev=0.00 | open-meteo
-- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.69 pts, away loses 0.21 pts; look-ahead +0.5 pts to home; weather: 40F, wind 7mph, precip 1% | sev=0.00 | open-meteo
+- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.21 pts, away loses 0.21 pts; look-ahead +0.5 pts to home; weather: 40F, wind 7mph, precip 1% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 30. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); East Carolina @ South Carolina -> South Carolina -14 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread)
+Tracking picks (paper, 0u): 29. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); East Carolina @ South Carolina -> South Carolina -14 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -142,25 +144,25 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +230 | 33% | Lean | 0.5 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +231 | 33% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 28% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +366 | 25% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +470 | 22% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 40% | Strong Play | 1.0 |
-- NFL parlay: Under 44.5 + Indianapolis Colts ML +196 | model 22.4%, needs +478 to break even, edge +5.1%, Strong Play
-- NFL parlay: Under 51.5 + Indianapolis Colts ML +196 | model 22.3%, needs +481 to break even, edge +5.1%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +196 | model 22.4%, needs +473 to break even, edge +4.9%, Lean
-- NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 47.0%, needs +160 to break even, edge +8.5%, Max Play
+- NFL parlay: Under 44.5 + Indianapolis Colts ML +196 | model 22.2%, needs +478 to break even, edge +4.9%, Lean
+- NFL parlay: Under 51.5 + Indianapolis Colts ML +196 | model 22.1%, needs +481 to break even, edge +4.9%, Lean
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +196 | model 22.2%, needs +473 to break even, edge +4.7%, Lean
+- NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 46.9%, needs +160 to break even, edge +8.5%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 46.7%, needs +160 to break even, edge +8.2%, Max Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 46.6%, needs +160 to break even, edge +8.2%, Max Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 46.6%, needs +160 to break even, edge +8.1%, Max Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.6%, needs +265 to break even, edge +3.2%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +257 to break even, edge +2.9%, Lean
 - NCAAF parlay: Over 44.5 + Over 42.5 | model 29.6%, needs +273 to break even, edge +2.8%, Lean

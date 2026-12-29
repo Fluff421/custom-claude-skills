@@ -86,16 +86,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -182 | 63% | -1.5% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.3 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 45.5 | 52% | +0.5 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -289 | 73% | -1.2% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -292 | 73% | -1.4% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 37.5 | 55% | +1.3 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +104 | 49% | -0.2% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +3 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | +1.6 pts | Lean | 0.5 |
-| New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +134 | 44% | +0.9% | No Play | 0 |
+| New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +133 | 44% | +0.7% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Over 45.5 | 51% | +0.2 pts | No Play | 0 |
-| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +148 | 40% | -0.8% | No Play | 0 |
+| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +146 | 40% | -1.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 54% | +1.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 28% | +3.3% | Lean | 0.5 |
