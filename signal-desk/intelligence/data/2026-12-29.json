@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T13:39:13+00:00",
+ "generated_at": "2026-12-29T13:58:32+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -9575,7 +9575,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-29T13:39:02+00:00",
+   "generated_at": "2026-12-29T13:58:20+00:00",
    "date": "2026-12-29",
    "games": [
     {
@@ -9918,18 +9918,18 @@
        "side": "away",
        "team": "Detroit Lions",
        "line": 0.0,
-       "price": 170.0,
+       "price": 168.0,
        "price_estimated": false,
        "proj": 4.0,
        "prob": 0.3734,
-       "edge": 0.0031,
+       "edge": 0.0003,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Detroit Lions ML +170",
+       "selection": "Detroit Lions ML +168",
        "game_id": "rec_0ff59189574844",
        "game": "Detroit Lions @ Chicago Bears",
        "priority": "primary",
@@ -12582,18 +12582,18 @@
        "side": "away",
        "team": "Baltimore Ravens",
        "line": 0.0,
-       "price": 360.0,
+       "price": 359.0,
        "price_estimated": false,
        "proj": 8.4,
        "prob": 0.2487,
-       "edge": 0.0314,
+       "edge": 0.0309,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Baltimore Ravens ML +360",
+       "selection": "Baltimore Ravens ML +359",
        "game_id": "rec_b54f8f061d2d44",
        "game": "Baltimore Ravens @ Cincinnati Bengals",
        "priority": "primary",
@@ -17147,5 +17147,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "dd692c5bcd5277e413364209edebdacad1e69294d686ae87b2b3ff8b0b6d1f6d"
+ "narrative_sha256": "fd415d6e6437fa926dfe6afa7116828b1a7fb2329c71eefdaf442dc16ca5fa9f"
 }

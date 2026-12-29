@@ -83,7 +83,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +223 | 33% | +2.5% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +4.5 (spread) | 52% | +1.5 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 50.5 | 56% | +1.7 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +170 | 37% | +0.3% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +168 | 37% | +0.0% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 53% | +2.9 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | +1.6 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -160 | 63% | +1.1% | No Play | 0 |
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +159 | 41% | +2.6% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +8.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +360 | 25% | +3.1% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +359 | 25% | +3.1% | Lean | 0.5 |
 | Houston Texans @ Green Bay Packers | spread | Houston Texans +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 42.5 | 52% | +0.6 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +151 | 39% | -0.8% | No Play | 0 |
