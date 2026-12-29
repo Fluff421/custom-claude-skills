@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T05:39:17.828900+00:00",
- "snapshot_age_hours": 55.6,
+ "generated_at": "2026-12-29T06:39:07.833718+00:00",
+ "snapshot_age_hours": 56.6,
  "games": [
   {
    "game": "East Carolina @ South Carolina",
@@ -1120,35 +1120,35 @@
     "pick": "Detroit Lions +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5086,
-    "edge": 0.27,
+    "prob": 0.5108,
+    "edge": 0.34,
     "proj": 2.6,
     "import_side": "away",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Detroit Lions +9.5 (teased)",
-     "prob": 0.7162
+     "prob": 0.718
     }
    },
    "total": {
     "pick": "Under 52.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5783,
-    "edge": 2.33,
-    "proj": 50.17,
+    "prob": 0.5769,
+    "edge": 2.29,
+    "proj": 50.21,
     "import_side": "under",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 58.5 (teased)",
-     "prob": 0.7976
+     "prob": 0.7964
     }
    },
    "moneyline": {
     "pick": "Detroit Lions ML +158",
     "tier": "No Play",
-    "prob": 0.3971,
-    "edge": 0.0095,
+    "prob": 0.399,
+    "edge": 0.0114,
     "model_ml_side": "away"
    }
   },
