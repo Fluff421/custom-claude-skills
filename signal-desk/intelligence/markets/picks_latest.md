@@ -8,13 +8,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisville @ Auburn | spread | Louisville +11.5 (spread) | 51% | +14.7 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +330 | 23% | -0.2% | No Play | 0 |
+| Louisville @ Auburn | moneyline | Auburn ML -425 | 79% | -2.0% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
 | Houston @ Oregon | spread | Oregon -3.5 (spread) | 50% | +4.7 pts | No Play | 0 |
 | Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
-| Houston @ Oregon | moneyline | Houston ML +160 | 40% | +2.0% | No Play | 0 |
+| Houston @ Oregon | moneyline | Houston ML +160 | 38% | -0.5% | No Play | 0 |
 | East Carolina @ South Carolina | spread | South Carolina -14 (spread) | 50% | +0.5 pts | No Play | 0 |
 | East Carolina @ South Carolina | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +440 | 18% | -1.0% | No Play | 0 |
@@ -34,7 +34,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +230 | 31% | +0.9% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +3 (spread) | 51% | +9.0 pts | No Play | 0 |
-| Oklahoma State @ Clemson | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
+| Oklahoma State @ Clemson | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +130 | 43% | -0.7% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +2.8 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
@@ -46,14 +46,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +124 | 43% | -1.4% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 45.5 | 52% | +1.9 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.1% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 52% | +1.9 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +4.5 (spread) | 50% | +6.2 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Penn State ML +170 | 39% | +1.6% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +170 | 36% | -0.8% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.4 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +130 | 42% | -1.3% | No Play | 0 |
@@ -82,8 +82,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 52% | +0.7 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +223 | 33% | +2.5% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +4.5 (spread) | 52% | +1.5 pts | No Play | 0 |
-| Detroit Lions @ Chicago Bears | total | Under 51.5 | 57% | +2.0 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +177 | 37% | +1.2% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | total | Under 50.5 | 56% | +1.7 pts | Lean | 0.5 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +170 | 37% | +0.3% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 53% | +2.9 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | +1.6 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -160 | 63% | +1.1% | No Play | 0 |
@@ -110,7 +110,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +360 | 25% | +3.1% | Lean | 0.5 |
 | Houston Texans @ Green Bay Packers | spread | Houston Texans +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 42.5 | 52% | +0.6 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +150 | 39% | -0.9% | No Play | 0 |
+| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +151 | 39% | -0.8% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | Philadelphia Eagles +17.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 41.5 | 50% | +0.1 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 8% | -1.9% | No Play | 0 |
@@ -129,17 +129,17 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NFL Best parlays
 
+- Under 50.5 + Under 43.5: model 32.1%, needs +268 to break even (reference payout +268), edge +4.9%, Lean
+- Under 50.5 + Under 44.5: model 31.1%, needs +281 to break even (reference payout +281), edge +4.8%, Lean
 - Under 44.5 + Under 43.5: model 32.0%, needs +268 to break even (reference payout +268), edge +4.8%, Lean
+- Under 50.5 + Under 51.5: model 30.9%, needs +283 to break even (reference payout +283), edge +4.8%, Lean
 - Under 43.5 + Under 51.5: model 31.8%, needs +270 to break even (reference payout +270), edge +4.8%, Lean
-- Under 43.5 + Indianapolis Colts ML +189: model 23.2%, needs +445 to break even (reference payout +445), edge +4.8%, Lean
-- Under 44.5 + Under 51.5: model 30.8%, needs +283 to break even (reference payout +283), edge +4.7%, Lean
-- Under 44.5 + Indianapolis Colts ML +189: model 22.4%, needs +464 to break even (reference payout +464), edge +4.7%, Lean
 
 ### NFL Best 6-point teasers
 
-- Under 43.5 -> 49.5 + Under 51.5 -> 57.5 + Under 44.5 -> 50.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
-- Under 43.5 -> 49.5 + Under 51.5 -> 57.5 + Under 53.5 -> 59.5: model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
-- Under 43.5 -> 49.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5: model 48.7%, needs +160 to break even (reference payout +160), edge +10.2%, Max Play
-- Under 43.5 -> 49.5 + Under 51.5 -> 57.5 + Over 37.5 -> 31.5: model 48.2%, needs +160 to break even (reference payout +160), edge +9.7%, Max Play
+- Under 43.5 -> 49.5 + Under 50.5 -> 56.5 + Under 44.5 -> 50.5: model 48.3%, needs +160 to break even (reference payout +160), edge +9.8%, Max Play
+- Under 43.5 -> 49.5 + Under 50.5 -> 56.5 + Under 53.5 -> 59.5: model 48.2%, needs +160 to break even (reference payout +160), edge +9.8%, Max Play
+- Under 43.5 -> 49.5 + Under 50.5 -> 56.5 + Under 51.5 -> 57.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.7%, Max Play
 - Under 43.5 -> 49.5 + Under 44.5 -> 50.5 + Under 53.5 -> 59.5: model 48.1%, needs +160 to break even (reference payout +160), edge +9.6%, Max Play
+- Under 43.5 -> 49.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5: model 48.0%, needs +160 to break even (reference payout +160), edge +9.5%, Max Play
 
