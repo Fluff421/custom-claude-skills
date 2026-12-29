@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-29T03:39:10.428856+00:00",
- "snapshot_age_hours": 53.6,
+ "generated_at": "2026-12-29T04:39:16.112458+00:00",
+ "snapshot_age_hours": 54.6,
  "games": [
-  {
-   "game": "New York Giants @ Detroit Lions",
-   "record_id": "rec_cf082d514c4344",
-   "league": "NFL",
-   "date": "2026-12-28",
-   "snapshot_id": "SPL-L-20261226-1559",
-   "captured_at_central": "2026-12-26 15:59:00 CST",
-   "splash_home_margin": 5.5,
-   "splash_total": 50.0,
-   "import_home_margin": null,
-   "import_total": 50.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_cf082d514c4344",
-   "model_status": "",
-   "spread": {
-    "pick": "Detroit Lions -5.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5216,
-    "edge": 0.67,
-    "proj": 7.4,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Detroit Lions +0.5 (teased)",
-     "prob": 0.6953
-    }
-   },
-   "total": {
-    "pick": "Under 50",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5366,
-    "edge": 1.08,
-    "proj": 48.92,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Under 56 (teased)",
-     "prob": 0.7606
-    }
-   },
-   "moneyline": {
-    "pick": "Detroit Lions ML -270",
-    "tier": "No Play",
-    "prob": 0.7163,
-    "edge": -0.0134,
-    "model_ml_side": "away"
-   }
-  },
   {
    "game": "East Carolina @ South Carolina",
    "record_id": "rec_2b062a0663fb42",

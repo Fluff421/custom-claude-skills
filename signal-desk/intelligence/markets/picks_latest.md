@@ -110,13 +110,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +342 | 25% | +2.2% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +150 | 39% | -1.4% | No Play | 0 |
+| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +154 | 39% | -0.8% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | Philadelphia Eagles +17.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 41.5 | 52% | +0.5 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 8% | -1.8% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | total | Under 43.5 | 51% | +0.3 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +890 | 11% | +1.1% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 11% | +1.2% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -154 | 62% | +1.0% | No Play | 0 |
