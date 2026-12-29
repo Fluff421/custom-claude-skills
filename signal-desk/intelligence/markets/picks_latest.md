@@ -41,12 +41,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Florida @ Nebraska | moneyline | Nebraska ML +120 | 44% | -1.9% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss -1.5 (spread) | 50% | +1.3 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | Ole Miss ML -120 | 54% | -0.5% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +110 | 46% | -1.7% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.6 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +124 | 43% | -1.4% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.7 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 45.5 | 52% | +1.9 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.9 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
@@ -86,10 +86,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +180 | 38% | +2.1% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 52% | +2.2 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 55% | +1.3 pts | No Play | 0 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -165 | 62% | -0.4% | No Play | 0 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -159 | 62% | +0.5% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -7 (spread) | 52% | +3.0 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 45.5 | 53% | +0.8 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -305 | 74% | -1.2% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -304 | 74% | -1.1% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +1.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 37.5 | 53% | +0.8 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +105 | 48% | -0.6% | No Play | 0 |
@@ -116,7 +116,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 8% | -1.8% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +17.5 (spread) | 55% | +5.4 pts | Lean | 0.5 |
 | Buffalo Bills @ Miami Dolphins | total | Under 43.5 | 51% | +0.3 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +910 | 10% | +0.4% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 10% | +0.2% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -154 | 62% | +1.0% | No Play | 0 |
