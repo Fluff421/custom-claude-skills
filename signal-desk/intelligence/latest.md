@@ -144,7 +144,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +231 | 33% | Lean | 0.5 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +230 | 33% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | Lean | 0.5 |
