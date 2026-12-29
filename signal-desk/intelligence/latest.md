@@ -11,11 +11,11 @@ Overall graded picks: 224-240 (Brier 0.2545).
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | Lean | Miami Dolphins +16.5 (spread) | 0.5 | 53.7% | 4.4 |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -7 (spread) | 0.5 | 52.5% | 3.0 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.7% | 4.4 |
-- Buffalo Bills @ Miami Dolphins: injuries: home loses 1.98 pts, away loses 0.97 pts; travel +0.3 pts to home; revenge +0.3 pts to home; weather +0.3 pts to home; weather: 72F, wind 11mph, precip 2% | sev=0.25 | open-meteo
-- Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.65 pts, away loses 1.53 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
-- Indianapolis Colts @ Cleveland Browns: injuries: home loses 1.32 pts, away loses 0.48 pts; look-ahead +0.5 pts to home; weather: 40F, wind 7mph, precip 2% | sev=0.00 | open-meteo
+- Buffalo Bills @ Miami Dolphins: injuries: home loses 1.98 pts, away loses 0.97 pts; travel +0.3 pts to home; revenge +0.3 pts to home; weather +0.3 pts to home; weather: 74F, wind 14mph, precip 2% | sev=0.25 | open-meteo
+- Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.65 pts, away loses 1.53 pts; weather: 62F, wind 3mph, precip 0% | sev=0.00 | open-meteo
+- Indianapolis Colts @ Cleveland Browns: injuries: home loses 1.32 pts, away loses 0.48 pts; look-ahead +0.5 pts to home; weather: 40F, Intermittent clouds | no severity
 
-Tracking picks (paper, 0u): 32. Examples: Philadelphia Eagles @ San Francisco 49ers -> Philadelphia Eagles +17.5 (spread); Iowa State @ LSU -> LSU -7 (spread); East Carolina @ South Carolina -> South Carolina -14 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
+Tracking picks (paper, 0u): 32. Examples: Philadelphia Eagles @ San Francisco 49ers -> Philadelphia Eagles +17.5 (spread); Iowa State @ LSU -> LSU -7 (spread); East Carolina @ South Carolina -> South Carolina -14 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -113,8 +113,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.022, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 353 (27 with factor records); last calibrated 2026-12-28T22:38:37.000Z
-- NFL: sigma 12.38, market k 0.335, scales injury 0.664 / look-ahead 0.023 / rest None / travel 0.019 / revenge 0.017 / weather 0.003; graded 119 (46 with factor records); last calibrated 2026-12-28T22:38:37.000Z
+- NCAAF: sigma 15.01, market k 0.022, scales injury None / look-ahead None / rest None / travel None / revenge None / weather None; graded 353 (27 with factor records); last calibrated 2026-12-29T00:30:52.000Z
+- NFL: sigma 12.38, market k 0.335, scales injury 0.664 / look-ahead 0.023 / rest None / travel 0.019 / revenge 0.017 / weather 0.003; graded 119 (46 with factor records); last calibrated 2026-12-29T00:30:52.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -142,26 +142,26 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
+| Detroit Lions @ Chicago Bears | total | Under 51.5 | 57% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
-| Ohio @ North Dakota State | total | Over 44.5 | 54% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +188 | 40% | Lean | 0.5 |
 - NFL parlay: Under 44.5 + Indianapolis Colts ML +188 | model 22.7%, needs +462 to break even, edge +4.9%, Lean
-- NFL parlay: Under 44.5 + Miami Dolphins +16.5 (spread) | model 30.2%, needs +287 to break even, edge +4.4%, Lean
-- NFL parlay: Miami Dolphins +16.5 (spread) + Indianapolis Colts ML +188 | model 21.7%, needs +470 to break even, edge +4.1%, Lean
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 43.5 -> 49.5 | model 46.6%, needs +160 to break even, edge +8.1%, Max Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 53.5 -> 59.5 | model 46.5%, needs +160 to break even, edge +8.0%, Max Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 51.5 -> 57.5 | model 46.4%, needs +160 to break even, edge +8.0%, Strong Play
+- NFL parlay: Under 51.5 + Under 44.5 | model 32.3%, needs +264 to break even, edge +4.8%, Lean
+- NFL parlay: Under 51.5 + Indianapolis Colts ML +188 | model 23.1%, needs +436 to break even, edge +4.5%, Lean
+- NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 53.5 -> 59.5 | model 47.8%, needs +160 to break even, edge +9.4%, Max Play
+- NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 47.8%, needs +160 to break even, edge +9.3%, Max Play
+- NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.6%, needs +273 to break even, edge +3.7%, Lean
-- NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
+- NCAAF parlay: Over 44.5 + Over 42.5 | model 29.6%, needs +273 to break even, edge +2.8%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.8%, needs +160 to break even, edge +2.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5 | model 40.8%, needs +160 to break even, edge +2.3%, Lean
-- NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Over 44.5 -> 38.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
+- NCAAF teaser: Over 37.5 -> 31.5 + Over 42.5 -> 36.5 + Under 66.5 -> 72.5 | model 40.6%, needs +160 to break even, edge +2.2%, Lean
 
 ## Results and learning by market
 
