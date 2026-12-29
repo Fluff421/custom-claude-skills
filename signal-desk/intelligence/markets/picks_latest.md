@@ -35,7 +35,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | moneyline | SMU ML +240 | 31% | +1.8% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +4 (spread) | 51% | +10.0 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +160 | 39% | +0.5% | No Play | 0 |
+| Oklahoma State @ Clemson | moneyline | Oklahoma State ML +170 | 39% | +1.9% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +2.8 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 53% | +2.4 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.0% | No Play | 0 |
@@ -53,7 +53,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +4.5 (spread) | 50% | +6.2 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Penn State ML +164 | 39% | +0.8% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +170 | 39% | +1.6% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.4 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Missouri ML -148 | 58% | -1.9% | No Play | 0 |
@@ -107,7 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +160 | 41% | +2.7% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +8.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +363 | 25% | +3.3% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +361 | 25% | +3.2% | Lean | 0.5 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Green Bay Packers ML -172 | 61% | -2.0% | No Play | 0 |
