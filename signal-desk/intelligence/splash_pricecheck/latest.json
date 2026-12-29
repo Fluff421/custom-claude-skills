@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T19:39:01.682526+00:00",
- "snapshot_age_hours": 69.6,
+ "generated_at": "2026-12-29T20:10:18.180870+00:00",
+ "snapshot_age_hours": 70.1,
  "games": [
   {
    "game": "East Carolina @ South Carolina",
@@ -20,8 +20,8 @@
     "pick": "East Carolina +15.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5007,
-    "edge": 0.03,
+    "prob": 0.5004,
+    "edge": 0.02,
     "proj": 15.3,
     "import_side": "",
     "import_tier": "",
@@ -33,15 +33,15 @@
    "total": {
     "pick": "Over 46.5",
     "side": "over",
-    "tier": "No Play",
-    "prob": 0.5231,
-    "edge": 1.88,
-    "proj": 48.38,
+    "tier": "Lean",
+    "prob": 0.5336,
+    "edge": 2.76,
+    "proj": 49.26,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 40.5 (teased)",
-     "prob": 0.7279
+     "prob": 0.7498
     }
    },
    "moneyline": {
@@ -820,35 +820,35 @@
     "pick": "Ohio +10.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5006,
-    "edge": 0.02,
+    "prob": 0.501,
+    "edge": 0.04,
     "proj": 10.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Ohio +16.5 (teased)",
-     "prob": 0.6687
+     "prob": 0.6691
     }
    },
    "total": {
-    "pick": "Over 44.5",
-    "side": "over",
+    "pick": "Under 44.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5233,
-    "edge": 1.91,
-    "proj": 46.41,
+    "prob": 0.5024,
+    "edge": 0.19,
+    "proj": 44.31,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 38.5 (teased)",
-     "prob": 0.7285
+     "pick": "Under 50.5 (teased)",
+     "prob": 0.6831
     }
    },
    "moneyline": {
     "pick": "Ohio ML +311",
     "tier": "No Play",
-    "prob": 0.2544,
-    "edge": 0.0111,
+    "prob": 0.2583,
+    "edge": 0.015,
     "model_ml_side": "away"
    }
   },
@@ -934,14 +934,14 @@
     "pick": "Under 45.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5942,
-    "edge": 2.81,
-    "proj": 42.69,
+    "prob": 0.5595,
+    "edge": 1.76,
+    "proj": 43.74,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 51.5 (teased)",
-     "prob": 0.811
+     "prob": 0.7813
     }
    },
    "moneyline": {
@@ -1034,14 +1034,14 @@
     "pick": "Under 46.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.507,
-    "edge": 0.21,
-    "proj": 46.29,
+    "prob": 0.5324,
+    "edge": 0.96,
+    "proj": 45.54,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 52.5 (teased)",
-     "prob": 0.7326
+     "prob": 0.7567
     }
    },
    "moneyline": {
@@ -1084,14 +1084,14 @@
     "pick": "Under 39.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5382,
-    "edge": 1.13,
-    "proj": 38.37,
+    "prob": 0.5483,
+    "edge": 1.43,
+    "proj": 38.07,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 45.5 (teased)",
-     "prob": 0.762
+     "prob": 0.7712
     }
    },
    "moneyline": {
