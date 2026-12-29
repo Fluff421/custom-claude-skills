@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-29T00:32:26Z",
+ "generated_at_utc": "2026-12-29T00:38:32Z",
  "generated_for_central_date": "2026-12-28",
  "graded_picks_csv_rows": 472,
  "ledger_health": {
@@ -231,6 +231,22 @@
    "file": "close-grade.yml",
    "runs": [
     {
+     "run_id": 52418329659,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52418329659",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-29T00:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 43,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 52409800571,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52409800571",
      "event": "workflow_dispatch",
@@ -273,22 +289,6 @@
      "summary": {
       "mode": "LIVE",
       "ledger_patches": 2,
-      "leg_patches": 0,
-      "calibration_upserts": 42,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 52390796588,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52390796588",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-28T21:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
       "leg_patches": 0,
       "calibration_upserts": 42,
       "fpi_missing": 0
@@ -356,30 +356,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52150397322",
      "event": "schedule",
      "created_at": "2026-12-27T18:11:31Z",
-     "conclusion": "success",
-     "health": "degraded",
-     "reasons": [
-      "required injury source unavailable or invalid"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: DraftEdge parsed 219 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2026-12-29', 'housto",
-       "WARN: DraftEdge parsed 219 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2026-12-29', 'housto"
-      ],
-      "mode": "LIVE",
-      "injury_games_expected": 0,
-      "injury_games_covered": 0,
-      "injury_games_not_yet_due": 0,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 52109100140,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52109100140",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-27T12:33:02Z",
      "conclusion": "success",
      "health": "degraded",
      "reasons": [
@@ -619,7 +595,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-29T00:27:02Z",
-   "age_h": 0.1,
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -628,7 +604,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2026-12-29T00:31:00Z",
-   "age_h": 0.0,
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -636,8 +612,8 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2026-12-28T23:37:02Z",
-   "age_h": 0.9,
+   "last_scheduled_run_utc": "2026-12-29T00:37:02Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -646,7 +622,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-29T00:13:05Z",
-   "age_h": 0.3,
+   "age_h": 0.4,
    "status": "ok"
   },
   {
@@ -655,7 +631,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-28T23:31:12Z",
-   "age_h": 1.0,
+   "age_h": 1.1,
    "status": "ok"
   },
   {
@@ -665,7 +641,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-28T19:19:02Z",
-   "age_h": 5.2,
+   "age_h": 5.3,
    "status": "ok"
   },
   {
@@ -675,7 +651,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-28T22:52:34Z",
-   "age_h": 1.7,
+   "age_h": 1.8,
    "status": "ok"
   }
  ],
