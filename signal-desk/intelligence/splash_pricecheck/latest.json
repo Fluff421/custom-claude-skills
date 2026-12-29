@@ -1,57 +1,7 @@
 {
- "generated_at": "2026-12-29T22:39:24.105078+00:00",
- "snapshot_age_hours": 72.6,
+ "generated_at": "2026-12-29T23:39:46.816144+00:00",
+ "snapshot_age_hours": 73.6,
  "games": [
-  {
-   "game": "East Carolina @ South Carolina",
-   "record_id": "rec_2b062a0663fb42",
-   "league": "NCAAF",
-   "date": "2026-12-29",
-   "snapshot_id": "SPL-L-20261226-1606",
-   "captured_at_central": "2026-12-26 16:06:00 CST",
-   "splash_home_margin": 15.5,
-   "splash_total": 46.5,
-   "import_home_margin": null,
-   "import_total": 47.5,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_2b062a0663fb42",
-   "model_status": "",
-   "spread": {
-    "pick": "East Carolina +15.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5004,
-    "edge": 0.02,
-    "proj": 15.3,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "East Carolina +21.5 (teased)",
-     "prob": 0.6675
-    }
-   },
-   "total": {
-    "pick": "Over 46.5",
-    "side": "over",
-    "tier": "Lean",
-    "prob": 0.5336,
-    "edge": 2.76,
-    "proj": 49.26,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 40.5 (teased)",
-     "prob": 0.7498
-    }
-   },
-   "moneyline": {
-    "pick": "East Carolina ML +469",
-    "tier": "No Play",
-    "prob": 0.1669,
-    "edge": -0.0089,
-    "model_ml_side": "away"
-   }
-  },
   {
    "game": "Houston @ Oregon",
    "record_id": "rec_21ac77c7632948",
@@ -62,7 +12,7 @@
    "splash_home_margin": 3.0,
    "splash_total": 58.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 59.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_21ac77c7632948",
    "model_status": "",
@@ -87,8 +37,8 @@
     "prob": 0.5108,
     "edge": 0.88,
     "proj": 57.62,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 64.5 (teased)",
      "prob": 0.7017
