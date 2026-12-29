@@ -146,7 +146,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +360 | 25% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +359 | 25% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |

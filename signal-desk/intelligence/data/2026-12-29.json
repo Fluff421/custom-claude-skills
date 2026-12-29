@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T07:39:06+00:00",
+ "generated_at": "2026-12-29T08:39:22+00:00",
  "upcoming_best": [
   {
    "game": "Buffalo Bills @ Miami Dolphins",
@@ -9575,7 +9575,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-29T07:38:55+00:00",
+   "generated_at": "2026-12-29T08:39:14+00:00",
    "date": "2026-12-29",
    "games": [
     {
@@ -10340,18 +10340,18 @@
        "side": "home",
        "team": "Jacksonville Jaguars",
        "line": 0.0,
-       "price": -305.0,
+       "price": -304.0,
        "price_estimated": false,
        "proj": 8.01,
        "prob": 0.7411,
-       "edge": -0.012,
+       "edge": -0.0114,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML -305",
+       "selection": "Jacksonville Jaguars ML -304",
        "game_id": "rec_18ed1b1d0e1c48",
        "game": "Washington Commanders @ Jacksonville Jaguars",
        "priority": "primary",
@@ -10444,7 +10444,7 @@
        "side": "home",
        "team": "Oregon",
        "line": -3.5,
-       "price": -108.0,
+       "price": -112.0,
        "proj": 8.299999999999999,
        "prob": 0.5027,
        "edge": 4.7,
@@ -10479,18 +10479,18 @@
        "side": "away",
        "team": "Houston",
        "line": 0.0,
-       "price": 145.0,
+       "price": 154.0,
        "price_estimated": false,
        "proj": 3.6,
        "prob": 0.4051,
-       "edge": -0.003,
+       "edge": 0.0114,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Houston ML +145",
+       "selection": "Houston ML +154",
        "game_id": "rec_21ac77c7632948",
        "game": "Houston @ Oregon",
        "priority": "primary",
@@ -11408,10 +11408,10 @@
      "league": "NCAAF",
      "date": "2027-01-01",
      "frozen": false,
-     "line": 16.5,
+     "line": 17.5,
      "total_line": 49.5,
      "model_margin": 13.099999999999998,
-     "blend_margin": 16.412,
+     "blend_margin": 17.39,
      "proj_total": 51.217999999999996,
      "factors": [
       "rest -0.6 to home",
@@ -11427,7 +11427,7 @@
        "side": "away",
        "team": "BYU",
        "line": 16.5,
-       "price": -102.0,
+       "price": -115.0,
        "proj": 13.099999999999998,
        "prob": 0.5024,
        "edge": 4.0,
@@ -11464,9 +11464,9 @@
        "line": 0.0,
        "price": 600.0,
        "price_estimated": false,
-       "proj": 16.41,
-       "prob": 0.1359,
-       "edge": -0.007,
+       "proj": 17.39,
+       "prob": 0.1221,
+       "edge": -0.0207,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -11486,13 +11486,13 @@
        "kind": "spread",
        "side": "away",
        "team": "BYU",
-       "base_line": 16.5,
-       "line": 22.5,
+       "base_line": 17.5,
+       "line": 23.5,
        "price": 0.0,
-       "prob": 0.6438,
+       "prob": 0.6437,
        "push": 0,
        "crosses": [],
-       "selection": "BYU +16.5 -> +22.5",
+       "selection": "BYU +17.5 -> +23.5",
        "game_id": "rec_63994a9fe54149",
        "game": "BYU @ Georgia",
        "priority": "secondary",
@@ -11520,23 +11520,23 @@
      "alt_spreads": [
       {
        "team": "Georgia",
-       "line": -19.5,
-       "prob": 0.4048
+       "line": -20.5,
+       "prob": 0.4049
       },
       {
        "team": "BYU",
-       "line": 13.5,
-       "prob": 0.4358
+       "line": 14.5,
+       "prob": 0.4393
       },
       {
        "team": "Georgia",
-       "line": -13.5,
-       "prob": 0.5642
+       "line": -14.5,
+       "prob": 0.5607
       },
       {
        "team": "BYU",
-       "line": 19.5,
-       "prob": 0.5952
+       "line": 20.5,
+       "prob": 0.5951
       }
      ]
     },
@@ -12581,18 +12581,18 @@
        "side": "away",
        "team": "Baltimore Ravens",
        "line": 0.0,
-       "price": 360.0,
+       "price": 359.0,
        "price_estimated": false,
        "proj": 8.43,
        "prob": 0.2479,
-       "edge": 0.0305,
+       "edge": 0.03,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Baltimore Ravens ML +360",
+       "selection": "Baltimore Ravens ML +359",
        "game_id": "rec_b54f8f061d2d44",
        "game": "Baltimore Ravens @ Cincinnati Bengals",
        "priority": "primary",
@@ -13845,18 +13845,18 @@
        "side": "away",
        "team": "Denver Broncos",
        "line": 0.0,
-       "price": -154.0,
+       "price": -153.0,
        "price_estimated": false,
        "proj": -3.67,
        "prob": 0.6166,
-       "edge": 0.0103,
+       "edge": 0.0118,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Denver Broncos ML -154",
+       "selection": "Denver Broncos ML -153",
        "game_id": "rec_f736e7d7d35244",
        "game": "Denver Broncos @ New England Patriots",
        "priority": "primary",
@@ -17145,5 +17145,5 @@
    "NFL teaser_leg: n=221, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "3e1acedfa9d9a81affec37057eda6601f0cfba52c05b71b6f530464e78a857a6"
+ "narrative_sha256": "5a3ac3656bb0acf0d88dd063e1925eb0c64c531ad60df99292aade5b9d5a8537"
 }
