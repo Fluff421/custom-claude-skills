@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-29T11:38:30Z",
+ "generated_at_utc": "2026-12-29T12:30:35Z",
  "generated_for_central_date": "2026-12-29",
  "graded_picks_csv_rows": 474,
  "ledger_health": {
@@ -81,6 +81,24 @@
    "file": "espn-sync.yml",
    "runs": [
     {
+     "run_id": 52520390230,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52520390230",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-29T12:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 33,
+      "rows_changed": 33,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 52491062298,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52491062298",
      "event": "workflow_dispatch",
@@ -133,24 +151,6 @@
       "rows_changed": 33,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 52441023139,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52441023139",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-29T03:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 33,
-      "rows_changed": 33,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -161,6 +161,36 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 52520770441,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52520770441",
+     "event": "workflow_run",
+     "created_at": "2026-12-29T12:29:22Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 52520553845,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52520553845",
+     "event": "workflow_run",
+     "created_at": "2026-12-29T12:28:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 52491241382,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52491241382",
@@ -181,36 +211,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52473464109",
      "event": "workflow_run",
      "created_at": "2026-12-29T07:31:17Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 52464558011,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52464558011",
-     "event": "workflow_run",
-     "created_at": "2026-12-29T06:28:00Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 52441158780,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52441158780",
-     "event": "workflow_run",
-     "created_at": "2026-12-29T03:28:05Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -361,6 +361,20 @@
    "file": "context-calibrate.yml",
    "runs": [
     {
+     "run_id": 52518055385,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52518055385",
+     "event": "workflow_dispatch",
+     "created_at": "2026-12-29T12:13:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 507,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 52414969451,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52414969451",
      "event": "workflow_dispatch",
@@ -410,30 +424,10 @@
       "rows_updated": 507,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 52292465243,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52292465243",
-     "event": "workflow_dispatch",
-     "created_at": "2026-12-28T12:13:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "rows_updated": 507,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
-   "gate_skipped": [
-    {
-     "run_id": 52389120480,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52389120480",
-     "created_at": "2026-12-28T21:27:04Z"
-    }
-   ],
+   "gate_skipped": [],
    "latest_health": "ok"
   },
   {
@@ -537,26 +531,6 @@
      "error_lines": [
       "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
      ]
-    },
-    {
-     "run_id": 52192585883,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/52192585883",
-     "event": "schedule",
-     "created_at": "2026-12-28T00:07:38Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -570,8 +544,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-29T09:27:02Z",
-   "age_h": 2.2,
+   "last_scheduled_run_utc": "2026-12-29T12:27:02Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -579,8 +553,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2026-12-29T09:28:09Z",
-   "age_h": 2.2,
+   "last_scheduled_run_utc": "2026-12-29T12:29:22Z",
+   "age_h": 0.0,
    "status": "ok"
   },
   {
@@ -589,7 +563,7 @@
    "expected_every_h": 1,
    "max_gap_h": 2,
    "last_scheduled_run_utc": "2026-12-29T11:37:02Z",
-   "age_h": 0.0,
+   "age_h": 0.9,
    "status": "ok"
   },
   {
@@ -597,8 +571,8 @@
    "file": "context-calibrate.yml",
    "expected_every_h": 24,
    "max_gap_h": 26,
-   "last_scheduled_run_utc": "2026-12-29T00:13:05Z",
-   "age_h": 11.4,
+   "last_scheduled_run_utc": "2026-12-29T12:13:02Z",
+   "age_h": 0.3,
    "status": "ok"
   },
   {
@@ -607,7 +581,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2026-12-28T23:31:12Z",
-   "age_h": 12.1,
+   "age_h": 13.0,
    "status": "ok"
   },
   {
@@ -617,7 +591,7 @@
    "max_gap_h": 60,
    "note": "Tue and Wed have no scheduled runs",
    "last_scheduled_run_utc": "2026-12-29T03:07:37Z",
-   "age_h": 8.5,
+   "age_h": 9.4,
    "status": "ok"
   },
   {
@@ -627,7 +601,7 @@
    "max_gap_h": 26,
    "note": "Sun-Tue schedule is once a day",
    "last_scheduled_run_utc": "2026-12-28T22:52:34Z",
-   "age_h": 12.8,
+   "age_h": 13.6,
    "status": "ok"
   }
  ],

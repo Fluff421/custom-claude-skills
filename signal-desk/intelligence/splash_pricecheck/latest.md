@@ -1,10 +1,10 @@
-# Pick-time check at the newest Splash lines, 2026-12-29 11:39Z
+# Pick-time check at the newest Splash lines, 2026-12-29 12:31Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
 Warning: the newest Splash snapshot is 62 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-10 Lean-or-better plays at the current Splash lines (33 games checked).
+11 Lean-or-better plays at the current Splash lines (33 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -12,26 +12,27 @@ Warning: the newest Splash snapshot is 62 hours old. Paste a fresh File 1 dump b
 | Penn State @ Kentucky | 2026-12-30 | total | Over 45.5 | Lean | 53.7% | 3.04 |  |
 | Baylor @ Missouri | 2026-12-31 | total | Over 42.5 | Lean | 54.8% | 3.93 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.7% | 2.29 |  |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.6% | 1.84 |  |
-| New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 57.3% | 2.18 |  |
+| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 59.5% | 2.83 |  |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.8% | 2.33 |  |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.4% | 1.78 |  |
+| Minnesota Vikings @ New York Jets | 2027-01-03 | total | Under 42.5 | Lean | 56.6% | 1.98 |  |
+| New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 56.6% | 1.96 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -2.5 | Lean | 52.8% | 1.14 |  |
-| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | total | Under 45.5 | Lean | 55.6% | 1.67 |  |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.2% | 1.27 |  |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.7% | 1.48 |  |
 
 Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is about 72.4% per leg at -110):
 
 | Game | Teased leg | Model win prob |
 |---|---|---|
 | Oklahoma @ Wisconsin | Over 31.5 (teased) | 81.2% |
-| Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 79.6% |
-| New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 79.3% |
-| Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 77.8% |
+| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 81.1% |
+| Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 79.8% |
+| Minnesota Vikings @ New York Jets | Under 48.5 (teased) | 78.7% |
+| New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 78.7% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
-| Minnesota Vikings @ New York Jets | Under 48.5 (teased) | 76.8% |
+| New York Giants @ Dallas Cowboys | Under 58.5 (teased) | 76.8% |
+| Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 76.7% |
+| Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 76.7% |
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
-| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 76.5% |
-| Buffalo Bills @ Miami Dolphins | Under 52.5 (teased) | 76.5% |
-| Denver Broncos @ New England Patriots | Under 45.5 (teased) | 76.3% |
 
 All games and markets are in latest.json.
