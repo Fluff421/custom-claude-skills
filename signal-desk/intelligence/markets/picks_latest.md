@@ -34,20 +34,20 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +230 | 31% | +0.8% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +3 (spread) | 51% | +9.0 pts | No Play | 0 |
-| Oklahoma State @ Clemson | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
+| Oklahoma State @ Clemson | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +130 | 43% | -0.9% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +2.8 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Nebraska ML +120 | 44% | -1.9% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss -1.5 (spread) | 50% | +1.3 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +110 | 46% | -1.7% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +114 | 46% | -0.8% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +124 | 43% | -1.4% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.9 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
-| Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.4% | No Play | 0 |
+| Texas @ Wake Forest | total | Over 45.5 | 52% | +1.9 pts | No Play | 0 |
+| Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.1% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.9 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
@@ -62,9 +62,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Over 37.5 + Over 44.5: model 30.6%, needs +273 to break even (reference payout +273), edge +3.7%, Lean
 - Over 37.5 + Over 42.5: model 31.0%, needs +264 to break even (reference payout +264), edge +3.5%, Lean
+- Under 66.5 + Over 37.5: model 30.5%, needs +264 to break even (reference payout +264), edge +3.1%, Lean
 - Over 44.5 + Over 42.5: model 29.6%, needs +273 to break even (reference payout +273), edge +2.8%, Lean
 - Over 37.5 + Over 44.5 + Over 42.5: model 16.7%, needs +612 to break even (reference payout +612), edge +2.7%, Lean
-- Over 43.5 + Over 37.5: model 30.6%, needs +257 to break even (reference payout +257), edge +2.6%, Lean
 
 ### NCAAF Best 6-point teasers
 
