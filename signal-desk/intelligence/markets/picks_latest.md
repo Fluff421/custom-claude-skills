@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +145 | 41% | -0.3% | No Play | 0 |
 | East Carolina @ South Carolina | spread | South Carolina -14 (spread) | 50% | +0.7 pts | No Play | 0 |
-| East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
+| East Carolina @ South Carolina | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +425 | 18% | -1.5% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.8 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
@@ -44,9 +44,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | USC @ Ole Miss | moneyline | Ole Miss ML -120 | 54% | -0.5% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Oklahoma -3 (spread) | 50% | +1.1 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -148 | 58% | -1.7% | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Wisconsin ML +124 | 43% | -1.4% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3 (spread) | 50% | +0.7 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 46.5 | 52% | +1.6 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 45.5 | 52% | +1.9 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.4% | No Play | 0 |
 | Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.9 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +134 | 43% | +0.3% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Under 45.5 | 50% | +0.1 pts | No Play | 0 |
-| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +142 | 41% | -0.6% | No Play | 0 |
+| Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +146 | 41% | +0.1% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Kansas City Chiefs -7 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.6 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +278 | 28% | +2.0% | No Play | 0 |
@@ -107,10 +107,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +160 | 41% | +2.7% | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Cincinnati Bengals -7.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 54% | +1.3 pts | No Play | 0 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +330 | 25% | +1.4% | No Play | 0 |
-| New York Giants @ Detroit Lions | spread | Detroit Lions -7 (spread) | 51% | +0.5 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | total | Under 50.5 | 54% | +1.2 pts | No Play | 0 |
-| New York Giants @ Detroit Lions | moneyline | New York Giants ML +289 | 27% | +1.5% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +339 | 25% | +1.8% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +150 | 39% | -1.4% | No Play | 0 |
@@ -122,7 +119,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +900 | 11% | +1.2% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -3 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -155 | 62% | +0.9% | No Play | 0 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -154 | 62% | +1.0% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 52% | +0.6 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 40% | +5.7% | Lean | 0.5 |
@@ -142,7 +139,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 53.5 -> 59.5: model 47.8%, needs +160 to break even (reference payout +160), edge +9.4%, Max Play
 - Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5: model 47.8%, needs +160 to break even (reference payout +160), edge +9.3%, Max Play
-- Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 50.5 -> 56.5: model 47.6%, needs +160 to break even (reference payout +160), edge +9.2%, Max Play
 - Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 38.5 -> 44.5: model 46.9%, needs +160 to break even (reference payout +160), edge +8.4%, Max Play
 - Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 45.5 -> 51.5: model 46.8%, needs +160 to break even (reference payout +160), edge +8.4%, Max Play
+- Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Indianapolis Colts +4.5 -> +10.5 (crosses 7): model 46.8%, needs +160 to break even (reference payout +160), edge +8.3%, Max Play
 
