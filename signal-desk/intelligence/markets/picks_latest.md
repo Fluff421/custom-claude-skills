@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Louisville @ Auburn | spread | Louisville +13.5 (spread) | 51% | +16.7 pts | No Play | 0 |
 | Louisville @ Auburn | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +370 | 19% | -2.0% | No Play | 0 |
+| Louisville @ Auburn | moneyline | Auburn ML -485 | 82% | -1.3% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
@@ -16,7 +16,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston @ Oregon | total | Under 60.5 | 52% | +1.5 pts | No Play | 0 |
 | Houston @ Oregon | moneyline | Houston ML +160 | 38% | -0.5% | No Play | 0 |
 | East Carolina @ South Carolina | spread | South Carolina -14 (spread) | 50% | +0.5 pts | No Play | 0 |
-| East Carolina @ South Carolina | total | Over 46.5 | 52% | +1.9 pts | No Play | 0 |
+| East Carolina @ South Carolina | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | East Carolina @ South Carolina | moneyline | East Carolina ML +440 | 18% | -1.0% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 51% | +9.8 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
@@ -32,7 +32,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | moneyline | Utah ML -110 | 54% | +1.3% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +7.5 (spread) | 50% | +4.8 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
-| SMU @ UCLA | moneyline | SMU ML +230 | 31% | +0.9% | No Play | 0 |
+| SMU @ UCLA | moneyline | SMU ML +240 | 29% | -0.5% | No Play | 0 |
 | Oklahoma State @ Clemson | spread | Oklahoma State +3 (spread) | 51% | +9.0 pts | No Play | 0 |
 | Oklahoma State @ Clemson | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
 | Oklahoma State @ Clemson | moneyline | Oklahoma State ML +136 | 43% | +0.4% | No Play | 0 |
@@ -41,10 +41,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.0% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss -2.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 66.5 | 54% | +3.2 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +124 | 43% | -1.3% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +140 | 41% | -0.8% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Wisconsin ML +124 | 43% | -1.4% | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -142 | 57% | -1.9% | No Play | 0 |
 | Texas @ Wake Forest | spread | Texas -3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 44.5 | 53% | +2.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.1% | No Play | 0 |
