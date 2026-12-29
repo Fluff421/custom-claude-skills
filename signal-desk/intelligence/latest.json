@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T15:39:11+00:00",
+ "generated_at": "2026-12-29T16:39:06+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -9575,7 +9575,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-29T15:38:58+00:00",
+   "generated_at": "2026-12-29T16:38:55+00:00",
    "date": "2026-12-29",
    "games": [
     {
@@ -9918,18 +9918,18 @@
        "side": "away",
        "team": "Detroit Lions",
        "line": 0.0,
-       "price": 182.0,
+       "price": 175.0,
        "price_estimated": false,
        "proj": 4.0,
        "prob": 0.3734,
-       "edge": 0.0188,
+       "edge": 0.0098,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Detroit Lions ML +182",
+       "selection": "Detroit Lions ML +175",
        "game_id": "rec_0ff59189574844",
        "game": "Detroit Lions @ Chicago Bears",
        "priority": "primary",
@@ -10026,7 +10026,7 @@
        "side": "home",
        "team": "Dallas Cowboys",
        "line": -3.0,
-       "price": -110.0,
+       "price": -111.0,
        "proj": 5.6,
        "prob": 0.5314,
        "edge": 2.9,
@@ -10285,10 +10285,10 @@
      "league": "NFL",
      "date": "2027-01-02",
      "frozen": false,
-     "line": 7.0,
+     "line": 6.5,
      "total_line": 45.5,
      "model_margin": 10.0,
-     "blend_margin": 8.008,
+     "blend_margin": 7.676,
      "proj_total": 44.9355,
      "factors": [
       "injuries: home -0.71, away -0.72",
@@ -10304,7 +10304,7 @@
        "side": "home",
        "team": "Jacksonville Jaguars",
        "line": -7.0,
-       "price": -104.0,
+       "price": -106.0,
        "proj": 10.0,
        "prob": 0.5251,
        "edge": 3.0,
@@ -10321,7 +10321,7 @@
        "market": "total",
        "side": "under",
        "line": 45.5,
-       "price": -107.0,
+       "price": -113.0,
        "proj": 44.94,
        "prob": 0.5191,
        "edge": 0.56,
@@ -10339,18 +10339,18 @@
        "side": "home",
        "team": "Jacksonville Jaguars",
        "line": 0.0,
-       "price": -304.0,
+       "price": -293.0,
        "price_estimated": false,
-       "proj": 8.01,
-       "prob": 0.7411,
-       "edge": -0.0113,
+       "proj": 7.68,
+       "prob": 0.7324,
+       "edge": -0.0132,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML -304",
+       "selection": "Jacksonville Jaguars ML -293",
        "game_id": "rec_18ed1b1d0e1c48",
        "game": "Washington Commanders @ Jacksonville Jaguars",
        "priority": "primary",
@@ -10363,15 +10363,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Jacksonville Jaguars",
-       "base_line": -7.0,
-       "line": -1.0,
+       "base_line": -6.5,
+       "line": -0.5,
        "price": 0.0,
-       "prob": 0.6937,
-       "push": 0.026,
+       "prob": 0.7109,
+       "push": 0,
        "crosses": [
         3
        ],
-       "selection": "Jacksonville Jaguars -7 -> -1 (crosses 3)",
+       "selection": "Jacksonville Jaguars -6.5 -> -0.5 (crosses 3)",
        "game_id": "rec_18ed1b1d0e1c48",
        "game": "Washington Commanders @ Jacksonville Jaguars",
        "priority": "secondary",
@@ -10399,23 +10399,23 @@
      "alt_spreads": [
       {
        "team": "Jacksonville Jaguars",
-       "line": -10.0,
-       "prob": 0.3857
+       "line": -9.5,
+       "prob": 0.4114
       },
       {
        "team": "Washington Commanders",
-       "line": 4.0,
-       "prob": 0.3829
+       "line": 3.5,
+       "prob": 0.3927
       },
       {
        "team": "Jacksonville Jaguars",
-       "line": -4.0,
-       "prob": 0.5868
+       "line": -3.5,
+       "prob": 0.6073
       },
       {
        "team": "Washington Commanders",
-       "line": 10.0,
-       "prob": 0.5784
+       "line": 9.5,
+       "prob": 0.5886
       }
      ]
     },
@@ -10584,7 +10584,7 @@
        "side": "home",
        "team": "South Carolina",
        "line": -14.0,
-       "price": -110.0,
+       "price": -108.0,
        "proj": 15.3,
        "prob": 0.5004,
        "edge": 0.5,
@@ -11151,7 +11151,7 @@
        "side": "home",
        "team": "Los Angeles Chargers",
        "line": 7.0,
-       "price": -113.0,
+       "price": -115.0,
        "proj": -6.699999999999999,
        "prob": 0.5011,
        "edge": 0.1,
@@ -11186,18 +11186,18 @@
        "side": "home",
        "team": "Los Angeles Chargers",
        "line": 0.0,
-       "price": 274.0,
+       "price": 256.0,
        "price_estimated": false,
        "proj": -6.97,
        "prob": 0.2868,
-       "edge": 0.0194,
+       "edge": 0.0059,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Los Angeles Chargers ML +274",
+       "selection": "Los Angeles Chargers ML +256",
        "game_id": "rec_5df5844891dd49",
        "game": "Kansas City Chiefs @ Los Angeles Chargers",
        "priority": "primary",
@@ -11270,10 +11270,10 @@
      "league": "NCAAF",
      "date": "2027-01-02",
      "frozen": false,
-     "line": 7.0,
+     "line": 6.5,
      "total_line": 52.5,
      "model_margin": 16.7,
-     "blend_margin": 7.2744,
+     "blend_margin": 6.7884,
      "proj_total": 53.425999999999995,
      "factors": [
       "injuries: home -0.27, away -0.35",
@@ -11288,7 +11288,7 @@
        "side": "home",
        "team": "LSU",
        "line": -7.0,
-       "price": -110.0,
+       "price": -115.0,
        "proj": 16.7,
        "prob": 0.5073,
        "edge": 9.8,
@@ -11325,9 +11325,9 @@
        "line": 0.0,
        "price": 225.0,
        "price_estimated": false,
-       "proj": 7.27,
-       "prob": 0.314,
-       "edge": 0.0063,
+       "proj": 6.79,
+       "prob": 0.3255,
+       "edge": 0.0178,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -11347,15 +11347,15 @@
        "kind": "spread",
        "side": "home",
        "team": "LSU",
-       "base_line": -7.0,
-       "line": -1.0,
+       "base_line": -6.5,
+       "line": -0.5,
        "price": 0.0,
-       "prob": 0.6258,
-       "push": 0.0233,
+       "prob": 0.6357,
+       "push": 0,
        "crosses": [
         3
        ],
-       "selection": "LSU -7 -> -1 (crosses 3)",
+       "selection": "LSU -6.5 -> -0.5 (crosses 3)",
        "game_id": "rec_62df4b88438643",
        "game": "Iowa State @ LSU",
        "priority": "secondary",
@@ -11383,23 +11383,23 @@
      "alt_spreads": [
       {
        "team": "LSU",
-       "line": -10.0,
-       "prob": 0.401
+       "line": -9.5,
+       "prob": 0.4173
       },
       {
        "team": "Iowa State",
-       "line": 4.0,
-       "prob": 0.4088
+       "line": 3.5,
+       "prob": 0.4212
       },
       {
        "team": "LSU",
-       "line": -4.0,
-       "prob": 0.5664
+       "line": -3.5,
+       "prob": 0.5788
       },
       {
        "team": "Iowa State",
-       "line": 10.0,
-       "prob": 0.5702
+       "line": 9.5,
+       "prob": 0.5827
       }
      ]
     },
@@ -11969,10 +11969,10 @@
      "league": "NCAAF",
      "date": "2026-12-31",
      "frozen": false,
-     "line": 8.5,
+     "line": 7.5,
      "total_line": 48.5,
      "model_margin": 2.8,
-     "blend_margin": 8.3376,
+     "blend_margin": 7.3656,
      "proj_total": 50.568,
      "factors": [
       "injuries: home -0.52, away -0.39",
@@ -11987,7 +11987,7 @@
        "side": "away",
        "team": "SMU",
        "line": 7.5,
-       "price": -115.0,
+       "price": -105.0,
        "proj": 2.8,
        "prob": 0.5036,
        "edge": 4.8,
@@ -12004,7 +12004,7 @@
        "market": "total",
        "side": "over",
        "line": 48.5,
-       "price": -110.0,
+       "price": -105.0,
        "proj": 50.57,
        "prob": 0.5253,
        "edge": 2.07,
@@ -12024,9 +12024,9 @@
        "line": 0.0,
        "price": 240.0,
        "price_estimated": false,
-       "proj": 8.34,
-       "prob": 0.2893,
-       "edge": -0.0048,
+       "proj": 7.37,
+       "prob": 0.3118,
+       "edge": 0.0177,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -12046,13 +12046,13 @@
        "kind": "spread",
        "side": "away",
        "team": "SMU",
-       "base_line": 8.5,
-       "line": 14.5,
+       "base_line": 7.5,
+       "line": 13.5,
        "price": 0.0,
-       "prob": 0.647,
+       "prob": 0.6438,
        "push": 0,
        "crosses": [],
-       "selection": "SMU +8.5 -> +14.5",
+       "selection": "SMU +7.5 -> +13.5",
        "game_id": "rec_a554acdf009b48",
        "game": "SMU @ UCLA",
        "priority": "secondary",
@@ -12080,23 +12080,23 @@
      "alt_spreads": [
       {
        "team": "UCLA",
-       "line": -11.5,
-       "prob": 0.4032
+       "line": -10.5,
+       "prob": 0.4033
       },
       {
        "team": "SMU",
-       "line": 5.5,
+       "line": 4.5,
        "prob": 0.4313
       },
       {
        "team": "UCLA",
-       "line": -5.5,
+       "line": -4.5,
        "prob": 0.5687
       },
       {
        "team": "SMU",
-       "line": 11.5,
-       "prob": 0.5968
+       "line": 10.5,
+       "prob": 0.5967
       }
      ]
     },
@@ -12124,7 +12124,7 @@
        "side": "away",
        "team": "Oklahoma State",
        "line": 3.0,
-       "price": -105.0,
+       "price": -108.0,
        "proj": -5.700000000000001,
        "prob": 0.5067,
        "edge": 9.0,
@@ -12581,18 +12581,18 @@
        "side": "away",
        "team": "Baltimore Ravens",
        "line": 0.0,
-       "price": 359.0,
+       "price": 360.0,
        "price_estimated": false,
        "proj": 8.4,
        "prob": 0.2487,
-       "edge": 0.0309,
+       "edge": 0.0314,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Baltimore Ravens ML +359",
+       "selection": "Baltimore Ravens ML +360",
        "game_id": "rec_b54f8f061d2d44",
        "game": "Baltimore Ravens @ Cincinnati Bengals",
        "priority": "primary",
@@ -13249,7 +13249,7 @@
        "side": "away",
        "team": "Ohio",
        "line": 10.0,
-       "price": -108.0,
+       "price": -112.0,
        "proj": 10.5,
        "prob": 0.5002,
        "edge": 0.3,
@@ -13666,7 +13666,7 @@
        "side": "away",
        "team": "Baylor",
        "line": 3.0,
-       "price": -112.0,
+       "price": -118.0,
        "proj": 1.8000000000000007,
        "prob": 0.501,
        "edge": 1.4,
@@ -13698,25 +13698,25 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Baylor",
+       "side": "home",
+       "team": "Missouri",
        "line": 0.0,
-       "price": 130.0,
+       "price": -148.0,
        "price_estimated": false,
        "proj": 2.96,
-       "prob": 0.4218,
-       "edge": -0.013,
+       "prob": 0.5782,
+       "edge": -0.0186,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Baylor ML +130",
+       "selection": "Missouri ML -148",
        "game_id": "rec_f6de102354f742",
        "game": "Baylor @ Missouri",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
@@ -17146,5 +17146,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "26388a2ce0d7384c933cfaf530d9fefe0cc538c451caa3db984eb4ad1febfcc3"
+ "narrative_sha256": "0e662dcc29037bc11250fd252e27eff1a5231abd6b16439421d12d400f529591"
 }
