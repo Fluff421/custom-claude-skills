@@ -1,10 +1,10 @@
-# Pick-time check at the newest Splash lines, 2026-12-28 23:39Z
+# Pick-time check at the newest Splash lines, 2026-12-29 00:29Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
 Warning: the newest Splash snapshot is 50 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-11 Lean-or-better plays at the current Splash lines (35 games checked).
+12 Lean-or-better plays at the current Splash lines (35 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -15,6 +15,7 @@ Warning: the newest Splash snapshot is 50 hours old. Paste a fresh File 1 dump b
 | Ohio @ North Dakota State | 2027-01-02 | total | Over 44.5 | Lean | 54.0% | 3.31 |  |
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 56.7% | 1.98 |  |
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +15.5 | Lean | 52.8% | 1.14 |  |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 55.8% | 1.73 |  |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.5% | 1.81 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 57.3% | 2.18 |  |
 | Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | total | Under 45.5 | Lean | 55.3% | 1.57 |  |
@@ -27,9 +28,9 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Oklahoma @ Wisconsin | Over 31.5 (teased) | 81.2% |
 | New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 79.3% |
 | Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 78.7% |
+| Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 78.0% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
 | Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 77.5% |
-| Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 77.3% |
 | Minnesota Vikings @ New York Jets | Under 48.5 (teased) | 76.8% |
 | Iowa @ Notre Dame | Over 37.5 (teased) | 76.5% |
 | Buffalo Bills @ Miami Dolphins | Under 52.5 (teased) | 76.5% |
