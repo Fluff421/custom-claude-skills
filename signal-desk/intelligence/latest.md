@@ -149,13 +149,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +188 | 40% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 40% | Lean | 0.5 |
 - NFL parlay: Under 51.5 + Under 44.5 | model 32.3%, needs +273 to break even, edge +5.5%, Strong Play
-- NFL parlay: Under 51.5 + Indianapolis Colts ML +188 | model 23.1%, needs +450 to break even, edge +4.9%, Lean
-- NFL parlay: Under 44.5 + Indianapolis Colts ML +188 | model 22.7%, needs +462 to break even, edge +4.9%, Lean
+- NFL parlay: Under 51.5 + Indianapolis Colts ML +189 | model 23.1%, needs +452 to break even, edge +5.0%, Strong Play
+- NFL parlay: Under 44.5 + Indianapolis Colts ML +189 | model 22.7%, needs +464 to break even, edge +5.0%, Strong Play
 - NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 53.5 -> 59.5 | model 47.8%, needs +160 to break even, edge +9.4%, Max Play
 - NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 47.8%, needs +160 to break even, edge +9.3%, Max Play
-- NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 38.5 -> 44.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
+- NFL teaser: Under 51.5 -> 57.5 + Under 44.5 -> 50.5 + Under 50.5 -> 56.5 | model 47.6%, needs +160 to break even, edge +9.2%, Max Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.6%, needs +273 to break even, edge +3.7%, Lean
 - NCAAF parlay: Over 37.5 + Over 42.5 | model 31.0%, needs +264 to break even, edge +3.5%, Lean
 - NCAAF parlay: Over 44.5 + Over 42.5 | model 29.6%, needs +273 to break even, edge +2.8%, Lean
