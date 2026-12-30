@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T18:01:53.297784+00:00",
+  "checked_at": "2026-12-30T18:39:26.176428+00:00",
   "central_date": "2026-12-30",
   "ready": true,
   "policy": {
@@ -14,11 +14,11 @@
       "max_age_hours": 4
     },
     "snapshot": {
-      "age_hours": 0.014,
+      "age_hours": 0.013,
       "max_age_hours": 26
     },
     "splash_board": {
-      "age_hours": 91.931,
+      "age_hours": 0.607,
       "max_age_hours": 168
     },
     "pricecheck": {
@@ -26,40 +26,38 @@
       "max_age_hours": 4
     },
     "pricecheck_underlying_quotes": {
-      "age_hours": 91.903,
+      "age_hours": 0.603,
       "max_age_hours": 168
     },
     "ops_export": {
-      "age_hours": 0.014,
+      "age_hours": 0.013,
       "max_age_hours": 4
     },
     "close_grade": {
-      "age_hours": 0.039,
+      "age_hours": 0.04,
       "max_age_hours": 2
     },
     "injury-pull.yml": {
       "max_age_hours": 4,
       "status": "degraded",
       "last_good_age_hours": null,
-      "age_hours": 1.032
+      "age_hours": 0.107
     },
     "espn-sync.yml": {
-      "age_hours": 0.833,
+      "age_hours": 0.207,
       "max_age_hours": 4
     },
     "picks.yml": {
-      "age_hours": 0.818,
+      "age_hours": 0.1,
       "max_age_hours": 4
     },
     "context-calibrate.yml": {
-      "age_hours": 5.814,
+      "age_hours": 6.44,
       "max_age_hours": 26
     }
   },
   "errors": [],
   "warnings": [
-    "splash_board: 91.93h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
-    "pricecheck_underlying_quotes: 91.90h old; exceeds 4h market warning guard. Refresh Splash before relying on prices.",
     "injury-pull.yml: latest run is not healthy, successful and LIVE; no good pull on record. Injury data is degraded, but picks, grading and learning continue on the last good injury notes. Flag injury-sensitive picks."
   ],
   "degraded": [
