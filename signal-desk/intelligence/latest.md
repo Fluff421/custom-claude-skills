@@ -149,26 +149,26 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +316 | 28% | Lean | 0.5 |
-| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +164 | 41% | Lean | 0.5 |
-| USC @ Ole Miss | total | Under 67.5 | 54% | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +318 | 28% | Lean | 0.5 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | Lean | 0.5 |
+| USC @ Ole Miss | total | Under 68.5 | 55% | Lean | 0.5 |
+| Baltimore Ravens @ Cincinnati Bengals | total | Under 52.5 | 57% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
-| Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +195 | 40% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Under 51.5 | model 34.4%, needs +271 to break even, edge +7.4%, Strong Play
+| Baylor @ Missouri | total | Over 43.5 | 54% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +222 | 37% | Lean | 0.5 |
+- NFL parlay: Under 53.5 + Under 52.5 | model 35.0%, needs +254 to break even, edge +6.7%, Strong Play
 - NFL parlay: Under 53.5 + Under 45.5 | model 34.5%, needs +257 to break even, edge +6.5%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +195 | model 24.3%, needs +458 to break even, edge +6.4%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 51.5 -> 57.5 | model 50.8%, needs +160 to break even, edge +12.4%, Max Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +222 | model 22.5%, needs +510 to break even, edge +6.1%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 45.5 -> 51.5 | model 51.4%, needs +160 to break even, edge +13.0%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 52.5 -> 58.5 + Under 49.5 -> 55.5 | model 50.5%, needs +160 to break even, edge +12.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 49.5 -> 55.5 | model 50.1%, needs +160 to break even, edge +11.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 50.0%, needs +160 to break even, edge +11.5%, Max Play
-- NCAAF parlay: Under 67.5 + Over 38.5 | model 30.5%, needs +270 to break even, edge +3.5%, Lean
-- NCAAF parlay: Over 38.5 + Over 42.5 | model 30.8%, needs +265 to break even, edge +3.4%, Lean
-- NCAAF parlay: Over 43.5 + Over 38.5 | model 30.4%, needs +261 to break even, edge +2.7%, Lean
-- NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Under 67.5 -> 73.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
-- NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.5%, needs +160 to break even, edge +2.1%, Lean
-- NCAAF teaser: Over 38.5 -> 32.5 + Under 67.5 -> 73.5 + Over 43.5 -> 37.5 | model 40.1%, needs +160 to break even, edge +1.7%, No Play
+- NCAAF parlay: Over 38.5 + Over 43.5 | model 30.6%, needs +281 to break even, edge +4.3%, Lean
+- NCAAF parlay: Under 68.5 + Over 38.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
+- NCAAF parlay: Under 68.5 + Over 38.5 + Over 43.5 | model 16.7%, needs +628 to break even, edge +3.0%, Lean
+- NCAAF teaser: Over 38.5 -> 32.5 + Under 68.5 -> 74.5 + Over 43.5 -> 37.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
+- NCAAF teaser: Over 38.5 -> 32.5 + Under 68.5 -> 74.5 + Over 43.5 -> 37.5 | model 40.5%, needs +160 to break even, edge +2.0%, No Play
+- NCAAF teaser: Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5 | model 40.2%, needs +160 to break even, edge +1.8%, No Play
 
 ## Results and learning by market
 
