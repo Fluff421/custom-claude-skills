@@ -40,27 +40,27 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +304 | 26% | +1.5% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
-| Penn State @ Kentucky | total | Over 45.5 | 54% | +3.0 pts | Lean | 0.5 |
+| Penn State @ Kentucky | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
 | Penn State @ Kentucky | moneyline | Penn State ML +119 | 44% | -1.2% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +2.5 (spread) | 50% | +0.9 pts | No Play | 0 |
-| Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
+| Baylor @ Missouri | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +122 | 44% | -1.4% | No Play | 0 |
 
 ### NCAAF Best parlays
 
-- Over 38.5 + Over 45.5: model 30.2%, needs +287 to break even (reference payout +287), edge +4.3%, Lean
+- Over 38.5 + Over 43.5: model 30.6%, needs +281 to break even (reference payout +281), edge +4.3%, Lean
 - Under 67.5 + Over 38.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
-- Over 38.5 + Over 42.5: model 30.8%, needs +265 to break even (reference payout +265), edge +3.4%, Lean
-- Under 67.5 + Over 38.5 + Over 45.5: model 16.4%, needs +632 to break even (reference payout +632), edge +2.7%, Lean
+- Over 38.5 + Over 44.5: model 30.4%, needs +265 to break even (reference payout +265), edge +3.0%, Lean
+- Under 67.5 + Over 38.5 + Over 43.5: model 16.6%, needs +622 to break even (reference payout +622), edge +2.7%, Lean
 - Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Under 67.5 -> 73.5: model 40.7%, needs +160 to break even (reference payout +160), edge +2.2%, Lean
-- Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5: model 40.5%, needs +160 to break even (reference payout +160), edge +2.1%, Lean
-- Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Over 45.5 -> 39.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.7%, No Play
+- Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Under 67.5 -> 73.5: model 40.4%, needs +160 to break even (reference payout +160), edge +1.9%, No Play
+- Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5: model 40.2%, needs +160 to break even (reference payout +160), edge +1.8%, No Play
+- Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Over 44.5 -> 38.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.7%, No Play
 - Over 38.5 -> 32.5 + Under 67.5 -> 73.5 + Over 43.5 -> 37.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.7%, No Play
-- Over 38.5 -> 32.5 + Over 42.5 -> 36.5: model 55.9%, needs -120 to break even (reference payout -120), edge +1.3%, No Play
+- Over 38.5 -> 32.5 + Under 67.5 -> 73.5 + Over 44.5 -> 38.5: model 40.1%, needs +160 to break even (reference payout +160), edge +1.6%, No Play
 
 ## NFL
 
