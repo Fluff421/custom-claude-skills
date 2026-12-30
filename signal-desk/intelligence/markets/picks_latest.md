@@ -103,7 +103,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Philadelphia Eagles @ San Francisco 49ers | total | Under 41.5 | 50% | +0.1 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +956 | 8% | -1.3% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Buffalo Bills -15.5 (spread) | 51% | +0.7 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | total | Over 43.5 | 52% | +0.7 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +898 | 9% | -0.8% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
@@ -112,7 +112,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 52% | +0.7 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +195 | 40% | +5.9% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 52% | +2.0 pts | No Play | 0 |
-| Minnesota Vikings @ New York Jets | total | Over 38.5 | 50% | +0.0 pts | No Play | 0 |
+| Minnesota Vikings @ New York Jets | total | Under 38.5 | 52% | +0.7 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +174 | 38% | +1.4% | No Play | 0 |
 
 ### NFL Best parlays
