@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:23:58+00:00",
+ "generated_at": "2026-12-30T18:28:16+00:00",
  "date": "2026-12-30",
  "games": [
   {
@@ -147,7 +147,7 @@
    "game": "Louisville @ Auburn",
    "league": "NCAAF",
    "date": "2026-12-30",
-   "frozen": true,
+   "frozen": false,
    "line": 14.0,
    "total_line": 52.5,
    "model_margin": -3.5,
@@ -207,7 +207,7 @@
      "prob": 0.2063,
      "edge": 0.0158,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -1011,15 +1011,15 @@
      "market": "spread",
      "side": "home",
      "team": "Atlanta Falcons",
-     "line": 3.0,
+     "line": 2.5,
      "price": -101.0,
      "proj": -2.7,
-     "prob": 0.5251,
-     "edge": 3.0,
+     "prob": 0.527,
+     "edge": 2.5,
      "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
-     "selection": "Atlanta Falcons +3 (spread)",
+     "tier": "No Play",
+     "units": 0.0,
+     "selection": "Atlanta Falcons +2.5 (spread)",
      "game_id": "rec_477fbd38ce4f4b",
      "game": "New Orleans Saints @ Atlanta Falcons",
      "priority": "primary",
@@ -3947,11 +3947,11 @@
    "line": 4.5,
    "total_line": 40.5,
    "model_margin": 0.5,
-   "blend_margin": 3.2232000000000003,
-   "proj_total": 41.2155,
+   "blend_margin": 3.1896,
+   "proj_total": 41.1885,
    "factors": [
     "look-ahead +0.5 to home",
-    "injuries: home -0.21, away -0.57",
+    "injuries: home -0.39, away -0.57",
     "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-30] | AWAY QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-30]",
     "weather: 40F, Mostly sunny | no severity"
    ],
@@ -3966,8 +3966,8 @@
      "line": 4.5,
      "price": -108.0,
      "proj": 0.5,
-     "prob": 0.5318,
-     "edge": 3.8,
+     "prob": 0.5326,
+     "edge": 3.9,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
@@ -3982,9 +3982,9 @@
      "side": "over",
      "line": 40.5,
      "price": -115.0,
-     "proj": 41.22,
-     "prob": 0.5242,
-     "edge": 0.72,
+     "proj": 41.19,
+     "prob": 0.5233,
+     "edge": 0.69,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -4001,9 +4001,9 @@
      "line": 0.0,
      "price": 195.0,
      "price_estimated": false,
-     "proj": 3.22,
-     "prob": 0.3973,
-     "edge": 0.0583,
+     "proj": 3.19,
+     "prob": 0.3983,
+     "edge": 0.0594,
      "edge_unit": "prob",
      "price_source": "Splash File 1",
      "quote_captured_at": "2026-12-30T18:03:00Z",
@@ -4026,7 +4026,7 @@
      "base_line": 4.5,
      "line": 10.5,
      "price": 0.0,
-     "prob": 0.7472,
+     "prob": 0.7481,
      "push": 0,
      "crosses": [
       7
@@ -4045,7 +4045,7 @@
      "base_line": 40.5,
      "line": 34.5,
      "price": 0.0,
-     "prob": 0.7491,
+     "prob": 0.7482,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 40.5 -> 34.5",
@@ -4060,22 +4060,22 @@
     {
      "team": "Cleveland Browns",
      "line": -7.5,
-     "prob": 0.3358
+     "prob": 0.3349
     },
     {
      "team": "Indianapolis Colts",
      "line": 1.5,
-     "prob": 0.4456
+     "prob": 0.4466
     },
     {
      "team": "Cleveland Browns",
      "line": -1.5,
-     "prob": 0.5544
+     "prob": 0.5534
     },
     {
      "team": "Indianapolis Colts",
      "line": 7.5,
-     "prob": 0.6642
+     "prob": 0.6651
     }
    ]
   },
@@ -4323,7 +4323,7 @@
        "game_id": "rec_f80be394203249",
        "market_kind": "moneyline",
        "side": "away",
-       "prob": 0.3973,
+       "prob": 0.3983,
        "price": 195.0,
        "pro_favorite": false,
        "selection": "Indianapolis Colts ML +195",
@@ -4333,50 +4333,11 @@
       }
      ],
      "n_legs": 2,
-     "prob": 0.2412,
+     "prob": 0.2418,
      "price": 458,
      "break_even_prob": 0.1791,
      "break_even_price": 458,
-     "edge": 0.0621,
-     "edge_unit": "prob",
-     "tier": "Strong Play",
-     "units": 0.5,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_1367844b27f442",
-       "market_kind": "total",
-       "side": "under",
-       "prob": 0.6071,
-       "price": -112.0,
-       "pro_favorite": false,
-       "selection": "Under 53.5",
-       "game": "New York Giants @ Dallas Cowboys",
-       "line": 53.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_477fbd38ce4f4b",
-       "market_kind": "spread",
-       "side": "home",
-       "prob": 0.5251,
-       "price": -101.0,
-       "pro_favorite": false,
-       "selection": "Atlanta Falcons +3 (spread)",
-       "game": "New Orleans Saints @ Atlanta Falcons",
-       "line": 3.0,
-       "grade_market": "spread"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3188,
-     "price": 277,
-     "break_even_prob": 0.2655,
-     "break_even_price": 277,
-     "edge": 0.0533,
+     "edge": 0.0627,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
@@ -4420,6 +4381,45 @@
      "tier": "Strong Play",
      "units": 0.5,
      "same_game": true
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_1367844b27f442",
+       "market_kind": "total",
+       "side": "under",
+       "prob": 0.6071,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Under 53.5",
+       "game": "New York Giants @ Dallas Cowboys",
+       "line": 53.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_65bf7be3566341",
+       "market_kind": "moneyline",
+       "side": "home",
+       "prob": 0.4139,
+       "price": 164.0,
+       "pro_favorite": false,
+       "selection": "Tampa Bay Buccaneers ML +164",
+       "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+       "line": 0.0,
+       "grade_market": "moneyline"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.2513,
+     "price": 400,
+     "break_even_prob": 0.2001,
+     "break_even_price": 400,
+     "edge": 0.0512,
+     "edge_unit": "prob",
+     "tier": "Strong Play",
+     "units": 0.5,
+     "same_game": false
     }
    ],
    "teaser": [
@@ -4794,6 +4794,45 @@
      "market": "parlay",
      "legs": [
       {
+       "game_id": "rec_0f9d03d2d8c244",
+       "market_kind": "spread",
+       "side": "away",
+       "prob": 0.5402,
+       "price": -110.0,
+       "pro_favorite": false,
+       "selection": "Louisville +14.5 (spread)",
+       "game": "Louisville @ Auburn",
+       "line": 14.5,
+       "grade_market": "spread"
+      },
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.562,
+       "price": -105.0,
+       "pro_favorite": false,
+       "selection": "Over 38.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 38.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.3036,
+     "price": 273,
+     "break_even_prob": 0.2683,
+     "break_even_price": 273,
+     "edge": 0.0353,
+     "edge_unit": "prob",
+     "tier": "Lean",
+     "units": 0.25,
+     "same_game": false
+    },
+    {
+     "market": "parlay",
+     "legs": [
+      {
        "game_id": "rec_b4523346009d47",
        "market_kind": "total",
        "side": "under",
@@ -4875,45 +4914,6 @@
      "break_even_prob": 0.1344,
      "break_even_price": 644,
      "edge": 0.0316,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    },
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_c5e364c50d394f",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.562,
-       "price": -105.0,
-       "pro_favorite": false,
-       "selection": "Over 38.5",
-       "game": "Oklahoma @ Wisconsin",
-       "line": 38.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_f282266700214c",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5406,
-       "price": -115.0,
-       "pro_favorite": false,
-       "selection": "Over 44.5",
-       "game": "Penn State @ Kentucky",
-       "line": 44.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3038,
-     "price": 265,
-     "break_even_prob": 0.274,
-     "break_even_price": 265,
-     "edge": 0.0299,
      "edge_unit": "prob",
      "tier": "Lean",
      "units": 0.25,

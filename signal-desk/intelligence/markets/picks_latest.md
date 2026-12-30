@@ -6,6 +6,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Louisville @ Auburn | spread | Louisville +14.5 (spread) | 54% | +17.7 pts | Lean | 0.5 |
+| Louisville @ Auburn | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
+| Louisville @ Auburn | moneyline | Louisville ML +425 | 21% | +1.6% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +318 | 24% | +0.5% | No Play | 0 |
@@ -50,9 +53,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Over 38.5 + Over 43.5: model 30.6%, needs +281 to break even (reference payout +281), edge +4.3%, Lean
 - Under 67.5 + Over 38.5: model 30.5%, needs +281 to break even (reference payout +281), edge +4.3%, Lean
+- Louisville +14.5 (spread) + Over 38.5: model 30.4%, needs +273 to break even (reference payout +273), edge +3.5%, Lean
 - Under 67.5 + Over 43.5: model 29.5%, needs +281 to break even (reference payout +281), edge +3.3%, Lean
 - Under 67.5 + Over 38.5 + Over 43.5: model 16.6%, needs +644 to break even (reference payout +644), edge +3.2%, Lean
-- Over 38.5 + Over 44.5: model 30.4%, needs +265 to break even (reference payout +265), edge +3.0%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -81,7 +84,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 54% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +112 | 47% | -0.5% | No Play | 0 |
-| New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +3 (spread) | 53% | +3.0 pts | Lean | 0.5 |
+| New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +2.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | +1.6 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +139 | 44% | +1.8% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
@@ -108,9 +111,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -153 | 61% | +0.2% | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 53% | +3.8 pts | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 53% | +3.9 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 52% | +0.7 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +195 | 40% | +5.8% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +195 | 40% | +5.9% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Over 38.5 | 50% | +0.0 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +174 | 38% | +1.4% | No Play | 0 |
@@ -119,9 +122,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 + Under 44.5: model 33.7%, needs +270 to break even (reference payout +270), edge +6.7%, Strong Play
 - Under 53.5 + Under 51.5: model 33.6%, needs +271 to break even (reference payout +271), edge +6.6%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +195: model 24.1%, needs +458 to break even (reference payout +458), edge +6.2%, Strong Play
-- Under 53.5 + Atlanta Falcons +3 (spread): model 31.9%, needs +277 to break even (reference payout +277), edge +5.3%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +195: model 24.2%, needs +458 to break even (reference payout +458), edge +6.3%, Strong Play
 - Under 53.5 + Dallas Cowboys ML -156: model 37.4%, needs +211 to break even (reference payout +211), edge +5.2%, Strong Play
+- Under 53.5 + Tampa Bay Buccaneers ML +164: model 25.1%, needs +400 to break even (reference payout +400), edge +5.1%, Strong Play
 
 ### NFL Best 6-point teasers
 
