@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-30 16:38Z
+# Pick-time check at the newest Splash lines, 2026-12-30 17:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 91 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 92 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 13 Lean-or-better plays at the current Splash lines (30 games checked).
 
@@ -13,9 +13,9 @@ Warning: the newest Splash snapshot is 91 hours old. Paste a fresh File 1 dump b
 | Penn State @ Kentucky | 2026-12-30 | total | Over 45.5 | Lean | 53.7% | 3.04 |  |
 | Baylor @ Missouri | 2026-12-31 | total | Over 42.5 | Lean | 54.8% | 3.93 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 43.5 | Lean | 54.1% | 3.4 |  |
-| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 55.9% | 1.76 |  |
+| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 45.5 | Lean | 55.7% | 1.69 |  |
 | Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 52.5 | Lean | 57.9% | 2.35 |  |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.2% | 1.68 |  |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +5.5 | Lean | 54.0% | 1.61 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 45.5 | Lean | 56.6% | 1.95 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -2.5 | Lean | 54.2% | 1.68 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | total | Under 52.5 | Lean | 59.7% | 2.91 |  |
@@ -31,7 +31,7 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | Houston Texans @ Green Bay Packers | Under 52.5 (teased) | 80.2% |
 | Detroit Lions @ Chicago Bears | Under 58.5 (teased) | 79.8% |
 | New Orleans Saints @ Atlanta Falcons | Under 51.5 (teased) | 78.7% |
-| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 78.1% |
+| Kansas City Chiefs @ Los Angeles Chargers | Under 51.5 (teased) | 77.9% |
 | Baylor @ Missouri | Over 36.5 (teased) | 77.7% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 56.5 (teased) | 76.6% |
 | Philadelphia Eagles @ San Francisco 49ers | Under 51.5 (teased) | 76.6% |
