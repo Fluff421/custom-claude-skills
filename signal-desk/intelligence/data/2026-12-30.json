@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T20:28:04+00:00",
+ "generated_at": "2026-12-30T20:39:12+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -31,20 +31,6 @@
     "revenge +0.3 pts to home",
     "QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-30] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-30]",
     "weather: indoor | sev=0.00"
-   ]
-  },
-  {
-   "game": "Louisville @ Auburn",
-   "date": "2026-12-30",
-   "league": "NCAAF",
-   "tier": "Lean",
-   "pick": "Louisville +14.5 (spread)",
-   "units": 0.5,
-   "prob": 0.5402,
-   "adj_edge": 17.7,
-   "why": [
-    "injuries: home loses 0.2 pts, away loses 0.5 pts",
-    "weather: 53F, 6 | no severity"
    ]
   },
   {
@@ -338,6 +324,33 @@
   }
  ],
  "recent_closed": [
+  {
+   "game": "Louisville @ Auburn",
+   "date": "2026-12-30",
+   "league": "NCAAF",
+   "tier": "Lean",
+   "pick": "Louisville +14.5 (spread)",
+   "grade": "Loss",
+   "units": 0.5,
+   "prob": 0.5402,
+   "clv": 0.0,
+   "actual_home_margin": 44.0,
+   "model_margin": -3.5,
+   "line_margin": null,
+   "closing_spread_home": -14.5,
+   "notes": [
+    "adjusted margin -3.2 (closer than base model)",
+    "factors that pointed the right way: injuries +0.3",
+    "pick covered by -29.5 points"
+   ],
+   "model_error": 47.5,
+   "adjusted_margin": -3.2,
+   "factors_helped": [
+    "injuries +0.3"
+   ],
+   "factors_hurt": [],
+   "cover_margin": -29.5
+  },
   {
    "game": "Houston @ Oregon",
    "date": "2026-12-29",
@@ -1285,12 +1298,12 @@
    "league": "NCAAF",
    "tier": "Lean",
    "wins": 18,
-   "losses": 21,
+   "losses": 22,
    "pushes": 0,
-   "hit": 0.462,
-   "brier": 0.2499,
+   "hit": 0.45,
+   "brier": 0.251,
    "avg_clv": -0.03,
-   "n": 39
+   "n": 40
   },
   {
    "league": "NCAAF",
@@ -1373,12 +1386,12 @@
    "league": "ALL",
    "tier": "Lean",
    "wins": 39,
-   "losses": 49,
+   "losses": 50,
    "pushes": 1,
-   "hit": 0.443,
-   "brier": 0.2569,
+   "hit": 0.438,
+   "brier": 0.2573,
    "avg_clv": 0.06,
-   "n": 89
+   "n": 90
   },
   {
    "league": "ALL",
@@ -1420,8 +1433,8 @@
   {
    "edge": "6-+",
    "wins": 5,
-   "losses": 11,
-   "hit": 0.312
+   "losses": 12,
+   "hit": 0.294
   }
  ],
  "learning": [
@@ -1439,9 +1452,9 @@
    "scale_travel": null,
    "scale_revenge": null,
    "scale_weather": 0.0,
-   "graded": 357,
-   "graded_with_factor_record": 31,
-   "brier": 0.2539,
+   "graded": 358,
+   "graded_with_factor_record": 32,
+   "brier": 0.254,
    "last_calibrated": "2026-12-30T19:44:30.000Z",
    "scorecard": "NCAAF factor scorecard 2026-12-30 (shadow; picks unchanged)\nmarket blend: k=0.099 (raw -0.207 +/- 0.37, n=140); 0 = line already has what the model knows\nfactor scales: inj 0.977 (sd 0.5), weather 0.0 (sd 0.5), n=31; not enough non-zero games yet: lookahead, rest, travel, revenge\nmargin RMSE base 16.91 vs adjusted 16.98 vs line 15.77 (n=31); ATS base 0.419 vs adjusted 0.452 (n=31)"
   },
@@ -1472,7 +1485,7 @@
    "setting": "Sigma (win-probability spread)",
    "now": 15.01,
    "gate": ">= 30 graded",
-   "progress": "357/30",
+   "progress": "358/30",
    "rule": "daily grid search; picks the sigma with the best Brier score"
   },
   {
@@ -1480,7 +1493,7 @@
    "setting": "Tier win-probability multipliers",
    "now": "{\"Lean\": 0.86}",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 39/20, Strong Play 11/20, Max Play 11/20",
+   "progress": "Lean 40/20, Strong Play 11/20, Max Play 11/20",
    "rule": "actual hit rate divided by predicted, clipped 0.7 to 1.3"
   },
   {
@@ -1488,7 +1501,7 @@
    "setting": "Unit cap (1.0u) on Strong/Max",
    "now": "capped",
    "gate": ">= 20 graded per tier",
-   "progress": "Lean 39/20, Strong Play 11/20, Max Play 11/20",
+   "progress": "Lean 40/20, Strong Play 11/20, Max Play 11/20",
    "rule": "stays capped; Strong and Max remain paper picks regardless"
   },
   {
@@ -1496,7 +1509,7 @@
    "setting": "Market blend k (does the model add to the line)",
    "now": 0.099,
    "gate": ">= 30 graded with scores",
-   "progress": "140/30",
+   "progress": "141/30",
    "rule": "regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior"
   },
   {
@@ -1511,7 +1524,7 @@
     "scale_weather": 0.0
    },
    "gate": ">= 30 graded with a factor record; each factor needs 10 non-zero games",
-   "progress": "31/30",
+   "progress": "32/30",
    "rule": "joint ridge regression toward 1.0; 0 switches the factor off"
   },
   {
@@ -1563,14 +1576,14 @@
   }
  ],
  "data_gaps": [
-  "30 of 30 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Louisville @ Auburn; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons",
-  "NCAAF quarterback checks cover 0 of 14 games (comes from the Grok feed only)"
+  "29 of 29 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers",
+  "NCAAF quarterback checks cover 0 of 13 games (comes from the Grok feed only)"
  ],
  "overall": {
-  "graded": 477,
+  "graded": 478,
   "wins": 227,
-  "losses": 241,
-  "brier": 0.2544
+  "losses": 242,
+  "brier": 0.2545
  },
  "splash_vs_model": [
   {
@@ -9557,7 +9570,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-30T20:27:55+00:00",
+   "generated_at": "2026-12-30T20:39:00+00:00",
    "date": "2026-12-30",
    "games": [
     {
@@ -9705,12 +9718,12 @@
      "game": "Louisville @ Auburn",
      "league": "NCAAF",
      "date": "2026-12-30",
-     "frozen": false,
-     "line": 14.0,
-     "total_line": 52.5,
+     "frozen": true,
+     "line": 14.5,
+     "total_line": 49.5,
      "model_margin": -3.5,
-     "blend_margin": 12.2972,
-     "proj_total": 53.41,
+     "blend_margin": 12.7477,
+     "proj_total": 51.31,
      "factors": [
       "injuries: home -0.2, away -0.5",
       "weather: 53F, 6 | no severity"
@@ -9740,15 +9753,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 52.5,
+       "line": 49.5,
        "price": -110.0,
-       "proj": 53.41,
-       "prob": 0.5112,
-       "edge": 0.91,
+       "proj": 51.31,
+       "prob": 0.5221,
+       "edge": 1.81,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Over 52.5",
+       "selection": "Over 49.5",
        "game_id": "rec_0f9d03d2d8c244",
        "game": "Louisville @ Auburn",
        "priority": "primary",
@@ -9759,18 +9772,18 @@
        "side": "away",
        "team": "Louisville",
        "line": 0.0,
-       "price": 425.0,
-       "price_estimated": false,
-       "proj": 12.3,
-       "prob": 0.2063,
-       "edge": 0.0158,
+       "price": 490,
+       "price_estimated": true,
+       "proj": 12.75,
+       "prob": 0.1967,
+       "edge": 0.0272,
        "edge_unit": "prob",
-       "price_source": "Draft Kings",
+       "price_source": "estimated",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Louisville ML +425",
+       "selection": "Louisville ML +490 (price estimated from the line)",
        "game_id": "rec_0f9d03d2d8c244",
        "game": "Louisville @ Auburn",
        "priority": "primary",
@@ -9783,13 +9796,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Louisville",
-       "base_line": 14.0,
-       "line": 20.0,
+       "base_line": 14.5,
+       "line": 20.5,
        "price": 0.0,
-       "prob": 0.6669,
-       "push": 0.0224,
+       "prob": 0.6781,
+       "push": 0,
        "crosses": [],
-       "selection": "Louisville +14 -> +20",
+       "selection": "Louisville +14.5 -> +20.5",
        "game_id": "rec_0f9d03d2d8c244",
        "game": "Louisville @ Auburn",
        "priority": "secondary",
@@ -9800,13 +9813,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 52.5,
-       "line": 46.5,
+       "base_line": 49.5,
+       "line": 43.5,
        "price": 0.0,
-       "prob": 0.6721,
+       "prob": 0.6921,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 52.5 -> 46.5",
+       "selection": "Over 49.5 -> 43.5",
        "game_id": "rec_0f9d03d2d8c244",
        "game": "Louisville @ Auburn",
        "priority": "secondary",
@@ -9817,23 +9830,23 @@
      "alt_spreads": [
       {
        "team": "Auburn",
-       "line": -17.0,
-       "prob": 0.3506
+       "line": -17.5,
+       "prob": 0.3611
       },
       {
        "team": "Louisville",
-       "line": 11.0,
-       "prob": 0.4681
+       "line": 11.5,
+       "prob": 0.4816
       },
       {
        "team": "Auburn",
-       "line": -11.0,
-       "prob": 0.5064
+       "line": -11.5,
+       "prob": 0.5184
       },
       {
        "team": "Louisville",
-       "line": 17.0,
-       "prob": 0.6239
+       "line": 17.5,
+       "prob": 0.6389
       }
      ]
     },
@@ -10976,10 +10989,10 @@
      "league": "NCAAF",
      "date": "2027-01-02",
      "frozen": false,
-     "line": 6.5,
+     "line": 7.0,
      "total_line": 52.5,
      "model_margin": 16.5,
-     "blend_margin": 7.4999,
+     "blend_margin": 7.9504,
      "proj_total": 53.425999999999995,
      "factors": [
       "injuries: home -0.27, away -0.35",
@@ -10994,7 +11007,7 @@
        "side": "home",
        "team": "LSU",
        "line": -6.5,
-       "price": -115.0,
+       "price": -102.0,
        "proj": 16.5,
        "prob": 0.5266,
        "edge": 10.1,
@@ -11053,15 +11066,15 @@
        "kind": "spread",
        "side": "home",
        "team": "LSU",
-       "base_line": -6.5,
-       "line": -0.5,
+       "base_line": -7.0,
+       "line": -1.0,
        "price": 0.0,
-       "prob": 0.6501,
-       "push": 0,
+       "prob": 0.6396,
+       "push": 0.0228,
        "crosses": [
         3
        ],
-       "selection": "LSU -6.5 -> -0.5 (crosses 3)",
+       "selection": "LSU -7 -> -1 (crosses 3)",
        "game_id": "rec_62df4b88438643",
        "game": "Iowa State @ LSU",
        "priority": "secondary",
@@ -11089,23 +11102,23 @@
      "alt_spreads": [
       {
        "team": "LSU",
-       "line": -9.5,
-       "prob": 0.4356
+       "line": -10.0,
+       "prob": 0.4183
       },
       {
        "team": "Iowa State",
-       "line": 3.5,
-       "prob": 0.4031
+       "line": 4.0,
+       "prob": 0.3918
       },
       {
        "team": "LSU",
-       "line": -3.5,
-       "prob": 0.5969
+       "line": -4.0,
+       "prob": 0.5837
       },
       {
        "team": "Iowa State",
-       "line": 9.5,
-       "prob": 0.5644
+       "line": 10.0,
+       "prob": 0.5527
       }
      ]
     },
@@ -14274,45 +14287,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_0f9d03d2d8c244",
-         "market_kind": "spread",
-         "side": "away",
-         "prob": 0.5402,
-         "price": -110.0,
-         "pro_favorite": false,
-         "selection": "Louisville +14.5 (spread)",
-         "game": "Louisville @ Auburn",
-         "line": 14.5,
-         "grade_market": "spread"
-        },
-        {
-         "game_id": "rec_c5e364c50d394f",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.562,
-         "price": -105.0,
-         "pro_favorite": false,
-         "selection": "Over 38.5",
-         "game": "Oklahoma @ Wisconsin",
-         "line": 38.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.3036,
-       "price": 273,
-       "break_even_prob": 0.2683,
-       "break_even_price": 273,
-       "edge": 0.0353,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_b4523346009d47",
          "market_kind": "total",
          "side": "under",
@@ -14460,6 +14434,57 @@
        "break_even_prob": 0.274,
        "break_even_price": 265,
        "edge": 0.0243,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_b4523346009d47",
+         "market_kind": "total",
+         "side": "under",
+         "prob": 0.543,
+         "price": -112.0,
+         "pro_favorite": false,
+         "selection": "Under 67.5",
+         "game": "USC @ Ole Miss",
+         "line": 67.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_c5e364c50d394f",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.562,
+         "price": -105.0,
+         "pro_favorite": false,
+         "selection": "Over 38.5",
+         "game": "Oklahoma @ Wisconsin",
+         "line": 38.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_f6de102354f742",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5475,
+         "price": -115.0,
+         "pro_favorite": false,
+         "selection": "Over 42.5",
+         "game": "Baylor @ Missouri",
+         "line": 42.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.1671,
+       "price": 591,
+       "break_even_prob": 0.1447,
+       "break_even_price": 591,
+       "edge": 0.0223,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -16705,5 +16730,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "f4107eadaf524f870b65d71979f2d2e81009f8efe7685ef5cd05aa8d8b4b43e2"
+ "narrative_sha256": "2348d9588078924aeb023d0553e36fd20864e64fe703515b6fd3f219246bbac2"
 }

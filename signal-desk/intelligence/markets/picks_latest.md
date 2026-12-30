@@ -6,9 +6,6 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Louisville @ Auburn | spread | Louisville +14.5 (spread) | 54% | +17.7 pts | Lean | 0.5 |
-| Louisville @ Auburn | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Louisville ML +425 | 21% | +1.6% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +318 | 24% | +0.5% | No Play | 0 |
@@ -48,11 +45,11 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Louisville +14.5 (spread) + Over 38.5: model 30.4%, needs +273 to break even (reference payout +273), edge +3.5%, Lean
 - Under 67.5 + Over 38.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
 - Over 38.5 + Over 42.5: model 30.8%, needs +265 to break even (reference payout +265), edge +3.4%, Lean
 - Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
 - Over 38.5 + Over 43.5: model 29.8%, needs +265 to break even (reference payout +265), edge +2.4%, Lean
+- Under 67.5 + Over 38.5 + Over 42.5: model 16.7%, needs +591 to break even (reference payout +591), edge +2.2%, Lean
 
 ### NCAAF Best 6-point teasers
 

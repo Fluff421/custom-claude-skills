@@ -1,13 +1,12 @@
-# Pick-time check at the newest Splash lines, 2026-12-30 20:28Z
+# Pick-time check at the newest Splash lines, 2026-12-30 20:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-15 Lean-or-better plays at the current Splash lines (30 games checked).
+14 Lean-or-better plays at the current Splash lines (29 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 38.5 | Strong Play | 56.2% | 5.18 |  |
-| Louisville @ Auburn | 2026-12-30 | spread | Louisville +7.5 | Lean | 52.4% | 1.06 |  |
 | Penn State @ Kentucky | 2026-12-30 | total | Over 44.5 | Lean | 54.1% | 3.34 |  |
 | Baylor @ Missouri | 2026-12-31 | total | Over 43.5 | Lean | 54.4% | 3.63 |  |
 | USC @ Ole Miss | 2026-12-31 | total | Under 67.5 | Lean | 54.3% | 3.55 |  |
