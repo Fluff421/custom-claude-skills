@@ -6,56 +6,56 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Louisville @ Auburn | spread | Louisville +14.5 (spread) | 51% | +17.7 pts | No Play | 0 |
+| Louisville @ Auburn | spread | Louisville +14.5 (spread) | 54% | +17.7 pts | Lean | 0.5 |
 | Louisville @ Auburn | total | Over 50.5 | 52% | +1.5 pts | No Play | 0 |
-| Louisville @ Auburn | moneyline | Auburn ML -485 | 83% | -0.3% | No Play | 0 |
+| Louisville @ Auburn | moneyline | Louisville ML +370 | 20% | -1.6% | No Play | 0 |
 | Iowa @ Notre Dame | spread | Iowa +10 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | +3.4 pts | Lean | 0.5 |
-| Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +0.9% | No Play | 0 |
-| Iowa State @ LSU | spread | LSU -6.5 (spread) | 51% | +10.1 pts | No Play | 0 |
+| Iowa @ Notre Dame | moneyline | Iowa ML +310 | 25% | +1.0% | No Play | 0 |
+| Iowa State @ LSU | spread | LSU -6.5 (spread) | 53% | +10.1 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
-| Iowa State @ LSU | moneyline | Iowa State ML +225 | 33% | +1.8% | No Play | 0 |
-| BYU @ Georgia | spread | BYU +17.5 (spread) | 50% | +5.2 pts | No Play | 0 |
+| Iowa State @ LSU | moneyline | Iowa State ML +225 | 31% | +0.1% | No Play | 0 |
+| BYU @ Georgia | spread | BYU +17.5 (spread) | 51% | +5.2 pts | No Play | 0 |
 | BYU @ Georgia | total | Over 49.5 | 52% | +1.7 pts | No Play | 0 |
-| BYU @ Georgia | moneyline | BYU ML +600 | 12% | -2.0% | No Play | 0 |
-| Memphis @ Louisiana Tech | spread | Louisiana Tech +10 (spread) | 51% | +7.6 pts | No Play | 0 |
+| BYU @ Georgia | moneyline | BYU ML +600 | 13% | -1.5% | No Play | 0 |
+| Memphis @ Louisiana Tech | spread | Louisiana Tech +10 (spread) | 52% | +7.5 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +310 | 26% | +1.3% | No Play | 0 |
-| Miami @ Utah | spread | Miami +1.5 (spread) | 50% | +4.5 pts | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +310 | 27% | +2.5% | No Play | 0 |
+| Miami @ Utah | spread | Miami +1.5 (spread) | 51% | +4.5 pts | No Play | 0 |
 | Miami @ Utah | total | Under 63.5 | 52% | +1.9 pts | No Play | 0 |
-| Miami @ Utah | moneyline | Utah ML -112 | 54% | +0.8% | No Play | 0 |
-| SMU @ UCLA | spread | SMU +7.5 (spread) | 50% | +4.8 pts | No Play | 0 |
+| Miami @ Utah | moneyline | Utah ML -112 | 53% | -0.0% | No Play | 0 |
+| SMU @ UCLA | spread | SMU +7.5 (spread) | 51% | +4.8 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
-| SMU @ UCLA | moneyline | SMU ML +240 | 31% | +1.8% | No Play | 0 |
-| Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +3.0 pts | No Play | 0 |
+| SMU @ UCLA | moneyline | SMU ML +240 | 32% | +2.6% | No Play | 0 |
+| Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
-| Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.1% | No Play | 0 |
+| Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.6% | No Play | 0 |
 | USC @ Ole Miss | spread | USC +3.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 67.5 | 54% | +3.5 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +145 | 41% | +0.0% | No Play | 0 |
-| Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.6 pts | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +145 | 41% | +0.1% | No Play | 0 |
+| Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.5 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.7% | No Play | 0 |
-| Texas @ Wake Forest | spread | Texas -3.5 (spread) | 50% | +0.4 pts | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.4% | No Play | 0 |
+| Texas @ Wake Forest | spread | Texas -3.5 (spread) | 50% | +0.5 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 43.5 | 53% | +2.5 pts | Lean | 0.5 |
-| Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.1% | No Play | 0 |
-| Ohio @ North Dakota State | spread | Ohio +10 (spread) | 50% | +0.9 pts | No Play | 0 |
+| Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.2% | No Play | 0 |
+| Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Under 44.5 | 50% | +0.2 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
-| Penn State @ Kentucky | spread | Penn State +1.5 (spread) | 50% | +3.2 pts | No Play | 0 |
+| Penn State @ Kentucky | spread | Penn State +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Kentucky ML -125 | 54% | -1.8% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +105 | 47% | -1.9% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +3 (spread) | 50% | +1.4 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | +3.9 pts | Lean | 0.5 |
-| Baylor @ Missouri | moneyline | Missouri ML -148 | 58% | -1.9% | No Play | 0 |
+| Baylor @ Missouri | moneyline | Missouri ML -148 | 58% | -2.1% | No Play | 0 |
 
 ### NCAAF Best parlays
 
 - Over 38.5 + Over 42.5: model 30.8%, needs +273 to break even (reference payout +273), edge +3.9%, Lean
+- Louisville +14.5 (spread) + Over 38.5: model 30.4%, needs +273 to break even (reference payout +273), edge +3.5%, Lean
 - Under 67.5 + Over 38.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
 - Over 38.5 + Over 42.5: model 30.8%, needs +265 to break even (reference payout +265), edge +3.4%, Lean
 - Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
-- Under 67.5 + Over 38.5 + Over 42.5: model 16.7%, needs +606 to break even (reference payout +606), edge +2.5%, Lean
 
 ### NCAAF Best 6-point teasers
 
