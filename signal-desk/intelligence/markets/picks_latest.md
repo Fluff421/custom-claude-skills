@@ -113,18 +113,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 61% | +2.0% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +193 | 40% | +5.8% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 40% | +5.3% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 37.5 | 51% | +0.4 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +171 | 38% | +1.0% | No Play | 0 |
 
 ### NFL Best parlays
 
-- Under 44.5 + Indianapolis Colts ML +193: model 22.2%, needs +472 to break even (reference payout +472), edge +4.7%, Lean
-- Under 51.5 + Indianapolis Colts ML +193: model 22.1%, needs +475 to break even (reference payout +475), edge +4.7%, Lean
 - Under 44.5 + Under 51.5: model 30.7%, needs +283 to break even (reference payout +283), edge +4.6%, Lean
-- Under 53.5 + Indianapolis Colts ML +193: model 22.2%, needs +467 to break even (reference payout +467), edge +4.5%, Lean
+- Under 44.5 + Indianapolis Colts ML +189: model 22.2%, needs +464 to break even (reference payout +464), edge +4.5%, Lean
+- Under 51.5 + Indianapolis Colts ML +189: model 22.1%, needs +467 to break even (reference payout +467), edge +4.5%, Lean
 - Under 53.5 + Under 44.5: model 30.9%, needs +278 to break even (reference payout +278), edge +4.4%, Lean
+- Under 53.5 + Under 51.5: model 30.7%, needs +279 to break even (reference payout +279), edge +4.3%, Lean
 
 ### NFL Best 6-point teasers
 
