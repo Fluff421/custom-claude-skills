@@ -113,16 +113,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -146 | 61% | +1.3% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +4.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 40% | +5.3% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +190 | 40% | +5.5% | Lean | 0.5 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 52% | +2.0 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Over 37.5 | 51% | +0.3 pts | No Play | 0 |
-| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +168 | 38% | +0.5% | No Play | 0 |
+| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +169 | 38% | +0.7% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Under 53.5 + Under 44.5: model 33.7%, needs +273 to break even (reference payout +273), edge +6.9%, Strong Play
 - Under 53.5 + Under 51.5: model 33.6%, needs +274 to break even (reference payout +274), edge +6.9%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +189: model 24.2%, needs +452 to break even (reference payout +452), edge +6.1%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +190: model 24.2%, needs +454 to break even (reference payout +454), edge +6.2%, Strong Play
 - Under 53.5 + Tennessee Titans +2.5 (spread): model 32.6%, needs +266 to break even (reference payout +266), edge +5.3%, Strong Play
 - Under 53.5 + Indianapolis Colts +4.5 (spread): model 32.4%, needs +268 to break even (reference payout +268), edge +5.2%, Strong Play
 

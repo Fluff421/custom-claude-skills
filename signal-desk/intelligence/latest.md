@@ -159,10 +159,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 42.5 | 55% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +189 | 40% | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +190 | 40% | Lean | 0.5 |
 - NFL parlay: Under 53.5 + Under 44.5 | model 33.7%, needs +273 to break even, edge +6.9%, Strong Play
 - NFL parlay: Under 53.5 + Under 51.5 | model 33.6%, needs +274 to break even, edge +6.9%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +189 | model 24.2%, needs +452 to break even, edge +6.1%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +190 | model 24.2%, needs +454 to break even, edge +6.2%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 49.5%, needs +160 to break even, edge +11.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 49.3%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 49.2%, needs +160 to break even, edge +10.7%, Max Play
