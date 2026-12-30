@@ -151,7 +151,6 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +310 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 67.5 | 54% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | Lean | 0.5 |
@@ -159,10 +158,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
 | Penn State @ Kentucky | total | Over 42.5 | 55% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +197 | 40% | Strong Play | 1.0 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +196 | 40% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Under 44.5 | model 33.7%, needs +273 to break even, edge +6.9%, Strong Play
 - NFL parlay: Under 53.5 + Under 51.5 | model 33.6%, needs +274 to break even, edge +6.9%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +197 | model 24.2%, needs +467 to break even, edge +6.6%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +196 | model 24.2%, needs +465 to break even, edge +6.6%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 49.5%, needs +160 to break even, edge +11.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 49.3%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 49.2%, needs +160 to break even, edge +10.7%, Max Play
