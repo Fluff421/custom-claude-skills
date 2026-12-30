@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +148 | 39% | -1.6% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 9% | -1.0% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +880 | 9% | -1.2% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +17.5 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Buffalo Bills ML -1240 | 92% | -0.9% | No Play | 0 |
