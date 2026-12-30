@@ -22,7 +22,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Miami @ Utah | total | Under 61.5 | 52% | +1.3 pts | No Play | 0 |
 | Miami @ Utah | moneyline | Miami ML -112 | 54% | +1.5% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +8.5 (spread) | 52% | +5.8 pts | No Play | 0 |
-| SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
+| SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +249 | 30% | +1.2% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
@@ -79,7 +79,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 54% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +112 | 47% | -0.5% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +2.5 (spread) | 53% | +2.5 pts | No Play | 0 |
-| New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | +1.6 pts | Lean | 0.5 |
+| New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | +1.9 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +139 | 44% | +1.8% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Over 45.5 | 51% | +0.2 pts | No Play | 0 |
@@ -115,16 +115,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Under 51.5: model 34.4%, needs +271 to break even (reference payout +271), edge +7.4%, Strong Play
-- Under 53.5 + Under 44.5: model 33.9%, needs +270 to break even (reference payout +270), edge +6.8%, Strong Play
+- Under 53.5 + Under 45.5: model 34.5%, needs +257 to break even (reference payout +257), edge +6.5%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +195: model 24.3%, needs +458 to break even (reference payout +458), edge +6.4%, Strong Play
 - Under 53.5 + Indianapolis Colts +5.5 (spread): model 33.0%, needs +266 to break even (reference payout +266), edge +5.7%, Strong Play
-- Under 53.5 + Under 44.5 + Under 51.5: model 19.1%, needs +625 to break even (reference payout +625), edge +5.3%, Strong Play
+- Under 51.5 + Indianapolis Colts ML +195: model 22.5%, needs +479 to break even (reference payout +479), edge +5.2%, Strong Play
 
 ### NFL Best 6-point teasers
 
-- Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 44.5 -> 50.5: model 50.3%, needs +160 to break even (reference payout +160), edge +11.8%, Max Play
+- Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 51.5 -> 57.5: model 50.8%, needs +160 to break even (reference payout +160), edge +12.4%, Max Play
+- Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 49.5 -> 55.5: model 50.1%, needs +160 to break even (reference payout +160), edge +11.6%, Max Play
 - Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5: model 50.0%, needs +160 to break even (reference payout +160), edge +11.5%, Max Play
-- Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5: model 49.5%, needs +160 to break even (reference payout +160), edge +11.1%, Max Play
-- Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 43.5 -> 49.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.7%, Max Play
-- Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Over 38.5 -> 32.5: model 49.1%, needs +160 to break even (reference payout +160), edge +10.6%, Max Play
+- Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 43.5 -> 49.5: model 49.3%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
+- Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Over 38.5 -> 32.5: model 49.2%, needs +160 to break even (reference payout +160), edge +10.8%, Max Play
 
