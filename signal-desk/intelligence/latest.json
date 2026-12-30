@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T19:46:12+00:00",
+ "generated_at": "2026-12-30T20:28:04+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -9557,7 +9557,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-30T19:46:05+00:00",
+   "generated_at": "2026-12-30T20:27:55+00:00",
    "date": "2026-12-30",
    "games": [
     {
@@ -9705,7 +9705,7 @@
      "game": "Louisville @ Auburn",
      "league": "NCAAF",
      "date": "2026-12-30",
-     "frozen": true,
+     "frozen": false,
      "line": 14.0,
      "total_line": 52.5,
      "model_margin": -3.5,
@@ -9765,7 +9765,7 @@
        "prob": 0.2063,
        "edge": 0.0158,
        "edge_unit": "prob",
-       "price_source": "DraftKings",
+       "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
@@ -11534,10 +11534,10 @@
      "league": "NCAAF",
      "date": "2026-12-30",
      "frozen": false,
-     "line": 1.5,
+     "line": -1.5,
      "total_line": 61.5,
      "model_margin": -3.1999999999999993,
-     "blend_margin": 1.0545,
+     "blend_margin": -1.6485,
      "proj_total": 60.242,
      "factors": [
       "injuries: home -0.02, away -0.27",
@@ -11552,7 +11552,7 @@
        "side": "away",
        "team": "Miami",
        "line": 1.5,
-       "price": -120.0,
+       "price": 100.0,
        "proj": -3.1999999999999993,
        "prob": 0.5118,
        "edge": 4.5,
@@ -11563,7 +11563,7 @@
        "game_id": "rec_984d9ba21b3742",
        "game": "Miami @ Utah",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       },
       {
        "market": "total",
@@ -11602,25 +11602,25 @@
        "game_id": "rec_984d9ba21b3742",
        "game": "Miami @ Utah",
        "priority": "primary",
-       "pro_favorite": false
+       "pro_favorite": true
       }
      ],
      "teaser_legs": [
       {
        "market": "teaser_leg",
        "kind": "spread",
-       "side": "away",
-       "team": "Miami",
+       "side": "home",
+       "team": "Utah",
        "base_line": 1.5,
        "line": 7.5,
        "price": 0.0,
-       "prob": 0.6493,
+       "prob": 0.6374,
        "push": 0,
        "crosses": [
         3,
         7
        ],
-       "selection": "Miami +1.5 -> +7.5 (crosses 3 and 7)",
+       "selection": "Utah +1.5 -> +7.5 (crosses 3 and 7)",
        "game_id": "rec_984d9ba21b3742",
        "game": "Miami @ Utah",
        "priority": "secondary",
@@ -11648,23 +11648,23 @@
      "alt_spreads": [
       {
        "team": "Utah",
-       "line": -4.5,
-       "prob": 0.4055
+       "line": -1.5,
+       "prob": 0.4197
       },
       {
        "team": "Miami",
-       "line": -1.5,
-       "prob": 0.4349
+       "line": -4.5,
+       "prob": 0.4206
       },
       {
        "team": "Utah",
-       "line": 1.5,
-       "prob": 0.5651
+       "line": 4.5,
+       "prob": 0.5794
       },
       {
        "team": "Miami",
-       "line": 4.5,
-       "prob": 0.5945
+       "line": 1.5,
+       "prob": 0.5803
       }
      ]
     },
@@ -12535,7 +12535,7 @@
        "side": "home",
        "team": "San Francisco 49ers",
        "line": -16.5,
-       "price": -118.0,
+       "price": -114.0,
        "proj": 17.5,
        "prob": 0.5032,
        "edge": 0.3,
@@ -12552,7 +12552,7 @@
        "market": "total",
        "side": "under",
        "line": 41.5,
-       "price": -116.0,
+       "price": -112.0,
        "proj": 41.43,
        "prob": 0.5025,
        "edge": 0.07,
@@ -12934,12 +12934,12 @@
      "game": "Penn State @ Kentucky",
      "league": "NCAAF",
      "date": "2026-12-30",
-     "frozen": false,
-     "line": 3.0,
-     "total_line": 45.5,
+     "frozen": true,
+     "line": 2.5,
+     "total_line": 44.5,
      "model_margin": -1.9000000000000004,
-     "blend_margin": 2.5347,
-     "proj_total": 48.542,
+     "blend_margin": 2.0842,
+     "proj_total": 47.842000000000006,
      "factors": [
       "injuries: home -0.18, away -0.36",
       "weather: 42F, wind 3mph, precip 0% | sev=0.00 | open-meteo"
@@ -12953,7 +12953,7 @@
        "side": "away",
        "team": "Penn State",
        "line": 1.5,
-       "price": -118.0,
+       "price": -102.0,
        "proj": -1.9000000000000004,
        "prob": 0.5084,
        "edge": 3.2,
@@ -12969,15 +12969,15 @@
       {
        "market": "total",
        "side": "over",
-       "line": 45.5,
-       "price": -102.0,
-       "proj": 48.54,
-       "prob": 0.537,
-       "edge": 3.04,
+       "line": 44.5,
+       "price": -115.0,
+       "proj": 47.84,
+       "prob": 0.5406,
+       "edge": 3.34,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Over 45.5",
+       "selection": "Over 44.5",
        "game_id": "rec_f282266700214c",
        "game": "Penn State @ Kentucky",
        "priority": "primary",
@@ -12988,18 +12988,18 @@
        "side": "away",
        "team": "Penn State",
        "line": 0.0,
-       "price": 119.0,
+       "price": 120.0,
        "price_estimated": false,
        "proj": 2.08,
        "prob": 0.4448,
-       "edge": -0.0118,
+       "edge": -0.0098,
        "edge_unit": "prob",
-       "price_source": "Splash File 1",
-       "quote_captured_at": "2026-12-30T18:03:00Z",
-       "quote_snapshot_id": "SPL-L-20261230-1203",
+       "price_source": "Draft Kings",
+       "quote_captured_at": null,
+       "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Penn State ML +119",
+       "selection": "Penn State ML +120",
        "game_id": "rec_f282266700214c",
        "game": "Penn State @ Kentucky",
        "priority": "primary",
@@ -13012,15 +13012,16 @@
        "kind": "spread",
        "side": "away",
        "team": "Penn State",
-       "base_line": 3.0,
-       "line": 9.0,
+       "base_line": 2.5,
+       "line": 8.5,
        "price": 0.0,
-       "prob": 0.6393,
-       "push": 0.0231,
+       "prob": 0.6484,
+       "push": 0,
        "crosses": [
+        3,
         7
        ],
-       "selection": "Penn State +3 -> +9 (crosses 7)",
+       "selection": "Penn State +2.5 -> +8.5 (crosses 3 and 7)",
        "game_id": "rec_f282266700214c",
        "game": "Penn State @ Kentucky",
        "priority": "secondary",
@@ -13031,13 +13032,13 @@
        "market": "teaser_leg",
        "kind": "total",
        "side": "over",
-       "base_line": 45.5,
-       "line": 39.5,
+       "base_line": 44.5,
+       "line": 38.5,
        "price": 0.0,
-       "prob": 0.7181,
+       "prob": 0.7242,
        "push": 0.0,
        "crosses": [],
-       "selection": "Over 45.5 -> 39.5",
+       "selection": "Over 44.5 -> 38.5",
        "game_id": "rec_f282266700214c",
        "game": "Penn State @ Kentucky",
        "priority": "secondary",
@@ -13048,23 +13049,23 @@
      "alt_spreads": [
       {
        "team": "Kentucky",
-       "line": -6.0,
-       "prob": 0.3913
+       "line": -5.5,
+       "prob": 0.4069
       },
       {
        "team": "Penn State",
-       "line": 0.0,
-       "prob": 0.4219
+       "line": -0.5,
+       "prob": 0.4334
       },
       {
        "team": "Kentucky",
-       "line": 0.0,
-       "prob": 0.5532
+       "line": 0.5,
+       "prob": 0.5666
       },
       {
        "team": "Penn State",
-       "line": 6.0,
-       "prob": 0.5816
+       "line": 5.5,
+       "prob": 0.5931
       }
      ]
     },
@@ -13396,7 +13397,7 @@
        "market": "total",
        "side": "under",
        "line": 38.5,
-       "price": -110.0,
+       "price": -105.0,
        "proj": 37.67,
        "prob": 0.5281,
        "edge": 0.83,
@@ -14273,6 +14274,18 @@
        "market": "parlay",
        "legs": [
         {
+         "game_id": "rec_0f9d03d2d8c244",
+         "market_kind": "spread",
+         "side": "away",
+         "prob": 0.5402,
+         "price": -110.0,
+         "pro_favorite": false,
+         "selection": "Louisville +14.5 (spread)",
+         "game": "Louisville @ Auburn",
+         "line": 14.5,
+         "grade_market": "spread"
+        },
+        {
          "game_id": "rec_c5e364c50d394f",
          "market_kind": "total",
          "side": "over",
@@ -14283,26 +14296,14 @@
          "game": "Oklahoma @ Wisconsin",
          "line": 38.5,
          "grade_market": "total"
-        },
-        {
-         "game_id": "rec_f282266700214c",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.537,
-         "price": -102.0,
-         "pro_favorite": false,
-         "selection": "Over 45.5",
-         "game": "Penn State @ Kentucky",
-         "line": 45.5,
-         "grade_market": "total"
         }
        ],
        "n_legs": 2,
-       "prob": 0.3018,
-       "price": 287,
-       "break_even_prob": 0.2586,
-       "break_even_price": 287,
-       "edge": 0.0432,
+       "prob": 0.3036,
+       "price": 273,
+       "break_even_prob": 0.2683,
+       "break_even_price": 273,
+       "edge": 0.0353,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14390,57 +14391,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_b4523346009d47",
-         "market_kind": "total",
-         "side": "under",
-         "prob": 0.543,
-         "price": -112.0,
-         "pro_favorite": false,
-         "selection": "Under 67.5",
-         "game": "USC @ Ole Miss",
-         "line": 67.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_c5e364c50d394f",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.562,
-         "price": -105.0,
-         "pro_favorite": false,
-         "selection": "Over 38.5",
-         "game": "Oklahoma @ Wisconsin",
-         "line": 38.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_f282266700214c",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.537,
-         "price": -102.0,
-         "pro_favorite": false,
-         "selection": "Over 45.5",
-         "game": "Penn State @ Kentucky",
-         "line": 45.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.1639,
-       "price": 632,
-       "break_even_prob": 0.1366,
-       "break_even_price": 632,
-       "edge": 0.0272,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_13acef9fed9e41",
          "market_kind": "total",
          "side": "over",
@@ -14471,6 +14421,45 @@
        "break_even_prob": 0.2772,
        "break_even_price": 261,
        "edge": 0.027,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_c5e364c50d394f",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.562,
+         "price": -105.0,
+         "pro_favorite": false,
+         "selection": "Over 38.5",
+         "game": "Oklahoma @ Wisconsin",
+         "line": 38.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_deb283bc255048",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5307,
+         "price": -115.0,
+         "pro_favorite": false,
+         "selection": "Over 43.5",
+         "game": "Texas @ Wake Forest",
+         "line": 43.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2983,
+       "price": 265,
+       "break_even_prob": 0.274,
+       "break_even_price": 265,
+       "edge": 0.0243,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -14610,63 +14599,6 @@
          "base_line": 38.5
         },
         {
-         "game_id": "rec_f6de102354f742",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7358,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 42.5 -> 36.5",
-         "game": "Baylor @ Missouri",
-         "line": 36.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 42.5
-        },
-        {
-         "game_id": "rec_f282266700214c",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7181,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 45.5 -> 39.5",
-         "game": "Penn State @ Kentucky",
-         "line": 39.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 45.5
-        }
-       ],
-       "n_legs": 3,
-       "prob": 0.4013,
-       "price": 160.0,
-       "break_even_prob": 0.3846,
-       "break_even_price": 160,
-       "edge": 0.0166,
-       "edge_unit": "prob",
-       "tier": "No Play",
-       "units": 0.0,
-       "same_game": false
-      },
-      {
-       "market": "teaser",
-       "legs": [
-        {
-         "game_id": "rec_c5e364c50d394f",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.7594,
-         "price": null,
-         "pro_favorite": false,
-         "selection": "Over 38.5 -> 32.5",
-         "game": "Oklahoma @ Wisconsin",
-         "line": 32.5,
-         "grade_market": "teaser_leg",
-         "kind": "total",
-         "base_line": 38.5
-        },
-        {
          "game_id": "rec_b4523346009d47",
          "market_kind": "total",
          "side": "under",
@@ -14744,6 +14676,63 @@
        "break_even_prob": 0.5455,
        "break_even_price": -120,
        "edge": 0.0133,
+       "edge_unit": "prob",
+       "tier": "No Play",
+       "units": 0.0,
+       "same_game": false
+      },
+      {
+       "market": "teaser",
+       "legs": [
+        {
+         "game_id": "rec_c5e364c50d394f",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7594,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 38.5 -> 32.5",
+         "game": "Oklahoma @ Wisconsin",
+         "line": 32.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 38.5
+        },
+        {
+         "game_id": "rec_f6de102354f742",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7358,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 42.5 -> 36.5",
+         "game": "Baylor @ Missouri",
+         "line": 36.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 42.5
+        },
+        {
+         "game_id": "rec_deb283bc255048",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.7072,
+         "price": null,
+         "pro_favorite": false,
+         "selection": "Over 43.5 -> 37.5",
+         "game": "Texas @ Wake Forest",
+         "line": 37.5,
+         "grade_market": "teaser_leg",
+         "kind": "total",
+         "base_line": 43.5
+        }
+       ],
+       "n_legs": 3,
+       "prob": 0.3952,
+       "price": 160.0,
+       "break_even_prob": 0.3846,
+       "break_even_price": 160,
+       "edge": 0.0105,
        "edge_unit": "prob",
        "tier": "No Play",
        "units": 0.0,
@@ -16716,5 +16705,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "ad0d5ad8f8137709624149d1a0525f7be9c06b665874c841af89079d919c2eeb"
+ "narrative_sha256": "f4107eadaf524f870b65d71979f2d2e81009f8efe7685ef5cd05aa8d8b4b43e2"
 }
