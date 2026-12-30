@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T12:38:46.739659+00:00",
- "snapshot_age_hours": 86.5,
+ "generated_at": "2026-12-30T13:38:43.994633+00:00",
+ "snapshot_age_hours": 87.5,
  "games": [
   {
    "game": "Louisville @ Auburn",
@@ -12,7 +12,7 @@
    "splash_home_margin": 7.5,
    "splash_total": 49.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 49.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_0f9d03d2d8c244",
    "model_status": "",
@@ -37,8 +37,8 @@
     "prob": 0.5221,
     "edge": 1.81,
     "proj": 51.31,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 43.5 (teased)",
      "prob": 0.726
