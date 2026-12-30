@@ -77,7 +77,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +188 | 35% | +0.5% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 56% | +1.6 pts | Lean | 0.5 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -184 | 63% | -1.7% | No Play | 0 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -183 | 63% | -1.6% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -292 | 73% | -1.2% | No Play | 0 |
@@ -101,7 +101,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +393 | 22% | +1.4% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Over 41.5 | 53% | +0.8 pts | No Play | 0 |
-| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +149 | 39% | -1.4% | No Play | 0 |
+| Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +148 | 39% | -1.6% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -16.5 (spread) | 50% | +0.3 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 40.5 | 51% | +0.2 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +900 | 9% | -1.0% | No Play | 0 |
