@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T02:38:53.136211+00:00",
- "snapshot_age_hours": 76.5,
+ "generated_at": "2026-12-30T03:38:47.060437+00:00",
+ "snapshot_age_hours": 77.5,
  "games": [
   {
    "game": "Houston @ Oregon",
@@ -145,10 +145,10 @@
     }
    },
    "moneyline": {
-    "pick": "Miami ML -123",
+    "pick": "Utah ML -101",
     "tier": "No Play",
-    "prob": 0.5525,
-    "edge": 0.0009,
+    "prob": 0.5032,
+    "edge": 0.0007,
     "model_ml_side": "away"
    }
   },
@@ -420,35 +420,35 @@
     "pick": "Cincinnati Bengals -7",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5108,
-    "edge": 0.34,
+    "prob": 0.5119,
+    "edge": 0.37,
     "proj": 8.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Cincinnati Bengals -1 (teased)",
-     "prob": 0.6752
+     "prob": 0.6761
     }
    },
    "total": {
     "pick": "Under 50.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5423,
-    "edge": 1.25,
-    "proj": 49.25,
+    "prob": 0.5429,
+    "edge": 1.27,
+    "proj": 49.23,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 56.5 (teased)",
-     "prob": 0.7658
+     "prob": 0.7664
     }
    },
    "moneyline": {
     "pick": "Cincinnati Bengals ML -318",
     "tier": "No Play",
-    "prob": 0.7823,
-    "edge": 0.0215,
+    "prob": 0.783,
+    "edge": 0.0222,
     "model_ml_side": "away"
    }
   },
@@ -870,35 +870,35 @@
     "pick": "Jacksonville Jaguars -7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5281,
-    "edge": 0.87,
+    "prob": 0.527,
+    "edge": 0.84,
     "proj": 10.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville Jaguars -1.5 (teased)",
-     "prob": 0.7036
+     "prob": 0.7027
     }
    },
    "total": {
     "pick": "Under 46.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5294,
-    "edge": 0.87,
-    "proj": 45.63,
+    "prob": 0.5301,
+    "edge": 0.89,
+    "proj": 45.61,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 52.5 (teased)",
-     "prob": 0.7539
+     "prob": 0.7545
     }
    },
    "moneyline": {
     "pick": "Washington Commanders ML +344",
     "tier": "No Play",
-    "prob": 0.2721,
-    "edge": 0.0469,
+    "prob": 0.2729,
+    "edge": 0.0477,
     "model_ml_side": "home"
    }
   },
@@ -1120,35 +1120,35 @@
     "pick": "Las Vegas Raiders -3",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5195,
-    "edge": 0.6,
+    "prob": 0.5238,
+    "edge": 0.74,
     "proj": -5.0,
     "import_side": "away",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Las Vegas Raiders +3 (teased)",
-     "prob": 0.6768
+     "prob": 0.6805
     }
    },
    "total": {
     "pick": "Over 45.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5341,
-    "edge": 1.01,
-    "proj": 46.51,
+    "prob": 0.5365,
+    "edge": 1.08,
+    "proj": 46.58,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 39.5 (teased)",
-     "prob": 0.7583
+     "prob": 0.7605
     }
    },
    "moneyline": {
     "pick": "Las Vegas Raiders ML -167",
     "tier": "No Play",
-    "prob": 0.6115,
-    "edge": -0.014,
+    "prob": 0.6152,
+    "edge": -0.0103,
     "model_ml_side": "away"
    }
   },

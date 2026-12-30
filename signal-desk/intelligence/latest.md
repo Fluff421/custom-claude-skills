@@ -8,16 +8,16 @@ Overall graded picks: 226-241 (Brier 0.2544).
 
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
-| Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.0% | 3.6 |
+| Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 52.9% | 3.5 |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | Lean | Atlanta Falcons +3 (spread) | 0.5 | 52.5% | 3.0 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.7% | 4.4 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.3% | 4.0 |
-- Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.65 pts, away loses 0.81 pts; weather: 62F, wind 5mph, precip 0% | sev=0.00 | open-meteo
+- Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.78 pts, away loses 0.81 pts; weather: 62F, wind 5mph, precip 0% | sev=0.00 | open-meteo
 - New Orleans Saints @ Atlanta Falcons: injuries: home loses 0.38 pts, away loses 4.42 pts; revenge -0.3 pts to home; look-ahead +0.5 pts to home; QB: HOME QB PLAYING Daniel Jones [auto espn 2026-12-29] | AWAY QB OUT Tyler Shough -> Spencer Rattler [auto espn 2026-12-29]; weather: indoor | sev=0.00
 - Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.45 pts, away loses 0.52 pts; weather: 54F, wind 6mph, precip 7% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.21 pts, away loses 0.21 pts; look-ahead +0.5 pts to home; weather: 40F, wind 7mph, precip 1% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 27. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
+Tracking picks (paper, 0u): 27. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +17.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> Ohio +10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -161,7 +161,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 44.5 + Under 51.5 | model 30.7%, needs +283 to break even, edge +4.6%, Lean
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 51.5 -> 57.5 | model 46.9%, needs +160 to break even, edge +8.4%, Max Play
 - NFL teaser: Under 44.5 -> 50.5 + Under 53.5 -> 59.5 + Under 49.5 -> 55.5 | model 46.7%, needs +160 to break even, edge +8.2%, Max Play
-- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 46.5%, needs +160 to break even, edge +8.1%, Max Play
+- NFL teaser: Under 44.5 -> 50.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 46.6%, needs +160 to break even, edge +8.1%, Max Play
 - NCAAF parlay: Over 38.5 + Over 42.5 | model 30.8%, needs +273 to break even, edge +3.9%, Lean
 - NCAAF parlay: Under 67.5 + Over 38.5 | model 30.5%, needs +270 to break even, edge +3.5%, Lean
 - NCAAF parlay: Over 38.5 + Over 42.5 | model 30.8%, needs +265 to break even, edge +3.4%, Lean
