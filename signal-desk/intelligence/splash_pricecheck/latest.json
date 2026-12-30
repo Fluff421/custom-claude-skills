@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T19:39:09.960990+00:00",
- "snapshot_age_hours": 1.6,
+ "generated_at": "2026-12-30T19:46:11.943607+00:00",
+ "snapshot_age_hours": 1.7,
  "games": [
   {
    "game": "Louisville @ Auburn",
@@ -881,17 +881,17 @@
     }
    },
    "total": {
-    "pick": "Under 43.5",
-    "side": "under",
+    "pick": "Over 43.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5018,
-    "edge": 0.05,
-    "proj": 43.45,
+    "prob": 0.5236,
+    "edge": 0.7,
+    "proj": 44.2,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 49.5 (teased)",
-     "prob": 0.7275
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.7485
     }
    },
    "moneyline": {
@@ -1181,17 +1181,17 @@
     }
    },
    "total": {
-    "pick": "Over 38.5",
-    "side": "over",
+    "pick": "Under 38.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5004,
-    "edge": 0.01,
-    "proj": 38.51,
+    "prob": 0.525,
+    "edge": 0.74,
+    "proj": 37.76,
     "import_side": "under",
-    "import_tier": "No Play",
+    "import_tier": "Lean",
     "teaser_leg": {
-     "pick": "Over 32.5 (teased)",
-     "prob": 0.7261
+     "pick": "Under 44.5 (teased)",
+     "prob": 0.7498
     }
    },
    "moneyline": {

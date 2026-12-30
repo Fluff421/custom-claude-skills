@@ -15,9 +15,9 @@ Overall graded picks: 227-241 (Brier 0.2544).
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +4.5 (spread) | 0.5 | 53.3% | 3.9 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.78 pts, away loses 0.81 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 0.99 pts, away loses 4.42 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-30] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-30]; weather: indoor | sev=0.00
-- Louisville @ Auburn: injuries: home loses 0.2 pts, away loses 0.5 pts; weather: 48F, wind 8mph, precip 0% | sev=0.00 | open-meteo
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.45 pts, away loses 0.52 pts; weather: 59F, wind 5mph, precip 6% | sev=0.00 | open-meteo
-- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.39 pts, away loses 0.57 pts; look-ahead +0.5 pts to home; weather: 40F, Mostly sunny | no severity
+- Louisville @ Auburn: injuries: home loses 0.2 pts, away loses 0.5 pts; weather: 53F, 6 | no severity
+- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.45 pts, away loses 0.52 pts; weather: 52F, wind 6mph, precip 5% | sev=0.00 | open-meteo
+- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.39 pts, away loses 0.57 pts; look-ahead +0.5 pts to home; weather: 40F, wind 9mph, precip 0% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 25. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Buffalo Bills -15.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
 
@@ -117,8 +117,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.099, scales injury 0.977 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 357 (31 with factor records); last calibrated 2026-12-30T12:28:22.000Z
-- NFL: sigma 12.38, market k 0.336, scales injury 0.656 / look-ahead 0.024 / rest None / travel 0.02 / revenge 0.018 / weather 0.003; graded 120 (47 with factor records); last calibrated 2026-12-30T12:28:22.000Z
+- NCAAF: sigma 15.01, market k 0.099, scales injury 0.977 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 357 (31 with factor records); last calibrated 2026-12-30T19:44:30.000Z
+- NFL: sigma 12.38, market k 0.336, scales injury 0.656 / look-ahead 0.024 / rest None / travel 0.02 / revenge 0.018 / weather 0.003; graded 120 (47 with factor records); last calibrated 2026-12-30T19:44:30.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -166,7 +166,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 49.3%, needs +160 to break even, edge +10.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 49.5 -> 55.5 | model 49.2%, needs +160 to break even, edge +10.7%, Max Play
 - NCAAF parlay: Over 38.5 + Over 45.5 | model 30.2%, needs +287 to break even, edge +4.3%, Lean
-- NCAAF parlay: Under 67.5 + Over 38.5 | model 30.5%, needs +281 to break even, edge +4.3%, Lean
+- NCAAF parlay: Under 67.5 + Over 38.5 | model 30.5%, needs +270 to break even, edge +3.5%, Lean
 - NCAAF parlay: Over 38.5 + Over 42.5 | model 30.8%, needs +265 to break even, edge +3.4%, Lean
 - NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Under 67.5 -> 73.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
 - NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.5%, needs +160 to break even, edge +2.1%, Lean

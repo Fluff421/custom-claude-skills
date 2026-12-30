@@ -49,10 +49,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Over 38.5 + Over 45.5: model 30.2%, needs +287 to break even (reference payout +287), edge +4.3%, Lean
-- Under 67.5 + Over 38.5: model 30.5%, needs +281 to break even (reference payout +281), edge +4.3%, Lean
+- Under 67.5 + Over 38.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
 - Over 38.5 + Over 42.5: model 30.8%, needs +265 to break even (reference payout +265), edge +3.4%, Lean
-- Under 67.5 + Over 45.5: model 29.2%, needs +287 to break even (reference payout +287), edge +3.3%, Lean
-- Under 67.5 + Over 38.5 + Over 45.5: model 16.4%, needs +655 to break even (reference payout +655), edge +3.1%, Lean
+- Under 67.5 + Over 38.5 + Over 45.5: model 16.4%, needs +632 to break even (reference payout +632), edge +2.7%, Lean
+- Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
