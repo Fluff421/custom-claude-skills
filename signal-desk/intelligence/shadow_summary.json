@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-30T01:38:49+00:00",
+  "updated_at_utc": "2026-12-30T02:14:44+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 92,
@@ -15,7 +15,7 @@
     },
     "espn_team_stats_nfl": {
       "status": "ok",
-      "teams": 31
+      "teams": 32
     },
     "espn_team_stats_ncaaf": {
       "status": "ok",
@@ -36,21 +36,21 @@
     "weather_delta_nonzero": 7
   },
   "efficiency_gate": {
-    "n": 60,
+    "n": 61,
     "min_games": 30,
-    "fpi_brier": 0.2779,
-    "shadow_brier": 0.2702,
-    "brier_gain": 0.0077,
+    "fpi_brier": 0.2748,
+    "shadow_brier": 0.2672,
+    "brier_gain": 0.0076,
     "gate_met": true,
     "promote_eligible": true,
     "shadow_only": true
   },
   "totals_gate": {
-    "n": 60,
+    "n": 61,
     "min_games": 30,
-    "base_brier": 0.245,
-    "shadow_brier": 0.2462,
-    "brier_gain": -0.0012,
+    "base_brier": 0.2451,
+    "shadow_brier": 0.2458,
+    "brier_gain": -0.0007,
     "gate_met": true,
     "promote_eligible": false,
     "shadow_only": true
