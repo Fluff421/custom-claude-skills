@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:38:43+00:00",
+ "generated_at": "2026-12-30T09:28:25+00:00",
  "date": "2026-12-30",
  "games": [
   {
@@ -148,10 +148,10 @@
    "league": "NCAAF",
    "date": "2026-12-30",
    "frozen": false,
-   "line": 14.0,
+   "line": 14.5,
    "total_line": 50.5,
    "model_margin": -3.5,
-   "blend_margin": 13.5184,
+   "blend_margin": 14.0044,
    "proj_total": 52.01,
    "factors": [
     "injuries: home -0.2, away -0.5",
@@ -165,15 +165,15 @@
      "market": "spread",
      "side": "away",
      "team": "Louisville",
-     "line": 14.0,
-     "price": -105.0,
+     "line": 14.5,
+     "price": -110.0,
      "proj": -3.5,
-     "prob": 0.5128,
-     "edge": 17.2,
+     "prob": 0.5132,
+     "edge": 17.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Louisville +14 (spread)",
+     "selection": "Louisville +14.5 (spread)",
      "game_id": "rec_0f9d03d2d8c244",
      "game": "Louisville @ Auburn",
      "priority": "primary",
@@ -203,9 +203,9 @@
      "line": 0.0,
      "price": -485.0,
      "price_estimated": false,
-     "proj": 13.52,
-     "prob": 0.8161,
-     "edge": -0.013,
+     "proj": 14.0,
+     "prob": 0.8258,
+     "edge": -0.0033,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -225,13 +225,13 @@
      "kind": "spread",
      "side": "away",
      "team": "Louisville",
-     "base_line": 14.0,
-     "line": 20.0,
+     "base_line": 14.5,
+     "line": 20.5,
      "price": 0.0,
-     "prob": 0.6423,
-     "push": 0.0233,
+     "prob": 0.653,
+     "push": 0,
      "crosses": [],
-     "selection": "Louisville +14 -> +20",
+     "selection": "Louisville +14.5 -> +20.5",
      "game_id": "rec_0f9d03d2d8c244",
      "game": "Louisville @ Auburn",
      "priority": "secondary",
@@ -259,23 +259,23 @@
    "alt_spreads": [
     {
      "team": "Auburn",
-     "line": -17.0,
-     "prob": 0.3811
+     "line": -17.5,
+     "prob": 0.393
     },
     {
      "team": "Louisville",
-     "line": 11.0,
-     "prob": 0.4362
+     "line": 11.5,
+     "prob": 0.4484
     },
     {
      "team": "Auburn",
-     "line": -11.0,
-     "prob": 0.5386
+     "line": -11.5,
+     "prob": 0.5516
     },
     {
      "team": "Louisville",
-     "line": 17.0,
-     "prob": 0.5927
+     "line": 17.5,
+     "prob": 0.607
     }
    ]
   },
@@ -430,8 +430,8 @@
    "frozen": false,
    "line": 3.5,
    "total_line": 53.5,
-   "model_margin": 5.1,
-   "blend_margin": 4.1384,
+   "model_margin": 5.199999999999999,
+   "blend_margin": 4.172,
    "proj_total": 51.8635,
    "factors": [
     "travel +0.3 to home",
@@ -451,9 +451,9 @@
      "team": "Dallas Cowboys",
      "line": -3.5,
      "price": -107.0,
-     "proj": 5.1,
-     "prob": 0.5206,
-     "edge": 1.9,
+     "proj": 5.199999999999999,
+     "prob": 0.5216,
+     "edge": 2.0,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -487,9 +487,9 @@
      "line": 0.0,
      "price": -183.0,
      "price_estimated": false,
-     "proj": 4.14,
-     "prob": 0.6309,
-     "edge": -0.0157,
+     "proj": 4.17,
+     "prob": 0.6319,
+     "edge": -0.0147,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -507,17 +507,17 @@
     {
      "market": "teaser_leg",
      "kind": "spread",
-     "side": "away",
-     "team": "New York Giants",
-     "base_line": 3.5,
-     "line": 9.5,
+     "side": "home",
+     "team": "Dallas Cowboys",
+     "base_line": -3.5,
+     "line": 2.5,
      "price": 0.0,
-     "prob": 0.6918,
+     "prob": 0.6923,
      "push": 0,
      "crosses": [
-      7
+      3
      ],
-     "selection": "New York Giants +3.5 -> +9.5 (crosses 7)",
+     "selection": "Dallas Cowboys -3.5 -> +2.5 (crosses 3)",
      "game_id": "rec_1367844b27f442",
      "game": "New York Giants @ Dallas Cowboys",
      "priority": "secondary",
@@ -546,22 +546,22 @@
     {
      "team": "Dallas Cowboys",
      "line": -6.5,
-     "prob": 0.404
+     "prob": 0.405
     },
     {
      "team": "New York Giants",
      "line": 0.5,
-     "prob": 0.3887
+     "prob": 0.3877
     },
     {
      "team": "Dallas Cowboys",
      "line": -0.5,
-     "prob": 0.6113
+     "prob": 0.6123
     },
     {
      "team": "New York Giants",
      "line": 6.5,
-     "prob": 0.596
+     "prob": 0.595
     }
    ]
   },
@@ -1419,8 +1419,8 @@
    "frozen": false,
    "line": 6.5,
    "total_line": 52.5,
-   "model_margin": 16.7,
-   "blend_margin": 6.7884,
+   "model_margin": 16.5,
+   "blend_margin": 6.7828,
    "proj_total": 53.425999999999995,
    "factors": [
     "injuries: home -0.27, away -0.35",
@@ -1436,9 +1436,9 @@
      "team": "LSU",
      "line": -6.5,
      "price": -115.0,
-     "proj": 16.7,
-     "prob": 0.5077,
-     "edge": 10.3,
+     "proj": 16.5,
+     "prob": 0.5075,
+     "edge": 10.1,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1472,9 +1472,9 @@
      "line": 0.0,
      "price": 225.0,
      "price_estimated": false,
-     "proj": 6.79,
-     "prob": 0.3255,
-     "edge": 0.0178,
+     "proj": 6.78,
+     "prob": 0.3257,
+     "edge": 0.018,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -1492,17 +1492,17 @@
     {
      "market": "teaser_leg",
      "kind": "spread",
-     "side": "home",
-     "team": "LSU",
-     "base_line": -6.5,
-     "line": -0.5,
+     "side": "away",
+     "team": "Iowa State",
+     "base_line": 6.5,
+     "line": 12.5,
      "price": 0.0,
-     "prob": 0.6357,
+     "prob": 0.6358,
      "push": 0,
      "crosses": [
-      3
+      7
      ],
-     "selection": "LSU -6.5 -> -0.5 (crosses 3)",
+     "selection": "Iowa State +6.5 -> +12.5 (crosses 7)",
      "game_id": "rec_62df4b88438643",
      "game": "Iowa State @ LSU",
      "priority": "secondary",
@@ -1531,22 +1531,22 @@
     {
      "team": "LSU",
      "line": -9.5,
-     "prob": 0.4173
+     "prob": 0.4171
     },
     {
      "team": "Iowa State",
      "line": 3.5,
-     "prob": 0.4212
+     "prob": 0.4214
     },
     {
      "team": "LSU",
      "line": -3.5,
-     "prob": 0.5788
+     "prob": 0.5786
     },
     {
      "team": "Iowa State",
      "line": 9.5,
-     "prob": 0.5827
+     "prob": 0.5829
     }
    ]
   },
@@ -1558,8 +1558,8 @@
    "frozen": false,
    "line": 17.5,
    "total_line": 49.5,
-   "model_margin": 13.099999999999998,
-   "blend_margin": 17.36,
+   "model_margin": 12.900000000000002,
+   "blend_margin": 17.3544,
    "proj_total": 51.217999999999996,
    "factors": [
     "rest -0.6 to home",
@@ -1576,9 +1576,9 @@
      "team": "BYU",
      "line": 17.5,
      "price": -115.0,
-     "proj": 13.099999999999998,
-     "prob": 0.5037,
-     "edge": 5.0,
+     "proj": 12.900000000000002,
+     "prob": 0.5039,
+     "edge": 5.2,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1612,9 +1612,9 @@
      "line": 0.0,
      "price": 600.0,
      "price_estimated": false,
-     "proj": 17.36,
-     "prob": 0.1225,
-     "edge": -0.0203,
+     "proj": 17.35,
+     "prob": 0.1226,
+     "edge": -0.0202,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -1637,7 +1637,7 @@
      "base_line": 17.5,
      "line": 23.5,
      "price": 0.0,
-     "prob": 0.6444,
+     "prob": 0.6445,
      "push": 0,
      "crosses": [],
      "selection": "BYU +17.5 -> +23.5",
@@ -1669,22 +1669,22 @@
     {
      "team": "Georgia",
      "line": -20.5,
-     "prob": 0.4041
+     "prob": 0.404
     },
     {
      "team": "BYU",
      "line": 14.5,
-     "prob": 0.4401
+     "prob": 0.4402
     },
     {
      "team": "Georgia",
      "line": -14.5,
-     "prob": 0.5599
+     "prob": 0.5598
     },
     {
      "team": "BYU",
      "line": 20.5,
-     "prob": 0.5959
+     "prob": 0.596
     }
    ]
   },
@@ -1839,8 +1839,8 @@
    "frozen": false,
    "line": -10.0,
    "total_line": 55.5,
-   "model_margin": -2.3,
-   "blend_margin": -9.7872,
+   "model_margin": -2.4,
+   "blend_margin": -9.79,
    "proj_total": 54.733,
    "factors": [
     "weather +0.1 to home",
@@ -1858,9 +1858,9 @@
      "team": "Louisiana Tech",
      "line": 10.0,
      "price": -105.0,
-     "proj": -2.3,
-     "prob": 0.5057,
-     "edge": 7.6,
+     "proj": -2.4,
+     "prob": 0.5056,
+     "edge": 7.5,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1895,8 +1895,8 @@
      "price": 310.0,
      "price_estimated": false,
      "proj": -9.79,
-     "prob": 0.2572,
-     "edge": 0.0133,
+     "prob": 0.2571,
+     "edge": 0.0132,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -1919,7 +1919,7 @@
      "base_line": 10.0,
      "line": 16.0,
      "price": 0.0,
-     "prob": 0.6375,
+     "prob": 0.6374,
      "push": 0.0234,
      "crosses": [],
      "selection": "Louisiana Tech +10 -> +16",
@@ -1956,7 +1956,7 @@
     {
      "team": "Memphis",
      "line": -13.0,
-     "prob": 0.3904
+     "prob": 0.3905
     },
     {
      "team": "Louisiana Tech",
@@ -1966,7 +1966,7 @@
     {
      "team": "Memphis",
      "line": -7.0,
-     "prob": 0.546
+     "prob": 0.5461
     }
    ]
   },
@@ -1978,8 +1978,8 @@
    "frozen": false,
    "line": 1.5,
    "total_line": 63.5,
-   "model_margin": -3.3000000000000007,
-   "blend_margin": 1.3712,
+   "model_margin": -3.1999999999999993,
+   "blend_margin": 1.374,
    "proj_total": 61.642,
    "factors": [
     "injuries: home -0.02, away -0.27",
@@ -1995,9 +1995,9 @@
      "team": "Miami",
      "line": 1.5,
      "price": -120.0,
-     "proj": -3.3000000000000007,
-     "prob": 0.5034,
-     "edge": 4.6,
+     "proj": -3.1999999999999993,
+     "prob": 0.5033,
+     "edge": 4.5,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2032,8 +2032,8 @@
      "price": -110.0,
      "price_estimated": false,
      "proj": 1.37,
-     "prob": 0.5364,
-     "edge": 0.0126,
+     "prob": 0.5365,
+     "edge": 0.0127,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2056,7 +2056,7 @@
      "base_line": 1.5,
      "line": 7.5,
      "price": 0.0,
-     "prob": 0.643,
+     "prob": 0.6429,
      "push": 0,
      "crosses": [
       3,
@@ -2096,12 +2096,12 @@
     {
      "team": "Miami",
      "line": -1.5,
-     "prob": 0.4268
+     "prob": 0.4267
     },
     {
      "team": "Utah",
      "line": 1.5,
-     "prob": 0.5732
+     "prob": 0.5733
     },
     {
      "team": "Miami",
@@ -2255,11 +2255,10 @@
    "frozen": false,
    "line": -2.5,
    "total_line": 47.5,
-   "model_margin": 0.40000000000000036,
-   "blend_margin": -2.4216,
+   "model_margin": 0.5999999999999996,
+   "blend_margin": -2.416,
    "proj_total": 49.937999999999995,
    "factors": [
-    "weather -0.0 to home",
     "injuries: home -0.32, away -0.24",
     "weather: 59F, wind 10mph, precip 0% | sev=0.00 | open-meteo"
    ],
@@ -2273,9 +2272,9 @@
      "team": "Nebraska",
      "line": 2.5,
      "price": -110.0,
-     "proj": 0.40000000000000036,
-     "prob": 0.5021,
-     "edge": 2.8,
+     "proj": 0.5999999999999996,
+     "prob": 0.5022,
+     "edge": 3.0,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2310,8 +2309,8 @@
      "price": -135.0,
      "price_estimated": false,
      "proj": -2.42,
-     "prob": 0.5641,
-     "edge": -0.0104,
+     "prob": 0.5639,
+     "edge": -0.0105,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2334,7 +2333,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.6416,
+     "prob": 0.6417,
      "push": 0,
      "crosses": [
       3,
@@ -2369,22 +2368,22 @@
     {
      "team": "Nebraska",
      "line": -0.5,
-     "prob": 0.4247
+     "prob": 0.4249
     },
     {
      "team": "Florida",
      "line": -5.5,
-     "prob": 0.4155
+     "prob": 0.4153
     },
     {
      "team": "Nebraska",
      "line": 5.5,
-     "prob": 0.5845
+     "prob": 0.5847
     },
     {
      "team": "Florida",
      "line": 0.5,
-     "prob": 0.5753
+     "prob": 0.5751
     }
    ]
   },
@@ -2590,18 +2589,18 @@
      "side": "away",
      "team": "Baltimore Ravens",
      "line": 0.0,
-     "price": 393.0,
+     "price": 394.0,
      "price_estimated": false,
      "proj": 9.69,
      "prob": 0.2168,
-     "edge": 0.014,
+     "edge": 0.0144,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Baltimore Ravens ML +393",
+     "selection": "Baltimore Ravens ML +394",
      "game_id": "rec_b54f8f061d2d44",
      "game": "Baltimore Ravens @ Cincinnati Bengals",
      "priority": "primary",
@@ -2676,8 +2675,8 @@
    "frozen": false,
    "line": -2.5,
    "total_line": 38.5,
-   "model_margin": -4.1,
-   "blend_margin": -2.5476,
+   "model_margin": -4.0,
+   "blend_margin": -2.5448,
    "proj_total": 43.684,
    "factors": [
     "injuries: home -0.19, away -0.14",
@@ -2693,9 +2692,9 @@
      "team": "Oklahoma",
      "line": -2.5,
      "price": -110.0,
-     "proj": -4.1,
-     "prob": 0.5013,
-     "edge": 1.7,
+     "proj": -4.0,
+     "prob": 0.5012,
+     "edge": 1.6,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2729,9 +2728,9 @@
      "line": 0.0,
      "price": -135.0,
      "price_estimated": false,
-     "proj": -2.55,
-     "prob": 0.5674,
-     "edge": -0.0071,
+     "proj": -2.54,
+     "prob": 0.5673,
+     "edge": -0.0072,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2789,22 +2788,22 @@
     {
      "team": "Wisconsin",
      "line": -0.5,
-     "prob": 0.4215
+     "prob": 0.4216
     },
     {
      "team": "Oklahoma",
      "line": -5.5,
-     "prob": 0.4187
+     "prob": 0.4186
     },
     {
      "team": "Wisconsin",
      "line": 5.5,
-     "prob": 0.5813
+     "prob": 0.5814
     },
     {
      "team": "Oklahoma",
      "line": 0.5,
-     "prob": 0.5785
+     "prob": 0.5784
     }
    ]
   },
@@ -2869,18 +2868,18 @@
      "side": "away",
      "team": "Houston Texans",
      "line": 0.0,
-     "price": 148.0,
+     "price": 149.0,
      "price_estimated": false,
      "proj": 3.53,
      "prob": 0.3877,
-     "edge": -0.0156,
+     "edge": -0.0139,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Houston Texans ML +148",
+     "selection": "Houston Texans ML +149",
      "game_id": "rec_d3f46f29eb1b4a",
      "game": "Houston Texans @ Green Bay Packers",
      "priority": "primary",
@@ -3576,18 +3575,18 @@
      "side": "away",
      "team": "Buffalo Bills",
      "line": 0.0,
-     "price": -1240.0,
+     "price": -1260.0,
      "price_estimated": false,
      "proj": -17.06,
      "prob": 0.9159,
-     "edge": -0.0094,
+     "edge": -0.0105,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Buffalo Bills ML -1240",
+     "selection": "Buffalo Bills ML -1260",
      "game_id": "rec_f3e2459de20247",
      "game": "Buffalo Bills @ Miami Dolphins",
      "priority": "primary",
