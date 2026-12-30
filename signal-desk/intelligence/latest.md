@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2026-12-29
+# Signal Desk intelligence report, 2026-12-30
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
