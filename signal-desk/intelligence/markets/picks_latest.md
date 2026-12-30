@@ -41,7 +41,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +0.9% | No Play | 0 |
 | Penn State @ Kentucky | spread | Penn State +1.5 (spread) | 51% | +3.2 pts | No Play | 0 |
 | Penn State @ Kentucky | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
-| Penn State @ Kentucky | moneyline | Penn State ML +120 | 44% | -1.0% | No Play | 0 |
+| Penn State @ Kentucky | moneyline | Penn State ML +124 | 44% | -0.2% | No Play | 0 |
 | Baylor @ Missouri | spread | Baylor +2.5 (spread) | 50% | +0.9 pts | No Play | 0 |
 | Baylor @ Missouri | total | Over 43.5 | 54% | +3.6 pts | Lean | 0.5 |
 | Baylor @ Missouri | moneyline | Baylor ML +120 | 44% | -1.8% | No Play | 0 |
@@ -83,7 +83,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +113 | 47% | -0.2% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | Atlanta Falcons +3 (spread) | 53% | +3.0 pts | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 44.5 | 56% | +1.6 pts | Lean | 0.5 |
-| New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +129 | 44% | -0.1% | No Play | 0 |
+| New Orleans Saints @ Atlanta Falcons | moneyline | Atlanta Falcons ML +123 | 45% | -0.2% | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | spread | Carolina Panthers +3.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | total | Over 45.5 | 51% | +0.2 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +154 | 40% | +0.1% | No Play | 0 |
@@ -95,7 +95,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | +3.4% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +10.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +402 | 22% | +1.8% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +400 | 22% | +1.7% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 41.5 | 53% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +147 | 39% | -1.7% | No Play | 0 |
@@ -120,8 +120,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 53.5 + Under 44.5: model 33.7%, needs +273 to break even (reference payout +273), edge +6.9%, Strong Play
 - Under 53.5 + Under 51.5: model 33.6%, needs +274 to break even (reference payout +274), edge +6.9%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +195: model 24.1%, needs +463 to break even (reference payout +463), edge +6.4%, Strong Play
+- Under 53.5 + Atlanta Falcons +3 (spread): model 31.9%, needs +280 to break even (reference payout +280), edge +5.6%, Strong Play
 - Under 53.5 + Tennessee Titans +2.5 (spread): model 32.6%, needs +266 to break even (reference payout +266), edge +5.3%, Strong Play
-- Under 53.5 + Tampa Bay Buccaneers ML +163: model 25.1%, needs +402 to break even (reference payout +402), edge +5.2%, Strong Play
 
 ### NFL Best 6-point teasers
 
