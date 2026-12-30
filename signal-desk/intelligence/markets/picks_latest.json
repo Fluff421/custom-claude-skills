@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:28:16+00:00",
+ "generated_at": "2026-12-30T18:33:42+00:00",
  "date": "2026-12-30",
  "games": [
   {
@@ -285,10 +285,10 @@
    "league": "NFL",
    "date": "2027-01-03",
    "frozen": false,
-   "line": 5.5,
+   "line": 6.0,
    "total_line": 49.5,
    "model_margin": 2.6,
-   "blend_margin": 4.6936,
+   "blend_margin": 5.0256,
    "proj_total": 48.052,
    "factors": [
     "revenge -0.3 to home",
@@ -307,7 +307,7 @@
      "side": "away",
      "team": "Detroit Lions",
      "line": 5.5,
-     "price": -109.0,
+     "price": -113.0,
      "proj": 2.6,
      "prob": 0.526,
      "edge": 2.4,
@@ -324,7 +324,7 @@
      "market": "total",
      "side": "under",
      "line": 49.5,
-     "price": -109.0,
+     "price": -112.0,
      "proj": 48.05,
      "prob": 0.5489,
      "edge": 1.45,
@@ -366,15 +366,15 @@
      "kind": "spread",
      "side": "away",
      "team": "Detroit Lions",
-     "base_line": 5.5,
-     "line": 11.5,
+     "base_line": 6.0,
+     "line": 12.0,
      "price": 0.0,
-     "prob": 0.7344,
-     "push": 0,
+     "prob": 0.7258,
+     "push": 0.0245,
      "crosses": [
       7
      ],
-     "selection": "Detroit Lions +5.5 -> +11.5 (crosses 7)",
+     "selection": "Detroit Lions +6 -> +12 (crosses 7)",
      "game_id": "rec_0ff59189574844",
      "game": "Detroit Lions @ Chicago Bears",
      "priority": "secondary",
@@ -402,23 +402,23 @@
    "alt_spreads": [
     {
      "team": "Chicago Bears",
-     "line": -8.5,
-     "prob": 0.3506
+     "line": -9.0,
+     "prob": 0.3329
     },
     {
      "team": "Detroit Lions",
-     "line": 2.5,
-     "prob": 0.4293
+     "line": 3.0,
+     "prob": 0.4193
     },
     {
      "team": "Chicago Bears",
-     "line": -2.5,
-     "prob": 0.5707
+     "line": -3.0,
+     "prob": 0.5268
     },
     {
      "team": "Detroit Lions",
-     "line": 8.5,
-     "prob": 0.6494
+     "line": 9.0,
+     "prob": 0.6398
     }
    ]
   },
