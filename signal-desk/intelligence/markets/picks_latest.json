@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T05:38:47+00:00",
- "date": "2026-12-29",
+ "generated_at": "2026-12-30T06:27:01+00:00",
+ "date": "2026-12-30",
  "games": [
   {
    "game_id": "rec_08c8bf8a85ee42",
@@ -840,283 +840,6 @@
      "team": "Washington Commanders",
      "line": 9.5,
      "prob": 0.5886
-    }
-   ]
-  },
-  {
-   "game_id": "rec_21ac77c7632948",
-   "game": "Houston @ Oregon",
-   "league": "NCAAF",
-   "date": "2026-12-29",
-   "frozen": true,
-   "line": 6.5,
-   "total_line": 59.5,
-   "model_margin": 8.299999999999999,
-   "blend_margin": 6.5476,
-   "proj_total": 58.318000000000005,
-   "factors": [
-    "injuries: home -0.38, away -0.28",
-    "weather: indoor | sev=0.00"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "Oregon",
-     "line": -6.0,
-     "price": -110.0,
-     "proj": 8.299999999999999,
-     "prob": 0.5016,
-     "edge": 2.2,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Oregon -6 (spread)",
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "under",
-     "line": 59.5,
-     "price": -110.0,
-     "proj": 58.32,
-     "prob": 0.5145,
-     "edge": 1.18,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Under 59.5",
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Houston",
-     "line": 0.0,
-     "price": 194,
-     "price_estimated": true,
-     "proj": 6.55,
-     "prob": 0.3313,
-     "edge": -0.0088,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Houston ML +194 (price estimated from the line)",
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Houston",
-     "base_line": 6.5,
-     "line": 12.5,
-     "price": 0.0,
-     "prob": 0.6406,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Houston +6.5 -> +12.5 (crosses 7)",
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "under",
-     "base_line": 59.5,
-     "line": 65.5,
-     "price": 0.0,
-     "prob": 0.6782,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Under 59.5 -> 65.5",
-     "game_id": "rec_21ac77c7632948",
-     "game": "Houston @ Oregon",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Oregon",
-     "line": -9.5,
-     "prob": 0.4111
-    },
-    {
-     "team": "Houston",
-     "line": 3.5,
-     "prob": 0.4274
-    },
-    {
-     "team": "Oregon",
-     "line": -3.5,
-     "prob": 0.5726
-    },
-    {
-     "team": "Houston",
-     "line": 9.5,
-     "prob": 0.5889
-    }
-   ]
-  },
-  {
-   "game_id": "rec_2b062a0663fb42",
-   "game": "East Carolina @ South Carolina",
-   "league": "NCAAF",
-   "date": "2026-12-29",
-   "frozen": true,
-   "line": 14.5,
-   "total_line": 47.5,
-   "model_margin": 15.3,
-   "blend_margin": 14.5,
-   "proj_total": 49.959999999999994,
-   "factors": [
-    "weather -0.4 to home",
-    "injuries: home -0.45, away -0.0",
-    "weather: 48F, wind 9mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "home",
-     "team": "South Carolina",
-     "line": -14.0,
-     "price": -110.0,
-     "proj": 15.3,
-     "prob": 0.5004,
-     "edge": 0.5,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "South Carolina -14 (spread)",
-     "game_id": "rec_2b062a0663fb42",
-     "game": "East Carolina @ South Carolina",
-     "priority": "primary",
-     "pro_favorite": true
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 47.5,
-     "price": -110.0,
-     "proj": 49.96,
-     "prob": 0.53,
-     "edge": 2.46,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 47.5",
-     "game_id": "rec_2b062a0663fb42",
-     "game": "East Carolina @ South Carolina",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "East Carolina",
-     "line": 0.0,
-     "price": 490,
-     "price_estimated": true,
-     "proj": 14.5,
-     "prob": 0.1658,
-     "edge": -0.0037,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "East Carolina ML +490 (price estimated from the line)",
-     "game_id": "rec_2b062a0663fb42",
-     "game": "East Carolina @ South Carolina",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "East Carolina",
-     "base_line": 14.5,
-     "line": 20.5,
-     "price": 0.0,
-     "prob": 0.6428,
-     "push": 0,
-     "crosses": [],
-     "selection": "East Carolina +14.5 -> +20.5",
-     "game_id": "rec_2b062a0663fb42",
-     "game": "East Carolina @ South Carolina",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 47.5,
-     "line": 41.5,
-     "price": 0.0,
-     "prob": 0.706,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 47.5 -> 41.5",
-     "game_id": "rec_2b062a0663fb42",
-     "game": "East Carolina @ South Carolina",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "South Carolina",
-     "line": -17.5,
-     "prob": 0.4058
-    },
-    {
-     "team": "East Carolina",
-     "line": 11.5,
-     "prob": 0.4354
-    },
-    {
-     "team": "South Carolina",
-     "line": -11.5,
-     "prob": 0.5646
-    },
-    {
-     "team": "East Carolina",
-     "line": 17.5,
-     "prob": 0.5942
     }
    ]
   },
@@ -2525,145 +2248,6 @@
    ]
   },
   {
-   "game_id": "rec_aa7bc4d1c37344",
-   "game": "Oklahoma State @ Clemson",
-   "league": "NCAAF",
-   "date": "2026-12-29",
-   "frozen": true,
-   "line": 5.5,
-   "total_line": 49.5,
-   "model_margin": -5.700000000000001,
-   "blend_margin": 5.178,
-   "proj_total": 51.316,
-   "factors": [
-    "injuries: home -0.47, away -0.2",
-    "weather: 52F, wind 8mph, precip 0% | sev=0.00 | open-meteo"
-   ],
-   "total_factor_why": [
-    "injuries -0.1"
-   ],
-   "picks": [
-    {
-     "market": "spread",
-     "side": "away",
-     "team": "Oklahoma State",
-     "line": 4.0,
-     "price": -110.0,
-     "proj": -5.700000000000001,
-     "prob": 0.5074,
-     "edge": 10.0,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Oklahoma State +4 (spread)",
-     "game_id": "rec_aa7bc4d1c37344",
-     "game": "Oklahoma State @ Clemson",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "total",
-     "side": "over",
-     "line": 49.5,
-     "price": -110.0,
-     "proj": 51.32,
-     "prob": 0.5222,
-     "edge": 1.82,
-     "edge_unit": "pts",
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Over 49.5",
-     "game_id": "rec_aa7bc4d1c37344",
-     "game": "Oklahoma State @ Clemson",
-     "priority": "primary",
-     "pro_favorite": false
-    },
-    {
-     "market": "moneyline",
-     "side": "away",
-     "team": "Oklahoma State",
-     "line": 0.0,
-     "price": 174,
-     "price_estimated": true,
-     "proj": 5.18,
-     "prob": 0.3651,
-     "edge": 0.0001,
-     "edge_unit": "prob",
-     "price_source": "estimated",
-     "quote_captured_at": null,
-     "quote_snapshot_id": null,
-     "tier": "No Play",
-     "units": 0.0,
-     "selection": "Oklahoma State ML +174 (price estimated from the line)",
-     "game_id": "rec_aa7bc4d1c37344",
-     "game": "Oklahoma State @ Clemson",
-     "priority": "primary",
-     "pro_favorite": false
-    }
-   ],
-   "teaser_legs": [
-    {
-     "market": "teaser_leg",
-     "kind": "spread",
-     "side": "away",
-     "team": "Oklahoma State",
-     "base_line": 5.5,
-     "line": 11.5,
-     "price": 0.0,
-     "prob": 0.6484,
-     "push": 0,
-     "crosses": [
-      7
-     ],
-     "selection": "Oklahoma State +5.5 -> +11.5 (crosses 7)",
-     "game_id": "rec_aa7bc4d1c37344",
-     "game": "Oklahoma State @ Clemson",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    },
-    {
-     "market": "teaser_leg",
-     "kind": "total",
-     "side": "over",
-     "base_line": 49.5,
-     "line": 43.5,
-     "price": 0.0,
-     "prob": 0.6922,
-     "push": 0.0,
-     "crosses": [],
-     "selection": "Over 49.5 -> 43.5",
-     "game_id": "rec_aa7bc4d1c37344",
-     "game": "Oklahoma State @ Clemson",
-     "priority": "secondary",
-     "tier": "No Play",
-     "units": 0.0
-    }
-   ],
-   "alt_spreads": [
-    {
-     "team": "Clemson",
-     "line": -8.5,
-     "prob": 0.4012
-    },
-    {
-     "team": "Oklahoma State",
-     "line": 2.5,
-     "prob": 0.4289
-    },
-    {
-     "team": "Clemson",
-     "line": -2.5,
-     "prob": 0.5711
-    },
-    {
-     "team": "Oklahoma State",
-     "line": 8.5,
-     "prob": 0.5988
-    }
-   ]
-  },
-  {
    "game_id": "rec_ab06f65ccd7646",
    "game": "Florida @ Nebraska",
    "league": "NCAAF",
@@ -3006,18 +2590,18 @@
      "side": "away",
      "team": "Baltimore Ravens",
      "line": 0.0,
-     "price": 394.0,
+     "price": 393.0,
      "price_estimated": false,
      "proj": 9.69,
      "prob": 0.2168,
-     "edge": 0.0144,
+     "edge": 0.014,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Baltimore Ravens ML +394",
+     "selection": "Baltimore Ravens ML +393",
      "game_id": "rec_b54f8f061d2d44",
      "game": "Baltimore Ravens @ Cincinnati Bengals",
      "priority": "primary",
@@ -3285,18 +2869,18 @@
      "side": "away",
      "team": "Houston Texans",
      "line": 0.0,
-     "price": 148.0,
+     "price": 149.0,
      "price_estimated": false,
      "proj": 3.53,
      "prob": 0.3877,
-     "edge": -0.0156,
+     "edge": -0.0139,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Houston Texans ML +148",
+     "selection": "Houston Texans ML +149",
      "game_id": "rec_d3f46f29eb1b4a",
      "game": "Houston Texans @ Green Bay Packers",
      "priority": "primary",
