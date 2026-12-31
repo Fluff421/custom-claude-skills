@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T17:38:47.258417+00:00",
- "snapshot_age_hours": 23.6,
+ "generated_at": "2026-12-31T18:38:43.535983+00:00",
+ "snapshot_age_hours": 24.6,
  "games": [
   {
    "game": "Baylor @ Missouri",
@@ -162,7 +162,7 @@
    "splash_home_margin": 3.5,
    "splash_total": 67.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 69.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_b4523346009d47",
    "model_status": "",
@@ -187,8 +187,8 @@
     "prob": 0.543,
     "edge": 3.55,
     "proj": 63.95,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "under",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 73.5 (teased)",
      "prob": 0.7687
@@ -197,8 +197,8 @@
    "moneyline": {
     "pick": "Ole Miss ML -176",
     "tier": "No Play",
-    "prob": 0.6403,
-    "edge": 0.0026,
+    "prob": 0.6576,
+    "edge": 0.0199,
     "model_ml_side": "away"
    }
   },
@@ -670,35 +670,35 @@
     "pick": "Jacksonville Jaguars -6.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5293,
-    "edge": 1.18,
+    "prob": 0.5343,
+    "edge": 1.38,
     "proj": 10.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Jacksonville Jaguars -0.5 (teased)",
-     "prob": 0.7109
+     "prob": 0.7162
     }
    },
    "total": {
-    "pick": "Over 43.5",
-    "side": "over",
+    "pick": "Under 43.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5004,
-    "edge": 0.01,
-    "proj": 43.51,
+    "prob": 0.5042,
+    "edge": 0.12,
+    "proj": 43.38,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.7261
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7298
     }
    },
    "moneyline": {
-    "pick": "Washington Commanders ML +241",
+    "pick": "Jacksonville Jaguars ML -298",
     "tier": "No Play",
-    "prob": 0.2729,
-    "edge": -0.0203,
+    "prob": 0.7318,
+    "edge": -0.0169,
     "model_ml_side": "home"
    }
   },
