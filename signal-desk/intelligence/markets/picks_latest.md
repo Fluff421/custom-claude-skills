@@ -1,4 +1,4 @@
-# Signal Desk: every bet, every game (2026-12-30)
+# Signal Desk: every bet, every game (2026-12-31)
 
 All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays. Teasers and other bets are secondary and tracked.
 
@@ -19,14 +19,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +320 | 26% | +2.1% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +9.5 (spread) | 52% | +6.8 pts | No Play | 0 |
-| SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
+| SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +280 | 27% | +0.5% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.6% | No Play | 0 |
 | USC @ Ole Miss | spread | USC +3.5 (spread) | 50% | +0.7 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 68.5 | 55% | +3.9 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +145 | 41% | +0.1% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +150 | 41% | +1.0% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Oklahoma -2.5 (spread) | 50% | +1.5 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -142 | 57% | -1.7% | No Play | 0 |
