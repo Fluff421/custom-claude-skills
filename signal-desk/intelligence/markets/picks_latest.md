@@ -20,7 +20,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +320 | 26% | +2.1% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +9.5 (spread) | 52% | +6.8 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
-| SMU @ UCLA | moneyline | SMU ML +270 | 28% | +0.8% | No Play | 0 |
+| SMU @ UCLA | moneyline | SMU ML +280 | 27% | +0.5% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.6% | No Play | 0 |
@@ -68,7 +68,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +194 | 36% | +1.6% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | +3.3 pts | Lean | 0.5 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -157 | 64% | +2.8% | No Play | 0 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 64% | +2.7% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +251 | 27% | -1.7% | No Play | 0 |
@@ -83,13 +83,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +154 | 40% | +0.4% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 54% | +1.1 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +321 | 28% | +4.4% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +316 | 28% | +4.1% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | +3.5% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +11.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +433 | 20% | +1.5% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +435 | 20% | +1.5% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 41.5 | 53% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +146 | 39% | -1.9% | No Play | 0 |

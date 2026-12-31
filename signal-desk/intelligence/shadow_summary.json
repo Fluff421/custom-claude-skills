@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-31T03:39:00+00:00",
+  "updated_at_utc": "2026-12-31T04:39:13+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 92,
@@ -36,21 +36,21 @@
     "weather_delta_nonzero": 7
   },
   "efficiency_gate": {
-    "n": 64,
+    "n": 65,
     "min_games": 30,
-    "fpi_brier": 0.2758,
-    "shadow_brier": 0.2685,
-    "brier_gain": 0.0073,
+    "fpi_brier": 0.2763,
+    "shadow_brier": 0.2691,
+    "brier_gain": 0.0072,
     "gate_met": true,
     "promote_eligible": true,
     "shadow_only": true
   },
   "totals_gate": {
-    "n": 64,
+    "n": 65,
     "min_games": 30,
-    "base_brier": 0.2453,
-    "shadow_brier": 0.2465,
-    "brier_gain": -0.0012,
+    "base_brier": 0.2454,
+    "shadow_brier": 0.2469,
+    "brier_gain": -0.0015,
     "gate_met": true,
     "promote_eligible": false,
     "shadow_only": true
