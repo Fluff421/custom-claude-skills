@@ -18,12 +18,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +10.5 (spread) | 52% | +8.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +320 | 26% | +2.1% | No Play | 0 |
-| Miami @ Utah | spread | Miami +1.5 (spread) | 51% | +4.5 pts | No Play | 0 |
-| Miami @ Utah | total | Under 60.5 | 51% | +1.0 pts | No Play | 0 |
-| Miami @ Utah | moneyline | Miami ML -112 | 54% | +1.5% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +8.5 (spread) | 52% | +5.8 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
-| SMU @ UCLA | moneyline | SMU ML +240 | 30% | +0.5% | No Play | 0 |
+| SMU @ UCLA | moneyline | SMU ML +260 | 30% | +2.1% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
 | Florida @ Nebraska | moneyline | Florida ML -135 | 56% | -1.6% | No Play | 0 |
@@ -86,13 +83,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +154 | 40% | +0.4% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 54% | +1.1 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +319 | 28% | +4.3% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +320 | 28% | +4.3% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | +3.5% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +11.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +433 | 20% | +1.5% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +434 | 20% | +1.5% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 41.5 | 53% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +146 | 39% | -1.9% | No Play | 0 |
