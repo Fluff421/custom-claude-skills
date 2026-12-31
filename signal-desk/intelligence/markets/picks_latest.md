@@ -78,16 +78,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +164 | 41% | +3.6% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +10.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +451 | 20% | +2.2% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +440 | 20% | +1.8% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 40.5 | 53% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +148 | 39% | -1.7% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -15.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 39.5 | 52% | +0.5 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +850 | 10% | -0.9% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +820 | 10% | -1.2% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 51% | +0.9 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | total | Over 43.5 | 53% | +0.7 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +920 | 10% | -0.3% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | total | Over 44.5 | 51% | +0.4 pts | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +890 | 10% | -0.6% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 62% | +3.5% | Lean | 0.5 |
