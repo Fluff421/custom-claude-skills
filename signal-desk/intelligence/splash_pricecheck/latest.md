@@ -1,10 +1,10 @@
-# Pick-time check at the newest Splash lines, 2026-12-31 08:39Z
+# Pick-time check at the newest Splash lines, 2026-12-31 09:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 16 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-12 Lean-or-better plays at the current Splash lines (27 games checked).
+13 Lean-or-better plays at the current Splash lines (27 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
@@ -15,11 +15,12 @@ Warning: the newest Splash snapshot is 15 hours old. Paste a fresh File 1 dump b
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 44.5 | Lean | 53.8% | 3.1 |  |
 | Texas @ Wake Forest | 2027-01-01 | total | Over 43.5 | Lean | 53.1% | 2.52 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -6.5 | Lean | 52.9% | 1.18 |  |
+| Denver Broncos @ New England Patriots | 2027-01-03 | spread | Denver Broncos -2.5 | Lean | 53.3% | 1.31 |  |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +4.5 | Lean | 53.6% | 1.44 |  |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 44.5 | Lean | 55.7% | 1.69 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -3 | Lean | 53.5% | 1.41 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | total | Under 53.5 | Lean | 60.9% | 3.26 |  |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.5% | 1.41 |  |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 52.7% | 1.08 |  |
 
 Tier or side changed since the early-week line:
 
