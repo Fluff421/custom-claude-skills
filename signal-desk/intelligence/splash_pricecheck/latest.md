@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-31 00:01Z
+# Pick-time check at the newest Splash lines, 2026-12-31 00:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -29,9 +29,9 @@ Tier or side changed since the early-week line:
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03 | spread | Arizona Cardinals +5.5 | No Play | 50.5% | 0.17 | was away No Play at the early line |
 | Minnesota Vikings @ New York Jets | 2027-01-03 | total | Under 38.5 | No Play | 52.8% | 0.84 | was under Lean at the early line |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | spread | Atlanta Falcons +3 | No Play | 53.0% | 0.94 | was away No Play at the early line |
-| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | spread | Philadelphia Eagles +17.5 | No Play | 50.1% | 0.03 | was home No Play at the early line |
-| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | total | Over 40.5 | No Play | 50.8% | 0.24 | was under No Play at the early line |
-| Seattle Seahawks @ Carolina Panthers | 2027-01-03 | total | Over 45.5 | No Play | 50.6% | 0.18 | was under No Play at the early line |
+| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | spread | Philadelphia Eagles +17.5 | No Play | 50.0% | 0.0 | was home No Play at the early line |
+| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03 | total | Over 40.5 | No Play | 50.9% | 0.26 | was under No Play at the early line |
+| Seattle Seahawks @ Carolina Panthers | 2027-01-03 | total | Over 45.5 | No Play | 50.4% | 0.12 | was under No Play at the early line |
 | Houston Texans @ Green Bay Packers | 2027-01-04 | spread | Green Bay Packers -3.5 | No Play | 50.1% | 0.03 | was away No Play at the early line |
 | Houston Texans @ Green Bay Packers | 2027-01-04 | total | Under 41.5 | No Play | 53.4% | 1.0 | was under Lean at the early line |
 

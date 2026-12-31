@@ -10,7 +10,7 @@ Overall graded picks: 228-242 (Brier 0.2545).
 |---|---|---|---|---|---|---|
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 52.9% | 3.5 |
 | Baltimore Ravens @ Cincinnati Bengals | 2026-12-31 | Lean | Baltimore Ravens +11.5 (spread) | 0.5 | 52.9% | 3.5 |
-| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -2.5 (spread) | 0.5 | 53.9% | 4.7 |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 53.5% | 4.2 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.8% | 4.5 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6 (spread) | 0.5 | 54.8% | 5.8 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.78 pts, away loses 0.81 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo

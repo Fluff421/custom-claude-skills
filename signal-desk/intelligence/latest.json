@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-31T00:01:28+00:00",
+ "generated_at": "2026-12-31T00:39:00+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -37,10 +37,10 @@
    "date": "2027-01-03",
    "league": "NFL",
    "tier": "Lean",
-   "pick": "Dallas Cowboys -2.5 (spread)",
+   "pick": "Dallas Cowboys -3 (spread)",
    "units": 0.5,
-   "prob": 0.5393,
-   "adj_edge": 4.7,
+   "prob": 0.5351,
+   "adj_edge": 4.2,
    "why": [
     "injuries: home loses 1.4 pts, away loses 4.36 pts",
     "travel +0.3 pts to home",
@@ -83,9 +83,9 @@
   {
    "game": "Philadelphia Eagles @ San Francisco 49ers",
    "pick": "San Francisco 49ers -16.5 (spread)",
-   "prob": 0.5097,
+   "prob": 0.5108,
    "why": [
-    "injuries: home loses 0.96 pts, away loses 0.76 pts",
+    "injuries: home loses 0.84 pts, away loses 0.76 pts",
     "travel +0.7 pts to home",
     "weather -0.7 pts to home",
     "weather: 53F, wind 7mph, precip 93% | sev=0.40 | open-meteo"
@@ -226,9 +226,9 @@
   {
    "game": "Seattle Seahawks @ Carolina Panthers",
    "pick": "Carolina Panthers +3.5 (spread)",
-   "prob": 0.5065,
+   "prob": 0.5097,
    "why": [
-    "injuries: home loses 0.61 pts, away loses 0.28 pts",
+    "injuries: home loses 0.61 pts, away loses 0.72 pts",
     "travel +0.7 pts to home",
     "revenge +0.3 pts to home",
     "weather: 47F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
@@ -9592,7 +9592,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-31T00:01:17+00:00",
+   "generated_at": "2026-12-31T00:38:47+00:00",
    "date": "2026-12-30",
    "games": [
     {
@@ -9655,18 +9655,18 @@
        "side": "home",
        "team": "Arizona Cardinals",
        "line": 0.0,
-       "price": 216.0,
+       "price": 217.0,
        "price_estimated": false,
        "proj": -5.33,
        "prob": 0.3333,
-       "edge": 0.0169,
+       "edge": 0.0179,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Arizona Cardinals ML +216",
+       "selection": "Arizona Cardinals ML +217",
        "game_id": "rec_08c8bf8a85ee42",
        "game": "Las Vegas Raiders @ Arizona Cardinals",
        "priority": "primary",
@@ -10021,10 +10021,10 @@
      "league": "NFL",
      "date": "2027-01-03",
      "frozen": false,
-     "line": 2.5,
+     "line": 3.0,
      "total_line": 53.5,
      "model_margin": 5.199999999999999,
-     "blend_margin": 4.0792,
+     "blend_margin": 4.4112,
      "proj_total": 50.236000000000004,
      "factors": [
       "travel +0.3 to home",
@@ -10042,15 +10042,15 @@
        "market": "spread",
        "side": "home",
        "team": "Dallas Cowboys",
-       "line": -2.5,
-       "price": -119.0,
+       "line": -3.0,
+       "price": -101.0,
        "proj": 5.199999999999999,
-       "prob": 0.5393,
-       "edge": 4.7,
+       "prob": 0.5351,
+       "edge": 4.2,
        "edge_unit": "pts",
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Dallas Cowboys -2.5 (spread)",
+       "selection": "Dallas Cowboys -3 (spread)",
        "game_id": "rec_1367844b27f442",
        "game": "New York Giants @ Dallas Cowboys",
        "priority": "primary",
@@ -10078,18 +10078,18 @@
        "side": "home",
        "team": "Dallas Cowboys",
        "line": 0.0,
-       "price": -153.0,
+       "price": -157.0,
        "price_estimated": false,
-       "proj": 4.08,
-       "prob": 0.6291,
-       "edge": 0.0244,
+       "proj": 4.41,
+       "prob": 0.6392,
+       "edge": 0.0283,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Dallas Cowboys ML -153",
+       "selection": "Dallas Cowboys ML -157",
        "game_id": "rec_1367844b27f442",
        "game": "New York Giants @ Dallas Cowboys",
        "priority": "primary",
@@ -10102,15 +10102,15 @@
        "kind": "spread",
        "side": "home",
        "team": "Dallas Cowboys",
-       "base_line": -2.5,
-       "line": 3.5,
+       "base_line": -3.0,
+       "line": 3.0,
        "price": 0.0,
-       "prob": 0.7361,
-       "push": 0,
+       "prob": 0.6987,
+       "push": 0.0456,
        "crosses": [
         3
        ],
-       "selection": "Dallas Cowboys -2.5 -> +3.5 (crosses 3)",
+       "selection": "Dallas Cowboys -3 -> +3 (crosses 3)",
        "game_id": "rec_1367844b27f442",
        "game": "New York Giants @ Dallas Cowboys",
        "priority": "secondary",
@@ -10138,23 +10138,23 @@
      "alt_spreads": [
       {
        "team": "Dallas Cowboys",
-       "line": -5.5,
-       "prob": 0.4376
+       "line": -6.0,
+       "prob": 0.4121
       },
       {
        "team": "New York Giants",
-       "line": -0.5,
-       "prob": 0.3633
+       "line": 0.0,
+       "prob": 0.3537
       },
       {
        "team": "Dallas Cowboys",
-       "line": 0.5,
-       "prob": 0.6367
+       "line": 0.0,
+       "prob": 0.6193
       },
       {
        "team": "New York Giants",
-       "line": 5.5,
-       "prob": 0.5624
+       "line": 6.0,
+       "prob": 0.5523
       }
      ]
     },
@@ -10730,17 +10730,17 @@
      "line": -3.5,
      "total_line": 45.5,
      "model_margin": -2.7,
-     "blend_margin": -3.2984,
-     "proj_total": 45.6815,
+     "blend_margin": -3.1976,
+     "proj_total": 45.6155,
      "factors": [
       "travel +0.7 to home",
       "revenge +0.3 to home",
-      "injuries: home -0.61, away -0.28",
+      "injuries: home -0.61, away -0.72",
       "QB: HOME QB PLAYING Bryce Young [auto espn 2026-12-30] | AWAY QB PLAYING Sam Darnold [auto espn 2026-12-30]",
       "weather: 47F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
      ],
      "total_factor_why": [
-      "injuries -0.1"
+      "injuries -0.2"
      ],
      "picks": [
       {
@@ -10750,8 +10750,8 @@
        "line": 3.5,
        "price": -117.0,
        "proj": -2.7,
-       "prob": 0.5065,
-       "edge": 0.6,
+       "prob": 0.5097,
+       "edge": 0.9,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10766,9 +10766,9 @@
        "side": "over",
        "line": 45.5,
        "price": -109.0,
-       "proj": 45.68,
-       "prob": 0.5062,
-       "edge": 0.18,
+       "proj": 45.62,
+       "prob": 0.5039,
+       "edge": 0.12,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -10785,9 +10785,9 @@
        "line": 0.0,
        "price": 154.0,
        "price_estimated": false,
-       "proj": -3.3,
-       "prob": 0.395,
-       "edge": 0.0013,
+       "proj": -3.2,
+       "prob": 0.3981,
+       "edge": 0.0044,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -10810,7 +10810,7 @@
        "base_line": 3.5,
        "line": 9.5,
        "price": 0.0,
-       "prob": 0.7144,
+       "prob": 0.7171,
        "push": 0,
        "crosses": [
         7
@@ -10829,7 +10829,7 @@
        "base_line": 45.5,
        "line": 39.5,
        "price": 0.0,
-       "prob": 0.7318,
+       "prob": 0.7296,
        "push": 0.0,
        "crosses": [],
        "selection": "Over 45.5 -> 39.5",
@@ -10844,22 +10844,22 @@
       {
        "team": "Carolina Panthers",
        "line": 0.5,
-       "prob": 0.4137
+       "prob": 0.4168
       },
       {
        "team": "Seattle Seahawks",
        "line": -6.5,
-       "prob": 0.379
+       "prob": 0.3761
       },
       {
        "team": "Carolina Panthers",
        "line": 6.5,
-       "prob": 0.621
+       "prob": 0.6239
       },
       {
        "team": "Seattle Seahawks",
        "line": -0.5,
-       "prob": 0.5863
+       "prob": 0.5832
       }
      ]
     },
@@ -12551,18 +12551,18 @@
      "line": 16.5,
      "total_line": 41.5,
      "model_margin": 17.5,
-     "blend_margin": 16.8024,
-     "proj_total": 41.442,
+     "blend_margin": 16.836,
+     "proj_total": 41.46,
      "factors": [
       "travel +0.7 to home",
       "weather -0.7 to home",
-      "injuries: home -0.96, away -0.76",
+      "injuries: home -0.84, away -0.76",
       "QB: HOME QB PLAYING Brock Purdy [auto espn 2026-12-30] | AWAY QB PLAYING Tanner McKee [auto espn 2026-12-30]",
       "weather: 53F, wind 7mph, precip 93% | sev=0.40 | open-meteo"
      ],
      "total_factor_why": [
       "weather -1.2",
-      "injuries -0.3"
+      "injuries -0.2"
      ],
      "picks": [
       {
@@ -12572,8 +12572,8 @@
        "line": -16.5,
        "price": -114.0,
        "proj": 17.5,
-       "prob": 0.5097,
-       "edge": 0.9,
+       "prob": 0.5108,
+       "edge": 1.0,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -12588,9 +12588,9 @@
        "side": "under",
        "line": 41.5,
        "price": -112.0,
-       "proj": 41.44,
-       "prob": 0.502,
-       "edge": 0.06,
+       "proj": 41.46,
+       "prob": 0.5014,
+       "edge": 0.04,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
@@ -12607,9 +12607,9 @@
        "line": 0.0,
        "price": 970.0,
        "price_estimated": false,
-       "proj": 16.8,
-       "prob": 0.0874,
-       "edge": -0.0061,
+       "proj": 16.84,
+       "prob": 0.0869,
+       "edge": -0.0065,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -12632,7 +12632,7 @@
        "base_line": 16.5,
        "line": 22.5,
        "price": 0.0,
-       "prob": 0.6975,
+       "prob": 0.6965,
        "push": 0,
        "crosses": [],
        "selection": "Philadelphia Eagles +16.5 -> +22.5",
@@ -12649,7 +12649,7 @@
        "base_line": 41.5,
        "line": 47.5,
        "price": 0.0,
-       "prob": 0.7277,
+       "prob": 0.7271,
        "push": 0.0,
        "crosses": [],
        "selection": "Under 41.5 -> 47.5",
@@ -12664,22 +12664,22 @@
       {
        "team": "San Francisco 49ers",
        "line": -19.5,
-       "prob": 0.3879
+       "prob": 0.389
       },
       {
        "team": "Philadelphia Eagles",
        "line": 13.5,
-       "prob": 0.4236
+       "prob": 0.4225
       },
       {
        "team": "San Francisco 49ers",
        "line": -13.5,
-       "prob": 0.5764
+       "prob": 0.5775
       },
       {
        "team": "Philadelphia Eagles",
        "line": 19.5,
-       "prob": 0.6121
+       "prob": 0.611
       }
      ]
     },
@@ -13167,18 +13167,18 @@
        "side": "home",
        "team": "Miami Dolphins",
        "line": 0.0,
-       "price": 900.0,
+       "price": 910.0,
        "price_estimated": false,
        "proj": -15.67,
        "prob": 0.1028,
-       "edge": 0.0028,
+       "edge": 0.0038,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Miami Dolphins ML +900",
+       "selection": "Miami Dolphins ML +910",
        "game_id": "rec_f3e2459de20247",
        "game": "Buffalo Bills @ Miami Dolphins",
        "priority": "primary",
@@ -16751,5 +16751,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "b0afe11782a988793b4eb961f9cd275f47bdad2b17ae81befd739f7004962eea"
+ "narrative_sha256": "a0f05c7b5dea62f3c0c20cde064383bf6f6af60f6ace31c0aacfb3040be195fc"
 }
