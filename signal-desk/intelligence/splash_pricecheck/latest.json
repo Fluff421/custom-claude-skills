@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T11:38:44.732970+00:00",
- "snapshot_age_hours": 17.6,
+ "generated_at": "2026-12-31T12:30:04.496501+00:00",
+ "snapshot_age_hours": 18.5,
  "games": [
   {
    "game": "Baylor @ Missouri",
@@ -20,14 +20,14 @@
     "pick": "Baylor +2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.09,
-    "proj": 1.8000000000000007,
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 1.700000000000001,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Baylor +8.5 (teased)",
-     "prob": 0.6669
+     "prob": 0.6648
     }
    },
    "total": {
@@ -47,8 +47,8 @@
    "moneyline": {
     "pick": "Baylor ML +122",
     "tier": "No Play",
-    "prob": 0.4409,
-    "edge": -0.0095,
+    "prob": 0.4417,
+    "edge": -0.0088,
     "model_ml_side": "away"
    }
   },
@@ -67,38 +67,38 @@
    "ledger_record_id": "rec_ab06f65ccd7646",
    "model_status": "",
    "spread": {
-    "pick": "Nebraska +2.5",
-    "side": "home",
+    "pick": "Florida -2.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5079,
-    "edge": 0.3,
-    "proj": 0.5999999999999996,
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": 0.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Nebraska +8.5 (teased)",
-     "prob": 0.6718
+     "pick": "Florida +3.5 (teased)",
+     "prob": 0.6581
     }
    },
    "total": {
     "pick": "Over 47.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5191,
-    "edge": 1.56,
-    "proj": 49.06,
+    "prob": 0.5298,
+    "edge": 2.44,
+    "proj": 49.94,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Over 41.5 (teased)",
-     "prob": 0.7196
+     "prob": 0.7419
     }
    },
    "moneyline": {
     "pick": "Nebraska ML +113",
     "tier": "No Play",
-    "prob": 0.4575,
-    "edge": -0.012,
+    "prob": 0.4567,
+    "edge": -0.0128,
     "model_ml_side": "home"
    }
   },
@@ -120,14 +120,14 @@
     "pick": "SMU +8.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5153,
-    "edge": 0.57,
-    "proj": 2.8,
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 3.3,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "SMU +14.5 (teased)",
-     "prob": 0.6827
+     "prob": 0.6691
     }
    },
    "total": {
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "SMU ML +249",
     "tier": "No Play",
-    "prob": 0.3013,
-    "edge": 0.0148,
+    "prob": 0.2898,
+    "edge": 0.0033,
     "model_ml_side": "away"
    }
   },
@@ -170,14 +170,14 @@
     "pick": "USC +3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5018,
-    "edge": 0.07,
+    "prob": 0.5,
+    "edge": 0.0,
     "proj": 2.299999999999997,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "USC +9.5 (teased)",
-     "prob": 0.666
+     "prob": 0.6643
     }
    },
    "total": {
@@ -270,14 +270,14 @@
     "pick": "BYU +17.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5137,
-    "edge": 0.51,
-    "proj": 12.900000000000002,
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 13.099999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "BYU +23.5 (teased)",
-     "prob": 0.6782
+     "prob": 0.6657
     }
    },
    "total": {
@@ -297,8 +297,8 @@
    "moneyline": {
     "pick": "BYU ML +608",
     "tier": "No Play",
-    "prob": 0.144,
-    "edge": 0.0027,
+    "prob": 0.1431,
+    "edge": 0.0018,
     "model_ml_side": "away"
    }
   },
@@ -320,14 +320,14 @@
     "pick": "Iowa +10.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.09,
-    "proj": 10.299999999999997,
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 10.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Iowa +16.5 (teased)",
-     "prob": 0.6703
+     "prob": 0.6682
     }
    },
    "total": {
@@ -347,8 +347,8 @@
    "moneyline": {
     "pick": "Iowa ML +318",
     "tier": "No Play",
-    "prob": 0.2551,
-    "edge": 0.0158,
+    "prob": 0.257,
+    "edge": 0.0178,
     "model_ml_side": "away"
    }
   },
@@ -370,14 +370,14 @@
     "pick": "Texas -3.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5013,
-    "edge": 0.05,
-    "proj": -3.6000000000000014,
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": -4.099999999999998,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Texas +2.5 (teased)",
-     "prob": 0.6517
+     "prob": 0.6505
     }
    },
    "total": {
@@ -397,8 +397,8 @@
    "moneyline": {
     "pick": "Wake Forest ML +140",
     "tier": "No Play",
-    "prob": 0.4039,
-    "edge": -0.0128,
+    "prob": 0.4,
+    "edge": -0.0167,
     "model_ml_side": "away"
    }
   },
@@ -417,17 +417,17 @@
    "ledger_record_id": "rec_62df4b88438643",
    "model_status": "",
    "spread": {
-    "pick": "LSU -6.5",
-    "side": "home",
+    "pick": "Iowa State +6.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5266,
-    "edge": 1.0,
+    "prob": 0.5,
+    "edge": -0.0,
     "proj": 16.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "LSU -0.5 (teased)",
-     "prob": 0.6766
+     "pick": "Iowa State +12.5 (teased)",
+     "prob": 0.6665
     }
    },
    "total": {
@@ -467,38 +467,38 @@
    "ledger_record_id": "rec_75eebe028ec248",
    "model_status": "",
    "spread": {
-    "pick": "Louisiana Tech +10.5",
-    "side": "home",
+    "pick": "Memphis -10.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.521,
-    "edge": 0.79,
+    "prob": 0.5,
+    "edge": -0.0,
     "proj": -2.4,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Louisiana Tech +16.5 (teased)",
-     "prob": 0.687
+     "pick": "Memphis -4.5 (teased)",
+     "prob": 0.6474
     }
    },
    "total": {
     "pick": "Under 55.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5244,
-    "edge": 1.99,
-    "proj": 53.51,
+    "prob": 0.5094,
+    "edge": 0.77,
+    "proj": 54.73,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 61.5 (teased)",
-     "prob": 0.7306
+     "prob": 0.6987
     }
    },
    "moneyline": {
     "pick": "Louisiana Tech ML +321",
     "tier": "No Play",
-    "prob": 0.2946,
-    "edge": 0.0571,
+    "prob": 0.2939,
+    "edge": 0.0564,
     "model_ml_side": "home"
    }
   },
@@ -517,31 +517,31 @@
    "ledger_record_id": "rec_e85fd8b2f69146",
    "model_status": "",
    "spread": {
-    "pick": "North Dakota State -9.5",
-    "side": "home",
+    "pick": "Ohio +9.5",
+    "side": "away",
     "tier": "No Play",
-    "prob": 0.5016,
-    "edge": 0.06,
+    "prob": 0.5,
+    "edge": -0.0,
     "proj": 10.5,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "North Dakota State -3.5 (teased)",
-     "prob": 0.648
+     "pick": "Ohio +15.5 (teased)",
+     "prob": 0.6686
     }
    },
    "total": {
-    "pick": "Under 44.5",
-    "side": "under",
+    "pick": "Over 44.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5024,
-    "edge": 0.19,
-    "proj": 44.31,
+    "prob": 0.5148,
+    "edge": 1.21,
+    "proj": 45.71,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 50.5 (teased)",
-     "prob": 0.6831
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7103
     }
    },
    "moneyline": {
@@ -570,14 +570,14 @@
     "pick": "Oklahoma -2.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5039,
-    "edge": 0.15,
+    "prob": 0.5,
+    "edge": 0.0,
     "proj": -4.0,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Oklahoma +3.5 (teased)",
-     "prob": 0.6616
+     "prob": 0.6581
     }
    },
    "total": {
@@ -597,8 +597,8 @@
    "moneyline": {
     "pick": "Oklahoma ML -143",
     "tier": "No Play",
-    "prob": 0.578,
-    "edge": -0.0105,
+    "prob": 0.5787,
+    "edge": -0.0097,
     "model_ml_side": "away"
    }
   },
@@ -633,15 +633,15 @@
    "total": {
     "pick": "Under 43.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5368,
-    "edge": 1.09,
-    "proj": 42.41,
+    "tier": "Lean",
+    "prob": 0.5719,
+    "edge": 2.14,
+    "proj": 41.36,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7608
+     "prob": 0.7921
     }
    },
    "moneyline": {
@@ -731,17 +731,17 @@
     }
    },
    "total": {
-    "pick": "Over 43.5",
-    "side": "over",
+    "pick": "Under 43.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5222,
-    "edge": 0.66,
-    "proj": 44.16,
+    "prob": 0.5032,
+    "edge": 0.09,
+    "proj": 43.41,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.7472
+     "pick": "Under 49.5 (teased)",
+     "prob": 0.7289
     }
    },
    "moneyline": {
@@ -1070,35 +1070,35 @@
     "pick": "Atlanta Falcons +3",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5303,
-    "edge": 0.94,
+    "prob": 0.5011,
+    "edge": 0.03,
     "proj": -2.7,
     "import_side": "away",
-    "import_tier": "No Play",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Atlanta Falcons +9 (teased)",
-     "prob": 0.7218
+     "prob": 0.6977
     }
    },
    "total": {
-    "pick": "Under 44.5",
-    "side": "under",
-    "tier": "Lean",
-    "prob": 0.5569,
-    "edge": 1.69,
-    "proj": 42.81,
-    "import_side": "under",
-    "import_tier": "Lean",
+    "pick": "Over 44.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5141,
+    "edge": 0.41,
+    "proj": 44.91,
+    "import_side": "over",
+    "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 50.5 (teased)",
-     "prob": 0.7789
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7394
     }
    },
    "moneyline": {
     "pick": "Atlanta Falcons ML +139",
     "tier": "No Play",
-    "prob": 0.5316,
-    "edge": 0.1132,
+    "prob": 0.5057,
+    "edge": 0.0873,
     "model_ml_side": "away"
    }
   },
@@ -1333,15 +1333,15 @@
    "total": {
     "pick": "Under 41.5",
     "side": "under",
-    "tier": "No Play",
-    "prob": 0.5338,
-    "edge": 1.0,
-    "proj": 40.5,
+    "tier": "Lean",
+    "prob": 0.574,
+    "edge": 2.2,
+    "proj": 39.3,
     "import_side": "under",
-    "import_tier": "Lean",
+    "import_tier": "Strong Play",
     "teaser_leg": {
      "pick": "Under 47.5 (teased)",
-     "prob": 0.758
+     "prob": 0.7939
     }
    },
    "moneyline": {
