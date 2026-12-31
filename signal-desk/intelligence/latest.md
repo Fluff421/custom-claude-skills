@@ -2,7 +2,7 @@
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
-Overall graded picks: 229-243 (Brier 0.2545).
+Overall graded picks: 230-243 (Brier 0.2545).
 
 ## Upcoming best bets (Lean and above)
 
@@ -21,12 +21,13 @@ Overall graded picks: 229-243 (Brier 0.2545).
 - Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.33 pts; weather: 51F, wind 8mph, precip 11% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.87 pts, away loses 0.21 pts; look-ahead +0.5 pts to home; weather: 42F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 20. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +10.5 (spread)
+Tracking picks (paper, 0u): 19. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +10.5 (spread)
 
 ## Recently closed (last 7 days)
 
 | Game | Tier | Pick | Result | Final home margin | Model | Line | CLV |
 |---|---|---|---|---|---|---|---|
+| SMU @ UCLA | No Play | UCLA -10.5 (spread) | Win | 30.0 | 3.3 |  | 0.0 |
 | Florida @ Nebraska | No Play | Nebraska +2.5 (spread) | Win | 4.0 | 0.5 |  | 0.0 |
 | Louisville @ Auburn | Lean | Louisville +14.5 (spread) | Loss | 44.0 | -3.5 |  | 0.0 |
 | Miami @ Utah | No Play | Miami +1.5 (spread) | Loss | 17.0 | -3.2 |  | 3.0 |
@@ -56,9 +57,9 @@ Tracking picks (paper, 0u): 20. Examples: Philadelphia Eagles @ San Francisco 49
 | Buffalo Bills @ Denver Broncos | No Play | Denver Broncos +3 (spread) | Loss | -4.0 | -1.9 |  | 0.0 |
 | Green Bay Packers @ Chicago Bears | No Play | Chicago Bears -3.5 (spread) | Loss | 2.0 | 4.0 |  | 0.0 |
 | Los Angeles Rams @ Seattle Seahawks | No Play | Los Angeles Rams +4.5 (spread) | Loss | 7.0 | 2.8 |  | 0.0 |
-| San Diego State @ UNLV | No Play | San Diego State +5.5 (spread) | Loss | 22.0 | 3.0 |  | 0.0 |
 
 ### Why each result happened
+- SMU @ UCLA (Win): adjusted margin +3.2 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by +19.5 points
 - Florida @ Nebraska (Win): adjusted margin +0.4 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by +6.5 points
 - Louisville @ Auburn (Loss): adjusted margin -3.2 (closer than base model); factors that pointed the right way: injuries +0.3; pick covered by -29.5 points
 - Miami @ Utah (Loss): adjusted margin -2.9 (closer than base model); factors that pointed the right way: injuries +0.2; pick covered by -15.5 points
@@ -88,7 +89,6 @@ Tracking picks (paper, 0u): 20. Examples: Philadelphia Eagles @ San Francisco 49
 - Buffalo Bills @ Denver Broncos (Loss): adjusted margin -2.0 (closer than base model); factors that pointed the right way: rest -0.7; factors that pointed the wrong way: injuries +0.1, travel +0.5; pick covered by -1.0 points
 - Green Bay Packers @ Chicago Bears (Loss): adjusted margin +4.6 (farther than base model); factors that pointed the right way: injuries -0.1, weather -0.2; factors that pointed the wrong way: rest +0.7, revenge +0.3; pick covered by -1.5 points
 - Los Angeles Rams @ Seattle Seahawks (Loss): adjusted margin +2.8 (farther than base model); factors that pointed the right way: rest +0.7; factors that pointed the wrong way: injuries -0.4, revenge -0.3; pick covered by -2.5 points
-- San Diego State @ UNLV (Loss): adjusted margin +3.0 (closer than base model); factors that pointed the right way: injuries +0.1; factors that pointed the wrong way: weather -0.1; pick covered by -16.5 points
 
 ## How accurate the system has been
 
@@ -97,7 +97,7 @@ Tracking picks (paper, 0u): 20. Examples: Philadelphia Eagles @ San Francisco 49
 | NCAAF | Max Play | 4 | 7 | 0.364 | 0.3148 | -0.27 | 11 |
 | NCAAF | Strong Play | 3 | 8 | 0.273 | 0.3055 | 1.36 | 11 |
 | NCAAF | Lean | 18 | 22 | 0.45 | 0.251 | -0.03 | 40 |
-| NCAAF | No Play | 151 | 144 | 0.512 | 0.2502 | 0.37 | 299 |
+| NCAAF | No Play | 152 | 144 | 0.514 | 0.2502 | 0.36 | 300 |
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 7 | 0.462 | 0.2601 | -0.5 | 13 |
 | NFL | Lean | 21 | 28 | 0.429 | 0.2624 | 0.12 | 50 |
@@ -105,7 +105,7 @@ Tracking picks (paper, 0u): 20. Examples: Philadelphia Eagles @ San Francisco 49
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 15 | 0.375 | 0.2809 | 0.35 | 24 |
 | ALL | Lean | 39 | 50 | 0.438 | 0.2573 | 0.06 | 90 |
-| ALL | No Play | 175 | 170 | 0.507 | 0.25 | 0.32 | 353 |
+| ALL | No Play | 176 | 170 | 0.509 | 0.25 | 0.32 | 354 |
 
 By size of base edge:
 
@@ -115,22 +115,22 @@ By size of base edge:
 | 1-2.5 | 37 | 36 | 0.507 |
 | 2.5-4 | 16 | 29 | 0.356 |
 | 4-6 | 16 | 11 | 0.593 |
-| 6-+ | 5 | 12 | 0.294 |
+| 6-+ | 6 | 12 | 0.333 |
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.0, scales injury 0.994 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 361 (35 with factor records); last calibrated 2026-12-31T20:04:31.000Z
+- NCAAF: sigma 15.01, market k 0.0, scales injury 0.994 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 362 (36 with factor records); last calibrated 2026-12-31T20:04:31.000Z
 - NFL: sigma 12.38, market k 0.336, scales injury 0.656 / look-ahead 0.024 / rest None / travel 0.02 / revenge 0.018 / weather 0.003; graded 120 (47 with factor records); last calibrated 2026-12-31T20:04:31.000Z
 
 ## What changes automatically, and how close each change is
 
 | League | Setting | Now | Gate | Progress | Rule |
 |---|---|---|---|---|---|
-| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 361/30 | daily grid search; picks the sigma with the best Brier score |
+| NCAAF | Sigma (win-probability spread) | 15.01 | >= 30 graded | 362/30 | daily grid search; picks the sigma with the best Brier score |
 | NCAAF | Tier win-probability multipliers | {"Lean": 0.839} | >= 20 graded per tier | Lean 40/20, Strong Play 11/20, Max Play 11/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NCAAF | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 40/20, Strong Play 11/20, Max Play 11/20 | stays capped; Strong and Max remain paper picks regardless |
-| NCAAF | Market blend k (does the model add to the line) | 0.0 | >= 30 graded with scores | 144/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
-| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 0.994, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': 0.0} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 35/30 | joint ridge regression toward 1.0; 0 switches the factor off |
+| NCAAF | Market blend k (does the model add to the line) | 0.0 | >= 30 graded with scores | 145/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 0.994, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': 0.0} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 36/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 | NFL | Sigma (win-probability spread) | 12.38 | >= 30 graded | 120/30 | daily grid search; picks the sigma with the best Brier score |
 | NFL | Tier win-probability multipliers | {"Lean": 0.774} | >= 20 graded per tier | Lean 49/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 49/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
@@ -139,8 +139,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 26 of 26 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers
-- NCAAF quarterback checks cover 0 of 10 games (comes from the Grok feed only)
+- 25 of 25 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers
+- NCAAF quarterback checks cover 0 of 9 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -150,20 +150,20 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | total | Under 44.5 | 59% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +319 | 30% | Strong Play | 1.0 |
+| Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 58% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +322 | 29% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +164 | 41% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Baylor @ Missouri | total | Over 46.5 | 53% | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 62% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +247 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Under 44.5 | model 35.7%, needs +251 to break even, edge +7.2%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +247 | model 22.0%, needs +557 to break even, edge +6.7%, Strong Play
-- NFL parlay: Under 53.5 + Denver Broncos ML -142 | model 37.6%, needs +223 to break even, edge +6.6%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 52.0%, needs +160 to break even, edge +13.5%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 51.1%, needs +160 to break even, edge +12.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 50.8%, needs +160 to break even, edge +12.3%, Max Play
+- NFL parlay: Under 53.5 + Under 43.5 | model 35.1%, needs +282 to break even, edge +9.0%, Max Play
+- NFL parlay: Under 43.5 + Denver Broncos ML -142 | model 36.0%, needs +244 to break even, edge +7.0%, Strong Play
+- NFL parlay: Under 43.5 + Under 51.5 | model 32.7%, needs +287 to break even, edge +6.9%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 51.5 -> 57.5 | model 51.4%, needs +160 to break even, edge +13.0%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 49.5 -> 55.5 | model 50.5%, needs +160 to break even, edge +12.1%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 50.3%, needs +160 to break even, edge +11.8%, Max Play
 - NCAAF parlay: Over 38.5 + Over 46.5 | model 30.0%, needs +276 to break even, edge +3.4%, Lean
 - NCAAF parlay: Over 43.5 + Over 38.5 | model 30.4%, needs +261 to break even, edge +2.7%, Lean
 - NCAAF parlay: Over 43.5 + Over 38.5 + Over 46.5 | model 16.2%, needs +595 to break even, edge +1.8%, No Play
