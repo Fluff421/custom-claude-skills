@@ -21,9 +21,12 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | spread | UCLA -10.5 (spread) | 50% | -7.3 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +295 | 24% | -1.1% | No Play | 0 |
+| Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +2.9 pts | No Play | 0 |
+| Florida @ Nebraska | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
+| Florida @ Nebraska | moneyline | Florida ML -112 | 54% | +1.1% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss -7.5 (spread) | 50% | -4.7 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 69.5 | 55% | +4.2 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +235 | 31% | +1.0% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +240 | 31% | +1.5% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.6 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.8% | No Play | 0 |
@@ -62,13 +65,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +208 | 33% | +0.9% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +5.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.4 pts | No Play | 0 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +198 | 36% | +2.1% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +199 | 36% | +2.2% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +4.2 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | +3.3 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -163 | 64% | +1.9% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +4.1 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 43.5 | 50% | +0.1 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -311 | 74% | -1.9% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -310 | 74% | -1.8% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +3.2 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 54% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +124 | 45% | +0.8% | No Play | 0 |
