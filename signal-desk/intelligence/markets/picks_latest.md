@@ -62,7 +62,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Las Vegas Raiders @ Arizona Cardinals | spread | Arizona Cardinals +6 (spread) | 51% | +1.0 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 53% | +0.8 pts | No Play | 0 |
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +220 | 32% | +1.1% | No Play | 0 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +221 | 32% | +1.2% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +5.5 (spread) | 53% | +2.8 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 50.5 | 56% | +1.8 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +194 | 36% | +1.6% | No Play | 0 |
@@ -104,7 +104,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | +2.9% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6 (spread) | 55% | +5.8 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 41.5 | 51% | +0.4 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +224 | 37% | +6.3% | Strong Play | 1 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +225 | 37% | +6.4% | Strong Play | 1 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 51% | +1.1 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +165 | 37% | -0.8% | No Play | 0 |
@@ -113,7 +113,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 + Under 51.5: model 34.3%, needs +266 to break even (reference payout +266), edge +7.0%, Strong Play
 - Under 53.5 + Under 45.5: model 34.5%, needs +257 to break even (reference payout +257), edge +6.5%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +224: model 22.6%, needs +513 to break even (reference payout +513), edge +6.3%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +225: model 22.6%, needs +515 to break even (reference payout +515), edge +6.4%, Strong Play
 - Under 53.5 + Indianapolis Colts +6 (spread): model 33.4%, needs +261 to break even (reference payout +261), edge +5.7%, Strong Play
 - Under 50.5 + Under 53.5: model 34.0%, needs +251 to break even (reference payout +251), edge +5.5%, Strong Play
 
