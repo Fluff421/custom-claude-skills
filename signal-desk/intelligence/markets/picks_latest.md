@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +970 | 9% | -0.7% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Buffalo Bills -15.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | total | Over 43.5 | 52% | +0.7 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +910 | 10% | +0.4% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +880 | 10% | +0.1% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +3.9 pts | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | +2.9% | No Play | 0 |
