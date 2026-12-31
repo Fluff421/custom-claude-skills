@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:22:10+00:00",
+ "generated_at": "2026-12-31T06:28:20+00:00",
  "date": "2026-12-31",
  "games": [
   {
@@ -715,15 +715,15 @@
    "line": -2.5,
    "total_line": 38.5,
    "model_margin": 1.9000000000000004,
-   "blend_margin": -1.0215999999999998,
-   "proj_total": 39.4975,
+   "blend_margin": -1.0887999999999998,
+   "proj_total": 39.551500000000004,
    "factors": [
-    "injuries: home -0.66, away -0.69",
+    "injuries: home -0.66, away -0.33",
     "QB: HOME QB PLAYING Cam Ward [auto espn 2026-12-30] | AWAY QB PLAYING Drew Allar [auto espn 2026-12-30]",
     "weather: 52F, wind 6mph, precip 5% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
-    "injuries -0.2"
+    "injuries -0.1"
    ],
    "picks": [
     {
@@ -733,8 +733,8 @@
      "line": 2.5,
      "price": -109.0,
      "proj": 1.9000000000000004,
-     "prob": 0.5368,
-     "edge": 4.4,
+     "prob": 0.5351,
+     "edge": 4.2,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
@@ -749,9 +749,9 @@
      "side": "over",
      "line": 38.5,
      "price": -106.0,
-     "proj": 39.5,
-     "prob": 0.5338,
-     "edge": 1.0,
+     "proj": 39.55,
+     "prob": 0.5356,
+     "edge": 1.05,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -768,9 +768,9 @@
      "line": 0.0,
      "price": 114.0,
      "price_estimated": false,
-     "proj": -1.02,
-     "prob": 0.4671,
-     "edge": -0.0002,
+     "proj": -1.09,
+     "prob": 0.465,
+     "edge": -0.0023,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -793,7 +793,7 @@
      "base_line": 2.5,
      "line": 8.5,
      "price": 0.0,
-     "prob": 0.7481,
+     "prob": 0.7464,
      "push": 0,
      "crosses": [
       3,
@@ -813,7 +813,7 @@
      "base_line": 38.5,
      "line": 32.5,
      "price": 0.0,
-     "prob": 0.758,
+     "prob": 0.7596,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 38.5 -> 32.5",
@@ -828,22 +828,22 @@
     {
      "team": "Tennessee Titans",
      "line": -0.5,
-     "prob": 0.4545
+     "prob": 0.4524
     },
     {
      "team": "Pittsburgh Steelers",
      "line": -5.5,
-     "prob": 0.3473
+     "prob": 0.3492
     },
     {
      "team": "Tennessee Titans",
      "line": 5.5,
-     "prob": 0.6527
+     "prob": 0.6508
     },
     {
      "team": "Pittsburgh Steelers",
      "line": 0.5,
-     "prob": 0.5455
+     "prob": 0.5476
     }
    ]
   },
@@ -1856,15 +1856,15 @@
      "market": "spread",
      "side": "away",
      "team": "SMU",
-     "line": 9.5,
+     "line": 10.0,
      "price": -105.0,
      "proj": 2.8,
-     "prob": 0.5179,
-     "edge": 6.8,
+     "prob": 0.5192,
+     "edge": 7.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "SMU +9.5 (spread)",
+     "selection": "SMU +10 (spread)",
      "game_id": "rec_a554acdf009b48",
      "game": "SMU @ UCLA",
      "priority": "primary",
@@ -3669,19 +3669,19 @@
    "line": -4.5,
    "total_line": 38.5,
    "model_margin": -1.5,
-   "blend_margin": -3.6936,
-   "proj_total": 37.66325,
+   "blend_margin": -3.5928,
+   "proj_total": 37.73675,
    "factors": [
     "travel +0.3 to home",
     "weather +0.0 to home",
-    "injuries: home -1.72, away -0.8",
+    "injuries: home -1.24, away -0.79",
     "QB: HOME QB QUESTIONABLE Geno Smith -> Cade Klubnik [auto espn 2026-12-30] | AWAY QB PLAYING Kirk Cousins [auto espn 2026-12-30]",
     "weather: 40F, wind 10mph, precip 2% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.8",
     "home QB questionable -0.4",
-    "injuries -0.4"
+    "injuries -0.3"
    ],
    "picks": [
     {
@@ -3691,8 +3691,8 @@
      "line": 4.5,
      "price": -120.0,
      "proj": -1.5,
-     "prob": 0.526,
-     "edge": 2.4,
+     "prob": 0.5292,
+     "edge": 2.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -3707,9 +3707,9 @@
      "side": "under",
      "line": 38.5,
      "price": -113.0,
-     "proj": 37.66,
-     "prob": 0.5283,
-     "edge": 0.84,
+     "proj": 37.74,
+     "prob": 0.5259,
+     "edge": 0.76,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -3726,9 +3726,9 @@
      "line": 0.0,
      "price": 165.0,
      "price_estimated": false,
-     "proj": -3.69,
-     "prob": 0.3827,
-     "edge": 0.0054,
+     "proj": -3.59,
+     "prob": 0.3858,
+     "edge": 0.0085,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -3751,7 +3751,7 @@
      "base_line": 4.5,
      "line": 10.5,
      "price": 0.0,
-     "prob": 0.7354,
+     "prob": 0.7379,
      "push": 0,
      "crosses": [
       7
@@ -3770,7 +3770,7 @@
      "base_line": 38.5,
      "line": 44.5,
      "price": 0.0,
-     "prob": 0.7529,
+     "prob": 0.7506,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 38.5 -> 44.5",
@@ -3785,22 +3785,22 @@
     {
      "team": "New York Jets",
      "line": 1.5,
-     "prob": 0.4313
+     "prob": 0.4344
     },
     {
      "team": "Minnesota Vikings",
      "line": -7.5,
-     "prob": 0.3492
+     "prob": 0.3463
     },
     {
      "team": "New York Jets",
      "line": 7.5,
-     "prob": 0.6508
+     "prob": 0.6537
     },
     {
      "team": "Minnesota Vikings",
      "line": -1.5,
-     "prob": 0.5687
+     "prob": 0.5656
     }
    ]
   }
@@ -4251,40 +4251,40 @@
        "base_line": 53.5
       },
       {
-       "game_id": "rec_b54f8f061d2d44",
+       "game_id": "rec_477fbd38ce4f4b",
        "market_kind": "total",
        "side": "under",
-       "prob": 0.7849,
+       "prob": 0.7877,
        "price": null,
        "pro_favorite": false,
-       "selection": "Under 51.5 -> 57.5",
-       "game": "Baltimore Ravens @ Cincinnati Bengals",
-       "line": 57.5,
+       "selection": "Under 45.5 -> 51.5",
+       "game": "New Orleans Saints @ Atlanta Falcons",
+       "line": 51.5,
        "grade_market": "teaser_leg",
        "kind": "total",
-       "base_line": 51.5
+       "base_line": 45.5
       },
       {
-       "game_id": "rec_5df5844891dd49",
+       "game_id": "rec_38c17873aac24a",
        "market_kind": "total",
-       "side": "under",
-       "prob": 0.7608,
+       "side": "over",
+       "prob": 0.7596,
        "price": null,
        "pro_favorite": false,
-       "selection": "Under 43.5 -> 49.5",
-       "game": "Kansas City Chiefs @ Los Angeles Chargers",
-       "line": 49.5,
+       "selection": "Over 38.5 -> 32.5",
+       "game": "Pittsburgh Steelers @ Tennessee Titans",
+       "line": 32.5,
        "grade_market": "teaser_leg",
        "kind": "total",
-       "base_line": 43.5
+       "base_line": 38.5
       }
      ],
      "n_legs": 3,
-     "prob": 0.4914,
+     "prob": 0.4924,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.1068,
+     "edge": 0.1078,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,
