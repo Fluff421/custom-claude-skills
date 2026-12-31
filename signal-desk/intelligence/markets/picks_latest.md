@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +320 | 26% | +2.1% | No Play | 0 |
 | SMU @ UCLA | spread | SMU +9.5 (spread) | 52% | +6.8 pts | No Play | 0 |
-| SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
+| SMU @ UCLA | total | Over 49.5 | 52% | +1.8 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +280 | 27% | +0.5% | No Play | 0 |
 | Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 51% | +3.0 pts | No Play | 0 |
 | Florida @ Nebraska | total | Over 47.5 | 52% | +1.6 pts | No Play | 0 |
@@ -71,7 +71,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 64% | +2.7% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.5 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Over 43.5 | 50% | +0.0 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +251 | 27% | -1.7% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +252 | 27% | -1.7% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 54% | +4.4 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 53% | +1.0 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +114 | 47% | -0.0% | No Play | 0 |
@@ -101,19 +101,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +910 | 10% | +0.4% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -148 | 61% | +0.9% | No Play | 0 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 61% | +1.4% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6 (spread) | 55% | +5.8 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 40.5 | 52% | +0.7 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +225 | 37% | +6.4% | Strong Play | 1 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +224 | 37% | +6.3% | Strong Play | 1 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +4.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
-| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +168 | 38% | +1.0% | No Play | 0 |
+| Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +165 | 38% | +0.5% | No Play | 0 |
 
 ### NFL Best parlays
 
 - Under 53.5 + Under 51.5: model 34.3%, needs +266 to break even (reference payout +266), edge +7.0%, Strong Play
 - Under 53.5 + Under 45.5: model 34.5%, needs +257 to break even (reference payout +257), edge +6.5%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +225: model 22.6%, needs +515 to break even (reference payout +515), edge +6.4%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +224: model 22.6%, needs +513 to break even (reference payout +513), edge +6.3%, Strong Play
 - Under 53.5 + Indianapolis Colts +6 (spread): model 33.4%, needs +260 to break even (reference payout +260), edge +5.6%, Strong Play
 - Under 50.5 + Under 53.5: model 34.0%, needs +251 to break even (reference payout +251), edge +5.5%, Strong Play
 
