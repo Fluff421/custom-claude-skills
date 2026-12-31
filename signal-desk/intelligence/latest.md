@@ -156,7 +156,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
-| Baylor @ Missouri | total | Over 43.5 | 54% | Lean | 0.5 |
+| Baylor @ Missouri | total | Over 42.5 | 55% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +225 | 37% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Under 51.5 | model 34.3%, needs +266 to break even, edge +7.0%, Strong Play
 - NFL parlay: Under 53.5 + Under 45.5 | model 34.5%, needs +257 to break even, edge +6.5%, Strong Play
@@ -164,12 +164,12 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 51.5 -> 57.5 | model 50.9%, needs +160 to break even, edge +12.4%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 45.5 -> 51.5 + Under 50.5 -> 56.5 | model 50.6%, needs +160 to break even, edge +12.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 51.5 -> 57.5 + Under 50.5 -> 56.5 | model 50.4%, needs +160 to break even, edge +12.0%, Max Play
-- NCAAF parlay: Over 38.5 + Over 43.5 | model 30.6%, needs +281 to break even, edge +4.3%, Lean
-- NCAAF parlay: Under 68.5 + Over 38.5 | model 30.7%, needs +273 to break even, edge +3.9%, Lean
-- NCAAF parlay: Under 68.5 + Over 38.5 + Over 43.5 | model 16.7%, needs +628 to break even, edge +3.0%, Lean
-- NCAAF teaser: Over 38.5 -> 32.5 + Under 68.5 -> 74.5 + Over 43.5 -> 37.5 | model 40.7%, needs +160 to break even, edge +2.2%, Lean
+- NCAAF parlay: Under 68.5 + Over 38.5 | model 30.7%, needs +281 to break even, edge +4.5%, Lean
+- NCAAF parlay: Over 38.5 + Over 42.5 | model 30.8%, needs +265 to break even, edge +3.4%, Lean
+- NCAAF parlay: Under 68.5 + Over 38.5 + Over 42.5 | model 16.8%, needs +613 to break even, edge +2.8%, Lean
+- NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Under 68.5 -> 74.5 | model 41.0%, needs +160 to break even, edge +2.6%, Lean
+- NCAAF teaser: Over 38.5 -> 32.5 + Over 42.5 -> 36.5 + Over 43.5 -> 37.5 | model 40.5%, needs +160 to break even, edge +2.1%, Lean
 - NCAAF teaser: Over 38.5 -> 32.5 + Under 68.5 -> 74.5 + Over 43.5 -> 37.5 | model 40.5%, needs +160 to break even, edge +2.0%, No Play
-- NCAAF teaser: Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Over 43.5 -> 37.5 | model 40.2%, needs +160 to break even, edge +1.8%, No Play
 
 ## Results and learning by market
 
