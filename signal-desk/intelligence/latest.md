@@ -15,9 +15,9 @@ Overall graded picks: 228-243 (Brier 0.2545).
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.2% | 6.3 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.78 pts, away loses 1.71 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 1.4 pts, away loses 4.36 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-31] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-31]; weather: indoor | sev=0.00
-- Denver Broncos @ New England Patriots: injuries: home loses 4.43 pts, away loses 0.78 pts; travel +0.5 pts to home; weather +0.1 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2026-12-31] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-31]; weather: 29F, wind 8mph, precip 0% | sev=0.15 | open-meteo
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.33 pts; weather: 54F, wind 8mph, precip 8% | sev=0.00 | open-meteo
-- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.81 pts, away loses 0.33 pts; look-ahead +0.5 pts to home; weather: 41F, wind 6mph, precip 0% | sev=0.00 | open-meteo
+- Denver Broncos @ New England Patriots: injuries: home loses 4.43 pts, away loses 0.78 pts; travel +0.5 pts to home; weather +0.1 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2026-12-31] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-31]; weather: 28F, wind 8mph, precip 0% | sev=0.15 | open-meteo
+- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.33 pts; weather: 51F, wind 8mph, precip 11% | sev=0.00 | open-meteo
+- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.81 pts, away loses 0.33 pts; look-ahead +0.5 pts to home; weather: 42F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 22. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +10.5 (spread)
 
@@ -117,8 +117,8 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.01, market k 0.0, scales injury 0.994 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 360 (34 with factor records); last calibrated 2026-12-31T12:27:27.000Z
-- NFL: sigma 12.38, market k 0.336, scales injury 0.656 / look-ahead 0.024 / rest None / travel 0.02 / revenge 0.018 / weather 0.003; graded 120 (47 with factor records); last calibrated 2026-12-31T12:27:27.000Z
+- NCAAF: sigma 15.01, market k 0.0, scales injury 0.994 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 360 (34 with factor records); last calibrated 2026-12-31T20:04:31.000Z
+- NFL: sigma 12.38, market k 0.336, scales injury 0.656 / look-ahead 0.024 / rest None / travel 0.02 / revenge 0.018 / weather 0.003; graded 120 (47 with factor records); last calibrated 2026-12-31T20:04:31.000Z
 
 ## What changes automatically, and how close each change is
 
@@ -154,17 +154,15 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | USC @ Ole Miss | total | Under 70.5 | 55% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
-| Houston Texans @ Green Bay Packers | total | Under 40.5 | 56% | Lean | 0.5 |
-| Texas @ Wake Forest | total | Over 43.5 | 53% | Lean | 0.5 |
 | Baylor @ Missouri | total | Over 45.5 | 54% | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 62% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +244 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Under 40.5 | model 34.3%, needs +273 to break even, edge +7.5%, Strong Play
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +243 | 36% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Under 51.5 | model 34.3%, needs +268 to break even, edge +7.1%, Strong Play
 - NFL parlay: Under 53.5 + Under 44.5 | model 35.4%, needs +251 to break even, edge +6.9%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 40.5 -> 46.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
+- NFL parlay: Under 53.5 + Denver Broncos ML -142 | model 37.8%, needs +223 to break even, edge +6.8%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 51.5 -> 57.5 | model 51.7%, needs +160 to break even, edge +13.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 50.8%, needs +160 to break even, edge +12.4%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 50.4%, needs +160 to break even, edge +12.0%, Max Play
 - NCAAF parlay: Under 70.5 + Over 38.5 | model 31.1%, needs +273 to break even, edge +4.3%, Lean
 - NCAAF parlay: Over 38.5 + Over 45.5 | model 30.2%, needs +270 to break even, edge +3.1%, Lean
 - NCAAF parlay: Over 43.5 + Over 38.5 | model 30.4%, needs +261 to break even, edge +2.7%, Lean
