@@ -1,8 +1,8 @@
-# Pick-time check at the newest Splash lines, 2026-12-31 20:42Z
+# Pick-time check at the newest Splash lines, 2026-12-31 21:39Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 27 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 28 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
 12 Lean-or-better plays at the current Splash lines (26 games checked).
 
@@ -13,12 +13,12 @@ Warning: the newest Splash snapshot is 27 hours old. Paste a fresh File 1 dump b
 | USC @ Ole Miss | 2026-12-31 | total | Under 67.5 | Lean | 54.3% | 3.55 |  |
 | Baltimore Ravens @ Cincinnati Bengals | 2026-12-31 | total | Under 52.5 | Lean | 57.4% | 2.19 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 44.5 | Lean | 53.8% | 3.1 |  |
-| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 43.5 | Lean | 57.1% | 2.12 |  |
+| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 43.5 | Lean | 58.0% | 2.37 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -6.5 | Lean | 53.4% | 1.38 |  |
 | Denver Broncos @ New England Patriots | 2027-01-03 | spread | Denver Broncos -2.5 | Lean | 53.3% | 1.31 |  |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +4.5 | Lean | 53.6% | 1.44 |  |
-| New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -3 | Lean | 53.5% | 1.41 |  |
-| New York Giants @ Dallas Cowboys | 2027-01-03 | total | Under 53.5 | Lean | 60.9% | 3.26 |  |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | spread | Indianapolis Colts +4.5 | Lean | 53.7% | 1.48 |  |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -3 | Lean | 53.8% | 1.55 |  |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | total | Under 53.5 | Lean | 60.6% | 3.17 |  |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 52.7% | 1.08 |  |
 
 Tier or side changed since the early-week line:
@@ -27,7 +27,7 @@ Tier or side changed since the early-week line:
 |---|---|---|---|---|---|---|---|
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | spread | Miami Dolphins +16.5 | No Play | 50.5% | 0.17 | was away No Play at the early line |
 | Buffalo Bills @ Miami Dolphins | 2027-01-03 | total | Over 43.5 | No Play | 52.2% | 0.66 | was under No Play at the early line |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 49.5 | No Play | 54.9% | 1.45 | was under Lean at the early line |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | total | Under 49.5 | No Play | 54.8% | 1.43 | was under Lean at the early line |
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03 | spread | Arizona Cardinals +5.5 | No Play | 50.5% | 0.17 | was away No Play at the early line |
 | Minnesota Vikings @ New York Jets | 2027-01-03 | total | Under 38.5 | No Play | 52.6% | 0.76 | was under Lean at the early line |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | spread | Atlanta Falcons +3 | No Play | 50.1% | 0.03 | was away Lean at the early line |
@@ -41,11 +41,11 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 
 | Game | Teased leg | Model win prob |
 |---|---|---|
-| New York Giants @ Dallas Cowboys | Under 59.5 (teased) | 82.3% |
+| New York Giants @ Dallas Cowboys | Under 59.5 (teased) | 82.0% |
 | Oklahoma @ Wisconsin | Over 32.5 (teased) | 80.5% |
+| Kansas City Chiefs @ Los Angeles Chargers | Under 49.5 (teased) | 79.9% |
 | Baltimore Ravens @ Cincinnati Bengals | Under 58.5 (teased) | 79.4% |
-| Kansas City Chiefs @ Los Angeles Chargers | Under 49.5 (teased) | 79.2% |
-| Detroit Lions @ Chicago Bears | Under 55.5 (teased) | 77.2% |
+| Detroit Lions @ Chicago Bears | Under 55.5 (teased) | 77.1% |
 | Baylor @ Missouri | Over 37.5 (teased) | 77.0% |
 | USC @ Ole Miss | Under 73.5 (teased) | 76.9% |
 | Pittsburgh Steelers @ Tennessee Titans | Over 32.5 (teased) | 76.0% |
