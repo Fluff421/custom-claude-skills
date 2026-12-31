@@ -11,12 +11,12 @@ Overall graded picks: 228-242 (Brier 0.2545).
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 52.9% | 3.5 |
 | Baltimore Ravens @ Cincinnati Bengals | 2026-12-31 | Lean | Baltimore Ravens +11.5 (spread) | 0.5 | 52.9% | 3.5 |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 53.5% | 4.2 |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.8% | 4.5 |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 53.7% | 4.4 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6 (spread) | 0.5 | 54.8% | 5.8 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 0.78 pts, away loses 0.81 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - Baltimore Ravens @ Cincinnati Bengals: injuries: home loses 2.04 pts, away loses 1.56 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 28F, wind 4mph, precip 1% | sev=0.15 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 1.4 pts, away loses 4.36 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-30] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-30]; weather: indoor | sev=0.00
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.57 pts, away loses 0.69 pts; weather: 52F, wind 6mph, precip 5% | sev=0.00 | open-meteo
+- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.69 pts; weather: 52F, wind 6mph, precip 5% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.81 pts, away loses 0.33 pts; look-ahead +0.5 pts to home; weather: 40F, wind 9mph, precip 0% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 23. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -16.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Buffalo Bills -15.5 (spread); BYU @ Georgia -> BYU +17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Iowa @ Notre Dame -> Iowa +10 (spread)
@@ -150,7 +150,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | New Orleans Saints @ Atlanta Falcons | total | Under 45.5 | 57% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 28% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +321 | 28% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 68.5 | 55% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |

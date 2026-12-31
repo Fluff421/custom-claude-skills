@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2026-12-31 02:38Z
+# Pick-time check at the newest Splash lines, 2026-12-31 03:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -17,7 +17,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03 | total | Under 44.5 | Lean | 55.7% | 1.69 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | spread | Dallas Cowboys -3 | Lean | 53.5% | 1.41 |  |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | total | Under 53.5 | Lean | 60.9% | 3.26 |  |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.8% | 1.51 |  |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | spread | Tennessee Titans +2.5 | Lean | 53.7% | 1.48 |  |
 
 Tier or side changed since the early-week line:
 
