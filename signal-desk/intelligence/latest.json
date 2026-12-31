@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T15:38:45+00:00",
+ "generated_at": "2026-12-31T15:45:22+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -9501,7 +9501,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2026-12-31T15:38:34+00:00",
+   "generated_at": "2026-12-31T15:45:13+00:00",
    "date": "2026-12-31",
    "games": [
     {
@@ -11811,18 +11811,18 @@
        "side": "away",
        "team": "Baltimore Ravens",
        "line": 0.0,
-       "price": 460.0,
+       "price": 483.0,
        "price_estimated": false,
        "proj": 10.93,
        "prob": 0.1887,
-       "edge": 0.0101,
+       "edge": 0.0172,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Baltimore Ravens ML +460",
+       "selection": "Baltimore Ravens ML +483",
        "game_id": "rec_b54f8f061d2d44",
        "game": "Baltimore Ravens @ Cincinnati Bengals",
        "priority": "primary",
@@ -13062,7 +13062,7 @@
        "market": "total",
        "side": "over",
        "line": 41.5,
-       "price": -103.0,
+       "price": -110.0,
        "proj": 41.86,
        "prob": 0.5123,
        "edge": 0.36,
@@ -13080,18 +13080,18 @@
        "side": "away",
        "team": "Indianapolis Colts",
        "line": 0.0,
-       "price": 234.0,
+       "price": 240.0,
        "price_estimated": false,
        "proj": 4.38,
        "prob": 0.3616,
-       "edge": 0.0622,
+       "edge": 0.0675,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Strong Play",
        "units": 1.0,
-       "selection": "Indianapolis Colts ML +234",
+       "selection": "Indianapolis Colts ML +240",
        "game_id": "rec_f80be394203249",
        "game": "Indianapolis Colts @ Cleveland Browns",
        "priority": "primary",
@@ -13445,9 +13445,9 @@
          "market_kind": "moneyline",
          "side": "away",
          "prob": 0.3616,
-         "price": 234.0,
+         "price": 240.0,
          "pro_favorite": false,
-         "selection": "Indianapolis Colts ML +234",
+         "selection": "Indianapolis Colts ML +240",
          "game": "Indianapolis Colts @ Cleveland Browns",
          "line": 0.0,
          "grade_market": "moneyline"
@@ -13455,10 +13455,10 @@
        ],
        "n_legs": 2,
        "prob": 0.2201,
-       "price": 532,
-       "break_even_prob": 0.1582,
-       "break_even_price": 532,
-       "edge": 0.0619,
+       "price": 544,
+       "break_even_prob": 0.1554,
+       "break_even_price": 544,
+       "edge": 0.0647,
        "edge_unit": "prob",
        "tier": "Strong Play",
        "units": 0.5,
@@ -16241,5 +16241,5 @@
    "NFL teaser_leg: n=223, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "026e1b40c05a4cdc38b7053823b22f50699a42294a055f60835a7f0c4d25c068"
+ "narrative_sha256": "e77b9f1e98d2accffc0a9e85c2407c46c36b9d45db06d86926a7eb70ee5df32a"
 }
