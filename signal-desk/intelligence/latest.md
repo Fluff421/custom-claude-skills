@@ -149,8 +149,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 43.5 | 54% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 44.5 | 58% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +325 | 28% | Lean | 0.5 |
-| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +164 | 41% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +324 | 28% | Lean | 0.5 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +163 | 41% | Lean | 0.5 |
 | USC @ Ole Miss | total | Under 71.5 | 56% | Strong Play | 1.0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
