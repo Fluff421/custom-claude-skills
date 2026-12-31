@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T05:39:03.780418+00:00",
- "snapshot_age_hours": 11.6,
+ "generated_at": "2026-12-31T06:38:45.605565+00:00",
+ "snapshot_age_hours": 12.6,
  "games": [
   {
    "game": "Baylor @ Missouri",
@@ -147,8 +147,8 @@
    "moneyline": {
     "pick": "SMU ML +249",
     "tier": "No Play",
-    "prob": 0.3095,
-    "edge": 0.0229,
+    "prob": 0.3013,
+    "edge": 0.0148,
     "model_ml_side": "away"
    }
   },
@@ -1020,35 +1020,35 @@
     "pick": "New York Jets +4.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.526,
-    "edge": 0.81,
+    "prob": 0.5292,
+    "edge": 0.91,
     "proj": -1.5,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "New York Jets +10.5 (teased)",
-     "prob": 0.7354
+     "prob": 0.7379
     }
    },
    "total": {
     "pick": "Under 38.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5283,
-    "edge": 0.84,
-    "proj": 37.66,
+    "prob": 0.5259,
+    "edge": 0.76,
+    "proj": 37.74,
     "import_side": "under",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Under 44.5 (teased)",
-     "prob": 0.7529
+     "prob": 0.7506
     }
    },
    "moneyline": {
     "pick": "New York Jets ML +174",
     "tier": "No Play",
-    "prob": 0.4027,
-    "edge": 0.0377,
+    "prob": 0.4055,
+    "edge": 0.0405,
     "model_ml_side": "home"
    }
   },
@@ -1220,35 +1220,35 @@
     "pick": "Tennessee Titans +2.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5368,
-    "edge": 1.48,
+    "prob": 0.5351,
+    "edge": 1.41,
     "proj": 1.9000000000000004,
     "import_side": "home",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Tennessee Titans +8.5 (teased)",
-     "prob": 0.7481
+     "prob": 0.7464
     }
    },
    "total": {
     "pick": "Over 38.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5338,
-    "edge": 1.0,
-    "proj": 39.5,
+    "prob": 0.5356,
+    "edge": 1.05,
+    "proj": 39.55,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
-     "prob": 0.758
+     "prob": 0.7596
     }
    },
    "moneyline": {
     "pick": "Tennessee Titans ML +112",
     "tier": "No Play",
-    "prob": 0.4624,
-    "edge": -0.0093,
+    "prob": 0.4605,
+    "edge": -0.0112,
     "model_ml_side": "home"
    }
   },
