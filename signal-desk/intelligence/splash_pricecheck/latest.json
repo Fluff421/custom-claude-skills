@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T14:38:50.215779+00:00",
- "snapshot_age_hours": 20.6,
+ "generated_at": "2026-12-31T15:38:44.516927+00:00",
+ "snapshot_age_hours": 21.6,
  "games": [
   {
    "game": "Baylor @ Missouri",
@@ -97,8 +97,8 @@
    "moneyline": {
     "pick": "Nebraska ML +113",
     "tier": "No Play",
-    "prob": 0.4567,
-    "edge": -0.0128,
+    "prob": 0.4753,
+    "edge": 0.0058,
     "model_ml_side": "home"
    }
   },
@@ -197,8 +197,8 @@
    "moneyline": {
     "pick": "USC ML +143",
     "tier": "No Play",
-    "prob": 0.4132,
-    "edge": 0.0017,
+    "prob": 0.4041,
+    "edge": -0.0074,
     "model_ml_side": "away"
    }
   },
@@ -347,8 +347,8 @@
    "moneyline": {
     "pick": "Iowa ML +318",
     "tier": "No Play",
-    "prob": 0.257,
-    "edge": 0.0178,
+    "prob": 0.2495,
+    "edge": 0.0103,
     "model_ml_side": "away"
    }
   },
@@ -620,35 +620,35 @@
     "pick": "Los Angeles Chargers +7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5108,
-    "edge": 0.34,
+    "prob": 0.5119,
+    "edge": 0.37,
     "proj": -6.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +13.5 (teased)",
-     "prob": 0.7197
+     "prob": 0.7206
     }
    },
    "total": {
     "pick": "Under 43.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5719,
-    "edge": 2.14,
-    "proj": 41.36,
+    "prob": 0.5715,
+    "edge": 2.12,
+    "proj": 41.38,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7921
+     "prob": 0.7917
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +316",
     "tier": "No Play",
-    "prob": 0.2823,
-    "edge": 0.0419,
+    "prob": 0.2831,
+    "edge": 0.0427,
     "model_ml_side": "home"
    }
   },
