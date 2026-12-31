@@ -21,12 +21,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | SMU @ UCLA | spread | UCLA -10.5 (spread) | 50% | -7.3 pts | No Play | 0 |
 | SMU @ UCLA | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
 | SMU @ UCLA | moneyline | SMU ML +295 | 24% | -1.1% | No Play | 0 |
-| Florida @ Nebraska | spread | Nebraska +2.5 (spread) | 50% | +2.9 pts | No Play | 0 |
-| Florida @ Nebraska | total | Over 48.5 | 53% | +2.1 pts | No Play | 0 |
-| Florida @ Nebraska | moneyline | Florida ML -112 | 54% | +1.1% | No Play | 0 |
 | USC @ Ole Miss | spread | Ole Miss -7.5 (spread) | 50% | -4.7 pts | No Play | 0 |
 | USC @ Ole Miss | total | Under 69.5 | 55% | +4.2 pts | Lean | 0.5 |
-| USC @ Ole Miss | moneyline | USC ML +220 | 31% | -0.4% | No Play | 0 |
+| USC @ Ole Miss | moneyline | USC ML +235 | 31% | +1.0% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.6 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.8% | No Play | 0 |
@@ -42,10 +39,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Under 69.5 + Over 38.5: model 30.9%, needs +281 to break even (reference payout +281), edge +4.7%, Lean
 - Over 38.5 + Over 45.5: model 30.2%, needs +287 to break even (reference payout +287), edge +4.3%, Lean
-- Under 69.5 + Over 38.5: model 30.9%, needs +273 to break even (reference payout +273), edge +4.1%, Lean
-- Under 69.5 + Over 45.5: model 29.5%, needs +278 to break even (reference payout +278), edge +3.1%, Lean
-- Under 69.5 + Over 38.5 + Over 45.5: model 16.6%, needs +638 to break even (reference payout +638), edge +3.0%, Lean
+- Under 69.5 + Over 45.5: model 29.5%, needs +287 to break even (reference payout +287), edge +3.7%, Lean
+- Under 69.5 + Over 38.5 + Over 45.5: model 16.6%, needs +655 to break even (reference payout +655), edge +3.4%, Lean
 - Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
 
 ### NCAAF Best 6-point teasers
