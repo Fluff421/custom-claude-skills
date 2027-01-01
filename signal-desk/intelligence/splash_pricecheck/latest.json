@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T05:38:44.173254+00:00",
- "snapshot_age_hours": 35.6,
+ "generated_at": "2027-01-01T06:38:28.526949+00:00",
+ "snapshot_age_hours": 36.6,
  "games": [
   {
    "game": "BYU @ Georgia",
@@ -370,35 +370,35 @@
     "pick": "Los Angeles Chargers +7.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5206,
-    "edge": 0.64,
+    "prob": 0.5173,
+    "edge": 0.54,
     "proj": -6.699999999999999,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Los Angeles Chargers +13.5 (teased)",
-     "prob": 0.7277
+     "prob": 0.7251
     }
    },
    "total": {
     "pick": "Under 43.5",
     "side": "under",
     "tier": "Lean",
-    "prob": 0.5797,
-    "edge": 2.37,
-    "proj": 41.13,
+    "prob": 0.5821,
+    "edge": 2.44,
+    "proj": 41.06,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 49.5 (teased)",
-     "prob": 0.7988
+     "prob": 0.8008
     }
    },
    "moneyline": {
     "pick": "Los Angeles Chargers ML +316",
     "tier": "No Play",
-    "prob": 0.2897,
-    "edge": 0.0493,
+    "prob": 0.2872,
+    "edge": 0.0468,
     "model_ml_side": "home"
    }
   },
@@ -920,35 +920,35 @@
     "pick": "Philadelphia Eagles +17.5",
     "side": "away",
     "tier": "No Play",
-    "prob": 0.5011,
-    "edge": 0.03,
+    "prob": 0.5022,
+    "edge": 0.07,
     "proj": 17.5,
     "import_side": "home",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Philadelphia Eagles +23.5 (teased)",
-     "prob": 0.7056
+     "prob": 0.7066
     }
    },
    "total": {
     "pick": "Over 40.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.508,
-    "edge": 0.24,
-    "proj": 40.74,
+    "prob": 0.5069,
+    "edge": 0.2,
+    "proj": 40.7,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 34.5 (teased)",
-     "prob": 0.7336
+     "prob": 0.7325
     }
    },
    "moneyline": {
     "pick": "Philadelphia Eagles ML +956",
     "tier": "No Play",
-    "prob": 0.0899,
-    "edge": -0.0048,
+    "prob": 0.0903,
+    "edge": -0.0044,
     "model_ml_side": "away"
    }
   },
@@ -970,35 +970,35 @@
     "pick": "Tennessee Titans +2.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5268,
-    "edge": 1.08,
+    "prob": 0.5285,
+    "edge": 1.14,
     "proj": 0.9000000000000004,
     "import_side": "home",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Tennessee Titans +8.5 (teased)",
-     "prob": 0.738
+     "prob": 0.7397
     }
    },
    "total": {
     "pick": "Over 38.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5356,
-    "edge": 1.05,
-    "proj": 39.55,
+    "prob": 0.5338,
+    "edge": 1.0,
+    "proj": 39.5,
     "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 32.5 (teased)",
-     "prob": 0.7596
+     "prob": 0.758
     }
    },
    "moneyline": {
-    "pick": "Pittsburgh Steelers ML -131",
+    "pick": "Tennessee Titans ML +112",
     "tier": "No Play",
-    "prob": 0.549,
-    "edge": -0.0181,
+    "prob": 0.4529,
+    "edge": -0.0188,
     "model_ml_side": "home"
    }
   },

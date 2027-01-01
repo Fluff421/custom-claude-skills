@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2027-01-01T05:38:45+00:00",
+  "updated_at_utc": "2027-01-01T06:38:29+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 92,
@@ -15,11 +15,11 @@
     },
     "espn_team_stats_nfl": {
       "status": "ok",
-      "teams": 32
+      "teams": 30
     },
     "espn_team_stats_ncaaf": {
       "status": "ok",
-      "teams": 22
+      "teams": 14
     },
     "ncaaf_sp_plus": {
       "status": "unavailable_no_public_no_key_feed",
