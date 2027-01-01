@@ -10,7 +10,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +217 | 33% | +1.8% | No Play | 0 |
 | BYU @ Georgia | spread | Georgia -17.5 (spread) | 50% | -5.0 pts | No Play | 0 |
-| BYU @ Georgia | total | Over 49.5 | 52% | +1.7 pts | No Play | 0 |
+| BYU @ Georgia | total | Over 48.5 | 52% | +2.0 pts | No Play | 0 |
 | BYU @ Georgia | moneyline | BYU ML +625 | 12% | -1.8% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +11.5 (spread) | 50% | +8.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
@@ -55,7 +55,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | total | Over 45.5 | 50% | +0.1 pts | No Play | 0 |
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +171 | 40% | +2.9% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 52% | +2.1 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | total | Under 44.5 | 54% | +1.0 pts | No Play | 0 |
+| Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.7 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 29% | +4.7% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
@@ -91,7 +91,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7): model 48.8%, needs +160 to break even (reference payout +160), edge +10.3%, Max Play
 - Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5: model 48.2%, needs +160 to break even (reference payout +160), edge +9.8%, Max Play
-- Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 44.5 -> 50.5: model 48.2%, needs +160 to break even (reference payout +160), edge +9.7%, Max Play
 - Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 41.5 -> 47.5: model 48.0%, needs +160 to break even (reference payout +160), edge +9.6%, Max Play
-- Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 44.5 -> 50.5: model 48.0%, needs +160 to break even (reference payout +160), edge +9.5%, Max Play
+- Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Over 38.5 -> 32.5: model 48.0%, needs +160 to break even (reference payout +160), edge +9.5%, Max Play
+- Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Over 38.5 -> 32.5: model 47.8%, needs +160 to break even (reference payout +160), edge +9.4%, Max Play
 
