@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2026-12-31T23:39:14+00:00",
+  "updated_at_utc": "2027-01-01T00:39:00+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 92,
@@ -8,10 +8,10 @@
   "rows_updated": 0,
   "sources": {
     "nflverse_epa": {
-      "status": "ok",
-      "season": 2026,
-      "teams": 32,
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
+      "status": "unavailable",
+      "season": 2027,
+      "teams": 0,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2027.csv"
     },
     "espn_team_stats_nfl": {
       "status": "ok",
@@ -36,21 +36,21 @@
     "weather_delta_nonzero": 7
   },
   "efficiency_gate": {
-    "n": 67,
+    "n": 68,
     "min_games": 30,
-    "fpi_brier": 0.275,
-    "shadow_brier": 0.2681,
-    "brier_gain": 0.0069,
+    "fpi_brier": 0.2733,
+    "shadow_brier": 0.2665,
+    "brier_gain": 0.0068,
     "gate_met": true,
     "promote_eligible": true,
     "shadow_only": true
   },
   "totals_gate": {
-    "n": 67,
+    "n": 68,
     "min_games": 30,
     "base_brier": 0.2454,
-    "shadow_brier": 0.247,
-    "brier_gain": -0.0016,
+    "shadow_brier": 0.2472,
+    "brier_gain": -0.0018,
     "gate_met": true,
     "promote_eligible": false,
     "shadow_only": true

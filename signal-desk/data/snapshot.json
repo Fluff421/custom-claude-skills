@@ -1,11 +1,11 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T23:38:29.337392+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T00:38:19.778041+00:00",
  "nfl_week": 8,
  "ncaaf_week": 9,
  "ledger": {
   "ats": {
-   "hits": 229,
+   "hits": 230,
    "misses": 241,
    "pushes": 9
   },
@@ -34,7 +34,7 @@
    "avg_clv": 0.35
   },
   "No Play": {
-   "hits": 176,
+   "hits": 177,
    "misses": 170,
    "pushes": 8,
    "avg_clv": 0.32
@@ -46,6 +46,6 @@
    "avg_clv": -0.11
   }
  },
- "graded_picks": 482,
+ "graded_picks": 483,
  "notes": "Generated from supabase by signal-desk/snapshot.py. Ensemble weight 0."
 }
