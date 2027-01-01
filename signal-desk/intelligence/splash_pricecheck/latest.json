@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T19:24:40.705585+00:00",
- "snapshot_age_hours": 0.06,
+ "generated_at": "2027-01-01T19:38:55.238961+00:00",
+ "snapshot_age_hours": 0.3,
  "games": [
   {
    "game": "BYU @ Georgia",
@@ -49,6 +49,256 @@
     "tier": "No Play",
     "prob": 0.1431,
     "edge": 0.0051,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Iowa @ Notre Dame",
+   "record_id": "rec_13acef9fed9e41",
+   "league": "NCAAF",
+   "date": "2027-01-01",
+   "snapshot_id": "SPL-L-20261230-1203",
+   "captured_at_central": "2026-12-30 12:03:00 CST",
+   "splash_home_margin": 10.5,
+   "splash_total": 44.5,
+   "import_home_margin": null,
+   "import_total": 44.5,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_13acef9fed9e41",
+   "model_status": "",
+   "spread": {
+    "pick": "Iowa +10.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": 9.900000000000002,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Iowa +16.5 (teased)",
+     "prob": 0.6673
+    }
+   },
+   "total": {
+    "pick": "Over 44.5",
+    "side": "over",
+    "tier": "Lean",
+    "prob": 0.5377,
+    "edge": 3.1,
+    "proj": 47.6,
+    "import_side": "over",
+    "import_tier": "Lean",
+    "teaser_leg": {
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7581
+    }
+   },
+   "moneyline": {
+    "pick": "Iowa ML +318",
+    "tier": "No Play",
+    "prob": 0.2502,
+    "edge": 0.0109,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Texas @ Wake Forest",
+   "record_id": "rec_deb283bc255048",
+   "league": "NCAAF",
+   "date": "2027-01-01",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": -3.5,
+   "splash_total": 45.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_deb283bc255048",
+   "model_status": "",
+   "spread": {
+    "pick": "Texas -3.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5,
+    "edge": 0.0,
+    "proj": -4.300000000000001,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Texas +2.5 (teased)",
+     "prob": 0.6497
+    }
+   },
+   "total": {
+    "pick": "Over 45.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5149,
+    "edge": 1.22,
+    "proj": 46.72,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 39.5 (teased)",
+     "prob": 0.7106
+    }
+   },
+   "moneyline": {
+    "pick": "Wake Forest ML +138",
+    "tier": "No Play",
+    "prob": 0.4075,
+    "edge": -0.0127,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Iowa State @ LSU",
+   "record_id": "rec_62df4b88438643",
+   "league": "NCAAF",
+   "date": "2027-01-02",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": 6.5,
+   "splash_total": 53.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_62df4b88438643",
+   "model_status": "",
+   "spread": {
+    "pick": "Iowa State +6.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": 16.6,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Iowa State +12.5 (teased)",
+     "prob": 0.6656
+    }
+   },
+   "total": {
+    "pick": "Over 53.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5077,
+    "edge": 0.63,
+    "proj": 54.13,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 47.5 (teased)",
+     "prob": 0.6949
+    }
+   },
+   "moneyline": {
+    "pick": "LSU ML -276",
+    "tier": "No Play",
+    "prob": 0.7456,
+    "edge": 0.0115,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Memphis @ Louisiana Tech",
+   "record_id": "rec_75eebe028ec248",
+   "league": "NCAAF",
+   "date": "2027-01-02",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": -11.5,
+   "splash_total": 54.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_75eebe028ec248",
+   "model_status": "",
+   "spread": {
+    "pick": "Memphis -11.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": -2.4,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Memphis -5.5 (teased)",
+     "prob": 0.6473
+    }
+   },
+   "total": {
+    "pick": "Under 54.5",
+    "side": "under",
+    "tier": "No Play",
+    "prob": 0.5207,
+    "edge": 1.69,
+    "proj": 52.81,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Under 60.5 (teased)",
+     "prob": 0.723
+    }
+   },
+   "moneyline": {
+    "pick": "Louisiana Tech ML +344",
+    "tier": "No Play",
+    "prob": 0.278,
+    "edge": 0.0528,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Ohio @ North Dakota State",
+   "record_id": "rec_e85fd8b2f69146",
+   "league": "NCAAF",
+   "date": "2027-01-02",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": 10.0,
+   "splash_total": 43.5,
+   "import_home_margin": null,
+   "import_total": null,
+   "reference_origin": "airtable",
+   "ledger_record_id": "rec_e85fd8b2f69146",
+   "model_status": "",
+   "spread": {
+    "pick": "Ohio +10",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5,
+    "edge": -0.0,
+    "proj": 10.5,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Ohio +16 (teased)",
+     "prob": 0.6557
+    }
+   },
+   "total": {
+    "pick": "Over 43.5",
+    "side": "over",
+    "tier": "Lean",
+    "prob": 0.5437,
+    "edge": 3.61,
+    "proj": 47.11,
+    "import_side": "",
+    "import_tier": "",
+    "teaser_leg": {
+     "pick": "Over 37.5 (teased)",
+     "prob": 0.77
+    }
+   },
+   "moneyline": {
+    "pick": "Ohio ML +311",
+    "tier": "No Play",
+    "prob": 0.2519,
+    "edge": 0.0085,
     "model_ml_side": "away"
    }
   },
@@ -103,153 +353,53 @@
    }
   },
   {
-   "game": "Memphis @ Louisiana Tech",
-   "record_id": "rec_75eebe028ec248",
-   "league": "NCAAF",
+   "game": "Kansas City Chiefs @ Los Angeles Chargers",
+   "record_id": "rec_5df5844891dd49",
+   "league": "NFL",
    "date": "2027-01-02",
    "snapshot_id": "SPL-L-20270101-1321",
    "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -11.5,
-   "splash_total": 54.5,
+   "splash_home_margin": -7.5,
+   "splash_total": 44.5,
    "import_home_margin": null,
    "import_total": null,
    "reference_origin": "airtable",
-   "ledger_record_id": "rec_75eebe028ec248",
+   "ledger_record_id": "rec_5df5844891dd49",
    "model_status": "",
    "spread": {
-    "pick": "Memphis -11.5",
-    "side": "away",
+    "pick": "Los Angeles Chargers +7.5",
+    "side": "home",
     "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
-    "proj": -2.4,
+    "prob": 0.5228,
+    "edge": 0.71,
+    "proj": -6.6,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Memphis -5.5 (teased)",
-     "prob": 0.6473
+     "pick": "Los Angeles Chargers +13.5 (teased)",
+     "prob": 0.7297
     }
    },
    "total": {
-    "pick": "Under 54.5",
+    "pick": "Under 44.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5207,
-    "edge": 1.69,
-    "proj": 52.81,
+    "prob": 0.535,
+    "edge": 1.03,
+    "proj": 43.47,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
-     "pick": "Under 60.5 (teased)",
-     "prob": 0.723
+     "pick": "Under 50.5 (teased)",
+     "prob": 0.7591
     }
    },
    "moneyline": {
-    "pick": "Louisiana Tech ML +344",
+    "pick": "Los Angeles Chargers ML +309",
     "tier": "No Play",
-    "prob": 0.278,
-    "edge": 0.0528,
+    "prob": 0.2913,
+    "edge": 0.0468,
     "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Texas @ Wake Forest",
-   "record_id": "rec_deb283bc255048",
-   "league": "NCAAF",
-   "date": "2027-01-01",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 45.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_deb283bc255048",
-   "model_status": "",
-   "spread": {
-    "pick": "Texas -3.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5,
-    "edge": 0.0,
-    "proj": -4.300000000000001,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Texas +2.5 (teased)",
-     "prob": 0.6497
-    }
-   },
-   "total": {
-    "pick": "Over 45.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5149,
-    "edge": 1.22,
-    "proj": 46.72,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 39.5 (teased)",
-     "prob": 0.7106
-    }
-   },
-   "moneyline": {
-    "pick": "Wake Forest ML +138",
-    "tier": "No Play",
-    "prob": 0.4075,
-    "edge": -0.0127,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Ohio @ North Dakota State",
-   "record_id": "rec_e85fd8b2f69146",
-   "league": "NCAAF",
-   "date": "2027-01-02",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": 10.0,
-   "splash_total": 43.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_e85fd8b2f69146",
-   "model_status": "",
-   "spread": {
-    "pick": "Ohio +10",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
-    "proj": 10.5,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Ohio +16 (teased)",
-     "prob": 0.6557
-    }
-   },
-   "total": {
-    "pick": "Over 43.5",
-    "side": "over",
-    "tier": "Lean",
-    "prob": 0.5437,
-    "edge": 3.61,
-    "proj": 47.11,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 37.5 (teased)",
-     "prob": 0.77
-    }
-   },
-   "moneyline": {
-    "pick": "Ohio ML +311",
-    "tier": "No Play",
-    "prob": 0.2519,
-    "edge": 0.0085,
-    "model_ml_side": "away"
    }
   },
   {
@@ -303,253 +453,153 @@
    }
   },
   {
-   "game": "Iowa State @ LSU",
-   "record_id": "rec_62df4b88438643",
-   "league": "NCAAF",
-   "date": "2027-01-02",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": 6.5,
-   "splash_total": 53.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_62df4b88438643",
-   "model_status": "",
-   "spread": {
-    "pick": "Iowa State +6.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5,
-    "edge": -0.0,
-    "proj": 16.6,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Iowa State +12.5 (teased)",
-     "prob": 0.6656
-    }
-   },
-   "total": {
-    "pick": "Over 53.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5077,
-    "edge": 0.63,
-    "proj": 54.13,
-    "import_side": "",
-    "import_tier": "",
-    "teaser_leg": {
-     "pick": "Over 47.5 (teased)",
-     "prob": 0.6949
-    }
-   },
-   "moneyline": {
-    "pick": "LSU ML -276",
-    "tier": "No Play",
-    "prob": 0.7456,
-    "edge": 0.0115,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Kansas City Chiefs @ Los Angeles Chargers",
-   "record_id": "rec_5df5844891dd49",
+   "game": "Buffalo Bills @ Miami Dolphins",
+   "record_id": "repo-game:e287acd38a74b5da848480f4",
    "league": "NFL",
-   "date": "2027-01-02",
+   "date": "2027-01-03",
    "snapshot_id": "SPL-L-20270101-1321",
    "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -7.5,
+   "splash_home_margin": -16.5,
    "splash_total": 44.5,
-   "import_home_margin": null,
-   "import_total": null,
-   "reference_origin": "airtable",
-   "ledger_record_id": "rec_5df5844891dd49",
-   "model_status": "",
+   "import_home_margin": -15.5,
+   "import_total": 46.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_f3e2459de20247",
+   "model_status": "available",
    "spread": {
-    "pick": "Los Angeles Chargers +7.5",
+    "pick": "Miami Dolphins +16.5",
     "side": "home",
     "tier": "No Play",
-    "prob": 0.5228,
-    "edge": 0.71,
-    "proj": -6.6,
-    "import_side": "",
-    "import_tier": "",
+    "prob": 0.5065,
+    "edge": 0.2,
+    "proj": -15.899999999999999,
+    "import_side": "away",
+    "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Los Angeles Chargers +13.5 (teased)",
-     "prob": 0.7297
+     "pick": "Miami Dolphins +22.5 (teased)",
+     "prob": 0.7119
     }
    },
    "total": {
     "pick": "Under 44.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.535,
-    "edge": 1.03,
-    "proj": 43.47,
-    "import_side": "",
-    "import_tier": "",
+    "prob": 0.5139,
+    "edge": 0.41,
+    "proj": 44.09,
+    "import_side": "under",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 50.5 (teased)",
-     "prob": 0.7591
+     "prob": 0.7392
     }
    },
    "moneyline": {
-    "pick": "Los Angeles Chargers ML +309",
+    "pick": "Miami Dolphins ML +941",
     "tier": "No Play",
-    "prob": 0.2913,
-    "edge": 0.0468,
+    "prob": 0.1057,
+    "edge": 0.0097,
     "model_ml_side": "home"
    }
   },
   {
-   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
-   "record_id": "repo-game:4494221170d9ae62e2146f64",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 40.5,
-   "import_home_margin": -3.5,
-   "import_total": 41.5,
-   "reference_origin": "repository",
-   "ledger_record_id": "rec_65bf7be3566341",
-   "model_status": "available",
-   "spread": {
-    "pick": "Tampa Bay Buccaneers +3.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5261,
-    "edge": 0.81,
-    "proj": -1.1,
-    "import_side": "home",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Tampa Bay Buccaneers +9.5 (teased)",
-     "prob": 0.7304
-    }
-   },
-   "total": {
-    "pick": "Over 40.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.527,
-    "edge": 0.8,
-    "proj": 41.3,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 34.5 (teased)",
-     "prob": 0.7516
-    }
-   },
-   "moneyline": {
-    "pick": "Tampa Bay Buccaneers ML +169",
-    "tier": "No Play",
-    "prob": 0.412,
-    "edge": 0.0403,
-    "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Pittsburgh Steelers @ Tennessee Titans",
-   "record_id": "repo-game:cf6f08ab0d4f7db64323abd5",
+   "game": "Denver Broncos @ New England Patriots",
+   "record_id": "repo-game:4869795a47fba5aab4a8da28",
    "league": "NFL",
    "date": "2027-01-03",
    "snapshot_id": "SPL-L-20270101-1321",
    "captured_at_central": "2027-01-01 13:21:00 CST",
    "splash_home_margin": -2.5,
    "splash_total": 38.5,
-   "import_home_margin": -2.5,
-   "import_total": 41.5,
+   "import_home_margin": -3.0,
+   "import_total": 39.5,
    "reference_origin": "repository",
-   "ledger_record_id": "rec_38c17873aac24a",
+   "ledger_record_id": "rec_f736e7d7d35244",
    "model_status": "available",
    "spread": {
-    "pick": "Tennessee Titans +2.5",
-    "side": "home",
+    "pick": "Denver Broncos -2.5",
+    "side": "away",
     "tier": "Lean",
-    "prob": 0.5269,
-    "edge": 1.08,
-    "proj": 0.9000000000000004,
-    "import_side": "home",
+    "prob": 0.5336,
+    "edge": 1.35,
+    "proj": -4.0,
+    "import_side": "away",
     "import_tier": "Lean",
     "teaser_leg": {
-     "pick": "Tennessee Titans +8.5 (teased)",
-     "prob": 0.7383
+     "pick": "Denver Broncos +3.5 (teased)",
+     "prob": 0.7304
     }
    },
    "total": {
-    "pick": "Over 38.5",
-    "side": "over",
+    "pick": "Under 38.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5319,
-    "edge": 0.94,
-    "proj": 39.44,
-    "import_side": "over",
+    "prob": 0.517,
+    "edge": 0.5,
+    "proj": 38.0,
+    "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Over 32.5 (teased)",
-     "prob": 0.7563
+     "pick": "Under 44.5 (teased)",
+     "prob": 0.7422
     }
    },
    "moneyline": {
-    "pick": "Tennessee Titans ML +126",
+    "pick": "Denver Broncos ML -148",
     "tier": "No Play",
-    "prob": 0.451,
-    "edge": 0.0085,
-    "model_ml_side": "home"
+    "prob": 0.627,
+    "edge": 0.0303,
+    "model_ml_side": "away"
    }
   },
   {
-   "game": "Seattle Seahawks @ Carolina Panthers",
-   "record_id": "repo-game:f366ab15d8e7f48efe6e2a1d",
+   "game": "Detroit Lions @ Chicago Bears",
+   "record_id": "repo-game:0a76f95a5993c1ef55cc2671",
    "league": "NFL",
    "date": "2027-01-03",
    "snapshot_id": "SPL-L-20270101-1321",
    "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -3.5,
-   "splash_total": 45.5,
-   "import_home_margin": -3.5,
-   "import_total": 46.5,
+   "splash_home_margin": 5.5,
+   "splash_total": 49.5,
+   "import_home_margin": 3.5,
+   "import_total": 52.5,
    "reference_origin": "repository",
-   "ledger_record_id": "rec_556e75ea56c545",
+   "ledger_record_id": "rec_0ff59189574844",
    "model_status": "available",
    "spread": {
-    "pick": "Carolina Panthers +3.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5098,
-    "edge": 0.3,
-    "proj": -2.5999999999999996,
-    "import_side": "home",
+    "pick": "Detroit Lions +5.5",
+    "side": "away",
+    "tier": "Lean",
+    "prob": 0.5252,
+    "edge": 1.01,
+    "proj": 2.6,
+    "import_side": "away",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Carolina Panthers +9.5 (teased)",
-     "prob": 0.7173
+     "pick": "Detroit Lions +11.5 (teased)",
+     "prob": 0.7398
     }
    },
    "total": {
-    "pick": "Over 45.5",
-    "side": "over",
+    "pick": "Under 49.5",
+    "side": "under",
     "tier": "No Play",
-    "prob": 0.5046,
-    "edge": 0.14,
-    "proj": 45.64,
+    "prob": 0.5484,
+    "edge": 1.43,
+    "proj": 48.07,
     "import_side": "under",
-    "import_tier": "No Play",
+    "import_tier": "Lean",
     "teaser_leg": {
-     "pick": "Over 39.5 (teased)",
-     "prob": 0.7303
+     "pick": "Under 55.5 (teased)",
+     "prob": 0.7713
     }
    },
    "moneyline": {
-    "pick": "Carolina Panthers ML +171",
+    "pick": "Detroit Lions ML +204",
     "tier": "No Play",
-    "prob": 0.398,
-    "edge": 0.029,
-    "model_ml_side": "home"
+    "prob": 0.399,
+    "edge": 0.07,
+    "model_ml_side": "away"
    }
   },
   {
@@ -600,6 +650,106 @@
     "prob": 0.38,
     "edge": 0.0867,
     "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Las Vegas Raiders @ Arizona Cardinals",
+   "record_id": "repo-game:8b397b47fd1657f28cf30db6",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": -4.5,
+   "splash_total": 46.5,
+   "import_home_margin": -3.0,
+   "import_total": 45.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_08c8bf8a85ee42",
+   "model_status": "available",
+   "spread": {
+    "pick": "Las Vegas Raiders -4.5",
+    "side": "away",
+    "tier": "No Play",
+    "prob": 0.5076,
+    "edge": 0.24,
+    "proj": -5.300000000000001,
+    "import_side": "away",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Las Vegas Raiders +1.5 (teased)",
+     "prob": 0.6827
+    }
+   },
+   "total": {
+    "pick": "Over 46.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5257,
+    "edge": 0.76,
+    "proj": 47.26,
+    "import_side": "over",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Over 40.5 (teased)",
+     "prob": 0.7505
+    }
+   },
+   "moneyline": {
+    "pick": "Arizona Cardinals ML +198",
+    "tier": "No Play",
+    "prob": 0.3848,
+    "edge": 0.0493,
+    "model_ml_side": "away"
+   }
+  },
+  {
+   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+   "record_id": "repo-game:4494221170d9ae62e2146f64",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": -3.5,
+   "splash_total": 40.5,
+   "import_home_margin": -3.5,
+   "import_total": 41.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_65bf7be3566341",
+   "model_status": "available",
+   "spread": {
+    "pick": "Tampa Bay Buccaneers +3.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5261,
+    "edge": 0.81,
+    "proj": -1.1,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Tampa Bay Buccaneers +9.5 (teased)",
+     "prob": 0.7304
+    }
+   },
+   "total": {
+    "pick": "Over 40.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.527,
+    "edge": 0.8,
+    "proj": 41.3,
+    "import_side": "over",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Over 34.5 (teased)",
+     "prob": 0.7516
+    }
+   },
+   "moneyline": {
+    "pick": "Tampa Bay Buccaneers ML +169",
+    "tier": "No Play",
+    "prob": 0.412,
+    "edge": 0.0403,
+    "model_ml_side": "home"
    }
   },
   {
@@ -703,56 +853,6 @@
    }
   },
   {
-   "game": "Buffalo Bills @ Miami Dolphins",
-   "record_id": "repo-game:e287acd38a74b5da848480f4",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -16.5,
-   "splash_total": 44.5,
-   "import_home_margin": -15.5,
-   "import_total": 46.5,
-   "reference_origin": "repository",
-   "ledger_record_id": "rec_f3e2459de20247",
-   "model_status": "available",
-   "spread": {
-    "pick": "Miami Dolphins +16.5",
-    "side": "home",
-    "tier": "No Play",
-    "prob": 0.5065,
-    "edge": 0.2,
-    "proj": -15.899999999999999,
-    "import_side": "away",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Miami Dolphins +22.5 (teased)",
-     "prob": 0.7119
-    }
-   },
-   "total": {
-    "pick": "Under 44.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5139,
-    "edge": 0.41,
-    "proj": 44.09,
-    "import_side": "under",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Under 50.5 (teased)",
-     "prob": 0.7392
-    }
-   },
-   "moneyline": {
-    "pick": "Miami Dolphins ML +941",
-    "tier": "No Play",
-    "prob": 0.1057,
-    "edge": 0.0097,
-    "model_ml_side": "home"
-   }
-  },
-  {
    "game": "New York Giants @ Dallas Cowboys",
    "record_id": "repo-game:263b0d19d4d0b9f5956dfb53",
    "league": "NFL",
@@ -800,56 +900,6 @@
     "prob": 0.6282,
     "edge": 0.0204,
     "model_ml_side": "home"
-   }
-  },
-  {
-   "game": "Las Vegas Raiders @ Arizona Cardinals",
-   "record_id": "repo-game:8b397b47fd1657f28cf30db6",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": -4.5,
-   "splash_total": 46.5,
-   "import_home_margin": -3.0,
-   "import_total": 45.5,
-   "reference_origin": "repository",
-   "ledger_record_id": "rec_08c8bf8a85ee42",
-   "model_status": "available",
-   "spread": {
-    "pick": "Las Vegas Raiders -4.5",
-    "side": "away",
-    "tier": "No Play",
-    "prob": 0.5076,
-    "edge": 0.24,
-    "proj": -5.300000000000001,
-    "import_side": "away",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Las Vegas Raiders +1.5 (teased)",
-     "prob": 0.6827
-    }
-   },
-   "total": {
-    "pick": "Over 46.5",
-    "side": "over",
-    "tier": "No Play",
-    "prob": 0.5257,
-    "edge": 0.76,
-    "proj": 47.26,
-    "import_side": "over",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Over 40.5 (teased)",
-     "prob": 0.7505
-    }
-   },
-   "moneyline": {
-    "pick": "Arizona Cardinals ML +198",
-    "tier": "No Play",
-    "prob": 0.3848,
-    "edge": 0.0493,
-    "model_ml_side": "away"
    }
   },
   {
@@ -903,103 +953,103 @@
    }
   },
   {
-   "game": "Detroit Lions @ Chicago Bears",
-   "record_id": "repo-game:0a76f95a5993c1ef55cc2671",
-   "league": "NFL",
-   "date": "2027-01-03",
-   "snapshot_id": "SPL-L-20270101-1321",
-   "captured_at_central": "2027-01-01 13:21:00 CST",
-   "splash_home_margin": 5.5,
-   "splash_total": 49.5,
-   "import_home_margin": 3.5,
-   "import_total": 52.5,
-   "reference_origin": "repository",
-   "ledger_record_id": "rec_0ff59189574844",
-   "model_status": "available",
-   "spread": {
-    "pick": "Detroit Lions +5.5",
-    "side": "away",
-    "tier": "Lean",
-    "prob": 0.5252,
-    "edge": 1.01,
-    "proj": 2.6,
-    "import_side": "away",
-    "import_tier": "No Play",
-    "teaser_leg": {
-     "pick": "Detroit Lions +11.5 (teased)",
-     "prob": 0.7398
-    }
-   },
-   "total": {
-    "pick": "Under 49.5",
-    "side": "under",
-    "tier": "No Play",
-    "prob": 0.5484,
-    "edge": 1.43,
-    "proj": 48.07,
-    "import_side": "under",
-    "import_tier": "Lean",
-    "teaser_leg": {
-     "pick": "Under 55.5 (teased)",
-     "prob": 0.7713
-    }
-   },
-   "moneyline": {
-    "pick": "Detroit Lions ML +204",
-    "tier": "No Play",
-    "prob": 0.399,
-    "edge": 0.07,
-    "model_ml_side": "away"
-   }
-  },
-  {
-   "game": "Denver Broncos @ New England Patriots",
-   "record_id": "repo-game:4869795a47fba5aab4a8da28",
+   "game": "Pittsburgh Steelers @ Tennessee Titans",
+   "record_id": "repo-game:cf6f08ab0d4f7db64323abd5",
    "league": "NFL",
    "date": "2027-01-03",
    "snapshot_id": "SPL-L-20270101-1321",
    "captured_at_central": "2027-01-01 13:21:00 CST",
    "splash_home_margin": -2.5,
    "splash_total": 38.5,
-   "import_home_margin": -3.0,
-   "import_total": 39.5,
+   "import_home_margin": -2.5,
+   "import_total": 41.5,
    "reference_origin": "repository",
-   "ledger_record_id": "rec_f736e7d7d35244",
+   "ledger_record_id": "rec_38c17873aac24a",
    "model_status": "available",
    "spread": {
-    "pick": "Denver Broncos -2.5",
-    "side": "away",
+    "pick": "Tennessee Titans +2.5",
+    "side": "home",
     "tier": "Lean",
-    "prob": 0.5336,
-    "edge": 1.35,
-    "proj": -4.0,
-    "import_side": "away",
+    "prob": 0.5269,
+    "edge": 1.08,
+    "proj": 0.9000000000000004,
+    "import_side": "home",
     "import_tier": "Lean",
     "teaser_leg": {
-     "pick": "Denver Broncos +3.5 (teased)",
-     "prob": 0.7304
+     "pick": "Tennessee Titans +8.5 (teased)",
+     "prob": 0.7383
     }
    },
    "total": {
-    "pick": "Under 38.5",
-    "side": "under",
+    "pick": "Over 38.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.517,
-    "edge": 0.5,
-    "proj": 38.0,
-    "import_side": "under",
+    "prob": 0.5319,
+    "edge": 0.94,
+    "proj": 39.44,
+    "import_side": "over",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 44.5 (teased)",
-     "prob": 0.7422
+     "pick": "Over 32.5 (teased)",
+     "prob": 0.7563
     }
    },
    "moneyline": {
-    "pick": "Denver Broncos ML -148",
+    "pick": "Tennessee Titans ML +126",
     "tier": "No Play",
-    "prob": 0.627,
-    "edge": 0.0303,
-    "model_ml_side": "away"
+    "prob": 0.451,
+    "edge": 0.0085,
+    "model_ml_side": "home"
+   }
+  },
+  {
+   "game": "Seattle Seahawks @ Carolina Panthers",
+   "record_id": "repo-game:f366ab15d8e7f48efe6e2a1d",
+   "league": "NFL",
+   "date": "2027-01-03",
+   "snapshot_id": "SPL-L-20270101-1321",
+   "captured_at_central": "2027-01-01 13:21:00 CST",
+   "splash_home_margin": -3.5,
+   "splash_total": 45.5,
+   "import_home_margin": -3.5,
+   "import_total": 46.5,
+   "reference_origin": "repository",
+   "ledger_record_id": "rec_556e75ea56c545",
+   "model_status": "available",
+   "spread": {
+    "pick": "Carolina Panthers +3.5",
+    "side": "home",
+    "tier": "No Play",
+    "prob": 0.5098,
+    "edge": 0.3,
+    "proj": -2.5999999999999996,
+    "import_side": "home",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Carolina Panthers +9.5 (teased)",
+     "prob": 0.7173
+    }
+   },
+   "total": {
+    "pick": "Over 45.5",
+    "side": "over",
+    "tier": "No Play",
+    "prob": 0.5046,
+    "edge": 0.14,
+    "proj": 45.64,
+    "import_side": "under",
+    "import_tier": "No Play",
+    "teaser_leg": {
+     "pick": "Over 39.5 (teased)",
+     "prob": 0.7303
+    }
+   },
+   "moneyline": {
+    "pick": "Carolina Panthers ML +171",
+    "tier": "No Play",
+    "prob": 0.398,
+    "edge": 0.029,
+    "model_ml_side": "home"
    }
   },
   {

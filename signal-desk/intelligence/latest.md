@@ -149,14 +149,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 65% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +316 | 29% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 29% | Lean | 0.5 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +169 | 41% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.2%, needs +538 to break even, edge +6.5%, Strong Play
-- NFL parlay: Dallas Cowboys ML -158 + Indianapolis Colts ML +248 | model 23.5%, needs +468 to break even, edge +5.9%, Strong Play
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +241 | 36% | Strong Play | 1.0 |
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +241 | model 22.2%, needs +525 to break even, edge +6.2%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.8%, needs +250 to break even, edge +5.2%, Strong Play
+- NFL parlay: Under 53.5 + Tampa Bay Buccaneers ML +169 | model 25.2%, needs +393 to break even, edge +4.9%, Lean
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.2%, needs +160 to break even, edge +9.8%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 44.5 -> 50.5 | model 48.2%, needs +160 to break even, edge +9.7%, Max Play
