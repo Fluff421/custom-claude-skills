@@ -15,10 +15,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | BYU @ Georgia | spread | Georgia -17.5 (spread) | 50% | -5.0 pts | No Play | 0 |
 | BYU @ Georgia | total | Over 49.5 | 52% | +1.7 pts | No Play | 0 |
 | BYU @ Georgia | moneyline | BYU ML +625 | 12% | -1.8% | No Play | 0 |
-| Memphis @ Louisiana Tech | spread | Louisiana Tech +10.5 (spread) | 50% | +7.9 pts | No Play | 0 |
+| Memphis @ Louisiana Tech | spread | Louisiana Tech +11.5 (spread) | 50% | +8.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +340 | 22% | -0.4% | No Play | 0 |
-| Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.7 pts | No Play | 0 |
+| Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +110 | 46% | -1.6% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.2 pts | No Play | 0 |
@@ -57,7 +57,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -163 | 65% | +2.8% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -296 | 73% | -1.3% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -307 | 73% | -2.0% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 53% | +1.0 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +124 | 46% | +1.0% | No Play | 0 |
