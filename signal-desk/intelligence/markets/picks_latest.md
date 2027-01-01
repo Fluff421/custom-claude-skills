@@ -8,7 +8,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Iowa @ Notre Dame | spread | Notre Dame -10.5 (spread) | 50% | -1.3 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 44.5 | 54% | +3.1 pts | Lean | 0.5 |
-| Iowa @ Notre Dame | moneyline | Iowa ML +320 | 25% | +1.6% | No Play | 0 |
+| Iowa @ Notre Dame | moneyline | Iowa ML +320 | 24% | +0.5% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 32% | +1.4% | No Play | 0 |
@@ -30,10 +30,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
-- Over 44.5 + Over 44.5: model 29.0%, needs +292 to break even (reference payout +292), edge +3.5%, Lean
 - Over 37.5 + Over 44.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
-- Over 44.5 + Over 37.5: model 30.4%, needs +270 to break even (reference payout +270), edge +3.4%, Lean
-- Over 44.5 + Over 37.5 + Over 44.5: model 16.4%, needs +633 to break even (reference payout +633), edge +2.8%, Lean
+- Over 44.5 + Over 44.5: model 29.0%, needs +281 to break even (reference payout +281), edge +2.8%, Lean
+- Over 44.5 + Over 37.5: model 30.4%, needs +260 to break even (reference payout +260), edge +2.6%, Lean
+- Over 44.5 + Over 37.5 + Over 44.5: model 16.4%, needs +613 to break even (reference payout +613), edge +2.4%, Lean
 
 ### NCAAF Best 6-point teasers
 
@@ -48,7 +48,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Las Vegas Raiders @ Arizona Cardinals | spread | Las Vegas Raiders -4.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 53% | +0.8 pts | No Play | 0 |
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +195 | 35% | +1.2% | No Play | 0 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +194 | 35% | +1.1% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +6 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.4 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +193 | 35% | +0.6% | No Play | 0 |
