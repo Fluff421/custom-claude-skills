@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:38:25.594191+00:00",
- "snapshot_age_hours": 43.6,
+ "generated_at": "2027-01-01T14:38:39.431132+00:00",
+ "snapshot_age_hours": 44.6,
  "games": [
   {
    "game": "BYU @ Georgia",
@@ -62,7 +62,7 @@
    "splash_home_margin": 10.5,
    "splash_total": 44.5,
    "import_home_margin": null,
-   "import_total": null,
+   "import_total": 44.5,
    "reference_origin": "airtable",
    "ledger_record_id": "rec_13acef9fed9e41",
    "model_status": "",
@@ -87,8 +87,8 @@
     "prob": 0.5377,
     "edge": 3.1,
     "proj": 47.6,
-    "import_side": "",
-    "import_tier": "",
+    "import_side": "over",
+    "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Over 38.5 (teased)",
      "prob": 0.7581
