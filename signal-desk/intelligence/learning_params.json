@@ -2,9 +2,9 @@
  "clv": {
   "NCAAF": {
    "forward": {
-    "corr": 0.098,
-    "lo90": -0.2,
-    "n": 33,
+    "corr": 0.104,
+    "lo90": -0.176,
+    "n": 37,
     "ready": false
    },
    "gate": {
@@ -65,13 +65,13 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-31T20:04:31.000Z"
+   "updated": "2027-01-01T12:29:12.000Z"
   },
   "NFL": {
    "forward": {
     "corr": 0.0,
-    "lo90": -0.296,
-    "n": 32,
+    "lo90": -0.292,
+    "n": 33,
     "ready": false
    },
    "gate": {
@@ -132,7 +132,7 @@
      "weather": 0.0
     }
    },
-   "updated": "2026-12-31T20:04:31.000Z"
+   "updated": "2027-01-01T12:29:12.000Z"
   }
  },
  "report_cards": {
@@ -250,8 +250,8 @@
     },
     "wins": 55
    },
-   "unknown": 44,
-   "updated": "2026-12-31T20:04:31.000Z"
+   "unknown": 48,
+   "updated": "2027-01-01T12:29:12.000Z"
   },
   "NFL": {
    "espn": {
@@ -401,22 +401,22 @@
     },
     "wins": 16
    },
-   "unknown": 48,
-   "updated": "2026-12-31T20:04:31.000Z"
+   "unknown": 49,
+   "updated": "2027-01-01T12:29:12.000Z"
   }
  },
  "sigma": {
   "NCAAF": {
-   "n_eff": 2421.6,
+   "n_eff": 2088.1,
    "n_ledger": 117,
-   "raw": 15.01,
-   "reason": "moved toward learned 15.01 (max step 0.5)",
+   "raw": 15.11,
+   "reason": "moved toward learned 15.10 (max step 0.5)",
    "segments": {
     "big_spread": {
      "applied": true,
-     "mult": 0.995,
+     "mult": 0.985,
      "n": 1524,
-     "sd": 14.93
+     "sd": 14.86
     },
     "injury_heavy": {
      "applied": false,
@@ -437,15 +437,15 @@
      "sd": null
     }
    },
-   "sigma": 15.01,
-   "target": 15.01,
-   "updated": "2026-12-31T20:04:31.000Z"
+   "sigma": 15.1,
+   "target": 15.1,
+   "updated": "2027-01-01T12:29:12.000Z"
   },
   "NFL": {
-   "n_eff": 689.8,
+   "n_eff": 581.6,
    "n_ledger": 29,
-   "raw": 12.36,
-   "reason": "moved toward learned 12.38 (max step 0.5)",
+   "raw": 12.34,
+   "reason": "moved toward learned 12.37 (max step 0.5)",
    "segments": {
     "big_spread": {
      "applied": false,
@@ -472,9 +472,9 @@
      "sd": null
     }
    },
-   "sigma": 12.38,
-   "target": 12.38,
-   "updated": "2026-12-31T20:04:31.000Z"
+   "sigma": 12.37,
+   "target": 12.37,
+   "updated": "2027-01-01T12:29:12.000Z"
   }
  }
 }

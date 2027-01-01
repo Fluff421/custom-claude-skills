@@ -90,3 +90,5 @@ date,league,market,setting,old,new,evidence,sample_size,source
 2026-12-31,NCAAF,spread,Market Blend K,0.099,0.0,360 graded spread picks; Brier-based fit,143,calibrate.py
 2026-12-31,NCAAF,spread,Factor Scale Injury,0.977,0.994,360 graded spread picks; Brier-based fit,34,calibrate.py
 2026-12-31,NCAAF,spread,Tier multiplier Lean,0.86,0.839,actual win rate / predicted for this tier (needs 20+ picks),40,calibrate.py
+2027-01-01,NCAAF,spread,Sigma,15.01,15.1,"364 graded spread picks; learned residual SD, shrunk to prior, step-limited",2088,calibrate.py
+2027-01-01,NFL,spread,Sigma,12.38,12.37,"121 graded spread picks; learned residual SD, shrunk to prior, step-limited",581,calibrate.py
