@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:50:52+00:00",
+ "generated_at": "2027-01-01T12:28:04+00:00",
  "date": "2027-01-01",
  "games": [
   {
@@ -11,10 +11,10 @@
    "line": -4.5,
    "total_line": 46.5,
    "model_margin": -5.300000000000001,
-   "blend_margin": -4.7688,
-   "proj_total": 47.2775,
+   "blend_margin": -4.7352,
+   "proj_total": 47.2595,
    "factors": [
-    "injuries: home -0.58, away -0.57",
+    "injuries: home -0.58, away -0.69",
     "QB: HOME QB PLAYING Carson Beck [auto espn 2026-12-31] | AWAY QB PLAYING Fernando Mendoza [auto espn 2026-12-31]",
     "weather: indoor | sev=0.00"
    ],
@@ -29,8 +29,8 @@
      "line": -4.5,
      "price": -114.0,
      "proj": -5.300000000000001,
-     "prob": 0.5087,
-     "edge": 0.8,
+     "prob": 0.5076,
+     "edge": 0.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -45,9 +45,9 @@
      "side": "over",
      "line": 46.5,
      "price": -115.0,
-     "proj": 47.28,
-     "prob": 0.5263,
-     "edge": 0.78,
+     "proj": 47.26,
+     "prob": 0.5257,
+     "edge": 0.76,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -64,9 +64,9 @@
      "line": 0.0,
      "price": 192.0,
      "price_estimated": false,
-     "proj": -4.77,
-     "prob": 0.35,
-     "edge": 0.0076,
+     "proj": -4.74,
+     "prob": 0.351,
+     "edge": 0.0086,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -89,7 +89,7 @@
      "base_line": 4.5,
      "line": 10.5,
      "price": 0.0,
-     "prob": 0.7071,
+     "prob": 0.7081,
      "push": 0,
      "crosses": [
       7
@@ -108,7 +108,7 @@
      "base_line": 46.5,
      "line": 40.5,
      "price": 0.0,
-     "prob": 0.751,
+     "prob": 0.7505,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 46.5 -> 40.5",
@@ -123,22 +123,22 @@
     {
      "team": "Arizona Cardinals",
      "line": 1.5,
-     "prob": 0.399
+     "prob": 0.4
     },
     {
      "team": "Las Vegas Raiders",
      "line": -7.5,
-     "prob": 0.3806
+     "prob": 0.3796
     },
     {
      "team": "Arizona Cardinals",
      "line": 7.5,
-     "prob": 0.6194
+     "prob": 0.6204
     },
     {
      "team": "Las Vegas Raiders",
      "line": -1.5,
-     "prob": 0.601
+     "prob": 0.6
     }
    ]
   },
@@ -348,18 +348,18 @@
      "side": "home",
      "team": "Dallas Cowboys",
      "line": 0.0,
-     "price": -163.0,
+     "price": -162.0,
      "price_estimated": false,
      "proj": 4.68,
      "prob": 0.6473,
-     "edge": 0.0275,
+     "edge": 0.029,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Dallas Cowboys ML -163",
+     "selection": "Dallas Cowboys ML -162",
      "game_id": "rec_1367844b27f442",
      "game": "New York Giants @ Dallas Cowboys",
      "priority": "primary",
@@ -436,7 +436,7 @@
    "frozen": false,
    "line": 10.5,
    "total_line": 44.5,
-   "model_margin": 10.0,
+   "model_margin": 9.900000000000002,
    "blend_margin": 10.5,
    "proj_total": 47.6015,
    "factors": [
@@ -454,9 +454,9 @@
      "team": "Notre Dame",
      "line": -10.5,
      "price": -105.0,
-     "proj": 10.0,
+     "proj": 9.900000000000002,
      "prob": 0.5,
-     "edge": -1.2,
+     "edge": -1.3,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1282,7 +1282,7 @@
    "frozen": false,
    "line": 7.0,
    "total_line": 52.5,
-   "model_margin": 16.5,
+   "model_margin": 16.6,
    "blend_margin": 7.0,
    "proj_total": 53.425999999999995,
    "factors": [
@@ -1299,9 +1299,9 @@
      "team": "LSU",
      "line": -7.0,
      "price": -105.0,
-     "proj": 16.5,
+     "proj": 16.6,
      "prob": 0.5,
-     "edge": 9.6,
+     "edge": 9.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1838,7 +1838,7 @@
    "frozen": false,
    "line": -2.5,
    "total_line": 38.5,
-   "model_margin": -4.0,
+   "model_margin": -4.1,
    "blend_margin": -2.5,
    "proj_total": 43.684,
    "factors": [
@@ -1855,9 +1855,9 @@
      "team": "Wisconsin",
      "line": 2.5,
      "price": -115.0,
-     "proj": -4.0,
+     "proj": -4.1,
      "prob": 0.5,
-     "edge": -1.6,
+     "edge": -1.7,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2262,12 +2262,12 @@
    "frozen": false,
    "line": -3.5,
    "total_line": 43.5,
-   "model_margin": -4.099999999999998,
+   "model_margin": -4.300000000000001,
    "blend_margin": -3.5,
    "proj_total": 45.315,
    "factors": [
     "rest -0.6 to home",
-    "weather +0.2 to home",
+    "weather +0.3 to home",
     "injuries: home -0.05, away -0.25",
     "weather: 50F, wind 16mph, precip 100% | sev=0.60 | open-meteo"
    ],
@@ -2282,9 +2282,9 @@
      "team": "Wake Forest",
      "line": 3.5,
      "price": -115.0,
-     "proj": -4.099999999999998,
+     "proj": -4.300000000000001,
      "prob": 0.5,
-     "edge": -1.0,
+     "edge": -1.2,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2829,16 +2829,16 @@
    "line": 6.5,
    "total_line": 41.5,
    "model_margin": 0.3999999999999999,
-   "blend_margin": 4.316,
-   "proj_total": 41.8705,
+   "blend_margin": 4.2824,
+   "proj_total": 41.8885,
    "factors": [
     "look-ahead +0.5 to home",
-    "injuries: home -0.87, away -0.21",
+    "injuries: home -0.87, away -0.09",
     "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2026-12-31] | AWAY QB PLAYING Anthony Richardson Sr. [auto espn 2026-12-31]",
     "weather: 42F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
-    "injuries -0.2"
+    "injuries -0.1"
    ],
    "picks": [
     {
@@ -2848,8 +2848,8 @@
      "line": 6.5,
      "price": -110.0,
      "proj": 0.3999999999999999,
-     "prob": 0.5542,
-     "edge": 6.5,
+     "prob": 0.555,
+     "edge": 6.6,
      "edge_unit": "pts",
      "tier": "Lean",
      "units": 0.5,
@@ -2864,9 +2864,9 @@
      "side": "over",
      "line": 41.5,
      "price": -110.0,
-     "proj": 41.87,
-     "prob": 0.5126,
-     "edge": 0.37,
+     "proj": 41.89,
+     "prob": 0.5132,
+     "edge": 0.39,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -2883,9 +2883,9 @@
      "line": 0.0,
      "price": 248.0,
      "price_estimated": false,
-     "proj": 4.32,
-     "prob": 0.3637,
-     "edge": 0.0763,
+     "proj": 4.28,
+     "prob": 0.3647,
+     "edge": 0.0773,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
@@ -2908,7 +2908,7 @@
      "base_line": 6.5,
      "line": 12.5,
      "price": 0.0,
-     "prob": 0.7677,
+     "prob": 0.7685,
      "push": 0,
      "crosses": [
       7
@@ -2927,7 +2927,7 @@
      "base_line": 41.5,
      "line": 35.5,
      "price": 0.0,
-     "prob": 0.738,
+     "prob": 0.7385,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 41.5 -> 35.5",
@@ -2942,22 +2942,22 @@
     {
      "team": "Cleveland Browns",
      "line": -9.5,
-     "prob": 0.3131
+     "prob": 0.3121
     },
     {
      "team": "Indianapolis Colts",
      "line": 3.5,
-     "prob": 0.495
+     "prob": 0.496
     },
     {
      "team": "Cleveland Browns",
      "line": -3.5,
-     "prob": 0.505
+     "prob": 0.504
     },
     {
      "team": "Indianapolis Colts",
      "line": 9.5,
-     "prob": 0.6869
+     "prob": 0.6879
     }
    ]
   },
@@ -3168,7 +3168,7 @@
        "game_id": "rec_f80be394203249",
        "market_kind": "moneyline",
        "side": "away",
-       "prob": 0.3637,
+       "prob": 0.3647,
        "price": 248.0,
        "pro_favorite": false,
        "selection": "Indianapolis Colts ML +248",
@@ -3178,11 +3178,11 @@
       }
      ],
      "n_legs": 2,
-     "prob": 0.2117,
+     "prob": 0.2123,
      "price": 603,
      "break_even_prob": 0.1423,
      "break_even_price": 603,
-     "edge": 0.0695,
+     "edge": 0.07,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
@@ -3207,7 +3207,7 @@
        "game_id": "rec_f80be394203249",
        "market_kind": "moneyline",
        "side": "away",
-       "prob": 0.3637,
+       "prob": 0.3647,
        "price": 248.0,
        "pro_favorite": false,
        "selection": "Indianapolis Colts ML +248",
@@ -3217,11 +3217,11 @@
       }
      ],
      "n_legs": 2,
-     "prob": 0.2208,
+     "prob": 0.2214,
      "price": 559,
      "break_even_prob": 0.1518,
      "break_even_price": 559,
-     "edge": 0.069,
+     "edge": 0.0696,
      "edge_unit": "prob",
      "tier": "Strong Play",
      "units": 0.5,
@@ -3411,7 +3411,7 @@
        "game_id": "rec_f80be394203249",
        "market_kind": "spread",
        "side": "away",
-       "prob": 0.7677,
+       "prob": 0.7685,
        "price": null,
        "pro_favorite": false,
        "selection": "Indianapolis Colts +6.5 -> +12.5 (crosses 7)",
@@ -3423,11 +3423,11 @@
       }
      ],
      "n_legs": 3,
-     "prob": 0.5051,
+     "prob": 0.5056,
      "price": 160.0,
      "break_even_prob": 0.3846,
      "break_even_price": 160,
-     "edge": 0.1205,
+     "edge": 0.121,
      "edge_unit": "prob",
      "tier": "Max Play",
      "units": 0.5,

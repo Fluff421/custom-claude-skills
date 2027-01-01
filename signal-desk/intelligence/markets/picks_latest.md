@@ -6,10 +6,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Iowa @ Notre Dame | spread | Notre Dame -10.5 (spread) | 50% | -1.2 pts | No Play | 0 |
+| Iowa @ Notre Dame | spread | Notre Dame -10.5 (spread) | 50% | -1.3 pts | No Play | 0 |
 | Iowa @ Notre Dame | total | Over 44.5 | 54% | +3.1 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +310 | 24% | -0.2% | No Play | 0 |
-| Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.6 pts | No Play | 0 |
+| Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 32% | +1.3% | No Play | 0 |
 | BYU @ Georgia | spread | Georgia -17.5 (spread) | 50% | -5.0 pts | No Play | 0 |
@@ -18,10 +18,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +10.5 (spread) | 50% | +7.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +330 | 24% | +1.0% | No Play | 0 |
-| Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.6 pts | No Play | 0 |
+| Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.8% | No Play | 0 |
-| Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.0 pts | No Play | 0 |
+| Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 43.5 | 52% | +1.8 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +145 | 41% | -0.0% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
@@ -40,15 +40,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Las Vegas Raiders @ Arizona Cardinals | spread | Las Vegas Raiders -4.5 (spread) | 51% | +0.8 pts | No Play | 0 |
+| Las Vegas Raiders @ Arizona Cardinals | spread | Las Vegas Raiders -4.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 53% | +0.8 pts | No Play | 0 |
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +192 | 35% | +0.8% | No Play | 0 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +192 | 35% | +0.9% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +6 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.4 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +194 | 35% | +0.7% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +5.0 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | +3.2 pts | Lean | 0.5 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -163 | 65% | +2.8% | No Play | 0 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -162 | 65% | +2.9% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -296 | 73% | -1.3% | No Play | 0 |
@@ -79,9 +79,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | +3.0% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6.5 (spread) | 55% | +6.5 pts | Lean | 0.5 |
+| Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6.5 (spread) | 56% | +6.6 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 41.5 | 51% | +0.4 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | +7.6% | Strong Play | 1 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | +7.7% | Strong Play | 1 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +163 | 39% | +1.1% | No Play | 0 |
@@ -90,14 +90,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 - Under 53.5 + Under 43.5: model 35.3%, needs +282 to break even (reference payout +282), edge +9.2%, Max Play
 - Under 43.5 + Indianapolis Colts ML +248: model 21.2%, needs +603 to break even (reference payout +603), edge +7.0%, Strong Play
-- Under 53.5 + Indianapolis Colts ML +248: model 22.1%, needs +559 to break even (reference payout +559), edge +6.9%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +248: model 22.1%, needs +559 to break even (reference payout +559), edge +7.0%, Strong Play
 - Under 43.5 + Denver Broncos ML -145: model 36.2%, needs +241 to break even (reference payout +241), edge +6.9%, Strong Play
 - Under 53.5 + Under 43.5 + Denver Broncos ML -145: model 22.0%, needs +546 to break even (reference payout +546), edge +6.5%, Strong Play
 
 ### NFL Best 6-point teasers
 
 - Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 49.5 -> 55.5: model 50.7%, needs +160 to break even (reference payout +160), edge +12.2%, Max Play
-- Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7): model 50.5%, needs +160 to break even (reference payout +160), edge +12.0%, Max Play
+- Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7): model 50.6%, needs +160 to break even (reference payout +160), edge +12.1%, Max Play
 - Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Over 38.5 -> 32.5: model 49.9%, needs +160 to break even (reference payout +160), edge +11.4%, Max Play
 - Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 38.5 -> 44.5: model 49.8%, needs +160 to break even (reference payout +160), edge +11.3%, Max Play
 - Under 53.5 -> 59.5 + Under 43.5 -> 49.5: model 65.8%, needs -120 to break even (reference payout -120), edge +11.2%, Max Play
