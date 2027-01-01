@@ -158,11 +158,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.7%, needs +261 to break even, edge +6.0%, Strong Play
 - NFL parlay: Under 53.5 + Tennessee Titans +2.5 (spread) | model 32.1%, needs +275 to break even, edge +5.4%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.7%, needs +160 to break even, edge +10.2%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Over 38.5 -> 32.5 | model 48.0%, needs +160 to break even, edge +9.5%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Over 38.5 -> 32.5 | model 47.9%, needs +160 to break even, edge +9.4%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 41.5 -> 47.5 | model 48.0%, needs +160 to break even, edge +9.5%, Max Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +270 to break even, edge +3.5%, Lean
-- NCAAF parlay: Over 44.5 + Over 44.5 | model 29.0%, needs +281 to break even, edge +2.8%, Lean
-- NCAAF parlay: Over 44.5 + Over 37.5 | model 30.4%, needs +260 to break even, edge +2.6%, Lean
+- NCAAF parlay: Over 44.5 + Over 44.5 | model 29.0%, needs +278 to break even, edge +2.6%, Lean
+- NCAAF parlay: Over 44.5 + Over 37.5 | model 30.4%, needs +257 to break even, edge +2.4%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 44.5 -> 38.5 + Over 44.5 -> 38.5 | model 39.8%, needs +160 to break even, edge +1.4%, No Play
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 44.5 -> 38.5 | model 55.3%, needs -120 to break even, edge +0.8%, No Play
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 44.5 -> 38.5 | model 55.0%, needs -120 to break even, edge +0.5%, No Play
