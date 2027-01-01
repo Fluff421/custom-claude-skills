@@ -9,16 +9,16 @@ Overall graded picks: 232-244 (Brier 0.2544).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.1% | 3.7 |
-| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.2% | 5.0 |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.0% | 4.8 |
 | Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.4% | 4.0 |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.9% | 3.4 |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.9% | 3.4 |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.9% | 3.5 |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.7% | 3.2 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.5% | 6.6 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.4 pts, away loses 1.68 pts; weather: 55F, wind 5mph, precip 0% | sev=0.00 | open-meteo
-- New York Giants @ Dallas Cowboys: injuries: home loses 0.73 pts, away loses 4.69 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2027-01-01] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2027-01-01]; weather: indoor | sev=0.00
+- New York Giants @ Dallas Cowboys: injuries: home loses 0.97 pts, away loses 4.69 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2027-01-01] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2027-01-01]; weather: indoor | sev=0.00
 - Denver Broncos @ New England Patriots: injuries: home loses 4.67 pts, away loses 0.78 pts; travel +0.5 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]; weather: 29F, Mostly clear | no severity
-- Detroit Lions @ Chicago Bears: injuries: home loses 0.97 pts, away loses 1.02 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 12mph, precip 0% | sev=0.25 | open-meteo
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.69 pts; weather: 57F, wind 8mph, precip 8% | sev=0.00 | open-meteo
+- Detroit Lions @ Chicago Bears: injuries: home loses 1.2 pts, away loses 1.02 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 12mph, precip 0% | sev=0.25 | open-meteo
+- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 1.02 pts, away loses 0.69 pts; weather: 57F, wind 8mph, precip 8% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.87 pts, away loses 0.09 pts; look-ahead +0.5 pts to home; weather: 40F, wind 7mph, precip 0% | sev=0.00 | open-meteo
 
 Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Iowa @ Notre Dame -> Notre Dame -10.5 (spread)
@@ -150,16 +150,16 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 65% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +317 | 29% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +316 | 29% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.1%, needs +538 to break even, edge +6.5%, Strong Play
-- NFL parlay: Dallas Cowboys ML -158 + Indianapolis Colts ML +248 | model 23.6%, needs +468 to break even, edge +6.0%, Strong Play
-- NFL parlay: Dallas Cowboys -3 (spread) + Indianapolis Colts ML +248 | model 19.8%, needs +586 to break even, edge +5.2%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.7%, needs +160 to break even, edge +10.2%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.1%, needs +160 to break even, edge +9.6%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 41.5 -> 47.5 | model 48.0%, needs +160 to break even, edge +9.5%, Max Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.2%, needs +538 to break even, edge +6.5%, Strong Play
+- NFL parlay: Dallas Cowboys ML -158 + Indianapolis Colts ML +248 | model 23.5%, needs +468 to break even, edge +5.9%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.8%, needs +250 to break even, edge +5.2%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.2%, needs +160 to break even, edge +9.8%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 44.5 -> 50.5 | model 48.2%, needs +160 to break even, edge +9.7%, Max Play
 - NCAAF parlay: Over 37.5 + Over 44.5 | model 30.5%, needs +270 to break even, edge +3.5%, Lean
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 44.5 -> 38.5 | model 55.3%, needs -120 to break even, edge +0.8%, No Play
 
