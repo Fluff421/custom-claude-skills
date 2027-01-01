@@ -5015,6 +5015,14 @@
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Rams",
           "home_team": "Buccaneers"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Rams",
+          "home_team": "Buccaneers"
         }
       ],
       "ledger_record_id": "rec_65bf7be3566341"
@@ -5049,6 +5057,14 @@
           "date_code": "SPL-L-20261230-1203",
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Steelers",
+          "home_team": "Titans"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Steelers",
           "home_team": "Titans"
@@ -5089,6 +5105,14 @@
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Seahawks",
           "home_team": "Panthers"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Seahawks",
+          "home_team": "Panthers"
         }
       ],
       "ledger_record_id": "rec_556e75ea56c545"
@@ -5123,6 +5147,14 @@
           "date_code": "SPL-L-20261230-1203",
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Colts",
+          "home_team": "Browns"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Colts",
           "home_team": "Browns"
@@ -5163,6 +5195,14 @@
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Vikings",
           "home_team": "Jets"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Vikings",
+          "home_team": "Jets"
         }
       ],
       "ledger_record_id": "rec_fbb5bb8595604b"
@@ -5197,6 +5237,14 @@
           "date_code": "SPL-L-20261230-1203",
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Saints",
+          "home_team": "Falcons"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Saints",
           "home_team": "Falcons"
@@ -5237,6 +5285,14 @@
           "kickoff_central": "2027-01-03 12:00",
           "away_team": "Bills",
           "home_team": "Dolphins"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Bills",
+          "home_team": "Dolphins"
         }
       ],
       "ledger_record_id": "rec_f3e2459de20247"
@@ -5247,7 +5303,7 @@
       "date_central": "2027-01-03",
       "away_team": "Giants",
       "home_team": "Cowboys",
-      "kickoff_central": "2027-01-03 15:05",
+      "kickoff_central": "2027-01-03 12:00",
       "early_home_margin": 2.5,
       "early_total": 52.5,
       "first_source": {
@@ -5274,6 +5330,14 @@
           "kickoff_central": "2027-01-03 15:05",
           "away_team": "Giants",
           "home_team": "Cowboys"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 12:00",
+          "away_team": "Giants",
+          "home_team": "Cowboys"
         }
       ],
       "ledger_record_id": "rec_1367844b27f442"
@@ -5284,7 +5348,7 @@
       "date_central": "2027-01-03",
       "away_team": "Raiders",
       "home_team": "Cardinals",
-      "kickoff_central": "2027-01-03 15:25",
+      "kickoff_central": "2027-01-03 15:05",
       "early_home_margin": -3.0,
       "early_total": 45.5,
       "first_source": {
@@ -5309,6 +5373,14 @@
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
           "kickoff_central": "2027-01-03 15:25",
+          "away_team": "Raiders",
+          "home_team": "Cardinals"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 15:05",
           "away_team": "Raiders",
           "home_team": "Cardinals"
         }
@@ -5345,6 +5417,14 @@
           "date_code": "SPL-L-20261230-1203",
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
+          "kickoff_central": "2027-01-03 15:25",
+          "away_team": "Eagles",
+          "home_team": "49ers"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
           "kickoff_central": "2027-01-03 15:25",
           "away_team": "Eagles",
           "home_team": "49ers"
@@ -5385,6 +5465,14 @@
           "kickoff_central": "2027-01-03 15:25",
           "away_team": "Lions",
           "home_team": "Bears"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 15:25",
+          "away_team": "Lions",
+          "home_team": "Bears"
         }
       ],
       "ledger_record_id": "rec_0ff59189574844"
@@ -5422,6 +5510,14 @@
           "kickoff_central": "2027-01-03 19:20",
           "away_team": "Broncos",
           "home_team": "Patriots"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
+          "kickoff_central": "2027-01-03 19:20",
+          "away_team": "Broncos",
+          "home_team": "Patriots"
         }
       ],
       "ledger_record_id": "rec_f736e7d7d35244"
@@ -5456,6 +5552,14 @@
           "date_code": "SPL-L-20261230-1203",
           "input_sha256": "9f2c3f217183dd782338fed32273b44042f44b6ea4f77b55e9f3fc7ae212fe0b",
           "extracted_at_utc": "2026-12-30T18:03:00Z",
+          "kickoff_central": "2027-01-04 19:15",
+          "away_team": "Texans",
+          "home_team": "Packers"
+        },
+        {
+          "date_code": "SPL-L-20270101-1321",
+          "input_sha256": "1c7bd2db6f28e638bf6976a210318c4ab6624d4cc3bf71c11659c9bd1640a5be",
+          "extracted_at_utc": "2027-01-01T19:21:00Z",
           "kickoff_central": "2027-01-04 19:15",
           "away_team": "Texans",
           "home_team": "Packers"
