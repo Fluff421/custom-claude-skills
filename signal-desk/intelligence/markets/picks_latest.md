@@ -19,12 +19,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | total | Over 49.5 | 52% | +1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +138 | 41% | -1.2% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Ohio @ North Dakota State | total | Over 44.5 | 53% | +2.4 pts | No Play | 0 |
+| Ohio @ North Dakota State | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +311 | 25% | +1.1% | No Play | 0 |
+
+### NCAAF Best parlays
+
+- Over 37.5 + Over 43.5: model 30.1%, needs +254 to break even (reference payout +254), edge +1.9%, No Play
 
 ### NCAAF Best 6-point teasers
 
-- Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 53.9%, needs -120 to break even (reference payout -120), edge -0.6%, No Play
+- Over 37.5 -> 31.5 + Over 43.5 -> 37.5: model 54.4%, needs -120 to break even (reference payout -120), edge -0.1%, No Play
 
 ## NFL
 
