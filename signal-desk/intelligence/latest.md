@@ -152,11 +152,11 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +322 | 29% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +162 | 41% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 62% | Lean | 0.5 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Under 43.5 | model 35.2%, needs +282 to break even, edge +9.0%, Max Play
-- NFL parlay: Under 43.5 + Denver Broncos ML -142 | model 36.0%, needs +244 to break even, edge +7.0%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.0%, needs +559 to break even, edge +6.8%, Strong Play
+- NFL parlay: Under 43.5 + Indianapolis Colts ML +248 | model 21.0%, needs +603 to break even, edge +6.8%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 49.5 -> 55.5 | model 50.5%, needs +160 to break even, edge +12.1%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 50.3%, needs +160 to break even, edge +11.9%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Over 38.5 -> 32.5 | model 49.9%, needs +160 to break even, edge +11.4%, Max Play

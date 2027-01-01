@@ -45,13 +45,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +198 | 35% | +1.8% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +5.5 (spread) | 53% | +2.9 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.4 pts | No Play | 0 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +197 | 36% | +2.1% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +193 | 35% | +0.6% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +4.8 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | +3.2 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -163 | 65% | +2.5% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +254 | 27% | -1.7% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +255 | 27% | -1.6% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +3.2 pts | Lean | 0.5 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 54% | +1.1 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +123 | 45% | +0.6% | No Play | 0 |
@@ -75,10 +75,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +820 | 10% | -1.2% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 51% | +0.9 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | total | Over 44.5 | 51% | +0.4 pts | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +920 | 10% | -0.3% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +930 | 10% | -0.2% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 53% | +4.0 pts | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 53% | +0.9 pts | No Play | 0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -142 | 62% | +3.5% | Lean | 0.5 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | +3.0% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6.5 (spread) | 55% | +6.4 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 41.5 | 51% | +0.4 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | +7.5% | Strong Play | 1 |
@@ -89,10 +89,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Under 43.5: model 35.2%, needs +282 to break even (reference payout +282), edge +9.0%, Max Play
-- Under 43.5 + Denver Broncos ML -142: model 36.0%, needs +244 to break even (reference payout +244), edge +7.0%, Strong Play
 - Under 53.5 + Indianapolis Colts ML +248: model 22.0%, needs +559 to break even (reference payout +559), edge +6.8%, Strong Play
 - Under 43.5 + Indianapolis Colts ML +248: model 21.0%, needs +603 to break even (reference payout +603), edge +6.8%, Strong Play
-- Under 53.5 + Denver Broncos ML -142: model 37.8%, needs +223 to break even (reference payout +223), edge +6.8%, Strong Play
+- Under 43.5 + Denver Broncos ML -145: model 36.0%, needs +241 to break even (reference payout +241), edge +6.8%, Strong Play
+- Under 53.5 + Denver Broncos ML -145: model 37.8%, needs +220 to break even (reference payout +220), edge +6.5%, Strong Play
 
 ### NFL Best 6-point teasers
 
