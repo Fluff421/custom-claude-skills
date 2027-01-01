@@ -1,6 +1,6 @@
 {
   "schema": "signal-desk.shadow-eval.v1",
-  "updated_at_utc": "2027-01-01T19:38:56+00:00",
+  "updated_at_utc": "2027-01-01T20:05:30+00:00",
   "paper_picks_only": true,
   "shadow_only": true,
   "rows_logged_total": 92,
@@ -8,10 +8,10 @@
   "rows_updated": 0,
   "sources": {
     "nflverse_epa": {
-      "status": "unavailable",
-      "season": 2027,
-      "teams": 0,
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2027.csv"
+      "status": "ok",
+      "season": 2026,
+      "teams": 32,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
     },
     "espn_team_stats_nfl": {
       "status": "ok",

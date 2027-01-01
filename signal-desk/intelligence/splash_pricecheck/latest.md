@@ -1,4 +1,4 @@
-# Pick-time check at the newest Splash lines, 2027-01-01 19:38Z
+# Pick-time check at the newest Splash lines, 2027-01-01 20:05Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
@@ -8,7 +8,7 @@ The model repriced at the line on the Splash board in the newest line dump, not 
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 38.5 | Strong Play | 56.2% | 5.18 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 44.5 | Lean | 53.8% | 3.1 |  |
-| Ohio @ North Dakota State | 2027-01-02 | total | Over 43.5 | Lean | 54.4% | 3.61 |  |
+| Ohio @ North Dakota State | 2027-01-02 | total | Over 43.5 | Lean | 53.3% | 2.73 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -6.5 | Lean | 53.1% | 1.25 |  |
 | Denver Broncos @ New England Patriots | 2027-01-03 | spread | Denver Broncos -2.5 | Lean | 53.4% | 1.35 |  |
 | Detroit Lions @ Chicago Bears | 2027-01-03 | spread | Detroit Lions +5.5 | Lean | 52.5% | 1.01 | was away No Play at the early line |
@@ -38,12 +38,12 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | New York Giants @ Dallas Cowboys | Under 59.5 (teased) | 82.2% |
 | Oklahoma @ Wisconsin | Over 32.5 (teased) | 80.5% |
 | Detroit Lions @ Chicago Bears | Under 55.5 (teased) | 77.1% |
-| Ohio @ North Dakota State | Over 37.5 (teased) | 77.0% |
 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +12.5 (teased) | 76.9% |
 | Houston Texans @ Green Bay Packers | Under 47.5 (teased) | 76.0% |
 | Kansas City Chiefs @ Los Angeles Chargers | Under 50.5 (teased) | 75.9% |
 | Iowa @ Notre Dame | Over 38.5 (teased) | 75.8% |
 | Pittsburgh Steelers @ Tennessee Titans | Over 32.5 (teased) | 75.6% |
 | Los Angeles Rams @ Tampa Bay Buccaneers | Over 34.5 (teased) | 75.2% |
+| Las Vegas Raiders @ Arizona Cardinals | Over 40.5 (teased) | 75.0% |
 
 All games and markets are in latest.json.

@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -132 | 57% | -0.3% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3 (spread) | 50% | -1.7 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 50.5 | 51% | +0.9 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 49.5 | 52% | +1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +138 | 41% | -1.2% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 53% | +2.4 pts | No Play | 0 |
