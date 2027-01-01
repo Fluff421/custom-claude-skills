@@ -9,11 +9,11 @@ Overall graded picks: 232-244 (Brier 0.2544).
 | Game | Date | Tier | Pick | Units | Win prob | Adj edge |
 |---|---|---|---|---|---|---|
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.1% | 3.7 |
-| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.0% | 4.8 |
+| New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.2% | 5.0 |
 | Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.3% | 4.0 |
 | Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.8% | 3.4 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.8% | 3.4 |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.3% | 6.4 |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.4% | 6.5 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.4 pts, away loses 1.68 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 0.73 pts, away loses 4.69 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-31] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-31]; weather: indoor | sev=0.00
 - Denver Broncos @ New England Patriots: injuries: home loses 4.67 pts, away loses 0.78 pts; travel +0.5 pts to home; weather +0.1 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2026-12-31] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-31]; weather: 28F, wind 8mph, precip 0% | sev=0.15 | open-meteo
@@ -157,10 +157,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Under 44.5 | model 35.9%, needs +250 to break even, edge +7.3%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.0%, needs +559 to break even, edge +6.8%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.1%, needs +559 to break even, edge +6.9%, Strong Play
 - NFL parlay: Under 53.5 + Denver Broncos ML -145 | model 37.8%, needs +220 to break even, edge +6.5%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 51.2%, needs +160 to break even, edge +12.7%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 51.0%, needs +160 to break even, edge +12.5%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 51.0%, needs +160 to break even, edge +12.6%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 | model 66.5%, needs -120 to break even, edge +11.9%, Max Play
 - NCAAF parlay: Over 44.5 + Over 38.5 | model 30.2%, needs +287 to break even, edge +4.4%, Lean
 - NCAAF teaser: Over 38.5 -> 32.5 + Over 44.5 -> 38.5 | model 54.6%, needs -120 to break even, edge +0.1%, No Play
