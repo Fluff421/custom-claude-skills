@@ -139,6 +139,12 @@ def _nfl_full_name(abbrev_or_name: str) -> str:
     return _NFL_ABBREV_TO_NAME.get(raw.upper(), raw)
 
 
+def resolve_nfl_season(now_utc: dt.datetime | None = None) -> int:
+    """Return the active NFL/NCAAF season year (Jan-Jul map to the prior fall's season)."""
+    ref = now_utc or dt.datetime.now(dt.timezone.utc)
+    return ref.year - 1 if ref.month < 8 else ref.year
+
+
 def fetch_nflverse_team_metrics(
     season: int | None = None,
     fetch_text: Callable[[str], str] | None = None,
@@ -155,7 +161,7 @@ def fetch_nflverse_team_metrics(
     when resolvable so lookups match picks_latest.json directly.
     Returns {} on any network, HTTP, or schema error so shadow logging never blocks.
     """
-    yr = season or dt.datetime.now(dt.timezone.utc).year
+    yr = season if season is not None else resolve_nfl_season()
     fetcher = fetch_text or _default_fetch_text
     try:
         raw = fetcher(NFLVERSE_TEAM_STATS_URL.format(season=yr))
@@ -590,15 +596,16 @@ def run_shadow_eval(
         sources_meta["espn_team_stats_nfl"] = {"status": "injected", "teams": 0}
         sources_meta["espn_team_stats_ncaaf"] = {"status": "injected", "teams": 0}
     else:
-        nflverse = fetch_nflverse_team_metrics(season=now.year, fetch_text=fetch_text)
+        nfl_season = resolve_nfl_season(now)
+        nflverse = fetch_nflverse_team_metrics(season=nfl_season, fetch_text=fetch_text)
         nflverse_unique_teams = len({
             k for k in nflverse.keys() if len(k) > 3
         }) or len(nflverse)
         sources_meta["nflverse_epa"] = {
             "status": "ok" if nflverse else "unavailable",
-            "season": now.year,
+            "season": nfl_season,
             "teams": nflverse_unique_teams,
-            "url": NFLVERSE_TEAM_STATS_URL.format(season=now.year),
+            "url": NFLVERSE_TEAM_STATS_URL.format(season=nfl_season),
         }
         espn_nfl = fetch_espn_team_metrics("NFL", nfl_teams, fetch_json=fetch_json)
         sources_meta["espn_team_stats_nfl"] = {
