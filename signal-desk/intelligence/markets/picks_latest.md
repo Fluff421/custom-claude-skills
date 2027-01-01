@@ -7,7 +7,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Iowa @ Notre Dame | spread | Notre Dame -10.5 (spread) | 50% | -1.3 pts | No Play | 0 |
-| Iowa @ Notre Dame | total | Over 44.5 | 54% | +3.1 pts | Lean | 0.5 |
+| Iowa @ Notre Dame | total | Over 45.5 | 53% | +2.8 pts | Lean | 0.5 |
 | Iowa @ Notre Dame | moneyline | Iowa ML +340 | 24% | +1.6% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
@@ -31,16 +31,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NCAAF Best parlays
 
 - Over 37.5 + Over 44.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
-- Over 44.5 + Over 44.5: model 29.0%, needs +278 to break even (reference payout +278), edge +2.6%, Lean
-- Over 44.5 + Over 37.5: model 30.4%, needs +257 to break even (reference payout +257), edge +2.4%, Lean
-- Over 44.5 + Over 37.5 + Over 44.5: model 16.4%, needs +607 to break even (reference payout +607), edge +2.3%, Lean
+- Over 45.5 + Over 44.5: model 28.8%, needs +281 to break even (reference payout +281), edge +2.6%, Lean
+- Over 45.5 + Over 37.5: model 30.2%, needs +260 to break even (reference payout +260), edge +2.4%, Lean
+- Over 45.5 + Over 37.5 + Over 44.5: model 16.3%, needs +613 to break even (reference payout +613), edge +2.3%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 37.5 -> 31.5 + Over 44.5 -> 38.5 + Over 44.5 -> 38.5: model 39.8%, needs +160 to break even (reference payout +160), edge +1.4%, No Play
+- Over 37.5 -> 31.5 + Over 44.5 -> 38.5 + Over 45.5 -> 39.5: model 39.5%, needs +160 to break even (reference payout +160), edge +1.0%, No Play
 - Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 55.3%, needs -120 to break even (reference payout -120), edge +0.8%, No Play
-- Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 55.0%, needs -120 to break even (reference payout -120), edge +0.5%, No Play
-- Over 44.5 -> 38.5 + Over 44.5 -> 38.5: model 52.0%, needs -120 to break even (reference payout -120), edge -2.5%, No Play
+- Over 37.5 -> 31.5 + Over 45.5 -> 39.5: model 54.5%, needs -120 to break even (reference payout -120), edge +0.0%, No Play
+- Over 44.5 -> 38.5 + Over 45.5 -> 39.5: model 51.6%, needs -120 to break even (reference payout -120), edge -2.9%, No Play
 
 ## NFL
 
@@ -69,7 +69,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +168 | 40% | +2.5% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7.5 (spread) | 52% | +1.7 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.6 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +322 | 29% | +5.1% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +323 | 29% | +5.1% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 53% | +2.4 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 53% | +0.8 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +160 | 41% | +2.9% | No Play | 0 |
@@ -98,7 +98,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 53.5 + Indianapolis Colts +6.5 (spread): model 33.7%, needs +261 to break even (reference payout +261), edge +6.0%, Strong Play
 - Under 53.5 + Tennessee Titans +2.5 (spread): model 32.1%, needs +275 to break even (reference payout +275), edge +5.4%, Strong Play
 - Dallas Cowboys -3 (spread) + Indianapolis Colts ML +248: model 19.8%, needs +576 to break even (reference payout +576), edge +5.0%, Lean
-- Under 53.5 + Los Angeles Chargers ML +322: model 17.5%, needs +699 to break even (reference payout +699), edge +5.0%, Lean
+- Under 53.5 + Los Angeles Chargers ML +323: model 17.5%, needs +701 to break even (reference payout +701), edge +5.0%, Lean
 
 ### NFL Best 6-point teasers
 
