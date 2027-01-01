@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T14:38:40+00:00",
+ "generated_at": "2027-01-01T15:39:02+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -192,7 +192,7 @@
   },
   {
    "game": "Oklahoma @ Wisconsin",
-   "pick": "Wisconsin +2.5 (spread)",
+   "pick": "Wisconsin +1.5 (spread)",
    "prob": 0.5,
    "why": [
     "injuries: home loses 0.19 pts, away loses 0.14 pts",
@@ -247,7 +247,7 @@
   },
   {
    "game": "Memphis @ Louisiana Tech",
-   "pick": "Louisiana Tech +10.5 (spread)",
+   "pick": "Louisiana Tech +11.5 (spread)",
    "prob": 0.5,
    "why": [
     "injuries: home loses 0.18 pts, away loses 0.03 pts",
@@ -9510,7 +9510,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2027-01-01T14:38:31+00:00",
+   "generated_at": "2027-01-01T15:38:55+00:00",
    "date": "2027-01-01",
    "games": [
     {
@@ -9573,18 +9573,18 @@
        "side": "home",
        "team": "Arizona Cardinals",
        "line": 0.0,
-       "price": 195.0,
+       "price": 194.0,
        "price_estimated": false,
        "proj": -4.74,
        "prob": 0.3509,
-       "edge": 0.0119,
+       "edge": 0.0108,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Arizona Cardinals ML +195",
+       "selection": "Arizona Cardinals ML +194",
        "game_id": "rec_08c8bf8a85ee42",
        "game": "Las Vegas Raiders @ Arizona Cardinals",
        "priority": "primary",
@@ -9945,10 +9945,10 @@
      "league": "NCAAF",
      "date": "2027-01-01",
      "frozen": false,
-     "line": 10.0,
+     "line": 10.5,
      "total_line": 44.5,
      "model_margin": 9.900000000000002,
-     "blend_margin": 10.0,
+     "blend_margin": 10.5,
      "proj_total": 47.6015,
      "factors": [
       "rest -0.6 to home",
@@ -9964,7 +9964,7 @@
        "side": "home",
        "team": "Notre Dame",
        "line": -10.5,
-       "price": -112.0,
+       "price": -108.0,
        "proj": 9.900000000000002,
        "prob": 0.5,
        "edge": -1.3,
@@ -9981,7 +9981,7 @@
        "market": "total",
        "side": "over",
        "line": 44.5,
-       "price": -102.0,
+       "price": -108.0,
        "proj": 47.6,
        "prob": 0.5377,
        "edge": 3.1,
@@ -10001,9 +10001,9 @@
        "line": 0.0,
        "price": 320.0,
        "price_estimated": false,
-       "proj": 10.0,
-       "prob": 0.2539,
-       "edge": 0.0158,
+       "proj": 10.5,
+       "prob": 0.2434,
+       "edge": 0.0053,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
@@ -10023,13 +10023,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Iowa",
-       "base_line": 10.0,
-       "line": 16.0,
+       "base_line": 10.5,
+       "line": 16.5,
        "price": 0.0,
-       "prob": 0.6324,
-       "push": 0.0234,
+       "prob": 0.6422,
+       "push": 0,
        "crosses": [],
-       "selection": "Iowa +10 -> +16",
+       "selection": "Iowa +10.5 -> +16.5",
        "game_id": "rec_13acef9fed9e41",
        "game": "Iowa @ Notre Dame",
        "priority": "secondary",
@@ -10057,23 +10057,23 @@
      "alt_spreads": [
       {
        "team": "Notre Dame",
-       "line": -13.0,
-       "prob": 0.3964
+       "line": -13.5,
+       "prob": 0.4091
       },
       {
        "team": "Iowa",
-       "line": 7.0,
-       "prob": 0.4165
+       "line": 7.5,
+       "prob": 0.4359
       },
       {
        "team": "Notre Dame",
-       "line": -7.0,
-       "prob": 0.5512
+       "line": -7.5,
+       "prob": 0.5641
       },
       {
        "team": "Iowa",
-       "line": 13.0,
-       "prob": 0.5788
+       "line": 13.5,
+       "prob": 0.5909
       }
      ]
     },
@@ -10134,25 +10134,25 @@
       },
       {
        "market": "moneyline",
-       "side": "home",
-       "team": "Jacksonville Jaguars",
+       "side": "away",
+       "team": "Washington Commanders",
        "line": 0.0,
-       "price": -296.0,
+       "price": 250.0,
        "price_estimated": false,
        "proj": 7.75,
-       "prob": 0.7344,
-       "edge": -0.013,
+       "prob": 0.2656,
+       "edge": -0.0201,
        "edge_unit": "prob",
        "price_source": "Draft Kings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Jacksonville Jaguars ML -296",
+       "selection": "Washington Commanders ML +250",
        "game_id": "rec_18ed1b1d0e1c48",
        "game": "Washington Commanders @ Jacksonville Jaguars",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
@@ -10825,7 +10825,7 @@
        "market": "total",
        "side": "over",
        "line": 52.5,
-       "price": -112.0,
+       "price": -115.0,
        "proj": 53.43,
        "prob": 0.5114,
        "edge": 0.93,
@@ -11226,15 +11226,15 @@
        "market": "spread",
        "side": "home",
        "team": "Louisiana Tech",
-       "line": 10.5,
+       "line": 11.5,
        "price": -112.0,
        "proj": -2.4,
        "prob": 0.5,
-       "edge": 7.9,
+       "edge": 8.9,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Louisiana Tech +10.5 (spread)",
+       "selection": "Louisiana Tech +11.5 (spread)",
        "game_id": "rec_75eebe028ec248",
        "game": "Memphis @ Louisiana Tech",
        "priority": "primary",
@@ -11363,15 +11363,15 @@
        "market": "spread",
        "side": "home",
        "team": "Wisconsin",
-       "line": 2.5,
+       "line": 1.5,
        "price": -105.0,
        "proj": -4.1,
        "prob": 0.5,
-       "edge": -1.7,
+       "edge": -2.7,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Wisconsin +2.5 (spread)",
+       "selection": "Wisconsin +1.5 (spread)",
        "game_id": "rec_c5e364c50d394f",
        "game": "Oklahoma @ Wisconsin",
        "priority": "primary",
@@ -13108,45 +13108,6 @@
        "market": "parlay",
        "legs": [
         {
-         "game_id": "rec_13acef9fed9e41",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5377,
-         "price": -102.0,
-         "pro_favorite": false,
-         "selection": "Over 44.5",
-         "game": "Iowa @ Notre Dame",
-         "line": 44.5,
-         "grade_market": "total"
-        },
-        {
-         "game_id": "rec_e85fd8b2f69146",
-         "market_kind": "total",
-         "side": "over",
-         "prob": 0.5401,
-         "price": -102.0,
-         "pro_favorite": false,
-         "selection": "Over 44.5",
-         "game": "Ohio @ North Dakota State",
-         "line": 44.5,
-         "grade_market": "total"
-        }
-       ],
-       "n_legs": 2,
-       "prob": 0.2904,
-       "price": 292,
-       "break_even_prob": 0.255,
-       "break_even_price": 292,
-       "edge": 0.0354,
-       "edge_unit": "prob",
-       "tier": "Lean",
-       "units": 0.25,
-       "same_game": false
-      },
-      {
-       "market": "parlay",
-       "legs": [
-        {
          "game_id": "rec_c5e364c50d394f",
          "market_kind": "total",
          "side": "over",
@@ -13190,7 +13151,46 @@
          "market_kind": "total",
          "side": "over",
          "prob": 0.5377,
+         "price": -108.0,
+         "pro_favorite": false,
+         "selection": "Over 44.5",
+         "game": "Iowa @ Notre Dame",
+         "line": 44.5,
+         "grade_market": "total"
+        },
+        {
+         "game_id": "rec_e85fd8b2f69146",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5401,
          "price": -102.0,
+         "pro_favorite": false,
+         "selection": "Over 44.5",
+         "game": "Ohio @ North Dakota State",
+         "line": 44.5,
+         "grade_market": "total"
+        }
+       ],
+       "n_legs": 2,
+       "prob": 0.2904,
+       "price": 281,
+       "break_even_prob": 0.2622,
+       "break_even_price": 281,
+       "edge": 0.0282,
+       "edge_unit": "prob",
+       "tier": "Lean",
+       "units": 0.25,
+       "same_game": false
+      },
+      {
+       "market": "parlay",
+       "legs": [
+        {
+         "game_id": "rec_13acef9fed9e41",
+         "market_kind": "total",
+         "side": "over",
+         "prob": 0.5377,
+         "price": -108.0,
          "pro_favorite": false,
          "selection": "Over 44.5",
          "game": "Iowa @ Notre Dame",
@@ -13212,10 +13212,10 @@
        ],
        "n_legs": 2,
        "prob": 0.304,
-       "price": 270,
-       "break_even_prob": 0.2701,
-       "break_even_price": 270,
-       "edge": 0.0339,
+       "price": 260,
+       "break_even_prob": 0.2777,
+       "break_even_price": 260,
+       "edge": 0.0263,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -13229,7 +13229,7 @@
          "market_kind": "total",
          "side": "over",
          "prob": 0.5377,
-         "price": -102.0,
+         "price": -108.0,
          "pro_favorite": false,
          "selection": "Over 44.5",
          "game": "Iowa @ Notre Dame",
@@ -13263,10 +13263,10 @@
        ],
        "n_legs": 3,
        "prob": 0.1642,
-       "price": 633,
-       "break_even_prob": 0.1364,
-       "break_even_price": 633,
-       "edge": 0.0278,
+       "price": 613,
+       "break_even_prob": 0.1402,
+       "break_even_price": 613,
+       "edge": 0.024,
        "edge_unit": "prob",
        "tier": "Lean",
        "units": 0.25,
@@ -15427,5 +15427,5 @@
    "NFL teaser_leg: n=225, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "4d91018d40bc7bbd3cdb243a18e5753217b752b6dca11af968e9c8047909948a"
+ "narrative_sha256": "dddb37ef7170ad499125f882c3bdab932573b1eb45dc44eaaa6485684a74f2d2"
 }
