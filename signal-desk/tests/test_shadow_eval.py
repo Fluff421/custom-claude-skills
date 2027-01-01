@@ -487,6 +487,19 @@ class ShadowEvalTests(unittest.TestCase):
             self.assertNotIn("actual_home_margin", logged_rows[0])
             self.assertNotIn("actual_total", logged_rows[0])
 
+    def test_resolve_nfl_season_handles_new_year_rollover(self):
+        self.assertEqual(se.resolve_nfl_season(dt.datetime(2026, 12, 31, 23, 59, tzinfo=dt.timezone.utc)), 2026)
+        self.assertEqual(se.resolve_nfl_season(dt.datetime(2027, 1, 1, 12, 0, tzinfo=dt.timezone.utc)), 2026)
+        self.assertEqual(se.resolve_nfl_season(dt.datetime(2027, 2, 14, 12, 0, tzinfo=dt.timezone.utc)), 2026)
+        self.assertEqual(se.resolve_nfl_season(dt.datetime(2027, 8, 1, 0, 0, tzinfo=dt.timezone.utc)), 2027)
+
+    def test_run_shadow_eval_uses_prior_season_on_jan_1(self):
+        seen_urls = []
+        fake = lambda url: (seen_urls.append(url), "season,week,team,opponent_team,attempts,carries,sacks_suffered,passing_epa,rushing_epa\n")[1]
+        with tempfile.TemporaryDirectory() as tmp:
+            p = pathlib.Path(tmp); picks = p / "picks_latest.json"; picks.write_text(json.dumps({"games": []}), encoding="utf-8")
+            summary = se.run_shadow_eval(picks_latest_path=picks, shadow_log_path=p / "shadow_log.csv", shadow_summary_path=p / "shadow_summary.json", now_utc=dt.datetime(2027, 1, 1, 19, 0, tzinfo=dt.timezone.utc), fetch_text=fake, fetch_json=lambda _url: {}, graded_picks_path=None)
+            self.assertTrue(any("stats_team_week_2026.csv" in u for u in seen_urls)); self.assertFalse(any("stats_team_week_2027.csv" in u for u in seen_urls)); self.assertEqual(summary["sources"]["nflverse_epa"]["season"], 2026)
 
 if __name__ == "__main__":
     unittest.main()
