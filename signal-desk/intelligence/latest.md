@@ -150,18 +150,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | Iowa @ Notre Dame | total | Over 44.5 | 54% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 58% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | total | Under 44.5 | 59% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +322 | 29% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +166 | 41% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -145 | 62% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Under 43.5 | model 35.3%, needs +282 to break even, edge +9.2%, Max Play
-- NFL parlay: Under 43.5 + Denver Broncos ML -145 | model 36.2%, needs +241 to break even, edge +6.9%, Strong Play
-- NFL parlay: Under 43.5 + Indianapolis Colts ML +248 | model 21.1%, needs +603 to break even, edge +6.9%, Strong Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Under 49.5 -> 55.5 | model 50.7%, needs +160 to break even, edge +12.2%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 50.5%, needs +160 to break even, edge +12.0%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Under 43.5 -> 49.5 + Over 38.5 -> 32.5 | model 49.9%, needs +160 to break even, edge +11.4%, Max Play
+- NFL parlay: Under 53.5 + Under 44.5 | model 35.9%, needs +250 to break even, edge +7.3%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +248 | model 22.0%, needs +559 to break even, edge +6.8%, Strong Play
+- NFL parlay: Under 53.5 + Denver Broncos ML -145 | model 37.8%, needs +220 to break even, edge +6.5%, Strong Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Under 49.5 -> 55.5 | model 51.2%, needs +160 to break even, edge +12.7%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 51.0%, needs +160 to break even, edge +12.5%, Max Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 44.5 -> 50.5 | model 66.5%, needs -120 to break even, edge +11.9%, Max Play
 - NCAAF parlay: Over 44.5 + Over 38.5 | model 30.2%, needs +287 to break even, edge +4.4%, Lean
 - NCAAF teaser: Over 38.5 -> 32.5 + Over 44.5 -> 38.5 | model 54.6%, needs -120 to break even, edge +0.1%, No Play
 
