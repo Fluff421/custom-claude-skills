@@ -43,7 +43,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Las Vegas Raiders @ Arizona Cardinals | spread | Las Vegas Raiders -4.5 (spread) | 51% | +0.5 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 53% | +0.8 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +198 | 35% | +1.8% | No Play | 0 |
-| Detroit Lions @ Chicago Bears | spread | Detroit Lions +5.5 (spread) | 53% | +2.9 pts | No Play | 0 |
+| Detroit Lions @ Chicago Bears | spread | Detroit Lions +6 (spread) | 53% | +3.4 pts | Lean | 0.5 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.4 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +193 | 35% | +0.6% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +4.8 pts | Lean | 0.5 |
