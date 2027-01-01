@@ -19,7 +19,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Wisconsin ML +110 | 46% | -1.6% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3 (spread) | 50% | -1.7 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Over 45.5 | 51% | +1.2 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 47.5 | 51% | +0.6 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +140 | 42% | +0.5% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
@@ -69,7 +69,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +151 | 39% | -1.1% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -15.5 (spread) | 52% | +1.8 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 38.5 | 53% | +0.8 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +800 | 10% | -1.5% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +810 | 10% | -1.3% | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 51% | +0.6 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | total | Under 44.5 | 51% | +0.4 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +960 | 9% | -0.1% | No Play | 0 |
@@ -78,18 +78,18 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -148 | 62% | +2.5% | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6.5 (spread) | 56% | +6.6 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 41.5 | 51% | +0.4 pts | No Play | 0 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +248 | 36% | +7.7% | Strong Play | 1 |
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +247 | 36% | +7.7% | Strong Play | 1 |
 | Minnesota Vikings @ New York Jets | spread | New York Jets +3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | total | Under 38.5 | 53% | +0.8 pts | No Play | 0 |
 | Minnesota Vikings @ New York Jets | moneyline | New York Jets ML +162 | 39% | +0.9% | No Play | 0 |
 
 ### NFL Best parlays
 
-- Under 53.5 + Indianapolis Colts ML +248: model 22.2%, needs +538 to break even (reference payout +538), edge +6.5%, Strong Play
-- Dallas Cowboys ML -158 + Indianapolis Colts ML +248: model 23.5%, needs +468 to break even (reference payout +468), edge +5.9%, Strong Play
+- Under 53.5 + Indianapolis Colts ML +247: model 22.2%, needs +536 to break even (reference payout +536), edge +6.5%, Strong Play
+- Dallas Cowboys ML -158 + Indianapolis Colts ML +247: model 23.5%, needs +467 to break even (reference payout +467), edge +5.9%, Strong Play
 - Under 53.5 + Indianapolis Colts +6.5 (spread): model 33.8%, needs +250 to break even (reference payout +250), edge +5.2%, Strong Play
-- Dallas Cowboys -3 (spread) + Indianapolis Colts ML +248: model 19.7%, needs +586 to break even (reference payout +586), edge +5.1%, Strong Play
-- Tennessee Titans +2.5 (spread) + Indianapolis Colts ML +248: model 19.2%, needs +589 to break even (reference payout +589), edge +4.7%, Lean
+- Dallas Cowboys -3 (spread) + Indianapolis Colts ML +247: model 19.7%, needs +584 to break even (reference payout +584), edge +5.1%, Strong Play
+- Tennessee Titans +2.5 (spread) + Indianapolis Colts ML +247: model 19.2%, needs +587 to break even (reference payout +587), edge +4.7%, Lean
 
 ### NFL Best 6-point teasers
 
