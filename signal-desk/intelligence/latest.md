@@ -2,7 +2,7 @@
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
-Overall graded picks: 232-244 (Brier 0.2544).
+Overall graded picks: 233-244 (Brier 0.2544).
 
 ## Upcoming best bets (Lean and above)
 
@@ -10,23 +10,22 @@ Overall graded picks: 232-244 (Brier 0.2544).
 |---|---|---|---|---|---|---|
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.1% | 3.7 |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.0% | 4.8 |
-| Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.4% | 4.0 |
-| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.9% | 3.5 |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.7% | 3.2 |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.5% | 6.6 |
+| Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.7% | 4.4 |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 53.0% | 3.6 |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.4% | 6.4 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.4 pts, away loses 1.68 pts; weather: 55F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 0.97 pts, away loses 4.69 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2027-01-01] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2027-01-01]; weather: indoor | sev=0.00
-- Denver Broncos @ New England Patriots: injuries: home loses 4.67 pts, away loses 0.78 pts; travel +0.5 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]; weather: 30F, Clear | no severity
-- Detroit Lions @ Chicago Bears: injuries: home loses 1.2 pts, away loses 1.02 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 13mph, precip 0% | sev=0.25 | open-meteo
-- Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 1.02 pts, away loses 0.69 pts; weather: 54F, wind 8mph, precip 1% | sev=0.00 | open-meteo
-- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.87 pts, away loses 0.09 pts; look-ahead +0.5 pts to home; weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo
+- Denver Broncos @ New England Patriots: injuries: home loses 5.21 pts, away loses 0.78 pts; travel +0.5 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]; weather: 30F, Clear | no severity
+- Detroit Lions @ Chicago Bears: injuries: home loses 1.32 pts, away loses 1.02 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 13mph, precip 0% | sev=0.25 | open-meteo
+- Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.53 pts, away loses 0.0 pts; look-ahead +0.5 pts to home; weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Iowa @ Notre Dame -> Notre Dame -10.5 (spread)
+Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Kansas City Chiefs @ Los Angeles Chargers -> Los Angeles Chargers +7 (spread)
 
 ## Recently closed (last 7 days)
 
 | Game | Tier | Pick | Result | Final home margin | Model | Line | CLV |
 |---|---|---|---|---|---|---|---|
+| Iowa @ Notre Dame | No Play | Notre Dame -10.5 (spread) | Win | 13.0 | 9.9 |  | -0.5 |
 | SMU @ UCLA | No Play | UCLA -10.5 (spread) | Win | 30.0 | 3.3 |  | 0.0 |
 | Florida @ Nebraska | No Play | Nebraska +2.5 (spread) | Win | 4.0 | 0.5 |  | 0.0 |
 | USC @ Ole Miss | No Play | Ole Miss -7.5 (spread) | Win | 11.0 | 2.3 |  | 0.0 |
@@ -56,9 +55,9 @@ Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49
 | Cincinnati Bengals @ Indianapolis Colts | Lean | Indianapolis Colts +9.5 (spread) | Loss | -18.0 | -3.6 |  | 0.0 |
 | James Madison @ Pittsburgh | No Play | Pittsburgh +8.5 (spread) | Loss | -14.0 | -2.7 |  | -1.0 |
 | Washington Commanders @ Minnesota Vikings | No Play | Minnesota Vikings -7 (spread) | Loss | -7.0 | 7.0 |  | 0.0 |
-| Marshall @ Central Michigan | No Play | Central Michigan +4.5 (spread) | Loss | -17.0 | 1.8 |  | -2.0 |
 
 ### Why each result happened
+- Iowa @ Notre Dame (Win): adjusted margin +9.2 (farther than base model); factors that pointed the wrong way: injuries -0.1, rest -0.6; pick covered by +2.5 points
 - SMU @ UCLA (Win): adjusted margin +3.2 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by +19.5 points
 - Florida @ Nebraska (Win): adjusted margin +0.4 (farther than base model); factors that pointed the wrong way: injuries -0.1; pick covered by +6.5 points
 - USC @ Ole Miss (Win): adjusted margin +2.8 (closer than base model); factors that pointed the right way: injuries +0.5; pick covered by +3.5 points
@@ -88,7 +87,6 @@ Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49
 - Cincinnati Bengals @ Indianapolis Colts (Loss): adjusted margin -2.9 (farther than base model); factors that pointed the wrong way: injuries +0.7; pick covered by -8.5 points
 - James Madison @ Pittsburgh (Loss): adjusted margin -2.8 (closer than base model); factors that pointed the right way: injuries -0.1; pick covered by -5.5 points
 - Washington Commanders @ Minnesota Vikings (Loss): adjusted margin +8.1 (farther than base model); factors that pointed the right way: revenge -0.3; factors that pointed the wrong way: injuries +1.0, travel +0.3; pick covered by -14.0 points
-- Marshall @ Central Michigan (Loss): adjusted margin +1.6 (closer than base model); factors that pointed the right way: injuries -0.1; pick covered by -12.5 points
 
 ## How accurate the system has been
 
@@ -97,7 +95,7 @@ Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49
 | NCAAF | Max Play | 4 | 7 | 0.364 | 0.3148 | -0.27 | 11 |
 | NCAAF | Strong Play | 3 | 8 | 0.273 | 0.3055 | 1.36 | 11 |
 | NCAAF | Lean | 18 | 22 | 0.45 | 0.251 | -0.03 | 40 |
-| NCAAF | No Play | 153 | 145 | 0.513 | 0.2502 | 0.36 | 302 |
+| NCAAF | No Play | 154 | 145 | 0.515 | 0.2502 | 0.36 | 303 |
 | NFL | Max Play | 2 | 1 | 0.667 | 0.2487 | 0.5 | 3 |
 | NFL | Strong Play | 6 | 7 | 0.462 | 0.2601 | -0.5 | 13 |
 | NFL | Lean | 21 | 28 | 0.429 | 0.2624 | 0.12 | 50 |
@@ -105,13 +103,13 @@ Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49
 | ALL | Max Play | 6 | 8 | 0.429 | 0.3006 | -0.11 | 14 |
 | ALL | Strong Play | 9 | 15 | 0.375 | 0.2809 | 0.35 | 24 |
 | ALL | Lean | 39 | 50 | 0.438 | 0.2573 | 0.06 | 90 |
-| ALL | No Play | 178 | 171 | 0.51 | 0.25 | 0.32 | 357 |
+| ALL | No Play | 179 | 171 | 0.511 | 0.25 | 0.31 | 358 |
 
 By size of base edge:
 
 | Edge | W | L | Hit |
 |---|---|---|---|
-| 0-1 | 28 | 28 | 0.5 |
+| 0-1 | 29 | 28 | 0.509 |
 | 1-2.5 | 37 | 37 | 0.5 |
 | 2.5-4 | 16 | 29 | 0.356 |
 | 4-6 | 17 | 11 | 0.607 |
@@ -119,18 +117,18 @@ By size of base edge:
 
 ## What the learner currently believes
 
-- NCAAF: sigma 15.1, market k 0.0, scales injury 0.993 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 364 (38 with factor records); last calibrated 2027-01-01T20:03:47.000Z
+- NCAAF: sigma 15.1, market k 0.0, scales injury 0.993 / look-ahead None / rest None / travel None / revenge None / weather 0.0; graded 365 (39 with factor records); last calibrated 2027-01-01T20:03:47.000Z
 - NFL: sigma 12.37, market k 0.337, scales injury 0.651 / look-ahead 0.025 / rest None / travel 0.02 / revenge 0.02 / weather 0.004; graded 121 (48 with factor records); last calibrated 2027-01-01T20:03:47.000Z
 
 ## What changes automatically, and how close each change is
 
 | League | Setting | Now | Gate | Progress | Rule |
 |---|---|---|---|---|---|
-| NCAAF | Sigma (win-probability spread) | 15.1 | >= 30 graded | 364/30 | daily grid search; picks the sigma with the best Brier score |
+| NCAAF | Sigma (win-probability spread) | 15.1 | >= 30 graded | 365/30 | daily grid search; picks the sigma with the best Brier score |
 | NCAAF | Tier win-probability multipliers | {"Lean": 0.839} | >= 20 graded per tier | Lean 40/20, Strong Play 11/20, Max Play 11/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NCAAF | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 40/20, Strong Play 11/20, Max Play 11/20 | stays capped; Strong and Max remain paper picks regardless |
-| NCAAF | Market blend k (does the model add to the line) | 0.0 | >= 30 graded with scores | 147/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
-| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 0.993, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': 0.0} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 38/30 | joint ridge regression toward 1.0; 0 switches the factor off |
+| NCAAF | Market blend k (does the model add to the line) | 0.0 | >= 30 graded with scores | 148/30 | regression of result-minus-line on model-minus-line, shrunk to a 0.3 prior |
+| NCAAF | Factor scales (injury, look-ahead, rest, travel, revenge, weather) | {'scale_injury': 0.993, 'scale_lookahead': None, 'scale_rest': None, 'scale_travel': None, 'scale_revenge': None, 'scale_weather': 0.0} | >= 30 graded with a factor record; each factor needs 10 non-zero games | 39/30 | joint ridge regression toward 1.0; 0 switches the factor off |
 | NFL | Sigma (win-probability spread) | 12.37 | >= 30 graded | 121/30 | daily grid search; picks the sigma with the best Brier score |
 | NFL | Tier win-probability multipliers | {"Lean": 0.774} | >= 20 graded per tier | Lean 49/20, Strong Play 13/20, Max Play 3/20 | actual hit rate divided by predicted, clipped 0.7 to 1.3 |
 | NFL | Unit cap (1.0u) on Strong/Max | capped | >= 20 graded per tier | Lean 49/20, Strong Play 13/20, Max Play 3/20 | stays capped; Strong and Max remain paper picks regardless |
@@ -139,8 +137,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 22 of 22 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Iowa @ Notre Dame; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers
-- NCAAF quarterback checks cover 0 of 7 games (comes from the Grok feed only)
+- 21 of 21 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers; Kansas City Chiefs @ Los Angeles Chargers
+- NCAAF quarterback checks cover 0 of 6 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -148,21 +146,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +204 | 36% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
-| Iowa @ Notre Dame | total | Over 45.5 | 53% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +309 | 29% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +169 | 41% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | Strong Play | 1.0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +241 | 36% | Strong Play | 1.0 |
-- NFL parlay: Under 53.5 + Indianapolis Colts ML +241 | model 22.2%, needs +525 to break even, edge +6.2%, Strong Play
-- NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.8%, needs +250 to break even, edge +5.2%, Strong Play
-- NFL parlay: Under 53.5 + Tampa Bay Buccaneers ML +169 | model 25.2%, needs +393 to break even, edge +4.9%, Lean
-- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.8%, needs +160 to break even, edge +10.3%, Max Play
+- NFL parlay: Under 53.5 + Indianapolis Colts ML +241 | model 22.1%, needs +525 to break even, edge +6.1%, Strong Play
+- NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.7%, needs +250 to break even, edge +5.1%, Strong Play
+- NFL parlay: Dallas Cowboys -3 (spread) + Indianapolis Colts ML +241 | model 19.6%, needs +572 to break even, edge +4.7%, Lean
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 48.7%, needs +160 to break even, edge +10.2%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.2%, needs +160 to break even, edge +9.8%, Max Play
-- NFL teaser: Under 53.5 -> 59.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 41.5 -> 47.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
-- NCAAF parlay: Over 45.5 + Over 37.5 | model 30.2%, needs +254 to break even, edge +1.9%, No Play
-- NCAAF teaser: Over 37.5 -> 31.5 + Over 45.5 -> 39.5 + Over 44.5 -> 38.5 | model 38.5%, needs +160 to break even, edge +0.0%, No Play
-- NCAAF teaser: Over 37.5 -> 31.5 + Over 45.5 -> 39.5 | model 54.5%, needs -120 to break even, edge +0.0%, No Play
+- NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Over 38.5 -> 32.5 | model 48.0%, needs +160 to break even, edge +9.6%, Max Play
 - NCAAF teaser: Over 37.5 -> 31.5 + Over 44.5 -> 38.5 | model 53.9%, needs -120 to break even, edge -0.6%, No Play
 
 ## Results and learning by market
