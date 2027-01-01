@@ -6,12 +6,15 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
+| Iowa @ Notre Dame | spread | Notre Dame -10.5 (spread) | 50% | -1.3 pts | No Play | 0 |
+| Iowa @ Notre Dame | total | Over 45.5 | 53% | +2.8 pts | Lean | 0.5 |
+| Iowa @ Notre Dame | moneyline | Iowa ML +340 | 24% | +1.6% | No Play | 0 |
 | Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +217 | 33% | +1.8% | No Play | 0 |
 | BYU @ Georgia | spread | Georgia -17.5 (spread) | 50% | -5.0 pts | No Play | 0 |
 | BYU @ Georgia | total | Over 48.5 | 52% | +2.0 pts | No Play | 0 |
-| BYU @ Georgia | moneyline | BYU ML +625 | 12% | -1.8% | No Play | 0 |
+| BYU @ Georgia | moneyline | BYU ML +750 | 11% | -1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +11.5 (spread) | 50% | +8.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +344 | 22% | -0.2% | No Play | 0 |
@@ -25,9 +28,16 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Ohio @ North Dakota State | total | Over 44.5 | 53% | +2.4 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +311 | 25% | +1.1% | No Play | 0 |
 
+### NCAAF Best parlays
+
+- Over 45.5 + Over 37.5: model 30.2%, needs +254 to break even (reference payout +254), edge +1.9%, No Play
+
 ### NCAAF Best 6-point teasers
 
+- Over 37.5 -> 31.5 + Over 45.5 -> 39.5 + Over 44.5 -> 38.5: model 38.5%, needs +160 to break even (reference payout +160), edge +0.0%, No Play
+- Over 37.5 -> 31.5 + Over 45.5 -> 39.5: model 54.5%, needs -120 to break even (reference payout -120), edge +0.0%, No Play
 - Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 53.9%, needs -120 to break even (reference payout -120), edge -0.6%, No Play
+- Over 45.5 -> 39.5 + Over 44.5 -> 38.5: model 50.3%, needs -120 to break even (reference payout -120), edge -4.2%, No Play
 
 ## NFL
 

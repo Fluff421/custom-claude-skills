@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:38:29+00:00",
+ "generated_at": "2027-01-01T21:01:46+00:00",
  "date": "2027-01-01",
  "games": [
   {
@@ -433,7 +433,7 @@
    "game": "Iowa @ Notre Dame",
    "league": "NCAAF",
    "date": "2027-01-01",
-   "frozen": true,
+   "frozen": false,
    "line": 10.5,
    "total_line": 45.5,
    "model_margin": 9.900000000000002,
@@ -1434,7 +1434,7 @@
      "side": "home",
      "team": "Georgia",
      "line": -17.5,
-     "price": -108.0,
+     "price": -112.0,
      "proj": 13.099999999999998,
      "prob": 0.5,
      "edge": -5.0,
@@ -1469,18 +1469,18 @@
      "side": "away",
      "team": "BYU",
      "line": 0.0,
-     "price": 625.0,
+     "price": 750.0,
      "price_estimated": false,
-     "proj": 17.5,
-     "prob": 0.1197,
-     "edge": -0.0183,
+     "proj": 18.5,
+     "prob": 0.1068,
+     "edge": -0.0109,
      "edge_unit": "prob",
-     "price_source": "Splash File 1",
-     "quote_captured_at": "2027-01-01T19:21:00Z",
-     "quote_snapshot_id": "SPL-L-20270101-1321",
+     "price_source": "DraftKings",
+     "quote_captured_at": null,
+     "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "BYU ML +625",
+     "selection": "BYU ML +750",
      "game_id": "rec_63994a9fe54149",
      "game": "BYU @ Georgia",
      "priority": "primary",
@@ -3593,8 +3593,148 @@
    ]
   },
   "NCAAF": {
-   "parlay": [],
+   "parlay": [
+    {
+     "market": "parlay",
+     "legs": [
+      {
+       "game_id": "rec_13acef9fed9e41",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5341,
+       "price": -112.0,
+       "pro_favorite": false,
+       "selection": "Over 45.5",
+       "game": "Iowa @ Notre Dame",
+       "line": 45.5,
+       "grade_market": "total"
+      },
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.5654,
+       "price": -115.0,
+       "pro_favorite": false,
+       "selection": "Over 37.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 37.5,
+       "grade_market": "total"
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.302,
+     "price": 254,
+     "break_even_prob": 0.2826,
+     "break_even_price": 254,
+     "edge": 0.0194,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    }
+   ],
    "teaser": [
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7648,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 37.5 -> 31.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 31.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 37.5
+      },
+      {
+       "game_id": "rec_13acef9fed9e41",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7132,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 45.5 -> 39.5",
+       "game": "Iowa @ Notre Dame",
+       "line": 39.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 45.5
+      },
+      {
+       "game_id": "rec_e85fd8b2f69146",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7054,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 44.5 -> 38.5",
+       "game": "Ohio @ North Dakota State",
+       "line": 38.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 44.5
+      }
+     ],
+     "n_legs": 3,
+     "prob": 0.3848,
+     "price": 160.0,
+     "break_even_prob": 0.3846,
+     "break_even_price": 160,
+     "edge": 0.0001,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_c5e364c50d394f",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7648,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 37.5 -> 31.5",
+       "game": "Oklahoma @ Wisconsin",
+       "line": 31.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 37.5
+      },
+      {
+       "game_id": "rec_13acef9fed9e41",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7132,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 45.5 -> 39.5",
+       "game": "Iowa @ Notre Dame",
+       "line": 39.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 45.5
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.5455,
+     "price": -120.0,
+     "break_even_prob": 0.5455,
+     "break_even_price": -120,
+     "edge": 0.0,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
     {
      "market": "teaser",
      "legs": [
@@ -3633,6 +3773,49 @@
      "break_even_prob": 0.5455,
      "break_even_price": -120,
      "edge": -0.006,
+     "edge_unit": "prob",
+     "tier": "No Play",
+     "units": 0.0,
+     "same_game": false
+    },
+    {
+     "market": "teaser",
+     "legs": [
+      {
+       "game_id": "rec_13acef9fed9e41",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7132,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 45.5 -> 39.5",
+       "game": "Iowa @ Notre Dame",
+       "line": 39.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 45.5
+      },
+      {
+       "game_id": "rec_e85fd8b2f69146",
+       "market_kind": "total",
+       "side": "over",
+       "prob": 0.7054,
+       "price": null,
+       "pro_favorite": false,
+       "selection": "Over 44.5 -> 38.5",
+       "game": "Ohio @ North Dakota State",
+       "line": 38.5,
+       "grade_market": "teaser_leg",
+       "kind": "total",
+       "base_line": 44.5
+      }
+     ],
+     "n_legs": 2,
+     "prob": 0.5031,
+     "price": -120.0,
+     "break_even_prob": 0.5455,
+     "break_even_price": -120,
+     "edge": -0.0424,
      "edge_unit": "prob",
      "tier": "No Play",
      "units": 0.0,
