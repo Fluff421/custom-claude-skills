@@ -18,6 +18,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +10.5 (spread) | 50% | +7.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 55.5 | 52% | +2.0 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +330 | 24% | +1.0% | No Play | 0 |
+| USC @ Ole Miss | spread | Ole Miss -7.5 (spread) | 50% | -4.7 pts | No Play | 0 |
+| USC @ Ole Miss | total | Under 71.5 | 56% | +4.8 pts | Strong Play | 1 |
+| USC @ Ole Miss | moneyline | USC ML +235 | 31% | +1.0% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +2.5 (spread) | 50% | -1.6 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -135 | 57% | -0.8% | No Play | 0 |
@@ -33,17 +36,19 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 ### NCAAF Best parlays
 
+- Under 71.5 + Over 38.5: model 31.3%, needs +281 to break even (reference payout +281), edge +5.1%, Strong Play
 - Over 38.5 + Over 45.5: model 30.2%, needs +276 to break even (reference payout +276), edge +3.6%, Lean
-- Over 43.5 + Over 38.5: model 30.4%, needs +261 to break even (reference payout +261), edge +2.7%, Lean
-- Over 43.5 + Over 38.5 + Over 45.5: model 16.3%, needs +595 to break even (reference payout +595), edge +1.9%, No Play
-- Over 43.5 + Over 45.5: model 29.1%, needs +256 to break even (reference payout +256), edge +0.9%, No Play
+- Under 71.5 + Over 45.5: model 29.9%, needs +276 to break even (reference payout +276), edge +3.3%, Lean
+- Under 71.5 + Over 38.5 + Over 45.5: model 16.8%, needs +634 to break even (reference payout +634), edge +3.2%, Lean
+- Over 43.5 + Under 71.5 + Over 38.5: model 16.9%, needs +604 to break even (reference payout +604), edge +2.7%, Lean
 
 ### NCAAF Best 6-point teasers
 
+- Over 38.5 -> 32.5 + Under 71.5 -> 77.5 + Over 43.5 -> 37.5: model 41.4%, needs +160 to break even (reference payout +160), edge +2.9%, Lean
+- Over 38.5 -> 32.5 + Under 71.5 -> 77.5: model 57.1%, needs -120 to break even (reference payout -120), edge +2.5%, Lean
+- Over 38.5 -> 32.5 + Under 71.5 -> 77.5 + Over 45.5 -> 39.5: model 41.0%, needs +160 to break even (reference payout +160), edge +2.5%, Lean
 - Over 38.5 -> 32.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 39.5%, needs +160 to break even (reference payout +160), edge +1.1%, No Play
-- Over 38.5 -> 32.5 + Over 43.5 -> 37.5: model 55.1%, needs -120 to break even (reference payout -120), edge +0.5%, No Play
-- Over 38.5 -> 32.5 + Over 45.5 -> 39.5: model 54.5%, needs -120 to break even (reference payout -120), edge -0.0%, No Play
-- Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 52.1%, needs -120 to break even (reference payout -120), edge -2.5%, No Play
+- Under 71.5 -> 77.5 + Over 43.5 -> 37.5 + Over 45.5 -> 39.5: model 39.1%, needs +160 to break even (reference payout +160), edge +0.7%, No Play
 
 ## NFL
 
@@ -78,7 +83,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +162 | 41% | +3.2% | Lean | 0.5 |
 | Baltimore Ravens @ Cincinnati Bengals | spread | Baltimore Ravens +10.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | Baltimore Ravens @ Cincinnati Bengals | total | Under 51.5 | 56% | +1.9 pts | Lean | 0.5 |
-| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +439 | 20% | +1.8% | No Play | 0 |
+| Baltimore Ravens @ Cincinnati Bengals | moneyline | Baltimore Ravens ML +441 | 20% | +1.9% | No Play | 0 |
 | Houston Texans @ Green Bay Packers | spread | Green Bay Packers -3.5 (spread) | 50% | +0.2 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | total | Under 40.5 | 53% | +0.8 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +148 | 39% | -1.7% | No Play | 0 |
