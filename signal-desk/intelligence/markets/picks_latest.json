@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:38:49+00:00",
+ "generated_at": "2027-01-01T20:04:12+00:00",
  "date": "2027-01-01",
  "games": [
   {
@@ -158,7 +158,7 @@
     "weather -0.1 to home",
     "injuries: home -1.2, away -1.02",
     "QB: HOME QB PLAYING Caleb Williams [auto espn 2027-01-01] | AWAY QB PLAYING Jared Goff [auto espn 2027-01-01]",
-    "weather: 42F, wind 12mph, precip 0% | sev=0.25 | open-meteo"
+    "weather: 42F, wind 13mph, precip 0% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.8",
@@ -494,7 +494,7 @@
      "prob": 0.2434,
      "edge": 0.0161,
      "edge_unit": "prob",
-     "price_source": "Draft Kings",
+     "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
@@ -580,7 +580,7 @@
    "factors": [
     "injuries: home -1.4, away -1.68",
     "QB: HOME QB PLAYING Trevor Lawrence [auto espn 2027-01-01] | AWAY QB PLAYING Jayden Daniels [auto espn 2027-01-01]",
-    "weather: 55F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 55F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.5"
@@ -720,7 +720,7 @@
    "factors": [
     "injuries: home -1.02, away -0.69",
     "QB: HOME QB PLAYING Cam Ward [auto espn 2027-01-01] | AWAY QB PLAYING Drew Allar [auto espn 2027-01-01]",
-    "weather: 57F, wind 8mph, precip 8% | sev=0.00 | open-meteo"
+    "weather: 54F, wind 8mph, precip 1% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.3"
@@ -1006,7 +1006,7 @@
     "revenge +0.3 to home",
     "injuries: home -0.61, away -0.58",
     "QB: HOME QB PLAYING Bryce Young [auto espn 2027-01-01] | AWAY QB PLAYING Sam Darnold [auto espn 2027-01-01]",
-    "weather: 47F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 46F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.2"
@@ -1148,7 +1148,7 @@
     "revenge +0.3 to home",
     "injuries: home -0.84, away -2.61",
     "QB: HOME QB PLAYING Justin Herbert [auto espn 2027-01-01] | AWAY QB PLAYING Patrick Mahomes [auto espn 2027-01-01]",
-    "weather: 50F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 49F, wind 5mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.5"
@@ -1285,7 +1285,7 @@
    "proj_total": 53.425999999999995,
    "factors": [
     "injuries: home -0.27, away -0.35",
-    "weather: 57F, wind 8mph, precip 2% | sev=0.00 | open-meteo"
+    "weather: 56F, wind 9mph, precip 1% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.1"
@@ -1415,10 +1415,10 @@
    "league": "NCAAF",
    "date": "2027-01-01",
    "frozen": false,
-   "line": 17.5,
+   "line": 18.5,
    "total_line": 49.5,
    "model_margin": 13.099999999999998,
-   "blend_margin": 17.5,
+   "blend_margin": 18.5,
    "proj_total": 51.217999999999996,
    "factors": [
     "rest -0.6 to home",
@@ -1434,7 +1434,7 @@
      "side": "home",
      "team": "Georgia",
      "line": -17.5,
-     "price": -112.0,
+     "price": -108.0,
      "proj": 13.099999999999998,
      "prob": 0.5,
      "edge": -5.0,
@@ -1493,13 +1493,13 @@
      "kind": "spread",
      "side": "away",
      "team": "BYU",
-     "base_line": 17.5,
-     "line": 23.5,
+     "base_line": 18.5,
+     "line": 24.5,
      "price": 0.0,
-     "prob": 0.642,
+     "prob": 0.6415,
      "push": 0,
      "crosses": [],
-     "selection": "BYU +17.5 -> +23.5",
+     "selection": "BYU +18.5 -> +24.5",
      "game_id": "rec_63994a9fe54149",
      "game": "BYU @ Georgia",
      "priority": "secondary",
@@ -1527,23 +1527,23 @@
    "alt_spreads": [
     {
      "team": "Georgia",
-     "line": -20.5,
-     "prob": 0.4075
+     "line": -21.5,
+     "prob": 0.4082
     },
     {
      "team": "BYU",
-     "line": 14.5,
-     "prob": 0.4361
+     "line": 15.5,
+     "prob": 0.4351
     },
     {
      "team": "Georgia",
-     "line": -14.5,
-     "prob": 0.5639
+     "line": -15.5,
+     "prob": 0.5649
     },
     {
      "team": "BYU",
-     "line": 20.5,
-     "prob": 0.5925
+     "line": 21.5,
+     "prob": 0.5918
     }
    ]
   },
@@ -1699,14 +1699,14 @@
    "total_line": 54.5,
    "model_margin": -2.4,
    "blend_margin": -11.5,
-   "proj_total": 52.808,
+   "proj_total": 54.033,
    "factors": [
     "weather +0.1 to home",
     "injuries: home -0.18, away -0.03",
-    "weather: 71F, wind 15mph, precip 0% | sev=0.60 | open-meteo"
+    "weather: 68F, wind 13mph, precip 2% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
-    "weather -2.1",
+    "weather -0.9",
     "injuries -0.0"
    ],
    "picks": [
@@ -1733,9 +1733,9 @@
      "side": "under",
      "line": 54.5,
      "price": -105.0,
-     "proj": 52.81,
-     "prob": 0.5207,
-     "edge": 1.69,
+     "proj": 54.03,
+     "prob": 0.5057,
+     "edge": 0.47,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
@@ -1794,7 +1794,7 @@
      "base_line": 54.5,
      "line": 60.5,
      "price": 0.0,
-     "prob": 0.6895,
+     "prob": 0.662,
      "push": 0.0,
      "crosses": [],
      "selection": "Under 54.5 -> 60.5",
@@ -1984,7 +1984,7 @@
     "weather -0.2 to home",
     "injuries: home -0.38, away -1.17",
     "QB: HOME QB PLAYING Jordan Love [auto espn 2027-01-01] | AWAY QB PLAYING C.J. Stroud [auto espn 2027-01-01]",
-    "weather: 42F, wind 17mph, precip 19% | sev=0.60 | open-meteo"
+    "weather: 43F, wind 16mph, precip 11% | sev=0.60 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.8",
@@ -2127,7 +2127,7 @@
     "weather -0.7 to home",
     "injuries: home -1.16, away -0.82",
     "QB: HOME QB PLAYING Brock Purdy [auto espn 2027-01-01] | AWAY QB PLAYING Tanner McKee [auto espn 2027-01-01]",
-    "weather: 53F, wind 5mph, precip 73% | sev=0.40 | open-meteo"
+    "weather: 51F, wind 5mph, precip 62% | sev=0.40 | open-meteo"
    ],
    "total_factor_why": [
     "weather -1.2",
@@ -2262,15 +2262,15 @@
    "total_line": 50.5,
    "model_margin": -4.300000000000001,
    "blend_margin": -3.5,
-   "proj_total": 50.215,
+   "proj_total": 51.44,
    "factors": [
     "rest -0.6 to home",
     "weather +0.3 to home",
     "injuries: home -0.05, away -0.25",
-    "weather: 52F, wind 16mph, precip 88% | sev=0.60 | open-meteo"
+    "weather: 53F, wind 14mph, precip 1% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
-    "weather -2.1",
+    "weather -0.9",
     "injuries -0.1"
    ],
    "picks": [
@@ -2294,16 +2294,16 @@
     },
     {
      "market": "total",
-     "side": "under",
+     "side": "over",
      "line": 50.5,
-     "price": -115.0,
-     "proj": 50.22,
-     "prob": 0.5035,
-     "edge": 0.28,
+     "price": -105.0,
+     "proj": 51.44,
+     "prob": 0.5115,
+     "edge": 0.94,
      "edge_unit": "pts",
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Under 50.5",
+     "selection": "Over 50.5",
      "game_id": "rec_deb283bc255048",
      "game": "Texas @ Wake Forest",
      "priority": "primary",
@@ -2356,14 +2356,14 @@
     {
      "market": "teaser_leg",
      "kind": "total",
-     "side": "under",
+     "side": "over",
      "base_line": 50.5,
-     "line": 56.5,
+     "line": 44.5,
      "price": 0.0,
-     "prob": 0.6578,
+     "prob": 0.6728,
      "push": 0.0,
      "crosses": [],
-     "selection": "Under 50.5 -> 56.5",
+     "selection": "Over 50.5 -> 44.5",
      "game_id": "rec_deb283bc255048",
      "game": "Texas @ Wake Forest",
      "priority": "secondary",
@@ -2404,13 +2404,14 @@
    "total_line": 44.5,
    "model_margin": 10.5,
    "blend_margin": 10.0,
-   "proj_total": 47.806000000000004,
+   "proj_total": 46.931000000000004,
    "factors": [
     "weather -1.1 to home",
     "injuries: home -0.55, away -0.17",
-    "weather: 48F, wind 9mph, precip 50% | sev=0.00 | open-meteo"
+    "weather: 52F, wind 12mph, precip 37% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
+    "weather -0.9",
     "injuries -0.1"
    ],
    "picks": [
@@ -2437,12 +2438,12 @@
      "side": "over",
      "line": 44.5,
      "price": -102.0,
-     "proj": 47.81,
-     "prob": 0.5401,
-     "edge": 3.31,
+     "proj": 46.93,
+     "prob": 0.5297,
+     "edge": 2.43,
      "edge_unit": "pts",
-     "tier": "Lean",
-     "units": 0.5,
+     "tier": "No Play",
+     "units": 0.0,
      "selection": "Over 44.5",
      "game_id": "rec_e85fd8b2f69146",
      "game": "Ohio @ North Dakota State",
@@ -2498,7 +2499,7 @@
      "base_line": 44.5,
      "line": 38.5,
      "price": 0.0,
-     "prob": 0.7235,
+     "prob": 0.7054,
      "push": 0.0,
      "crosses": [],
      "selection": "Over 44.5 -> 38.5",
@@ -2550,7 +2551,7 @@
     "weather +0.4 to home",
     "injuries: home -0.75, away -0.7",
     "QB: HOME QB PLAYING Kyle McCord [auto espn 2027-01-01] | AWAY QB PLAYING Josh Allen [auto espn 2027-01-01]",
-    "weather: 73F, wind 11mph, precip 2% | sev=0.25 | open-meteo"
+    "weather: 73F, wind 11mph, precip 1% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.8",
@@ -2690,7 +2691,7 @@
     "travel +0.5 to home",
     "injuries: home -4.67, away -0.78",
     "QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]",
-    "weather: 29F, Mostly clear | no severity"
+    "weather: 30F, Clear | no severity"
    ],
    "total_factor_why": [
     "home QB out -1.5",
@@ -2832,7 +2833,7 @@
     "look-ahead +0.5 to home",
     "injuries: home -0.87, away -0.09",
     "QB: HOME QB PLAYING Shedeur Sanders [auto espn 2027-01-01] | AWAY QB PLAYING Anthony Richardson Sr. [auto espn 2027-01-01]",
-    "weather: 40F, wind 7mph, precip 0% | sev=0.00 | open-meteo"
+    "weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo"
    ],
    "total_factor_why": [
     "injuries -0.1"
@@ -2975,7 +2976,7 @@
     "weather +0.1 to home",
     "injuries: home -1.12, away -0.79",
     "QB: HOME QB QUESTIONABLE Geno Smith -> Cade Klubnik [auto espn 2027-01-01] | AWAY QB PLAYING Kirk Cousins [auto espn 2027-01-01]",
-    "weather: 40F, wind 14mph, precip 0% | sev=0.25 | open-meteo"
+    "weather: 39F, wind 12mph, precip 0% | sev=0.25 | open-meteo"
    ],
    "total_factor_why": [
     "weather -0.8",
@@ -3592,47 +3593,7 @@
    ]
   },
   "NCAAF": {
-   "parlay": [
-    {
-     "market": "parlay",
-     "legs": [
-      {
-       "game_id": "rec_c5e364c50d394f",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5654,
-       "price": -115.0,
-       "pro_favorite": false,
-       "selection": "Over 37.5",
-       "game": "Oklahoma @ Wisconsin",
-       "line": 37.5,
-       "grade_market": "total"
-      },
-      {
-       "game_id": "rec_e85fd8b2f69146",
-       "market_kind": "total",
-       "side": "over",
-       "prob": 0.5401,
-       "price": -102.0,
-       "pro_favorite": false,
-       "selection": "Over 44.5",
-       "game": "Ohio @ North Dakota State",
-       "line": 44.5,
-       "grade_market": "total"
-      }
-     ],
-     "n_legs": 2,
-     "prob": 0.3054,
-     "price": 270,
-     "break_even_prob": 0.2701,
-     "break_even_price": 270,
-     "edge": 0.0353,
-     "edge_unit": "prob",
-     "tier": "Lean",
-     "units": 0.25,
-     "same_game": false
-    }
-   ],
+   "parlay": [],
    "teaser": [
     {
      "market": "teaser",
@@ -3655,7 +3616,7 @@
        "game_id": "rec_e85fd8b2f69146",
        "market_kind": "total",
        "side": "over",
-       "prob": 0.7235,
+       "prob": 0.7054,
        "price": null,
        "pro_favorite": false,
        "selection": "Over 44.5 -> 38.5",
@@ -3667,11 +3628,11 @@
       }
      ],
      "n_legs": 2,
-     "prob": 0.5533,
+     "prob": 0.5395,
      "price": -120.0,
      "break_even_prob": 0.5455,
      "break_even_price": -120,
-     "edge": 0.0079,
+     "edge": -0.006,
      "edge_unit": "prob",
      "tier": "No Play",
      "units": 0.0,

@@ -13,25 +13,21 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | BYU @ Georgia | total | Over 49.5 | 52% | +1.7 pts | No Play | 0 |
 | BYU @ Georgia | moneyline | BYU ML +625 | 12% | -1.8% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +11.5 (spread) | 50% | +8.9 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
+| Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +344 | 22% | -0.2% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 37.5 | 57% | +5.5 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -132 | 57% | -0.3% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3 (spread) | 50% | -1.7 pts | No Play | 0 |
-| Texas @ Wake Forest | total | Under 50.5 | 50% | +0.3 pts | No Play | 0 |
+| Texas @ Wake Forest | total | Over 50.5 | 51% | +0.9 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +138 | 41% | -1.2% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
-| Ohio @ North Dakota State | total | Over 44.5 | 54% | +3.3 pts | Lean | 0.5 |
+| Ohio @ North Dakota State | total | Over 44.5 | 53% | +2.4 pts | No Play | 0 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +311 | 25% | +1.1% | No Play | 0 |
-
-### NCAAF Best parlays
-
-- Over 37.5 + Over 44.5: model 30.5%, needs +270 to break even (reference payout +270), edge +3.5%, Lean
 
 ### NCAAF Best 6-point teasers
 
-- Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 55.3%, needs -120 to break even (reference payout -120), edge +0.8%, No Play
+- Over 37.5 -> 31.5 + Over 44.5 -> 38.5: model 53.9%, needs -120 to break even (reference payout -120), edge -0.6%, No Play
 
 ## NFL
 
