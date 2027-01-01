@@ -11,15 +11,17 @@ Overall graded picks: 231-243 (Brier 0.2544).
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.1% | 3.7 |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.0% | 4.8 |
 | Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.3% | 4.0 |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.8% | 3.4 |
 | Pittsburgh Steelers @ Tennessee Titans | 2027-01-03 | Lean | Tennessee Titans +2.5 (spread) | 0.5 | 52.7% | 3.2 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.3% | 6.4 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.4 pts, away loses 1.68 pts; weather: 62F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 0.73 pts, away loses 4.69 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2026-12-31] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2026-12-31]; weather: indoor | sev=0.00
 - Denver Broncos @ New England Patriots: injuries: home loses 4.67 pts, away loses 0.78 pts; travel +0.5 pts to home; weather +0.1 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2026-12-31] | AWAY QB PLAYING Bo Nix [auto espn 2026-12-31]; weather: 28F, wind 8mph, precip 0% | sev=0.15 | open-meteo
+- Detroit Lions @ Chicago Bears: injuries: home loses 0.97 pts, away loses 1.02 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 12mph, precip 1% | sev=0.25 | open-meteo
 - Pittsburgh Steelers @ Tennessee Titans: injuries: home loses 0.66 pts, away loses 0.33 pts; weather: 51F, wind 8mph, precip 11% | sev=0.00 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.87 pts, away loses 0.21 pts; look-ahead +0.5 pts to home; weather: 42F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 19. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +10.5 (spread)
+Tracking picks (paper, 0u): 18. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); BYU @ Georgia -> Georgia -17.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Baltimore Ravens @ Cincinnati Bengals -> Baltimore Ravens +10.5 (spread)
 
 ## Recently closed (last 7 days)
 
