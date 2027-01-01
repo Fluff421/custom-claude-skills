@@ -1,15 +1,14 @@
-# Pick-time check at the newest Splash lines, 2027-01-01 04:38Z
+# Pick-time check at the newest Splash lines, 2027-01-01 05:38Z
 
 The model repriced at the line on the Splash board in the newest line dump, not the early-week import. Paper picks only; nothing here was logged as a pick. Verify against your Splash line before locking.
 
-Warning: the newest Splash snapshot is 35 hours old. Paste a fresh File 1 dump before relying on these numbers.
+Warning: the newest Splash snapshot is 36 hours old. Paste a fresh File 1 dump before relying on these numbers.
 
-10 Lean-or-better plays at the current Splash lines (23 games checked).
+9 Lean-or-better plays at the current Splash lines (22 games checked).
 
 | Game | Date | Market | Pick at current line | Tier | Win prob | Edge | Change vs early line |
 |---|---|---|---|---|---|---|---|
 | Oklahoma @ Wisconsin | 2027-01-02 | total | Over 38.5 | Strong Play | 56.2% | 5.18 |  |
-| Baltimore Ravens @ Cincinnati Bengals | 2026-12-31 | total | Under 52.5 | Lean | 57.4% | 2.19 |  |
 | Iowa @ Notre Dame | 2027-01-01 | total | Over 44.5 | Lean | 53.8% | 3.1 |  |
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-02 | total | Under 43.5 | Lean | 58.0% | 2.37 |  |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | spread | Jacksonville Jaguars -6.5 | Lean | 53.1% | 1.24 |  |
@@ -42,12 +41,12 @@ Strongest 6-point teaser legs at the current lines (two-leg teaser break-even is
 | New York Giants @ Dallas Cowboys | Under 59.5 (teased) | 82.2% |
 | Oklahoma @ Wisconsin | Over 32.5 (teased) | 80.5% |
 | Kansas City Chiefs @ Los Angeles Chargers | Under 49.5 (teased) | 79.9% |
-| Baltimore Ravens @ Cincinnati Bengals | Under 58.5 (teased) | 79.4% |
 | Detroit Lions @ Chicago Bears | Under 55.5 (teased) | 77.0% |
 | Pittsburgh Steelers @ Tennessee Titans | Over 32.5 (teased) | 76.0% |
 | Houston Texans @ Green Bay Packers | Under 47.5 (teased) | 76.0% |
 | Iowa @ Notre Dame | Over 38.5 (teased) | 75.8% |
 | Denver Broncos @ New England Patriots | Under 44.5 (teased) | 75.6% |
 | Indianapolis Colts @ Cleveland Browns | Indianapolis Colts +10.5 (teased) | 75.2% |
+| Los Angeles Rams @ Tampa Bay Buccaneers | Over 34.5 (teased) | 75.2% |
 
 All games and markets are in latest.json.
