@@ -147,7 +147,8 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Detroit Lions @ Chicago Bears | total | Under 48.5 | 58% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +303 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +304 | 30% | Lean | 0.5 |
+| Oklahoma @ Wisconsin | total | Over 39.5 | 56% | Strong Play | 1.0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 37.5 | 56% | Lean | 0.5 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +270 | 32% | Lean | 0.5 |
@@ -158,7 +159,10 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 - NFL teaser: Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Under 38.5 -> 44.5 | model 48.0%, needs +160 to break even, edge +9.5%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Under 53.5 -> 59.5 | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
 - NFL teaser: Under 48.5 -> 54.5 + Over 37.5 -> 31.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 47.9%, needs +160 to break even, edge +9.5%, Max Play
+- NCAAF parlay: Over 39.5 + Ohio ML +270 | model 18.0%, needs +592 to break even, edge +3.5%, Lean
+- NCAAF parlay: Over 39.5 + Over 43.5 | model 29.8%, needs +260 to break even, edge +2.0%, Lean
 - NCAAF parlay: Over 43.5 + Ohio ML +270 | model 16.0%, needs +613 to break even, edge +1.9%, No Play
+- NCAAF teaser: Over 39.5 -> 33.5 + Over 43.5 -> 37.5 | model 53.7%, needs -120 to break even, edge -0.9%, No Play
 
 ## Results and learning by market
 
