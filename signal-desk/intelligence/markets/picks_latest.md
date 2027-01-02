@@ -72,7 +72,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +950 | 11% | +1.0% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 54% | +4.3 pts | Lean | 0.5 |
 | Denver Broncos @ New England Patriots | total | Under 38.5 | 52% | +0.6 pts | No Play | 0 |
-| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -148 | 63% | +2.9% | No Play | 0 |
+| Denver Broncos @ New England Patriots | moneyline | Denver Broncos ML -147 | 63% | +3.0% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | spread | Indianapolis Colts +6.5 (spread) | 55% | +6.4 pts | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | total | Over 41.5 | 52% | +0.5 pts | No Play | 0 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | +6.7% | Strong Play | 1 |
@@ -83,10 +83,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 ### NFL Best parlays
 
 - Under 53.5 + Indianapolis Colts ML +238: model 22.2%, needs +520 to break even (reference payout +520), edge +6.1%, Strong Play
+- Under 53.5 + Denver Broncos ML -147: model 38.3%, needs +208 to break even (reference payout +208), edge +5.8%, Strong Play
 - Dallas Cowboys ML -156 + Indianapolis Colts ML +238: model 23.6%, needs +455 to break even (reference payout +455), edge +5.5%, Strong Play
 - Under 53.5 + Indianapolis Colts +6.5 (spread): model 33.9%, needs +250 to break even (reference payout +250), edge +5.3%, Strong Play
-- Under 53.5 + Los Angeles Chargers ML +311: model 18.2%, needs +653 to break even (reference payout +653), edge +5.0%, Lean
-- Under 53.5 + Dallas Cowboys ML -156: model 38.1%, needs +201 to break even (reference payout +201), edge +4.9%, Lean
+- Denver Broncos ML -147 + Indianapolis Colts ML +238: model 22.7%, needs +468 to break even (reference payout +468), edge +5.1%, Strong Play
 
 ### NFL Best 6-point teasers
 
