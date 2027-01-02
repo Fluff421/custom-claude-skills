@@ -1,4 +1,4 @@
-# Signal Desk intelligence report, 2027-01-01
+# Signal Desk intelligence report, 2027-01-02
 
 All picks are paper picks. Nothing here is a bet instruction. Generated from Supabase by `intelligence_report.py`.
 
@@ -11,13 +11,15 @@ Overall graded picks: 233-245 (Brier 0.2544).
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02 | Lean | Jacksonville Jaguars -6.5 (spread) | 0.5 | 53.1% | 3.7 |
 | New York Giants @ Dallas Cowboys | 2027-01-03 | Lean | Dallas Cowboys -3 (spread) | 0.5 | 54.4% | 5.2 |
 | Denver Broncos @ New England Patriots | 2027-01-03 | Lean | Denver Broncos -2.5 (spread) | 0.5 | 53.6% | 4.3 |
+| Detroit Lions @ Chicago Bears | 2027-01-03 | Lean | Detroit Lions +6 (spread) | 0.5 | 52.5% | 3.0 |
 | Indianapolis Colts @ Cleveland Browns | 2027-01-03 | Lean | Indianapolis Colts +6.5 (spread) | 0.5 | 55.4% | 6.4 |
 - Washington Commanders @ Jacksonville Jaguars: injuries: home loses 1.4 pts, away loses 1.68 pts; weather: 55F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 - New York Giants @ Dallas Cowboys: injuries: home loses 1.05 pts, away loses 5.38 pts; travel +0.3 pts to home; revenge +0.3 pts to home; QB: HOME QB PLAYING Dak Prescott [auto espn 2027-01-01] | AWAY QB OUT J.J. McCarthy -> Jameis Winston [auto espn 2027-01-01]; weather: indoor | sev=0.00
 - Denver Broncos @ New England Patriots: injuries: home loses 5.12 pts, away loses 0.78 pts; travel +0.5 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]; weather: 30F, Clear | no severity
+- Detroit Lions @ Chicago Bears: injuries: home loses 1.32 pts, away loses 2.01 pts; revenge -0.3 pts to home; weather -0.1 pts to home; weather: 42F, wind 13mph, precip 0% | sev=0.25 | open-meteo
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.53 pts, away loses 0.0 pts; look-ahead +0.5 pts to home; weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Kansas City Chiefs @ Los Angeles Chargers -> Los Angeles Chargers +7 (spread); Las Vegas Raiders @ Arizona Cardinals -> Las Vegas Raiders -4.5 (spread)
+Tracking picks (paper, 0u): 14. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Kansas City Chiefs @ Los Angeles Chargers -> Los Angeles Chargers +7 (spread); Las Vegas Raiders @ Arizona Cardinals -> Las Vegas Raiders -4.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -135,8 +137,8 @@ By size of base edge:
 
 ## Data gaps right now
 
-- 20 of 20 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Washington Commanders @ Jacksonville Jaguars; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons; Seattle Seahawks @ Carolina Panthers; Kansas City Chiefs @ Los Angeles Chargers
-- NCAAF quarterback checks cover 0 of 5 games (comes from the Grok feed only)
+- 35 of 35 upcoming games have no Splash line (tracking picks use the ESPN line): Las Vegas Raiders @ Arizona Cardinals; Tampa Bay Buccaneers @ New Orleans Saints; Detroit Lions @ Chicago Bears; New York Giants @ Dallas Cowboys; Washington Commanders @ Jacksonville Jaguars; Cleveland Browns @ Cincinnati Bengals; Pittsburgh Steelers @ Tennessee Titans; New Orleans Saints @ Atlanta Falcons
+- NCAAF quarterback checks cover 0 of 4 games (comes from the Grok feed only)
 
 ## Every bet type (paper)
 
@@ -146,13 +148,13 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 |---|---|---|---|---|---|
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
-| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -156 | 65% | Lean | 0.5 |
+| New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 65% | Lean | 0.5 |
 | Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +298 | 30% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | Strong Play | 1.0 |
 - NFL parlay: Under 53.5 + Indianapolis Colts ML +238 | model 22.2%, needs +520 to break even, edge +6.1%, Strong Play
-- NFL parlay: Dallas Cowboys ML -156 + Indianapolis Colts ML +238 | model 23.6%, needs +455 to break even, edge +5.5%, Strong Play
+- NFL parlay: Dallas Cowboys ML -158 + Indianapolis Colts ML +238 | model 23.6%, needs +452 to break even, edge +5.5%, Strong Play
 - NFL parlay: Under 53.5 + Indianapolis Colts +6.5 (spread) | model 33.9%, needs +250 to break even, edge +5.3%, Strong Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 49.2%, needs +160 to break even, edge +10.7%, Max Play
 - NFL teaser: Under 53.5 -> 59.5 + Under 49.5 -> 55.5 + Under 41.5 -> 47.5 | model 48.6%, needs +160 to break even, edge +10.1%, Max Play

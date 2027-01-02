@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2027-01-02T05:37:56Z",
- "generated_for_central_date": "2027-01-01",
+ "generated_at_utc": "2027-01-02T06:38:03Z",
+ "generated_for_central_date": "2027-01-02",
  "graded_picks_csv_rows": 487,
  "ledger_health": {
-  "games_today_or_later": 22,
-  "games_before_today": 30,
+  "games_today_or_later": 35,
+  "games_before_today": 33,
   "checks": {
    "upcoming_no_espn_event_id": {
     "count": 0,
@@ -15,35 +15,55 @@
     "games": []
    },
    "upcoming_no_splash_line": {
-    "count": 22,
+    "count": 35,
     "games": [
      "Las Vegas Raiders @ Arizona Cardinals (NFL, 2027-01-03)",
+     "Tampa Bay Buccaneers @ New Orleans Saints (NFL, 2027-01-09)",
      "Detroit Lions @ Chicago Bears (NFL, 2027-01-03)",
      "New York Giants @ Dallas Cowboys (NFL, 2027-01-03)",
-     "Iowa @ Notre Dame (NCAAF, 2027-01-01)",
      "Washington Commanders @ Jacksonville Jaguars (NFL, 2027-01-02)",
+     "Cleveland Browns @ Cincinnati Bengals (NFL, 2027-01-09)",
      "Pittsburgh Steelers @ Tennessee Titans (NFL, 2027-01-03)",
      "New Orleans Saints @ Atlanta Falcons (NFL, 2027-01-03)",
+     "San Francisco 49ers @ Arizona Cardinals (NFL, 2027-01-09)",
      "Seattle Seahawks @ Carolina Panthers (NFL, 2027-01-03)",
+     "New York Jets @ Buffalo Bills (NFL, 2027-01-09)",
      "Kansas City Chiefs @ Los Angeles Chargers (NFL, 2027-01-02)",
+     "Seattle Seahawks @ Los Angeles Rams (NFL, 2027-01-09)",
      "Iowa State @ LSU (NCAAF, 2027-01-02)",
-     "BYU @ Georgia (NCAAF, 2027-01-01)",
      "Los Angeles Rams @ Tampa Bay Buccaneers (NFL, 2027-01-03)",
+     "Las Vegas Raiders @ Kansas City Chiefs (NFL, 2027-01-09)",
+     "Atlanta Falcons @ Carolina Panthers (NFL, 2027-01-09)",
      "Memphis @ Louisiana Tech (NCAAF, 2027-01-02)",
+     "Jacksonville Jaguars @ Indianapolis Colts (NFL, 2027-01-09)",
+     "Miami Dolphins @ New England Patriots (NFL, 2027-01-09)",
+     "Pittsburgh Steelers @ Baltimore Ravens (NFL, 2027-01-09)",
+     "Dallas Cowboys @ Washington Commanders (NFL, 2027-01-09)",
      "Oklahoma @ Wisconsin (NCAAF, 2027-01-02)",
-     "Houston Texans @ Green Bay Packers (NFL, 2027-01-04)",
-     "Philadelphia Eagles @ San Francisco 49ers (NFL, 2027-01-03)",
-     "Texas @ Wake Forest (NCAAF, 2027-01-01)",
-     "Ohio @ North Dakota State (NCAAF, 2027-01-02)",
-     "Buffalo Bills @ Miami Dolphins (NFL, 2027-01-03)",
-     "Denver Broncos @ New England Patriots (NFL, 2027-01-03)",
-     "Indianapolis Colts @ Cleveland Browns (NFL, 2027-01-03)",
-     "Minnesota Vikings @ New York Jets (NFL, 2027-01-03)"
+     "Tennessee Titans @ Houston Texans (NFL, 2027-01-09)",
+     "Houston Texans @ Green Bay Packers (NFL, 2027-01-04)"
     ]
    },
    "upcoming_no_espn_line": {
-    "count": 0,
-    "games": []
+    "count": 16,
+    "games": [
+     "Tampa Bay Buccaneers @ New Orleans Saints (NFL, 2027-01-09)",
+     "Cleveland Browns @ Cincinnati Bengals (NFL, 2027-01-09)",
+     "San Francisco 49ers @ Arizona Cardinals (NFL, 2027-01-09)",
+     "New York Jets @ Buffalo Bills (NFL, 2027-01-09)",
+     "Seattle Seahawks @ Los Angeles Rams (NFL, 2027-01-09)",
+     "Las Vegas Raiders @ Kansas City Chiefs (NFL, 2027-01-09)",
+     "Atlanta Falcons @ Carolina Panthers (NFL, 2027-01-09)",
+     "Jacksonville Jaguars @ Indianapolis Colts (NFL, 2027-01-09)",
+     "Miami Dolphins @ New England Patriots (NFL, 2027-01-09)",
+     "Pittsburgh Steelers @ Baltimore Ravens (NFL, 2027-01-09)",
+     "Dallas Cowboys @ Washington Commanders (NFL, 2027-01-09)",
+     "Tennessee Titans @ Houston Texans (NFL, 2027-01-09)",
+     "Chicago Bears @ Minnesota Vikings (NFL, 2027-01-09)",
+     "Detroit Lions @ Green Bay Packers (NFL, 2027-01-09)",
+     "Los Angeles Chargers @ Denver Broncos (NFL, 2027-01-09)",
+     "Philadelphia Eagles @ New York Giants (NFL, 2027-01-09)"
+    ]
    },
    "upcoming_splash_vs_espn_gap": {
     "count": 0,
@@ -54,20 +74,20 @@
     "games": []
    },
    "upcoming_espn_data_stale": {
-    "count": 3,
-    "games": [
-     "Iowa @ Notre Dame (NCAAF, 2027-01-01) (6 h)",
-     "BYU @ Georgia (NCAAF, 2027-01-01) (6 h)",
-     "Texas @ Wake Forest (NCAAF, 2027-01-01) (6 h)"
-    ]
+    "count": 0,
+    "games": []
    },
    "past_date_no_closing_line": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Texas @ Wake Forest (NCAAF, 2027-01-01)"
+    ]
    },
    "past_date_no_score": {
-    "count": 0,
-    "games": []
+    "count": 1,
+    "games": [
+     "Texas @ Wake Forest (NCAAF, 2027-01-01)"
+    ]
    },
    "past_date_scored_but_pick_ungraded": {
     "count": 0,
@@ -81,6 +101,24 @@
    "workflow": "ESPN Sync",
    "file": "espn-sync.yml",
    "runs": [
+    {
+     "run_id": 53260086653,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260086653",
+     "event": "workflow_dispatch",
+     "created_at": "2027-01-02T06:27:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 35,
+      "rows_changed": 35,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 53241974529,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53241974529",
@@ -134,24 +172,6 @@
       "rows_changed": 20,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 53202181523,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53202181523",
-     "event": "workflow_dispatch",
-     "created_at": "2027-01-01T21:27:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 22,
-      "rows_changed": 17,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -163,55 +183,74 @@
    "file": "picks.yml",
    "runs": [
     {
+     "run_id": 53260728766,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260728766",
+     "event": "workflow_run",
+     "created_at": "2027-01-02T06:33:20Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 53260159189,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260159189",
+     "event": "workflow_run",
+     "created_at": "2027-01-02T06:27:47Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 53258814608,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53258814608",
+     "event": "workflow_run",
+     "created_at": "2027-01-02T06:14:42Z",
+     "conclusion": "failure",
+     "health": "failed",
+     "reasons": [
+      "conclusion=failure"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: Tampa Bay Buccaneers @ New Orleans Saints: missing ESPN Event ID for market coverage",
+       "WARN: Cleveland Browns @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
+       "WARN: San Francisco 49ers @ Arizona Cardinals: missing ESPN Event ID for market coverage",
+       "WARN: New York Jets @ Buffalo Bills: missing ESPN Event ID for market coverage",
+       "WARN: Seattle Seahawks @ Los Angeles Rams: missing ESPN Event ID for market coverage",
+       "WARN: Las Vegas Raiders @ Kansas City Chiefs: missing ESPN Event ID for market coverage",
+       "WARN: Atlanta Falcons @ Carolina Panthers: missing ESPN Event ID for market coverage",
+       "WARN: Jacksonville Jaguars @ Indianapolis Colts: missing ESPN Event ID for market coverage"
+      ],
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     },
+     "error_lines": [
+      "ERROR: Tampa Bay Buccaneers @ New Orleans Saints: missing ESPN Event ID for market coverage",
+      "ERROR: Cleveland Browns @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
+      "ERROR: San Francisco 49ers @ Arizona Cardinals: missing ESPN Event ID for market coverage",
+      "ERROR: New York Jets @ Buffalo Bills: missing ESPN Event ID for market coverage",
+      "ERROR: Seattle Seahawks @ Los Angeles Rams: missing ESPN Event ID for market coverage"
+     ]
+    },
+    {
      "run_id": 53242680439,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53242680439",
      "event": "workflow_run",
      "created_at": "2027-01-02T03:33:44Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53242041565,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53242041565",
-     "event": "workflow_run",
-     "created_at": "2027-01-02T03:27:43Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53223582818,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53223582818",
-     "event": "workflow_run",
-     "created_at": "2027-01-02T00:33:45Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53222900955,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53222900955",
-     "event": "workflow_run",
-     "created_at": "2027-01-02T00:27:40Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -231,6 +270,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 53261102663,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53261102663",
+     "event": "workflow_dispatch",
+     "created_at": "2027-01-02T06:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 45,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 53255101591,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53255101591",
@@ -278,22 +333,6 @@
       "calibration_upserts": 45,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 53236806916,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53236806916",
-     "event": "workflow_dispatch",
-     "created_at": "2027-01-02T02:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 45,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -304,6 +343,54 @@
    "workflow": "NCAAF Injury Pull",
    "file": "injury-pull.yml",
    "runs": [
+    {
+     "run_id": 53260698047,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260698047",
+     "event": "workflow_dispatch",
+     "created_at": "2027-01-02T06:33:02Z",
+     "conclusion": "success",
+     "health": "degraded",
+     "reasons": [
+      "required injury source unavailable or invalid"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast",
+       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast"
+      ],
+      "mode": "LIVE",
+      "injury_games_expected": 0,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 0,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 53258784785,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53258784785",
+     "event": "schedule",
+     "created_at": "2027-01-02T06:14:23Z",
+     "conclusion": "success",
+     "health": "degraded",
+     "reasons": [
+      "required injury source unavailable or invalid"
+     ],
+     "summary": {
+      "warnings": [
+       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast",
+       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast"
+      ],
+      "mode": "LIVE",
+      "injury_games_expected": 0,
+      "injury_games_covered": 0,
+      "injury_games_not_yet_due": 0,
+      "injury_games_overdue": 0,
+      "injury_games_independent": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 53242609044,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53242609044",
@@ -342,54 +429,6 @@
       "warnings": [
        "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast",
        "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-02', 'iowast"
-      ],
-      "mode": "LIVE",
-      "injury_games_expected": 0,
-      "injury_games_covered": 0,
-      "injury_games_not_yet_due": 0,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53217418353,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53217418353",
-     "event": "schedule",
-     "created_at": "2027-01-01T23:37:53Z",
-     "conclusion": "success",
-     "health": "degraded",
-     "reasons": [
-      "required injury source unavailable or invalid"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-01', 'texas'",
-       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-01', 'texas'"
-      ],
-      "mode": "LIVE",
-      "injury_games_expected": 0,
-      "injury_games_covered": 0,
-      "injury_games_not_yet_due": 0,
-      "injury_games_overdue": 0,
-      "injury_games_independent": 0,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53202896868,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53202896868",
-     "event": "workflow_dispatch",
-     "created_at": "2027-01-01T21:33:02Z",
-     "conclusion": "success",
-     "health": "degraded",
-     "reasons": [
-      "required injury source unavailable or invalid"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-01', 'iowa',",
-       "WARN: DraftEdge parsed 179 entries but source updated-at is missing; freshness unverifiable; treated as failed; timestamped replacement unavailable: missing expected game coverage in source index: [('2027-01-01', 'iowa',"
       ],
       "mode": "LIVE",
       "injury_games_expected": 0,
@@ -458,11 +497,6 @@
      "run_id": 53183230410,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53183230410",
      "created_at": "2027-01-01T18:49:35Z"
-    },
-    {
-     "run_id": 53018382556,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53018382556",
-     "created_at": "2026-12-31T18:37:35Z"
     }
    ],
    "latest_health": "ok"
@@ -581,8 +615,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2027-01-02T03:27:02Z",
-   "age_h": 2.2,
+   "last_scheduled_run_utc": "2027-01-02T06:27:02Z",
+   "age_h": 0.2,
    "status": "ok"
   },
   {
@@ -590,8 +624,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2027-01-02T03:33:44Z",
-   "age_h": 2.1,
+   "last_scheduled_run_utc": "2027-01-02T06:33:20Z",
+   "age_h": 0.1,
    "status": "ok"
   },
   {
@@ -599,7 +633,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2027-01-02T05:37:02Z",
+   "last_scheduled_run_utc": "2027-01-02T06:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -609,7 +643,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2027-01-01T19:46:56Z",
-   "age_h": 9.9,
+   "age_h": 10.9,
    "status": "ok"
   },
   {
@@ -618,7 +652,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2027-01-01T21:01:13Z",
-   "age_h": 8.6,
+   "age_h": 9.6,
    "status": "ok"
   },
   {
@@ -627,16 +661,16 @@
    "expected_every_h": 2,
    "max_gap_h": 6,
    "last_scheduled_run_utc": "2027-01-01T23:57:23Z",
-   "age_h": 5.7,
-   "status": "ok"
+   "age_h": 6.7,
+   "status": "missed"
   },
   {
    "workflow": "NCAAF Injury Pull",
    "file": "injury-pull.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2027-01-02T03:33:02Z",
-   "age_h": 2.1,
+   "last_scheduled_run_utc": "2027-01-02T06:33:02Z",
+   "age_h": 0.1,
    "status": "ok"
   }
  ],
