@@ -13,7 +13,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Iowa State @ LSU | moneyline | Iowa State ML +210 | 33% | +1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +13.5 (spread) | 50% | +10.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Memphis ML -500 | 81% | -1.9% | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +390 | 19% | -1.8% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -115 | 54% | +0.5% | No Play | 0 |
