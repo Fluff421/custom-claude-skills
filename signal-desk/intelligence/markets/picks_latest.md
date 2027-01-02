@@ -7,14 +7,14 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
 | Iowa State @ LSU | spread | LSU -6.5 (spread) | 50% | +10.2 pts | No Play | 0 |
-| Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
+| Iowa State @ LSU | total | Over 53.5 | 51% | +0.6 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +210 | 33% | +1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +12.5 (spread) | 50% | +9.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +360 | 20% | -1.4% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Wisconsin ML +110 | 46% | -1.6% | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -125 | 54% | -1.6% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 49.5 | 52% | +1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +154 | 41% | +1.5% | No Play | 0 |
@@ -36,10 +36,10 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 |---|---|---|---|---|---|---|
 | Las Vegas Raiders @ Arizona Cardinals | spread | Las Vegas Raiders -4.5 (spread) | 50% | +0.4 pts | No Play | 0 |
 | Las Vegas Raiders @ Arizona Cardinals | total | Over 46.5 | 52% | +0.6 pts | No Play | 0 |
-| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +197 | 35% | +1.7% | No Play | 0 |
+| Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +201 | 35% | +2.2% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +5.5 (spread) | 53% | +2.5 pts | No Play | 0 |
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +188 | 35% | +0.6% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +193 | 34% | +0.2% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 54% | +5.2 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | +3.4 pts | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -156 | 65% | +4.0% | Lean | 0.5 |
