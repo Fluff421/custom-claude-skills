@@ -6,7 +6,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 
 | Game | Market | Pick | Prob | Edge | Tier | Units |
 |---|---|---|---|---|---|---|
-| Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
+| Iowa State @ LSU | spread | LSU -6.5 (spread) | 50% | +10.2 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 52.5 | 51% | +0.9 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +210 | 33% | +1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +12.5 (spread) | 50% | +9.9 pts | No Play | 0 |
@@ -20,7 +20,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Texas @ Wake Forest | moneyline | Wake Forest ML +154 | 41% | +1.5% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
-| Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +1.0% | No Play | 0 |
+| Ohio @ North Dakota State | moneyline | Ohio ML +320 | 25% | +1.6% | No Play | 0 |
 
 ### NCAAF Best parlays
 
@@ -57,7 +57,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +166 | 39% | +1.9% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.7 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +298 | 30% | +4.7% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +299 | 30% | +4.7% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +158 | 41% | +2.1% | No Play | 0 |
@@ -66,8 +66,8 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +147 | 39% | -1.3% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -15.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 38.5 | 51% | +0.3 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +930 | 9% | -1.0% | No Play | 0 |
-| Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +16.5 (spread) | 51% | +1.1 pts | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +920 | 10% | -0.2% | No Play | 0 |
+| Buffalo Bills @ Miami Dolphins | spread | Miami Dolphins +15.5 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | total | Under 44.5 | 52% | +0.5 pts | No Play | 0 |
 | Buffalo Bills @ Miami Dolphins | moneyline | Miami Dolphins ML +950 | 11% | +1.0% | No Play | 0 |
 | Denver Broncos @ New England Patriots | spread | Denver Broncos -2.5 (spread) | 54% | +4.3 pts | Lean | 0.5 |
