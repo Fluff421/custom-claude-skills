@@ -13,20 +13,20 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Iowa State @ LSU | moneyline | Iowa State ML +215 | 33% | +1.6% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +14 (spread) | 50% | +11.4 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 52.5 | 51% | +1.1 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Memphis ML -520 | 82% | -1.6% | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Memphis ML -575 | 84% | -1.7% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML +145 | 42% | +1.3% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -7.5 (spread) | 50% | +2.6 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
-| Ohio @ North Dakota State | moneyline | Ohio ML +275 | 31% | +4.3% | Lean | 0.5 |
+| Ohio @ North Dakota State | moneyline | Ohio ML +270 | 32% | +5.1% | Lean | 0.5 |
 
 ### NCAAF Best parlays
 
-- Over 38.5 + Ohio ML +275: model 17.4%, needs +610 to break even (reference payout +610), edge +3.3%, Lean
+- Over 38.5 + Ohio ML +270: model 18.1%, needs +600 to break even (reference payout +600), edge +3.8%, Lean
 - Over 38.5 + Over 43.5: model 30.0%, needs +265 to break even (reference payout +265), edge +2.5%, Lean
-- Over 38.5 + Over 43.5 + Ohio ML +275: model 8.9%, needs +1267 to break even (reference payout +1267), edge +1.6%, No Play
-- Over 43.5 + Ohio ML +275: model 15.3%, needs +622 to break even (reference payout +622), edge +1.5%, No Play
+- Over 43.5 + Ohio ML +270: model 16.0%, needs +613 to break even (reference payout +613), edge +1.9%, No Play
+- Over 38.5 + Over 43.5 + Ohio ML +270: model 9.2%, needs +1249 to break even (reference payout +1249), edge +1.8%, No Play
 
 ### NCAAF Best 6-point teasers
 
