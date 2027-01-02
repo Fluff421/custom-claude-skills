@@ -9,6 +9,9 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa State @ LSU | spread | LSU -7 (spread) | 50% | +9.7 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 53.5 | 51% | +0.6 pts | No Play | 0 |
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 32% | +1.4% | No Play | 0 |
+| BYU @ Georgia | spread | Georgia -17.5 (spread) | 50% | -5.0 pts | No Play | 0 |
+| BYU @ Georgia | total | Over 48.5 | 52% | +2.0 pts | No Play | 0 |
+| BYU @ Georgia | moneyline | BYU ML +700 | 11% | -1.8% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +12.5 (spread) | 50% | +9.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Memphis ML -440 | 80% | -1.9% | No Play | 0 |
