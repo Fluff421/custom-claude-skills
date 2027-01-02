@@ -13,7 +13,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Iowa State @ LSU | moneyline | Iowa State ML +210 | 33% | +1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +13.5 (spread) | 50% | +10.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 52% | +1.7 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Memphis ML -500 | 81% | -1.9% | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +390 | 19% | -1.8% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -115 | 54% | +0.5% | No Play | 0 |
@@ -38,14 +38,14 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Las Vegas Raiders @ Arizona Cardinals | moneyline | Arizona Cardinals ML +195 | 35% | +1.5% | No Play | 0 |
 | Tampa Bay Buccaneers @ New Orleans Saints | moneyline | Tampa Bay Buccaneers ML -110 (price estimated from the line) | 59% | +6.9% | No Play | 0 |
 | Detroit Lions @ Chicago Bears | spread | Detroit Lions +6 (spread) | 53% | +3.0 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | +1.6 pts | Lean | 0.5 |
-| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +194 | 34% | +0.3% | No Play | 0 |
+| Detroit Lions @ Chicago Bears | total | Under 48.5 | 54% | +1.3 pts | No Play | 0 |
+| Detroit Lions @ Chicago Bears | moneyline | Detroit Lions ML +191 | 34% | -0.0% | No Play | 0 |
 | New York Giants @ Dallas Cowboys | spread | Dallas Cowboys -3 (spread) | 53% | +2.6 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 54% | +1.3 pts | No Play | 0 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -158 | 62% | +1.1% | No Play | 0 |
 | Washington Commanders @ Jacksonville Jaguars | spread | Jacksonville Jaguars -6.5 (spread) | 53% | +3.7 pts | Lean | 0.5 |
 | Washington Commanders @ Jacksonville Jaguars | total | Under 43.5 | 51% | +0.2 pts | No Play | 0 |
-| Washington Commanders @ Jacksonville Jaguars | moneyline | Washington Commanders ML +251 | 27% | -1.9% | No Play | 0 |
+| Washington Commanders @ Jacksonville Jaguars | moneyline | Jacksonville Jaguars ML -307 | 73% | -2.0% | No Play | 0 |
 | Cleveland Browns @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -110 (price estimated from the line) | 79% | +26.4% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +2.9 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 53% | +1.0 pts | No Play | 0 |
@@ -76,8 +76,8 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Houston Texans @ Green Bay Packers | total | Under 41.5 | 53% | +1.0 pts | No Play | 0 |
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +147 | 39% | -1.3% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -15.5 (spread) | 52% | +1.9 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | total | Over 38.5 | 55% | +1.5 pts | Lean | 0.5 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +920 | 10% | -0.2% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | total | Over 37.5 | 56% | +1.8 pts | Lean | 0.5 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +880 | 10% | -0.6% | No Play | 0 |
 | Chicago Bears @ Minnesota Vikings | moneyline | Chicago Bears ML -110 (price estimated from the line) | 53% | +0.5% | No Play | 0 |
 | Detroit Lions @ Green Bay Packers | moneyline | Green Bay Packers ML -110 (price estimated from the line) | 53% | +0.5% | No Play | 0 |
 | Los Angeles Chargers @ Denver Broncos | moneyline | Denver Broncos ML -110 (price estimated from the line) | 72% | +19.3% | No Play | 0 |
@@ -97,17 +97,17 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 
 ### NFL Best parlays
 
-- Over 38.5 + Indianapolis Colts ML +237: model 20.0%, needs +558 to break even (reference payout +558), edge +4.8%, Lean
-- Under 49.5 + Indianapolis Colts ML +237: model 20.1%, needs +530 to break even (reference payout +530), edge +4.2%, Lean
+- Over 37.5 + Indianapolis Colts ML +237: model 20.4%, needs +533 to break even (reference payout +533), edge +4.6%, Lean
 - Jacksonville Jaguars -6.5 (spread) + Indianapolis Colts ML +237: model 19.3%, needs +543 to break even (reference payout +543), edge +3.7%, Lean
-- Over 38.5 + Indianapolis Colts +6.5 (spread): model 30.5%, needs +273 to break even (reference payout +273), edge +3.7%, Lean
-- Los Angeles Chargers ML +299 + Over 38.5: model 16.4%, needs +679 to break even (reference payout +679), edge +3.6%, Lean
+- Denver Broncos -2.5 (spread) + Indianapolis Colts ML +237: model 19.4%, needs +530 to break even (reference payout +530), edge +3.6%, Lean
+- Los Angeles Chargers ML +299 + Over 37.5: model 16.7%, needs +649 to break even (reference payout +649), edge +3.4%, Lean
+- Los Angeles Chargers ML +299 + Indianapolis Colts ML +237: model 10.8%, needs +1245 to break even (reference payout +1245), edge +3.4%, Lean
 
 ### NFL Best 6-point teasers
 
-- Under 49.5 -> 55.5 + Over 38.5 -> 32.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7): model 46.1%, needs +160 to break even (reference payout +160), edge +7.6%, Strong Play
-- Under 49.5 -> 55.5 + Over 38.5 -> 32.5 + Under 53.5 -> 59.5: model 46.0%, needs +160 to break even (reference payout +160), edge +7.6%, Strong Play
-- Under 49.5 -> 55.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 53.5 -> 59.5: model 45.6%, needs +160 to break even (reference payout +160), edge +7.2%, Strong Play
-- Under 49.5 -> 55.5 + Over 38.5 -> 32.5 + Under 41.5 -> 47.5: model 45.6%, needs +160 to break even (reference payout +160), edge +7.1%, Strong Play
-- Over 38.5 -> 32.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 53.5 -> 59.5: model 45.5%, needs +160 to break even (reference payout +160), edge +7.0%, Strong Play
+- Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7): model 46.1%, needs +160 to break even (reference payout +160), edge +7.6%, Strong Play
+- Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5: model 46.0%, needs +160 to break even (reference payout +160), edge +7.6%, Strong Play
+- Over 37.5 -> 31.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 53.5 -> 59.5: model 46.0%, needs +160 to break even (reference payout +160), edge +7.5%, Strong Play
+- Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Under 41.5 -> 47.5: model 45.5%, needs +160 to break even (reference payout +160), edge +7.1%, Strong Play
+- Over 37.5 -> 31.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 41.5 -> 47.5: model 45.5%, needs +160 to break even (reference payout +160), edge +7.1%, Strong Play
 
