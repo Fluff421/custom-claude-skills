@@ -147,7 +147,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -156 | 65% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +310 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +311 | 30% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | Strong Play | 1.0 |
