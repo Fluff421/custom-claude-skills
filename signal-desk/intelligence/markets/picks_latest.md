@@ -16,7 +16,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Memphis @ Louisiana Tech | moneyline | Memphis ML -500 | 81% | -1.9% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -120 | 54% | -0.6% | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -115 | 54% | +0.5% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +320 | 25% | +1.6% | No Play | 0 |
@@ -77,7 +77,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Houston Texans @ Green Bay Packers | moneyline | Houston Texans ML +147 | 39% | -1.3% | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | spread | San Francisco 49ers -15.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 38.5 | 51% | +0.3 pts | No Play | 0 |
-| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +910 | 10% | -0.3% | No Play | 0 |
+| Philadelphia Eagles @ San Francisco 49ers | moneyline | Philadelphia Eagles ML +920 | 10% | -0.2% | No Play | 0 |
 | Chicago Bears @ Minnesota Vikings | moneyline | Chicago Bears ML -110 (price estimated from the line) | 53% | +0.5% | No Play | 0 |
 | Detroit Lions @ Green Bay Packers | moneyline | Green Bay Packers ML -110 (price estimated from the line) | 53% | +0.5% | No Play | 0 |
 | Los Angeles Chargers @ Denver Broncos | moneyline | Denver Broncos ML -110 (price estimated from the line) | 72% | +19.3% | No Play | 0 |
