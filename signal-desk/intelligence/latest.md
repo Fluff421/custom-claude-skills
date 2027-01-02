@@ -17,7 +17,7 @@ Overall graded picks: 233-245 (Brier 0.2544).
 - Denver Broncos @ New England Patriots: injuries: home loses 5.12 pts, away loses 0.78 pts; travel +0.5 pts to home; QB: HOME QB OUT Drake Maye -> Tommy DeVito [auto espn 2027-01-01] | AWAY QB PLAYING Bo Nix [auto espn 2027-01-01]; weather: 30F, Clear | no severity
 - Indianapolis Colts @ Cleveland Browns: injuries: home loses 0.53 pts, away loses 0.0 pts; look-ahead +0.5 pts to home; weather: 40F, wind 6mph, precip 0% | sev=0.00 | open-meteo
 
-Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -7 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +16.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Kansas City Chiefs @ Los Angeles Chargers -> Los Angeles Chargers +7 (spread); Las Vegas Raiders @ Arizona Cardinals -> Las Vegas Raiders -4.5 (spread)
+Tracking picks (paper, 0u): 16. Examples: Philadelphia Eagles @ San Francisco 49ers -> San Francisco 49ers -15.5 (spread); Iowa State @ LSU -> LSU -6.5 (spread); Buffalo Bills @ Miami Dolphins -> Miami Dolphins +15.5 (spread); Ohio @ North Dakota State -> North Dakota State -10 (spread); Kansas City Chiefs @ Los Angeles Chargers -> Los Angeles Chargers +7 (spread); Las Vegas Raiders @ Arizona Cardinals -> Las Vegas Raiders -4.5 (spread)
 
 ## Recently closed (last 7 days)
 
@@ -147,7 +147,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Detroit Lions @ Chicago Bears | total | Under 49.5 | 55% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | total | Under 53.5 | 61% | Lean | 0.5 |
 | New York Giants @ Dallas Cowboys | moneyline | Dallas Cowboys ML -156 | 65% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +298 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +299 | 30% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | Strong Play | 1.0 |

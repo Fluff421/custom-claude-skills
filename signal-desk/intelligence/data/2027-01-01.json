@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-02T02:38:32+00:00",
+ "generated_at": "2027-01-02T03:38:35+00:00",
  "upcoming_best": [
   {
    "game": "Washington Commanders @ Jacksonville Jaguars",
@@ -79,7 +79,7 @@
   },
   {
    "game": "Iowa State @ LSU",
-   "pick": "LSU -7 (spread)",
+   "pick": "LSU -6.5 (spread)",
    "prob": 0.5,
    "why": [
     "injuries: home loses 0.27 pts, away loses 0.35 pts",
@@ -88,8 +88,8 @@
   },
   {
    "game": "Buffalo Bills @ Miami Dolphins",
-   "pick": "Miami Dolphins +16.5 (spread)",
-   "prob": 0.512,
+   "pick": "Miami Dolphins +15.5 (spread)",
+   "prob": 0.5011,
    "why": [
     "injuries: home loses 0.75 pts, away loses 1.46 pts",
     "travel +0.3 pts to home",
@@ -9535,7 +9535,7 @@
  ],
  "markets": {
   "latest": {
-   "generated_at": "2027-01-02T02:38:24+00:00",
+   "generated_at": "2027-01-02T03:38:29+00:00",
    "date": "2027-01-01",
    "games": [
     {
@@ -10730,18 +10730,18 @@
        "side": "home",
        "team": "Los Angeles Chargers",
        "line": 0.0,
-       "price": 298.0,
+       "price": 299.0,
        "price_estimated": false,
        "proj": -6.56,
        "prob": 0.2979,
-       "edge": 0.0466,
+       "edge": 0.0473,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "Lean",
        "units": 0.5,
-       "selection": "Los Angeles Chargers ML +298",
+       "selection": "Los Angeles Chargers ML +299",
        "game_id": "rec_5df5844891dd49",
        "game": "Kansas City Chiefs @ Los Angeles Chargers",
        "priority": "primary",
@@ -10831,15 +10831,15 @@
        "market": "spread",
        "side": "home",
        "team": "LSU",
-       "line": -7.0,
+       "line": -6.5,
        "price": -112.0,
        "proj": 16.6,
        "prob": 0.5,
-       "edge": 9.7,
+       "edge": 10.2,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "LSU -7 (spread)",
+       "selection": "LSU -6.5 (spread)",
        "game_id": "rec_62df4b88438643",
        "game": "Iowa State @ LSU",
        "priority": "primary",
@@ -11422,25 +11422,25 @@
       },
       {
        "market": "moneyline",
-       "side": "away",
-       "team": "Oklahoma",
+       "side": "home",
+       "team": "Wisconsin",
        "line": 0.0,
-       "price": -125.0,
+       "price": 110.0,
        "price_estimated": false,
        "proj": -1.5,
-       "prob": 0.5396,
-       "edge": -0.016,
+       "prob": 0.4604,
+       "edge": -0.0158,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Oklahoma ML -125",
+       "selection": "Wisconsin ML +110",
        "game_id": "rec_c5e364c50d394f",
        "game": "Oklahoma @ Wisconsin",
        "priority": "primary",
-       "pro_favorite": true
+       "pro_favorite": false
       }
      ],
      "teaser_legs": [
@@ -11655,10 +11655,10 @@
      "league": "NFL",
      "date": "2027-01-03",
      "frozen": false,
-     "line": 16.5,
+     "line": 15.5,
      "total_line": 38.5,
      "model_margin": 17.5,
-     "blend_margin": 16.8033,
+     "blend_margin": 16.1403,
      "proj_total": 38.81700000000001,
      "factors": [
       "travel +0.7 to home",
@@ -11677,7 +11677,7 @@
        "side": "home",
        "team": "San Francisco 49ers",
        "line": -15.5,
-       "price": -104.0,
+       "price": -115.0,
        "proj": 17.5,
        "prob": 0.5206,
        "edge": 1.9,
@@ -11712,18 +11712,18 @@
        "side": "away",
        "team": "Philadelphia Eagles",
        "line": 0.0,
-       "price": 930.0,
+       "price": 920.0,
        "price_estimated": false,
-       "proj": 16.8,
-       "prob": 0.0872,
-       "edge": -0.0099,
+       "proj": 16.14,
+       "prob": 0.096,
+       "edge": -0.0021,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Philadelphia Eagles ML +930",
+       "selection": "Philadelphia Eagles ML +920",
        "game_id": "rec_d4af2acaac4e4c",
        "game": "Philadelphia Eagles @ San Francisco 49ers",
        "priority": "primary",
@@ -11736,13 +11736,13 @@
        "kind": "spread",
        "side": "away",
        "team": "Philadelphia Eagles",
-       "base_line": 16.5,
-       "line": 22.5,
+       "base_line": 15.5,
+       "line": 21.5,
        "price": 0.0,
-       "prob": 0.6976,
+       "prob": 0.6894,
        "push": 0,
        "crosses": [],
-       "selection": "Philadelphia Eagles +16.5 -> +22.5",
+       "selection": "Philadelphia Eagles +15.5 -> +21.5",
        "game_id": "rec_d4af2acaac4e4c",
        "game": "Philadelphia Eagles @ San Francisco 49ers",
        "priority": "secondary",
@@ -11770,23 +11770,23 @@
      "alt_spreads": [
       {
        "team": "San Francisco 49ers",
-       "line": -19.5,
-       "prob": 0.3879
+       "line": -18.5,
+       "prob": 0.3966
       },
       {
        "team": "Philadelphia Eagles",
-       "line": 13.5,
-       "prob": 0.4235
+       "line": 12.5,
+       "prob": 0.4156
       },
       {
        "team": "San Francisco 49ers",
-       "line": -13.5,
-       "prob": 0.5765
+       "line": -12.5,
+       "prob": 0.5844
       },
       {
        "team": "Philadelphia Eagles",
-       "line": 19.5,
-       "prob": 0.6121
+       "line": 18.5,
+       "prob": 0.6034
       }
      ]
     },
@@ -11993,18 +11993,18 @@
        "side": "away",
        "team": "Ohio",
        "line": 0.0,
-       "price": 310.0,
+       "price": 320.0,
        "price_estimated": false,
        "proj": 10.0,
        "prob": 0.2539,
-       "edge": 0.01,
+       "edge": 0.0158,
        "edge_unit": "prob",
        "price_source": "DraftKings",
        "quote_captured_at": null,
        "quote_snapshot_id": null,
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Ohio ML +310",
+       "selection": "Ohio ML +320",
        "game_id": "rec_e85fd8b2f69146",
        "game": "Ohio @ North Dakota State",
        "priority": "primary",
@@ -12100,15 +12100,15 @@
        "market": "spread",
        "side": "home",
        "team": "Miami Dolphins",
-       "line": 16.5,
+       "line": 15.5,
        "price": -106.0,
        "proj": -15.899999999999999,
-       "prob": 0.512,
-       "edge": 1.1,
+       "prob": 0.5011,
+       "edge": 0.1,
        "edge_unit": "pts",
        "tier": "No Play",
        "units": 0.0,
-       "selection": "Miami Dolphins +16.5 (spread)",
+       "selection": "Miami Dolphins +15.5 (spread)",
        "game_id": "rec_f3e2459de20247",
        "game": "Buffalo Bills @ Miami Dolphins",
        "priority": "primary",
@@ -15169,5 +15169,5 @@
    "NFL teaser_leg: n=225, shrink 1.0 -> 1.0 (no meaningful gain; best 1.0, Brier gain 0.0)"
   ]
  },
- "narrative_sha256": "cc4739766f6d4f9da511ab2d9a2b747ccec398cce006a43c5057b2c85ce1b535"
+ "narrative_sha256": "a39b5ae403a1e7ed10354679a130ddb9bb530ef8a143f888156d020ce9b16b9b"
 }

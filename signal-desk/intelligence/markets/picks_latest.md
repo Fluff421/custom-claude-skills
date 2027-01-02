@@ -14,7 +14,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +360 | 20% | -1.4% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
-| Oklahoma @ Wisconsin | moneyline | Oklahoma ML -125 | 54% | -1.6% | No Play | 0 |
+| Oklahoma @ Wisconsin | moneyline | Wisconsin ML +110 | 46% | -1.6% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 49.5 | 52% | +1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | moneyline | Wake Forest ML +154 | 41% | +1.5% | No Play | 0 |

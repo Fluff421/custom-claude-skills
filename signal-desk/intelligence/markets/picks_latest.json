@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:33:54+00:00",
+ "generated_at": "2027-01-02T03:38:29+00:00",
  "date": "2027-01-01",
  "games": [
   {
@@ -1886,25 +1886,25 @@
     },
     {
      "market": "moneyline",
-     "side": "away",
-     "team": "Oklahoma",
+     "side": "home",
+     "team": "Wisconsin",
      "line": 0.0,
-     "price": -125.0,
+     "price": 110.0,
      "price_estimated": false,
      "proj": -1.5,
-     "prob": 0.5396,
-     "edge": -0.016,
+     "prob": 0.4604,
+     "edge": -0.0158,
      "edge_unit": "prob",
      "price_source": "DraftKings",
      "quote_captured_at": null,
      "quote_snapshot_id": null,
      "tier": "No Play",
      "units": 0.0,
-     "selection": "Oklahoma ML -125",
+     "selection": "Wisconsin ML +110",
      "game_id": "rec_c5e364c50d394f",
      "game": "Oklahoma @ Wisconsin",
      "priority": "primary",
-     "pro_favorite": true
+     "pro_favorite": false
     }
    ],
    "teaser_legs": [
