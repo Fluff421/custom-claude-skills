@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-02T06:38:03Z",
+ "generated_at_utc": "2027-01-02T07:38:05Z",
  "generated_for_central_date": "2027-01-02",
  "graded_picks_csv_rows": 487,
  "ledger_health": {
@@ -102,6 +102,24 @@
    "file": "espn-sync.yml",
    "runs": [
     {
+     "run_id": 53262780413,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53262780413",
+     "event": "schedule",
+     "created_at": "2027-01-02T06:53:40Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "warnings": [
+       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
+      ],
+      "mode": "LIVE",
+      "rows_scanned": 35,
+      "rows_changed": 31,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 53260086653,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260086653",
      "event": "workflow_dispatch",
@@ -154,24 +172,6 @@
       "rows_changed": 16,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 53219357571,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53219357571",
-     "event": "schedule",
-     "created_at": "2027-01-01T23:55:29Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "warnings": [
-       "WARN: NCAAF injuries: no reliable ESPN league-wide feed; Injury Notes left blank (manual input needed)."
-      ],
-      "mode": "LIVE",
-      "rows_scanned": 22,
-      "rows_changed": 20,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -182,6 +182,36 @@
    "workflow": "Pick Engine",
    "file": "picks.yml",
    "runs": [
+    {
+     "run_id": 53264999583,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53264999583",
+     "event": "schedule",
+     "created_at": "2027-01-02T07:15:44Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
+     "run_id": 53262841526,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53262841526",
+     "event": "workflow_run",
+     "created_at": "2027-01-02T06:54:19Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "new_picks": 0,
+      "units_recapped": 0,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 53260728766,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53260728766",
@@ -211,55 +241,6 @@
       "units_recapped": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 53258814608,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53258814608",
-     "event": "workflow_run",
-     "created_at": "2027-01-02T06:14:42Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "warnings": [
-       "WARN: Tampa Bay Buccaneers @ New Orleans Saints: missing ESPN Event ID for market coverage",
-       "WARN: Cleveland Browns @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
-       "WARN: San Francisco 49ers @ Arizona Cardinals: missing ESPN Event ID for market coverage",
-       "WARN: New York Jets @ Buffalo Bills: missing ESPN Event ID for market coverage",
-       "WARN: Seattle Seahawks @ Los Angeles Rams: missing ESPN Event ID for market coverage",
-       "WARN: Las Vegas Raiders @ Kansas City Chiefs: missing ESPN Event ID for market coverage",
-       "WARN: Atlanta Falcons @ Carolina Panthers: missing ESPN Event ID for market coverage",
-       "WARN: Jacksonville Jaguars @ Indianapolis Colts: missing ESPN Event ID for market coverage"
-      ],
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: Tampa Bay Buccaneers @ New Orleans Saints: missing ESPN Event ID for market coverage",
-      "ERROR: Cleveland Browns @ Cincinnati Bengals: missing ESPN Event ID for market coverage",
-      "ERROR: San Francisco 49ers @ Arizona Cardinals: missing ESPN Event ID for market coverage",
-      "ERROR: New York Jets @ Buffalo Bills: missing ESPN Event ID for market coverage",
-      "ERROR: Seattle Seahawks @ Los Angeles Rams: missing ESPN Event ID for market coverage"
-     ]
-    },
-    {
-     "run_id": 53242680439,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53242680439",
-     "event": "workflow_run",
-     "created_at": "2027-01-02T03:33:44Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "new_picks": 0,
-      "units_recapped": 0,
-      "fpi_missing": 0
-     }
     }
    ],
    "skipped_chains": [],
@@ -270,6 +251,22 @@
    "workflow": "Close & Grade",
    "file": "close-grade.yml",
    "runs": [
+    {
+     "run_id": 53267132057,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53267132057",
+     "event": "workflow_dispatch",
+     "created_at": "2027-01-02T07:37:02Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "ledger_patches": 0,
+      "leg_patches": 0,
+      "calibration_upserts": 45,
+      "fpi_missing": 0
+     }
+    },
     {
      "run_id": 53261102663,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53261102663",
@@ -307,22 +304,6 @@
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53249116431",
      "event": "workflow_dispatch",
      "created_at": "2027-01-02T04:37:02Z",
-     "conclusion": "success",
-     "health": "ok",
-     "reasons": [],
-     "summary": {
-      "mode": "LIVE",
-      "ledger_patches": 0,
-      "leg_patches": 0,
-      "calibration_upserts": 45,
-      "fpi_missing": 0
-     }
-    },
-    {
-     "run_id": 53243025743,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53243025743",
-     "event": "workflow_dispatch",
-     "created_at": "2027-01-02T03:37:02Z",
      "conclusion": "success",
      "health": "ok",
      "reasons": [],
@@ -542,6 +523,20 @@
    "file": "grade-bim-board.yml",
    "runs": [
     {
+     "run_id": 53262970679,
+     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53262970679",
+     "event": "schedule",
+     "created_at": "2027-01-02T06:55:38Z",
+     "conclusion": "success",
+     "health": "ok",
+     "reasons": [],
+     "summary": {
+      "mode": "LIVE",
+      "rows_updated": 0,
+      "fpi_missing": 0
+     }
+    },
+    {
      "run_id": 53219560668,
      "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53219560668",
      "event": "schedule",
@@ -582,26 +577,6 @@
       "rows_updated": 0,
       "fpi_missing": 0
      }
-    },
-    {
-     "run_id": 53057761926,
-     "url": "https://github.com/Fluff421/custom-claude-skills/actions/runs/53057761926",
-     "event": "schedule",
-     "created_at": "2026-12-31T23:48:48Z",
-     "conclusion": "failure",
-     "health": "failed",
-     "reasons": [
-      "conclusion=failure"
-     ],
-     "summary": {
-      "http_errors": {
-       "429 api.airtable.com": 1
-      },
-      "fpi_missing": 0
-     },
-     "error_lines": [
-      "ERROR: HTTP 429 from api.airtable.com: {\"errors\":[{\"error\":\"PUBLIC_API_BILLING_LIMIT_EXCEEDED\",\"message\":\"API billing plan limit exceeded. You've reached the maximum number of requests allowed for this month. Upgrade for"
-     ]
     }
    ],
    "skipped_chains": [],
@@ -615,8 +590,8 @@
    "file": "espn-sync.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2027-01-02T06:27:02Z",
-   "age_h": 0.2,
+   "last_scheduled_run_utc": "2027-01-02T06:53:40Z",
+   "age_h": 0.7,
    "status": "ok"
   },
   {
@@ -624,8 +599,8 @@
    "file": "picks.yml",
    "expected_every_h": 3,
    "max_gap_h": 4,
-   "last_scheduled_run_utc": "2027-01-02T06:33:20Z",
-   "age_h": 0.1,
+   "last_scheduled_run_utc": "2027-01-02T07:15:44Z",
+   "age_h": 0.4,
    "status": "ok"
   },
   {
@@ -633,7 +608,7 @@
    "file": "close-grade.yml",
    "expected_every_h": 1,
    "max_gap_h": 2,
-   "last_scheduled_run_utc": "2027-01-02T06:37:02Z",
+   "last_scheduled_run_utc": "2027-01-02T07:37:02Z",
    "age_h": 0.0,
    "status": "ok"
   },
@@ -643,7 +618,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2027-01-01T19:46:56Z",
-   "age_h": 10.9,
+   "age_h": 11.9,
    "status": "ok"
   },
   {
@@ -652,7 +627,7 @@
    "expected_every_h": 24,
    "max_gap_h": 26,
    "last_scheduled_run_utc": "2027-01-01T21:01:13Z",
-   "age_h": 9.6,
+   "age_h": 10.6,
    "status": "ok"
   },
   {
@@ -660,9 +635,9 @@
    "file": "grade-bim-board.yml",
    "expected_every_h": 2,
    "max_gap_h": 6,
-   "last_scheduled_run_utc": "2027-01-01T23:57:23Z",
-   "age_h": 6.7,
-   "status": "missed"
+   "last_scheduled_run_utc": "2027-01-02T06:55:38Z",
+   "age_h": 0.7,
+   "status": "ok"
   },
   {
    "workflow": "NCAAF Injury Pull",
@@ -670,7 +645,7 @@
    "expected_every_h": 3,
    "max_gap_h": 4,
    "last_scheduled_run_utc": "2027-01-02T06:33:02Z",
-   "age_h": 0.1,
+   "age_h": 1.1,
    "status": "ok"
   }
  ],
