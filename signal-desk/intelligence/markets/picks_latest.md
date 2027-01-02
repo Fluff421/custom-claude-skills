@@ -60,7 +60,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | New York Jets @ Buffalo Bills | moneyline | Buffalo Bills ML -110 (price estimated from the line) | 83% | +31.0% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.7 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +299 | 30% | +4.7% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +298 | 30% | +4.7% | Lean | 0.5 |
 | Seattle Seahawks @ Los Angeles Rams | moneyline | Los Angeles Rams ML -110 (price estimated from the line) | 54% | +1.2% | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.6 pts | No Play | 0 |
