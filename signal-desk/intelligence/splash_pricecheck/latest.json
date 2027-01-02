@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T11:38:48.848900+00:00",
- "snapshot_age_hours": 16.3,
+ "generated_at": "2027-01-02T12:29:59.270239+00:00",
+ "snapshot_age_hours": 17.1,
  "games": [
   {
    "game": "Iowa State @ LSU",
@@ -84,14 +84,14 @@
     "pick": "Under 54.5",
     "side": "under",
     "tier": "No Play",
-    "prob": 0.5057,
-    "edge": 0.47,
-    "proj": 54.03,
+    "prob": 0.5207,
+    "edge": 1.69,
+    "proj": 52.81,
     "import_side": "",
     "import_tier": "",
     "teaser_leg": {
      "pick": "Under 60.5 (teased)",
-     "prob": 0.6906
+     "prob": 0.723
     }
    },
    "moneyline": {
@@ -331,17 +331,17 @@
     }
    },
    "total": {
-    "pick": "Under 44.5",
-    "side": "under",
+    "pick": "Over 44.5",
+    "side": "over",
     "tier": "No Play",
-    "prob": 0.5177,
-    "edge": 0.52,
-    "proj": 43.98,
+    "prob": 0.5077,
+    "edge": 0.23,
+    "proj": 44.73,
     "import_side": "under",
     "import_tier": "No Play",
     "teaser_leg": {
-     "pick": "Under 50.5 (teased)",
-     "prob": 0.7429
+     "pick": "Over 38.5 (teased)",
+     "prob": 0.7333
     }
    },
    "moneyline": {
@@ -720,35 +720,35 @@
     "pick": "Dallas Cowboys -2.5",
     "side": "home",
     "tier": "Lean",
-    "prob": 0.5478,
-    "edge": 1.92,
+    "prob": 0.526,
+    "edge": 1.04,
     "proj": 5.4,
     "import_side": "home",
     "import_tier": "Lean",
     "teaser_leg": {
      "pick": "Dallas Cowboys +3.5 (teased)",
-     "prob": 0.7447
+     "prob": 0.7227
     }
    },
    "total": {
     "pick": "Under 53.5",
     "side": "under",
-    "tier": "Lean",
-    "prob": 0.612,
-    "edge": 3.36,
-    "proj": 50.14,
+    "tier": "No Play",
+    "prob": 0.5428,
+    "edge": 1.26,
+    "proj": 52.24,
     "import_side": "under",
-    "import_tier": "Lean",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Under 59.5 (teased)",
-     "prob": 0.8255
+     "prob": 0.7662
     }
    },
    "moneyline": {
     "pick": "Dallas Cowboys ML -155",
     "tier": "No Play",
-    "prob": 0.6319,
-    "edge": 0.024,
+    "prob": 0.6081,
+    "edge": 0.0003,
     "model_ml_side": "home"
    }
   },
@@ -784,14 +784,14 @@
     "pick": "Over 39.5",
     "side": "over",
     "tier": "No Play",
-    "prob": 0.5006,
-    "edge": 0.02,
-    "proj": 39.52,
+    "prob": 0.5412,
+    "edge": 1.22,
+    "proj": 40.72,
     "import_side": "under",
-    "import_tier": "Lean",
+    "import_tier": "No Play",
     "teaser_leg": {
      "pick": "Over 33.5 (teased)",
-     "prob": 0.7263
+     "prob": 0.7648
     }
    },
    "moneyline": {
