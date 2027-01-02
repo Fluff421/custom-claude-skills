@@ -11,13 +11,13 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Iowa State @ LSU | moneyline | Iowa State ML +225 | 32% | +1.4% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +11.5 (spread) | 50% | +8.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +340 | 22% | -0.4% | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Memphis ML -440 | 80% | -1.9% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -125 | 54% | -1.6% | No Play | 0 |
 | Texas @ Wake Forest | spread | Wake Forest +3.5 (spread) | 50% | -1.2 pts | No Play | 0 |
 | Texas @ Wake Forest | total | Over 49.5 | 52% | +1.2 pts | No Play | 0 |
-| Texas @ Wake Forest | moneyline | Wake Forest ML +142 | 41% | -0.5% | No Play | 0 |
+| Texas @ Wake Forest | moneyline | Wake Forest ML +142 | 42% | +0.8% | No Play | 0 |
 | Ohio @ North Dakota State | spread | North Dakota State -10 (spread) | 50% | +0.1 pts | No Play | 0 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | +2.7 pts | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +310 | 25% | +1.0% | No Play | 0 |
@@ -57,7 +57,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 | Seattle Seahawks @ Carolina Panthers | moneyline | Carolina Panthers ML +166 | 39% | +1.9% | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | spread | Los Angeles Chargers +7 (spread) | 51% | +1.3 pts | No Play | 0 |
 | Kansas City Chiefs @ Los Angeles Chargers | total | Under 43.5 | 52% | +0.7 pts | No Play | 0 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +311 | 30% | +5.5% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +310 | 30% | +5.4% | Lean | 0.5 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.6 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +160 | 41% | +2.4% | No Play | 0 |
@@ -85,7 +85,7 @@ All picks are paper picks. Primary markets: spreads, totals, moneylines, parlays
 - Under 53.5 + Indianapolis Colts ML +238: model 22.2%, needs +520 to break even (reference payout +520), edge +6.1%, Strong Play
 - Dallas Cowboys ML -156 + Indianapolis Colts ML +238: model 23.6%, needs +455 to break even (reference payout +455), edge +5.5%, Strong Play
 - Under 53.5 + Indianapolis Colts +6.5 (spread): model 33.9%, needs +250 to break even (reference payout +250), edge +5.3%, Strong Play
-- Under 53.5 + Los Angeles Chargers ML +311: model 18.2%, needs +653 to break even (reference payout +653), edge +5.0%, Lean
+- Under 53.5 + Los Angeles Chargers ML +310: model 18.2%, needs +652 to break even (reference payout +652), edge +4.9%, Lean
 - Under 53.5 + Dallas Cowboys ML -156: model 38.1%, needs +201 to break even (reference payout +201), edge +4.9%, Lean
 
 ### NFL Best 6-point teasers
