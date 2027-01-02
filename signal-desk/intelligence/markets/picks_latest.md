@@ -10,7 +10,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 |---|---|---|---|---|---|---|
 | Iowa State @ LSU | spread | LSU -6.5 (spread) | 50% | +10.2 pts | No Play | 0 |
 | Iowa State @ LSU | total | Over 53.5 | 51% | +0.6 pts | No Play | 0 |
-| Iowa State @ LSU | moneyline | Iowa State ML +215 | 33% | +1.6% | No Play | 0 |
+| Iowa State @ LSU | moneyline | Iowa State ML +205 | 33% | +0.6% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +14 (spread) | 50% | +11.4 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 52.5 | 51% | +1.1 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | moneyline | Louisiana Tech ML +440 | 16% | -2.0% | No Play | 0 |
@@ -57,7 +57,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Seattle Seahawks @ Los Angeles Rams | moneyline | Los Angeles Rams ML -110 (price estimated from the line) | 54% | +1.2% | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | spread | Tampa Bay Buccaneers +3.5 (spread) | 52% | +1.9 pts | No Play | 0 |
 | Los Angeles Rams @ Tampa Bay Buccaneers | total | Over 40.5 | 52% | +0.6 pts | No Play | 0 |
-| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +159 | 41% | +2.2% | No Play | 0 |
+| Los Angeles Rams @ Tampa Bay Buccaneers | moneyline | Tampa Bay Buccaneers ML +157 | 41% | +1.9% | No Play | 0 |
 | Las Vegas Raiders @ Kansas City Chiefs | moneyline | Kansas City Chiefs ML -110 (price estimated from the line) | 86% | +33.5% | No Play | 0 |
 | Atlanta Falcons @ Carolina Panthers | moneyline | Carolina Panthers ML -110 (price estimated from the line) | 82% | +29.1% | No Play | 0 |
 | Jacksonville Jaguars @ Indianapolis Colts | moneyline | Jacksonville Jaguars ML -110 (price estimated from the line) | 72% | +19.3% | No Play | 0 |

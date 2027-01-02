@@ -144,22 +144,18 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +299 | 30% | Lean | 0.5 |
-| Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +304 | 30% | Lean | 0.5 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 37.5 | 56% | Lean | 0.5 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +270 | 32% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | Strong Play | 1.0 |
-- NFL parlay: Over 37.5 + Indianapolis Colts ML +238 | model 20.4%, needs +534 to break even, edge +4.6%, Lean
-- NFL parlay: Jacksonville Jaguars -6.5 (spread) + Indianapolis Colts ML +238 | model 19.3%, needs +545 to break even, edge +3.8%, Lean
-- NFL parlay: Denver Broncos -2.5 (spread) + Indianapolis Colts ML +238 | model 19.4%, needs +532 to break even, edge +3.6%, Lean
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +242 | 36% | Strong Play | 1.0 |
+- NFL parlay: Over 37.5 + Indianapolis Colts ML +242 | model 20.4%, needs +542 to break even, edge +4.8%, Lean
+- NFL parlay: Jacksonville Jaguars -6.5 (spread) + Indianapolis Colts ML +242 | model 19.3%, needs +553 to break even, edge +4.0%, Lean
+- NFL parlay: Denver Broncos -2.5 (spread) + Indianapolis Colts ML +242 | model 19.4%, needs +539 to break even, edge +3.8%, Lean
 - NFL teaser: Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 46.1%, needs +160 to break even, edge +7.6%, Strong Play
 - NFL teaser: Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 46.0%, needs +160 to break even, edge +7.6%, Strong Play
 - NFL teaser: Over 37.5 -> 31.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 53.5 -> 59.5 | model 46.0%, needs +160 to break even, edge +7.5%, Strong Play
-- NCAAF parlay: Over 38.5 + Ohio ML +270 | model 18.1%, needs +600 to break even, edge +3.8%, Lean
-- NCAAF parlay: Over 38.5 + Over 43.5 | model 30.0%, needs +265 to break even, edge +2.5%, Lean
 - NCAAF parlay: Over 43.5 + Ohio ML +270 | model 16.0%, needs +613 to break even, edge +1.9%, No Play
-- NCAAF teaser: Over 38.5 -> 32.5 + Over 43.5 -> 37.5 | model 54.0%, needs -120 to break even, edge -0.5%, No Play
 
 ## Results and learning by market
 
