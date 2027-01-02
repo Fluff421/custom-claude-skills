@@ -147,7 +147,7 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
 | Detroit Lions @ Chicago Bears | total | Under 48.5 | 58% | Lean | 0.5 |
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +304 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +303 | 30% | Lean | 0.5 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 37.5 | 56% | Lean | 0.5 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
 | Ohio @ North Dakota State | moneyline | Ohio ML +270 | 32% | Lean | 0.5 |
