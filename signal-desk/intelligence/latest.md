@@ -144,14 +144,14 @@ Lean-or-better totals and moneylines (spreads are in the table above). Every gam
 
 | Game | Market | Pick | Prob | Tier | Units |
 |---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +298 | 30% | Lean | 0.5 |
+| Kansas City Chiefs @ Los Angeles Chargers | moneyline | Los Angeles Chargers ML +299 | 30% | Lean | 0.5 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | Strong Play | 1.0 |
 | Philadelphia Eagles @ San Francisco 49ers | total | Over 37.5 | 56% | Lean | 0.5 |
 | Ohio @ North Dakota State | total | Over 43.5 | 53% | Lean | 0.5 |
-| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +237 | 36% | Strong Play | 1.0 |
-- NFL parlay: Over 37.5 + Indianapolis Colts ML +237 | model 20.4%, needs +533 to break even, edge +4.6%, Lean
-- NFL parlay: Jacksonville Jaguars -6.5 (spread) + Indianapolis Colts ML +237 | model 19.3%, needs +543 to break even, edge +3.7%, Lean
-- NFL parlay: Denver Broncos -2.5 (spread) + Indianapolis Colts ML +237 | model 19.4%, needs +530 to break even, edge +3.6%, Lean
+| Indianapolis Colts @ Cleveland Browns | moneyline | Indianapolis Colts ML +238 | 36% | Strong Play | 1.0 |
+- NFL parlay: Over 37.5 + Indianapolis Colts ML +238 | model 20.4%, needs +534 to break even, edge +4.6%, Lean
+- NFL parlay: Jacksonville Jaguars -6.5 (spread) + Indianapolis Colts ML +238 | model 19.3%, needs +545 to break even, edge +3.8%, Lean
+- NFL parlay: Denver Broncos -2.5 (spread) + Indianapolis Colts ML +238 | model 19.4%, needs +532 to break even, edge +3.6%, Lean
 - NFL teaser: Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) | model 46.1%, needs +160 to break even, edge +7.6%, Strong Play
 - NFL teaser: Over 37.5 -> 31.5 + Under 48.5 -> 54.5 + Under 53.5 -> 59.5 | model 46.0%, needs +160 to break even, edge +7.6%, Strong Play
 - NFL teaser: Over 37.5 -> 31.5 + Indianapolis Colts +6.5 -> +12.5 (crosses 7) + Under 53.5 -> 59.5 | model 46.0%, needs +160 to break even, edge +7.5%, Strong Play
