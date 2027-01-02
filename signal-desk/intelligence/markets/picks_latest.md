@@ -13,7 +13,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Iowa State @ LSU | moneyline | Iowa State ML +210 | 33% | +1.1% | No Play | 0 |
 | Memphis @ Louisiana Tech | spread | Louisiana Tech +13.5 (spread) | 50% | +10.9 pts | No Play | 0 |
 | Memphis @ Louisiana Tech | total | Under 54.5 | 51% | +0.5 pts | No Play | 0 |
-| Memphis @ Louisiana Tech | moneyline | Memphis ML -470 | 81% | -1.0% | No Play | 0 |
+| Memphis @ Louisiana Tech | moneyline | Memphis ML -500 | 81% | -1.9% | No Play | 0 |
 | Oklahoma @ Wisconsin | spread | Wisconsin +1.5 (spread) | 50% | -2.7 pts | No Play | 0 |
 | Oklahoma @ Wisconsin | total | Over 38.5 | 56% | +5.2 pts | Strong Play | 1 |
 | Oklahoma @ Wisconsin | moneyline | Oklahoma ML -120 | 54% | -0.6% | No Play | 0 |
@@ -49,7 +49,7 @@ Markets not yet posted (no pick until a line is listed): Atlanta Falcons @ Carol
 | Cleveland Browns @ Cincinnati Bengals | moneyline | Cincinnati Bengals ML -110 (price estimated from the line) | 79% | +26.4% | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | spread | Tennessee Titans +2.5 (spread) | 53% | +2.9 pts | No Play | 0 |
 | Pittsburgh Steelers @ Tennessee Titans | total | Over 38.5 | 53% | +1.0 pts | No Play | 0 |
-| Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +125 | 45% | +0.7% | No Play | 0 |
+| Pittsburgh Steelers @ Tennessee Titans | moneyline | Tennessee Titans ML +124 | 45% | +0.5% | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | spread | New Orleans Saints -2.5 (spread) | 51% | +0.7 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | total | Over 45.5 | 51% | +0.1 pts | No Play | 0 |
 | New Orleans Saints @ Atlanta Falcons | moneyline | New Orleans Saints ML -131 | 59% | +2.0% | No Play | 0 |
